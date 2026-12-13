@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "output_sha1": "fa665de7469109fcc6345fdd033bab52e91302ee",
+  "protected_tiles": [
+    "12E",
+    "136",
+    "1E9",
+    "1EA",
+    "1EB",
+    "1EC"
+  ],
+  "scope": "Six fixed UI tiles match FE source assets in SRAM/VRAM; strength, price, Yes/No and both choice branches visually inspected."
+}

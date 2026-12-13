@@ -1,0 +1,390 @@
+M078_079 M078 dialogue
+J 私たちは、街はずれの家で たくわえられた武器と 数人の人間を捕まえたんだ。 / そいつらは、 内乱を起こす相談をしていた。 あなたは、ザインに内乱を起こそうと たくらんでいるんだ! / そして、それをつきとめたタルヴァは 口封じのために殺された...... ラーノス伯爵、 あんたのしわざだろう! /
+E At the house on the edge of town, we seized a stockpile of weapons and captured several men. / They were discussing plans for a rebellion. You're plotting to plunge Zain into civil war! / Talva discovered your plans and was killed to silence him... Count Larnos, that was your doing! /
+M078_07A M078 dialogue
+J おまえがたくわえさせていた 武器はおさえた。 / そして、あんたの部下として 反乱をくわだてていた シグルドも捕まえた。 / もう言いのがれはできないぞ、 ラーノス! / シグルドが、おまえの命令で タルヴァを殺したことも わかってるんだ。 / ラーノスよ。 タルヴァのかたきを 取らせてもらう! /
+E We've seized the weapons you ordered stockpiled. / We've also captured Sigurd, who was plotting rebellion under your command. / You can't talk your way out of this, Larnos! / We know Sigurd murdered Talva on your orders. / Larnos... I will avenge Talva! /
+M078_07B M078 dialogue
+J タルヴァ...... かたきは取ったぞ...... /
+E Talva... You are avenged... /
+M078_07F M078 dialogue
+J 馬上試合がさかんな土地だから、 ヤリっていうのは うってつけじゃないか。 /
+E Jousting is popular here, so spears seem an ideal choice. /
+M078_080 M078 dialogue
+J 人間まで売り買いするなんて...... たとえ、よろこばれる品物でも、 買うことにはぜったい反対だ。 /
+E They even buy and sell people... However pleased someone might be to receive such a gift, I absolutely oppose buying it. /
+M078_081 M078 dialogue
+J いいじゃないか。 おれは騎士として、 人間が自由をうばわれているのは がまんできない。 /
+E Why not? As a knight, I can't tolerate people being robbed of their freedom. /
+M078_085 M078 dialogue
+J ......そうだな。ザインにいた巨人と 病をあやつる男が、なぜ 「自由人たちの街道」のそんざいを 憎むようになったのか...... /
+E ...Yes. Why did the giant in Zain and the man who controlled disease come to hate the Freeman's Road...? /
+M078_086 M078 dialogue
+J じょうだんじゃない! 私たちに見せ物になれと言うのか! /
+E Don't be absurd! You expect us to become a public spectacle!? /
+M078_087 M078 dialogue
+J 地を裂く......いや、 ドゥーデントから来た巨人は、 どっちで戦うんだ? /
+E Earthcleav... No, the giant from Dudent. Which event will he fight in? /
+M078_088 M078 dialogue
+J つまり、 この「地を裂く剣」が 優勝すればいいわけか。 /
+E So all we need is for Earthcleaver to win. /
+M078_089 M078 dialogue
+J それに、 おかかえの剣闘士を倒された デュナス卿の怒りよう...... 気になるな。 /
+E And Lord Dynas was furious when his gladiator was defeated... That worries me. /
+M078_08A M078 dialogue
+J 見せ物となって戦うなど、 騎士としてあるまじきことだ。 /
+E Fighting for public entertainment is beneath a knight. /
+M078_08B M078 dialogue
+J だが、私はもう騎士ではない...... 「地を裂く剣」よ、 あなたを助けよう。 / 侵略した民をどれいとして 戦わせるなど、 やはりゆるせないことだと思う。 /
+E But I'm no longer a knight... Earthcleaver, we will help you. / Forcing a conquered people to fight as slaves is something I cannot condone. /
+M078_08C M078 dialogue
+J さて、私たちも行くとしようか。 /
+E Well, shall we be on our way? /
+M078_08D M078 dialogue
+J 何だって? 私は、1日でも早く パルマーの村に着きたいんだ。 巨人たちの国にきょうみはあるが、 より道しているヒマはないだろう。 /
+E What? I want to reach Palmar's village as soon as I can. I'm curious about the land of giants, but we have no time for a detour. /
+M078_08E M078 dialogue
+J しかし...... /
+E But... /
+M078_08F M078 dialogue
+J 急がば回れ、ということか。 一理あるかもしれないが...... /
+E More haste, less speed? Perhaps you have a point, but... /
+M078_090 M078 dialogue
+J 心残りだが、 仕方あるまい...... また、旅を続けるとしようか。 /
+E It pains me to leave things this way, but there's nothing we can do... Shall we continue our journey? /
+M078_094 M078 dialogue
+J 仕方がないさ。 ロマールに侵略されて、 外の世界の人間を 信用できなくなっているんだ。 / 闘技場にいた「地を裂く剣」も そうだっただろう。 もどろう、[c19:00]。 /
+E It can't be helped. After Romarl's invasion, they can no longer trust people from the outside world. / Earthcleaver was the same at the arena, remember? Let's go back, [c19:00]. /
+M078_095 M078 dialogue
+J 「地を裂く剣」なら知っている。 ロマールの闘技場で出会ったんだ。 / 先にドゥーデントに もどると言っていたが、 元気にしているか? /
+E We know Earthcleaver. We met him at the arena in Romarl. / He said he was returning to Dudent ahead of us. Is he well? /
+M078_099 M078 dialogue
+J 剣をぬけ! 身を守れ! /
+E Draw your swords! Defend yourselves! /
+M078_09A M078 dialogue
+J 命ごいをする者を 切るわけにはいかない。 /
+E I cannot strike down someone begging for their life. /
+M078_09B M078 dialogue
+J おい、暗殺者。 何のために我々をおそった? /
+E You, assassin. Why did you attack us? /
+M078_09C M078 dialogue
+J 知ってるのか? /
+E You know about it? /
+M078_09D M078 dialogue
+J 急ごう。剣にかけて、 いったんかわした約束だ。 やぶれば、 マイリー神のお怒りを受ける。 /
+E Let's hurry. I swore this promise upon my sword. Breaking it would incur Myrii's wrath. /
+M078_09E M078 dialogue
+J 傭兵どの。 この暗殺者を しばらくあずかっていただけまいか。 /
+E Mercenary, would you be willing to hold this assassin in custody for a while? /
+M078_09F M078 dialogue
+J もうおそわれている。 いそごう! /
+E They're already under attack. Hurry! /
+M078_0A0 M078 dialogue
+J だいじょうぶだ。 我々に大義があるかぎり 志半ばで倒れることはない。 /
+E We'll be all right. As long as our cause is just, we won't fall before we've accomplished it. /
+M078_0A1 M078 dialogue
+J うるさい。 志のない奴には、わからんことだ。 /
+E Be quiet. Someone without ideals wouldn't understand. /
+M078_0A5 M078 dialogue
+J 一体、誰が 死体を目ざめさせたんだろう。 /
+E Who could have awakened the dead? /
+M078_0A6 M078 dialogue
+J 確かにそうかもしれない。 自由人たちですら、なやんでいた。 それでも街道を造り続けたんだ。 / かれらの思いは、 それほど強かったんだぞ。 /
+E That may be true. Even the freemen had their doubts, but they kept building the road. / That's how strong their resolve was. /
+M078_0A7 M078 dialogue
+J ずいぶん世話になったな。 あらためて礼を言わせてもらおう。 /
+E You've done so much for us. Let me thank you once more. /
+M078_0A8 M078 dialogue
+J うっ、だめだ〜 /
+E Ugh... I can't go on... /
+M078_0A9 M078 dialogue
+J [c19:00]...... 早く......逃げるんだ...... /
+E [c19:00]... Hurry... Get away... /
+M078_0AD M078 dialogue
+J ......自分の身くらい自分で守れる。 我々は急いでいるんだ。 /
+E ...We can defend ourselves. We're in a hurry. /
+M078_0B1 M078 dialogue
+J だいじょうぶか? そんなに走ると危ないぞ。 /
+E Are you all right? It's dangerous to run so fast. /
+M078_0B2 M078 dialogue
+J だいじょうぶさ...... あっ! な、ない...... /
+E I'm all right... Ah! It's... gone... /
+M078_0B3 M078 dialogue
+J オランの国王陛下から たまわった親書だ。あれがないと、 パルマーの村に行っても、 村の秘宝を貸してもらえない! /
+E The letter entrusted to me by the king of Oran! Without it, even if we reach Palmar's village, they won't lend us their secret treasure! /
+M078_0B4 M078 dialogue
+J その手紙だ。どこにある? /
+E That letter. Where is it? /
+M078_0B5 M078 dialogue
+J しかたないだろ? 親書のためだ。 /
+E What choice do we have? It's for the letter. /
+M078_0B6 M078 dialogue
+J ぐっ...... /
+E Urgh... /
+M078_0B7 M078 dialogue
+J 親書が見つかるまで 街を出るわけにはいかない。 /
+E We can't leave town until we find the letter. /
+M078_0B8 M078 dialogue
+J ひどいニオイだ。 下水道の入口のようだが、 おれたちに用はないだろう。 /
+E What a stench. It looks like a sewer entrance, but we've no business there. /
+M078_0B9 M078 dialogue
+J ザンクをつかまえて、 親書をとりもどさなければ...... パルマーへ急ごう。 /
+E We must catch Zank and recover the letter... Let's hurry to Palmar. /
+M078_0BA M078 dialogue
+J パーミア! /
+E Parmia! /
+M078_0BB M078 dialogue
+J 私はオラン王国の騎士、 アーヴェルともうします。 カイアルタード王の命により、 親書をお渡しにまいりました。 /
+E I am Arvel, a knight of the kingdom of Oran. By command of King Kaialtard, I have come to deliver this letter. /
+M078_0BC M078 dialogue
+J 秘宝とは、 一体、どんなものなんです? /
+E What exactly is this secret treasure? /
+M078_0BD M078 dialogue
+J 大切なものだということは 重々しょうちです。 しかし私は 役目を果たさねばなりません。 / 秘宝を 貸していただけるのでしょうか? /
+E I fully understand its importance. However, I must fulfill my duty. / Would you be willing to lend us the treasure? /
+M078_0BE M078 dialogue
+J 秘宝を貸していただけるのであれば、 できるかぎりのことはいたしますが。 /
+E If you will lend us the treasure, I will do everything in my power to help. /
+M078_0BF M078 dialogue
+J そうだったな。 そのことを気にして、 巨人たちに協力している パルマーの村の出身者もいたっけ。 /
+E That's right. There was someone from Palmar's village who sided with the giants because of that concern. /
+M078_0C0 M078 dialogue
+J はい! /
+E Yes! /
+M078_0C1 M078 dialogue
+J それはよかった。 おれはパルマーの村の人々に 頼まれて来たんだ。 / 村では、あんたたちに、 西に帰ってほしいと言っている。 あんたがこの集落の代表者かい? /
+E I'm glad to hear it. The people of Palmar's village sent me here. / They would like you to return west. Are you this settlement's representative? /
+M078_0C2 M078 dialogue
+J 盗まれたのですか!? /
+E It was stolen!? /
+M078_0C3 M078 dialogue
+J とにかく パルマーの秘宝も持っていかれたんだ。 おれたちも、 後を追わないわけにはいかない。 /
+E In any case, they've taken Palmar's secret treasure too. We have no choice but to follow them. /
+M078_0C7 M078 dialogue
+J ......悪かったな。 私たちをからかうために わざわざ呼びとめたのか? /
+E ...Well, excuse us. Did you stop us just to mock us? /
+M078_0C8 M078 dialogue
+J 問題は、 出口を見つけられるか どうかだが...... /
+E The question is whether we can find a way out... /
+M078_0C9 M078 dialogue
+J ドゥーデントは、 私たちの生命を ねらっているのかもしれない。 / いずれにせよ、 いっこくも早くドゥーデントに急ごう。 パーミアを 何としても救い出さなければ。 /
+E The people of Dudent may be trying to kill us. / In any case, let's hurry to Dudent. We must rescue Parmia, whatever it takes. /
+M078_0CA M078 dialogue
+J ドゥーデントは、 私たちの生命を ねらっているのかもしれない。 / いずれにせよ、 いっこくも早くドゥーデントに急ごう。 パルマーの村人たちを 何としても救い出さなければ...... /
+E The people of Dudent may be trying to kill us. / In any case, let's hurry to Dudent. We must rescue the people of Palmar's village, whatever it takes... /
+M078_0CB M078 dialogue
+J そうだな。 /
+E You're right. /
+M078_0CC M078 dialogue
+J 確かな情報なんだろうな? どうも信用できない。 /
+E Is that information reliable? I find it hard to trust you. /
+M078_0CF M078 dialogue
+J [c19:00]! ここまで来て 逃げるわけにはいかない! /
+E [c19:00]! We've come too far to run away now! /
+M078_0D3 M078 dialogue
+J そうだが...... 街道を造る技術を記した本だと 村長さんから聞いたよ。 /
+E Yes, but... The Village Elder told me it was a book describing road-building techniques. /
+M078_0D4 M078 dialogue
+J 何のために...... /
+E For what purpose...? /
+M078_0D5 M078 dialogue
+J ああ。となりの国のプリシスが、 ロドーリルに侵略されているんだ。 プリシスを援護しつつ、 できれば中立を保ちたかったが。 /
+E Yes. Our neighbor Prisis is being invaded by Rodoril. We hoped to aid Prisis while remaining neutral if possible. /
+M078_0D6 M078 dialogue
+J 街道を整備...... /
+E Improve the roads... /
+M078_0D7 M078 dialogue
+J 街道を整備して、 軍隊をおくるために パルマーの秘宝を...... / 確かに、 そう思わないでもなかったが...... /
+E Palmar's treasure... to improve the roads and send troops... / I admit the thought had crossed my mind... /
+M078_0D9 M078 dialogue
+J いや...... 受け取ることはできません。 /
+E No... I cannot accept it. /
+M078_0DA M078 dialogue
+J 私がこれを陛下にとどければ、 おそらく大きな戦いになる。 だから...... /
+E If I deliver this to His Majesty, it will probably lead to a great war. So... /
+M078_0DB M078 dialogue
+J そうかもしれない。 しかし、確実に戦いになると わかっていることを、 するわけにはいかない。 / わが陛下は「賢人王」と 呼ばれるほどのお方。 / おれがもどらなければ、 戦いを避けるためのさくを 考えてくださるかもしれない。 /
+E Perhaps. But I cannot do something when I know it will lead to war. / His Majesty is known as the Sage King. / If I don't return, he may find a way to avoid fighting. /
+M078_0DC M078 dialogue
+J ......ああ。戦いに巻きこまれ、 苦しんでいる人々の姿を、 ここドゥーデントで 見てしまったからな。 /
+E ...Yes. Here in Dudent, I've seen how people suffer when they're caught up in war. /
+M078_0DD M078 dialogue
+J 冒険者として、 各地を旅するつもりです。 [c19:00]たちと共に。 [c19:00]、かまわないかな? /
+E I intend to travel the world as an adventurer, together with [c19:00] and the others. Would that be all right, [c19:00]? /
+M078_0DE M078 dialogue
+J ああ。 でも、おれはもう オランにはもどらないつもりだ。 /
+E Yes. But I don't intend to return to Oran. /
+M078_0DF M078 dialogue
+J おれがパルマーの秘宝を持ち帰れば 遠からず大きな戦いが起こるから...... / なぜ陛下が、 街道を造る技術について記した パルマーの手記を欲しがったのか、 / それは、 オラン国境の街道を整備して、 軍隊を送るためだったんだ。 /
+E If I take Palmar's treasure back, a great war will soon follow... / Why did His Majesty want Palmar's journal, with its road-building techniques? / To improve the roads along Oran's border so he could send troops. /
+M078_0E0 M078 dialogue
+J そうかもしれない。 そのときには...... / おれは陛下のため、 騎士たちのためじゃなく、 戦いに巻きこまれて苦しんでいる 人々のために、つくすつもりだ。 /
+E That may be. If the time comes... / I intend to serve the people suffering in the war, rather than His Majesty or the knights. /
+M078_0E1 M078 dialogue
+J ありがとう、タルヴァ。 だいじょうぶ、 おれは1人じゃない。 [c19:00]たちもいてくれるんだ。 /
+E Thank you, Talva. Don't worry. I'm not alone. I have [c19:00] and the others. /
+M078_0E2 M078 dialogue
+J また会おう......タルヴァ。 /
+E Until we meet again... Talva. /
+M078_0E3 M078 dialogue
+J ......そうだな。 /
+E ...You're right. /
+M078_0E4 M078 dialogue
+J ......確かに。 /
+E ...Indeed. /
+M078_0E5 M078 dialogue
+J みんなにはすまないが、 ここまで来たんだ。 もう少しつきあってくれ。 / 村長さん、 村が巨人たちにおそわれて、 大変だったでしょう。 / 私たちでよければ、 村の建て直しに協力させてください。 /
+E I'm sorry to ask more of you all, but we've come this far. Stay with me a little longer. / Elder, your village must have suffered terribly in the giants' attack. / If you'll have us, please let us help rebuild it. /
+M078_0E6 M078 dialogue
+J アーヴェル、 ただいまもどりました。 /
+E Arvel, reporting my return. /
+M078_0E7 M078 dialogue
+J はい。 これにございます。 /
+E Yes. Here it is. /
+M078_0E8 M078 dialogue
+J ははっ! /
+E Yes, Your Majesty! /
+M079_000 M079 dialogue
+J ぼくの名はサレム。 賢者の学院の魔術師で、 ラーダの神官でもあります。 / 冒険に出られるのなら ごいっしょしてもいいですよ。 /
+E My name is Salem. I'm a sorcerer from the Academy of Sages and a priest of Rada. / If you're heading out on an adventure, I'd be happy to join you. /
+M079_001 M079 dialogue
+J よろしくお願いします。 /
+E I look forward to traveling with you. /
+M079_002 M079 dialogue
+J そうですか...... じゃあ、 がんばってください。 /
+E I see... Well, good luck. /
+M079_003 M079 dialogue
+J パーティがいっぱいですよ。 /
+E Your party is full. /
+M07A_000 M07A dialogue
+J あたしはマティアラ。 見てのとおり、 ハーフエルフの盗賊よ。 / 精霊魔法も使えるわ。 どう、あたしを 仲間にしてみない? /
+E I'm Matiara. As you can see, I'm a half-elf thief. / I can use spirit magic, too. How about letting me join you? /
+M07A_001 M07A dialogue
+J ま、がんばりましょう。 /
+E Well, let's do our best. /
+M07A_002 M07A dialogue
+J ふん。 あたしのおさそいを ことわるなんてさ。 /
+E Hmph. Turning down an offer from me... /
+M07A_003 M07A dialogue
+J パーティが いっぱいじゃないの? /
+E Isn't your party full already? /
+M07B_000 M07B dialogue
+J よお、[c19:00]たちじゃないか。 また会ったな。 ちょうど、新しい商売のネタを 探してるとこなんだ。 / よかったら、 仲間に加えてくれないか? /
+E Hey, [c19:00]! Fancy seeing you all again. I'm looking for new business opportunities. / Mind if I join you? /
+M07B_001 M07B dialogue
+J また仲良くやろうぜ。 /
+E Let's get along just as well as last time. /
+M07B_002 M07B dialogue
+J そうか。 気が変わったら、 また声をかけてくれよ。 /
+E I see. If you change your mind, let me know. /
+M07B_003 M07B dialogue
+J パーティの人数が 多すぎるようだな。 /
+E Looks like you've got too many people already. /
+M07B_004 M07B dialogue
+J おれは、旅の冒険商人の ルナンドってもんだ。 / 最近、ザインでは疫病がはやっててな。 病気が広がらないように ザインへの街道は封鎖されてるのさ。 おかげで商売あがったりだぜ。 / もっとも、あと数ヶ月すれば 街道の封鎖も 解除されるだろうがね。 /
+E Name's Lunand. I'm a traveling merchant and adventurer. / There's a plague going around Zain. They've closed the road to keep it from spreading. It's ruined my trade. / Still, they'll probably lift the blockade in a few months. /
+M07B_005 M07B dialogue
+J ザインへの街道は 封鎖されてるって言っただろう。 /
+E I told you the road to Zain is closed. /
+M07B_006 M07B dialogue
+J あんたたちも急いでるのか? おれも、早くザインに入りたいんだよ。 商売ものをかかえてるんでね。 で、モノは相談なんだが...... /
+E You're in a hurry too? I need to get into Zain myself. I've got goods to sell. So, here's a proposal... /
+M07B_007 M07B dialogue
+J 「自由人たちの街道」を 少し南にうかいして ザインに入る間道があるんだ。 / そこからなら、 ザインに入ることができるだろう。 おれは、その道を通って ザインに行こうと思う。 / どうだい、 いっしょに行かないか? /
+E There's a back road into Zain, a little south of the Freeman's Road. / We should be able to enter that way. That's the route I'm planning to take. / How about it? Want to come along? /
+M07B_008 M07B dialogue
+J そうこなくちゃな。 うまくやろうぜ、相棒。 /
+E That's the spirit. Let's make this work, partner. /
+M07B_009 M07B dialogue
+J 何だよ。 騎士じゃあるまいし、 固いこと言うなって。 /
+E Come on. It's not like you're a knight. Don't be so stiff. /
+M07B_00A M07B dialogue
+J だがな、おれだって、 好きこのんで密入国を やるわけじゃない。 / 実はな、 おれのかかえてる商品ってのは、 病気に効く薬草なんだ。 / ザインに行ったら、 街の人々にこいつを安く 売ってやろうと思ってね。 / おれがザインに行くのは 人さまの役に立ちたいからなんだぜ。 /
+E Look, it's not as if I enjoy sneaking across borders. / The goods I'm carrying are medicinal herbs that treat the disease. / I'm going to sell them cheap to the people of Zain. / I'm going there to help people, you know. /
+M07B_00B M07B dialogue
+J どうだい、 そこの固い兄ちゃん。 そう聞いてもまだ行かないってのか? /
+E Well, Mr. Upright? Still refusing after hearing that? /
+M07B_00C M07B dialogue
+J けっ。 勝手にしやがれ。 /
+E Tch. Suit yourself. /
+M07B_00D M07B dialogue
+J ちょうどいい。 あそこを通れば、 こんな曲がりくねった道を 歩かずにすむぜ。 /
+E Perfect. If we go through there, we won't have to follow this winding path. /
+M07B_00E M07B dialogue
+J おい、やばいぜ! 確かこの先には、 小さな村があるんだ。 / このままこいつが進んで行ったら、 ひどい事になっちまう! /
+E Hey, this is bad! I'm sure there's a small village ahead. / If that thing keeps going, it'll be a disaster! /
+M07B_00F M07B dialogue
+J やれやれ。 死ぬかと思ったよ。 さ、ザインに急ごうぜ。 /
+E Whew. Thought I was a goner. Now, let's hurry to Zain. /
+M07B_010 M07B dialogue
+J おいおい...... 本気かよ。 /
+E Whoa, whoa... Are you serious? /
+M07B_011 M07B dialogue
+J よし、ここをぬければ ザインはすぐそこだぜ。 / おれはこれから、 商品を売りさばくとするよ。 [c19:00]、世話になったな。 /
+E Right, Zain's just beyond here. / I'll go sell my wares now. Thanks for everything, [c19:00]. /
+M07B_012 M07B dialogue
+J じゃあな。 エンがあったらまた会おうぜ。 /
+E See you. Maybe our paths will cross again. /
+M07B_013 M07B dialogue
+J あのゴーレムの速度から見て、 たぶんだいじょうぶだろう。 しかし、 合言葉なんて本当に見つかるのか? /
+E Judging by the golem's speed, we should be all right. But can we really find this password? /
+M07B_014 M07B dialogue
+J うまくいったのか...... /
+E So it worked... /
+M07B_015 M07B dialogue
+J 苦労したわりには、 1ガメルのもうけにも ならなかったけどな。 / ......ま、いい。 おれはこれから、 商品を売りさばくとするよ。 [c19:00]、世話になったな。 /
+E All that trouble, and not a single Gamel of profit. / ...Oh well. Time to sell my goods. Thanks for the help, [c19:00]. /
+M07B_016 M07B dialogue
+J パルマーだって? 自由人たちの街道を造った、 あのパルマーか! /
+E Palmar? The Palmar who built the Freeman's Road!? /
+M07B_017 M07B dialogue
+J おい、まずいぜ。 ここから西に行ったところには 小さな村があるんだ! /
+E Hey, this is bad. There's a small village west of here! /
+M07B_018 M07B dialogue
+J ああ。 あのゴーレムのいた所から、 北にぬける道があったはずだ。 /
+E Yeah. There should be a path leading north from where that golem was. /
+M07B_019 M07B dialogue
+J たぶん、 あのゴーレムの奴に やられたんだろう。 /
+E That golem probably did it. /
+M07C_000 M07C dialogue
+J パルマーまで、ごいっしょして いただけるのですか? /
+E Will you accompany me to Palmar? /
+M07C_001 M07C dialogue
+J ありがとう。 よろしくお願いします。 /
+E Thank you. I'm glad to have your company. /
+M07C_002 M07C dialogue
+J そうですか...... 残念です。 /
+E I see... That's a shame. /
+M07C_004 M07C dialogue
+J 冒険者の方たちですね。 私はパーミアといいます。 これからパルマーの村に もどるところです。 /
+E You're adventurers, aren't you? My name is Parmia. I'm on my way back to Palmar's village. /
+M07C_005 M07C dialogue
+J ええ。 私は、パルマーの村の者ですが...... /
+E Yes. I'm from Palmar's village... /
+M07C_00B M07C dialogue
+J [c19:00]さん、 もしよろしければ、 パルマーまで ごいっしょしていただけませんか? /
+E [c19:00], if you wouldn't mind, could I travel with you as far as Palmar? /
+M07C_012 M07C dialogue
+J ええ。パルマーの村人たちが 数十年前に作った道でしょう? 理由は知りませんが、 道は途中で途切れていたはず...... /
+E Yes. The villagers of Palmar built that road several decades ago, didn't they? I don't know why, but it should end partway... /
+M07C_013 M07C dialogue
+J 何ということを...... /
+E How could they do such a thing...? /
+M07C_018 M07C dialogue
+J いずれにせよ、何とかして この「地を裂く剣」を助けてあげたい。 [c19:00]、どうかしら? /
+E Whatever the case, I want to help Earthcleaver somehow. What do you think, [c19:00]? /
+M07C_019 M07C dialogue
+J ちょっと待ってください。 私は、いっこくも早く パルマーにもどりたいのです。 / あなたたちが ドゥーデントに行くというのなら、 ここでお別れしなければ なりませんが...... /
+E Please wait. I want to return to Palmar as soon as possible. / If you're going to Dudent, I'll have to part with you here... /
+M07C_01A M07C dialogue
+J もうしわけありませんが、 ここでお別れですね。 では、 パルマーの村でお待ちしています。 /
+E I'm sorry, but this is where we part. I'll be waiting in Palmar's village. /
+M07C_01B M07C dialogue
+J パルマーの村へ急ぎましょう。 /
+E Let's hurry to Palmar's village. /
+M07C_01E M07C dialogue
+J 自由人たちの墓ね。 聞いたことがあるわ。 / 志なかばにして倒れたパルマーが、 仲間たちとともに、 ほうむられた場所があるって。 でもどうしてアンデッドに......? /
+E The freemen's tomb. I've heard of it. / There's a place where Palmar, who died before fulfilling his dream, was buried alongside his companions. But why have they become undead...? /
+M07C_020 M07C dialogue
+J 自由人パルマー! 私は、パルマーの村のパーミアです。 /
+E Palmar the freeman! I'm Parmia, from Palmar's village. /

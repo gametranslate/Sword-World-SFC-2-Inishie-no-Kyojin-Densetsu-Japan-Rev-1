@@ -1,0 +1,444 @@
+M011_02D M011 dialogue
+Let's get to Gordon's mansion! /
+  variant2: Let's hurry to Gordon's mansion. /
+  variant3: We should hurry to Gordon's mansion. /
+M012_000 M012 dialogue
+An epidemic in Zain? That can't be... /
+M012_001 M012 dialogue
+But... It also looks as if something enormous passed through here... /
+  variant2: But... => Still...
+  variant3: But... => However...
+M012_002 M012 dialogue
+That's a golem! /
+  variant2: golem! => golem, look!
+  variant3: golem! => golem, indeed!
+M012_003 M012 dialogue
+It's knocking down trees as it heads west! /
+  variant2: It's heading west, knocking down the trees! /
+  variant3: It is advancing westward, felling the trees! /
+M012_004 M012 dialogue
+Whew... /
+M012_005 M012 dialogue
+Hey, look! You can see a roof to the east. It's probably a ruin from the ancient kingdom. /
+  variant2: Hey, look! => Look over there!
+  variant3: Hey, => Please
+M012_006 M012 dialogue
+No good. It's too strong! /
+  variant2: It's no use! It's too powerful! /
+  variant3: This is hopeless. It is too strong! /
+M012_007 M012 dialogue
+You need a command word to start or stop a golem. If we learn it, we might stop that thing. /
+  variant2: If => We might be able to stop it if; learn it, we might stop that thing. => find the word.
+  variant3: learn it, => discover the word,; might => may be able to; that thing. => it.
+M012_008 M012 dialogue
+But can we make it in time? /
+  variant2: But will we be in time? /
+  variant3: But => However,; make => reach
+M012_009 M012 dialogue
+We should be all right now. /
+  variant2: Everything should be fine now. /
+  variant3: all right => safe
+M012_00A M012 dialogue
+There's an orb on the pedestal. The inscription says: "The Null-Magic Orb, which nullifies all magic." / What do you say? Shall we take it? /
+  variant2: The inscription says: => It says here:; do you say? Shall => shall; take => do? Try taking
+  variant3: inscription says: => pedestal is inscribed:; do you say? => should we do?; it? => the orb?
+M012_00B M012 dialogue
+This... I can feel mana filling the air. / The magic suppressed by this orb is returning. /
+  variant2: I can feel => It feels as though;  => is
+  variant3: can feel => sense; filling => returning to; air. => area.
+M012_00C M012 dialogue
+A gargoyle! But that's odd. It isn't moving at all. /
+  variant2: A => It's a
+  variant3: A => That is a
+M012_00D M012 dialogue
+Five statues stand in a row... /
+M012_00E M012 dialogue
+Dragon fangs! There are three of them lying here. /
+  variant2: Dragon => They're dragon
+  variant3: Dragon => These are dragon
+M012_00F M012 dialogue
+Let's see. My turn, then. /
+  variant2: Let me see. This is where I come in. /
+  variant3: Let me have a look. It seems I am needed. /
+M012_010 M012 dialogue
+...Well, that was a letdown. /
+M012_011 M012 dialogue
+That golem was indeed still clearing a path to the west. It's still following an order from over a century ago. /
+  variant2: still following => obeying; from => given
+  variant3: It's => It is; following => carrying out; from => ; ago. => old.
+M012_012 M012 dialogue
+A golem? What do you mean? /
+  variant2: do => are; mean? => talking about?
+  variant3: do => are; mean? => referring to?
+M012_013 M012 dialogue
+So those adventurers who collapsed at the entrance broke the seal... /
+  variant2: broke => must have broken
+  variant3:  => were the ones who
+M012_014 M012 dialogue
+So that was the golem's secret... /
+  variant2: That's what lay behind the golem... /
+  variant3: So that explains the golem... /
+M012_015 M012 dialogue
+The golem smashed through the west wall of these ruins! / And even now, it keeps moving west... /
+  variant2: So the golem broke down the western wall! / And even now, it keeps moving west... /
+  variant3: golem smashed through => damage to; west => western; of these ruins! => was caused by the golem!
+M012_016 M012 dialogue
+Hmm? Someone's disarmed the trap on this chest. /
+  variant2: Hmm? This chest shows signs of a disarmed trap. /
+  variant3: Hmm? There are signs that someone disarmed this chest's trap. /
+M012_017 M012 dialogue
+Someone's lying on the ground! /
+  variant2: Someone has collapsed! /
+  variant3: There is someone lying here! /
+M012_018 M012 dialogue
+Hmm? They're holding something strange. /
+  variant2: Hmm? => Oh?
+  variant3: Hmm? => What is this?
+M012_019 M012 dialogue
+It's an orb. It seems to be some sort of magical item. /
+  variant2: It's an orb. => An orb, isn't it?
+  variant3: It's => It appears to be
+M012_01A M012 dialogue
+This orb... It probably came from that room with the pedestal. /
+  variant2: This orb... It was probably in that pedestal room. /
+  variant3: probably came from that => was most likely kept in the
+M012_01B M012 dialogue
+Then this is the Null-Magic Orb? /
+M012_01C M012 dialogue
+The wall has been broken down... /
+M012_01D M012 dialogue
+Since we put the Null-Magic Orb on the pedestal, I can't sense mana around here. /
+  variant2: sense => feel any; around here. => in this area.
+  variant3: can't => can no longer; around here. => in the vicinity.
+M012_01E M012 dialogue
+That's odd. I can feel mana here, though. /
+  variant2: That's odd. => How strange.
+  variant3: That's odd. => That is peculiar.
+M012_01F M012 dialogue
+There's something written on the pedestal. Looks like Low Ancient. /
+  variant2: Looks like => It seems to be
+  variant3: Looks like => It appears to be
+M012_020 M012 dialogue
+There is indeed a hollow in the pedestal, meant to hold something. / But the orb itself is nowhere to be seen. /
+  variant2: meant to hold something. => as though something fits into it.
+  variant3: meant => apparently intended
+M012_021 M012 dialogue
+This... The mana around us is getting thinner and thinner. We won't be able to use magic like this. /
+  variant2: getting thinner and thinner. => fading away.
+  variant3: getting thinner and thinner. => steadily diminishing.
+M012_022 M012 dialogue
+Huh? The door is open! /
+  variant2: Huh? => Oh?
+  variant3: Huh? => What's this?
+M012_023 M012 dialogue
+A gargoyle! But it's already been destroyed. /
+  variant2: A => It's a
+  variant3: A => That is a
+M012_024 M012 dialogue
+A Skeleton Warrior! But that's odd. It isn't moving at all. /
+  variant2: A => It's a
+  variant3: A => That is a
+M012_025 M012 dialogue
+Putting the Null-Magic Orb on the pedestal seems to have drained its magic, leaving it unable to move. But that means we can't use magic either... /
+  variant2: But that means => Then
+  variant3: But => However,; can't => too are unable to; magic either... => magic...
+M013_000 M013 dialogue
+Look! Someone's being attacked! /
+  variant2: Look, someone's under attack! /
+  variant3: Someone's => Someone is
+M013_001 M013 dialogue
+What are those strange creatures? /
+  variant2: What are those odd things? /
+  variant3: What could those strange creatures be? /
+M013_003 M013 dialogue
+Your village? Don't tell me... /
+  variant2: Your village? It couldn't be... /
+  variant3: Your village? Surely you don't mean... /
+M013_004 M013 dialogue
+What?! Then we can't get the medicine! /
+  variant2: we can't => there's no way to
+  variant3: Then => That means; can't get => cannot obtain
+M013_005 M013 dialogue
+Are we just leaving that man here? /
+  variant2: Are we going to leave him like this? /
+  variant3: Do you intend to leave that man here? /
+M013_006 M013 dialogue
+Besides, isn't Sero Village that way? Maybe something's happened there. /
+  variant2: Maybe something's => Something may have; there. => to the village.
+  variant3: Maybe something's => Perhaps something has; there. => in the village.
+M013_007 M013 dialogue
+This is... incredible... /
+M013_008 M013 dialogue
+That's a Killer Creeper. /
+  variant2: That's => It's
+  variant3: That's => This is
+M013_009 M013 dialogue
+Doesn't seem to want to talk. /
+  variant2: Doesn't => They don't
+  variant3: They seem unwilling to speak. /
+M013_00A M013 dialogue
+S-sir... /
+M013_00B M013 dialogue
+It's Land's fault? What do you mean? /
+  variant2: do you => does that
+  variant3: mean? => mean by that?
+M013_00D M013 dialogue
+Let's go after them now! /
+  variant2: Let's hurry after them! /
+  variant3: We must pursue them at once! /
+M013_00E M013 dialogue
+Tell us how to get there! /
+  variant2: Show us the way there! /
+  variant3: Tell => Please tell
+M013_00F M013 dialogue
+Looks like a laboratory. Were they researching mandrakes here? /
+  variant2: Looks like => It seems to be
+  variant3: Looks like => This appears to be
+M013_010 M013 dialogue
+Isn't that a mandrake in the flask? /
+  variant2: Isn't => Is; in => inside
+  variant3: Is the creature in that flask a mandrake? /
+M013_011 M013 dialogue
+Could they be growing mandrakes artificially...? /
+M013_012 M013 dialogue
+The mandrake seems to be shouting something... /
+  variant2: shouting something... => crying something out...
+  variant3: shouting => trying to shout
+M013_013 M013 dialogue
+Call me "big brother," and I'll come to your rescue. /
+M013_014 M013 dialogue
+No choice, then. Let's take the back road and slip into Zain. /
+  variant2: No choice, then. => It can't be helped.
+  variant3: No choice, then. => We have no alternative.
+M013_015 M013 dialogue
+We haven't got time to return to Elemia. /
+  variant2: There's no time to go back to Elemia. /
+  variant3: haven't got => cannot spare the
+M013_016 M013 dialogue
+We haven't got time to return to Oran. /
+  variant2: There's no time to go back to Oran. /
+  variant3: haven't got => cannot spare the
+M014_000 M014 dialogue
+Hey, hold on. Isn't there some mistake? /
+  variant2: Hey, hold on. => Wait a moment.
+  variant3: Hey, hold on. => Just a moment, please.
+M014_001 M014 dialogue
+Pleased to meet you. /
+M014_002 M014 dialogue
+A mission? /
+M014_004 M014 dialogue
+Right. If that giant is connected to the epidemic here, we might find a clue to stopping it. /
+  variant2: Right. => Yes.
+  variant3: Right. => Indeed.
+M014_005 M014 dialogue
+Hmm. So that traveler was carrying the disease? /
+  variant2: Hmm. Then the traveler was infected? /
+  variant3: that => the; carrying => a carrier of
+M014_006 M014 dialogue
+The one who made the woodcutter's wife ill... /
+M014_007 M014 dialogue
+Even so, why didn't the giant attack this man? /
+  variant2: Even so, I wonder why the giant left this man alone. /
+  variant3: Even so, how did this man escape being attacked by the giant? /
+M014_008 M014 dialogue
+What's this ring? /
+  variant2: I wonder what this ring is. /
+  variant3: What could this ring be? /
+M014_009 M014 dialogue
+A man who controls disease, a giant, and a noble of Zain... How are they connected? /
+  variant2: How are they connected? => What could connect them?
+  variant3: How are they connected? => What connection could there be between them?
+M014_00A M014 dialogue
+That's odd. He said he'd come in the morning. /
+  variant2: That's odd. => How strange.
+  variant3: That's odd. => That is unusual.
+M014_00B M014 dialogue
+So Talva was murdered because... /
+M014_00C M014 dialogue
+Then Count Larnos must be plotting a rebellion after all. / Should we report what we know about him? /
+  variant2: plotting a rebellion => planning to rebel
+  variant3: plotting a rebellion => preparing an insurrection
+M014_00D M014 dialogue
+Huh? Sigurd's leaving. He looks terribly troubled. /
+  variant2: Huh? => Oh?; leaving. => going out.
+  variant3: Huh? Sigurd's => Look, Sigurd is
+M014_00E M014 dialogue
+Oh? Someone went inside just as we came out. /
+  variant2: Oh? => What's this?
+  variant3: Oh? => Hmm?
+M014_00F M014 dialogue
+What a shady character. Hardly someone you'd expect to have dealings with a knight... /
+  variant2: What a shady character. => That person looked suspicious.
+  variant3: What => That was; shady character. => rather suspicious individual.
+M014_010 M014 dialogue
+Sigurd was carrying a letter. Let's read it. / "Our plan to spread disease and throw Zain into chaos has succeeded. / Continue preparations for the uprising. To Sigurd..." It was sent by Count Larnos. /
+  variant2: Let's => Shall we; it. => it?
+  variant3: Let's => We should
+M014_012 M014 dialogue
+...Shh. I can hear voices. /
+  variant2: ...Shh. There are voices inside. /
+  variant3: voices. => people talking.
+M014_013 M014 dialogue
+Trouble! Hide! /
+  variant2: Hide! => Let's hide!
+  variant3: Hide! => We must hide!
+M014_014 M014 dialogue
+Whoa. Someone else is coming out. /
+  variant2: Whoa. => Oh.
+  variant3: Whoa. => Wait.
+M014_015 M014 dialogue
+We only heard two voices. That means the house should be empty now. /
+  variant2: We => There were; heard => ; voices. => people talking.
+  variant3:  => heard; heard => ; voices. => people speaking.
+M014_016 M014 dialogue
+Don't worry about that. If we're going to find evidence, we have to go inside and search. /
+  variant2: Don't worry about that. => That doesn't matter.
+  variant3: Don't worry about that. => That need not concern us.
+M014_017 M014 dialogue
+Amazing! There's enough here to arm dozens of people. /
+  variant2: Amazing! You could arm dozens with all this. /
+  variant3: Amazing! These supplies could equip several dozen people. /
+M014_018 M014 dialogue
+This Short Sword and Hard Leather are magical. /
+  variant2: This => The; magical. => magic items.
+  variant3:  => this; magical. => enchanted.
+M014_019 M014 dialogue
+Oh, a perfect fit! I'll take it. /
+  variant2: My, it fits perfectly! I'll keep it. /
+  variant3: Oh, it fits perfectly. I shall take it. /
+M014_01A M014 dialogue
+More or less. /
+M014_01B M014 dialogue
+In theory. Shamans can cure diseases by influencing the spirits within a person's body. / Perhaps he used the reverse of that power. /
+  variant2: influencing => working on
+  variant3: influencing => acting upon
+M014_01C M014 dialogue
+That's a Forest Giant! A vicious one! /
+  variant2: A => They're; one! => giants!
+  variant3: A => They are a; one! => race of giants!
+M015_000 M015 dialogue
+...W-what is it? /
+  variant2: ...W-what? /
+  variant3: it? => happening?
+M015_001 M015 dialogue
+Seemed to be in quite a hurry. /
+  variant2: They looked awfully flustered. /
+  variant3: They appeared to be in a great hurry. /
+M015_002 M015 dialogue
+What in the world happened? /
+  variant2: Whatever is the matter? /
+  variant3: in the world => on earth has
+M015_003 M015 dialogue
+Hey, now. You need to do your job properly. /
+  variant2: Hey, => Come on,
+  variant3: Hey, => Now,
+M015_004 M015 dialogue
+Hey, there are wolves around, aren't there? It's dangerous to wander off alone. /
+  variant2: Hey, => Listen,; around, aren't there? => here, right?
+  variant3: Hey, there => There; around, aren't there? => in the area, are there not?
+M015_005 M015 dialogue
+Hey, everyone, why don't we help? /
+  variant2: Everyone, shall we lend a hand? /
+  variant3: Everyone, could we offer some assistance? /
+M015_006 M015 dialogue
+What are you talking about? We can't afford to stop here. /
+  variant2: talking about? => saying?
+  variant3: are => do; talking about? => mean?
+M015_007 M015 dialogue
+Then we'd better be careful with attack spells wherever there are both wolves and sheep. /
+  variant2: we'd better => we'll have to
+  variant3: we'd better be careful => we must exercise caution
+M015_008 M015 dialogue
+Never mind that. You be careful too! /
+  variant2: Never mind => Don't worry about
+  variant3: Never mind that. => That is quite all right.
+M015_009 M015 dialogue
+Abby! Abby! That's all the sheep! Come and get them! /
+  variant2: get => collect
+  variant3: Come => Please come; get => collect
+M015_00A M015 dialogue
+...That's odd. Where did that child go? /
+  variant2: ...That's odd. => ...How strange.
+  variant3: ...That's odd. => ...That is unusual.
+M015_00B M015 dialogue
+Not back yet? We haven't seen any sign of Abby for a while... /
+  variant2: Not back yet? => Still not back?
+  variant3: Not back yet? => Has the child not returned?
+M015_00C M015 dialogue
+There were still sheep out here! /
+  variant2: So there were more sheep left! /
+  variant3: There are still sheep remaining! /
+M015_00D M015 dialogue
+That's a werewolf! /
+  variant2: That's => It's
+  variant3: That's => That creature is
+M015_00E M015 dialogue
+What are you talking about? Those sheep matter to us too. What's wrong with protecting them? /
+  variant2: talking about? => saying?
+  variant3: are => do; talking about? => mean?
+M015_00F M015 dialogue
+Something is strange, all right. Both this wolf and the ones we killed in the pasture are terribly thin, aren't they? /
+  variant2: Something is strange, all right. => Yes, something's wrong.
+  variant3: Something => There; strange, all right. => certainly something unusual.
+M015_010 M015 dialogue
+Yeah, that's right. Earlier, they said they attacked the farm's sheep because they'd run out of food. /
+  variant2: Yeah, => Yes,; right. => true.
+  variant3: Yeah, that's right. => Yes, indeed.
+M015_011 M015 dialogue
+Giants and disease... What's going on? /
+  variant2: Giants and illness... What could it mean? /
+  variant3: What's going on? => What is the connection?
+M015_012 M015 dialogue
+Those are a giant's footprints. That's odd. Why have they come so close to a human settlement? /
+  variant2: That's odd. => How strange.
+  variant3: That's odd. => That is peculiar.
+M015_013 M015 dialogue
+No, we should thank you. You let us stay the night... /
+  variant2: we should => 
+  variant3: should thank you. => are the grateful ones.
+M015_014 M015 dialogue
+The sheep are important, but don't make your master worry so much. /
+  variant2: don't make => try not to worry; worry => 
+  variant3: don't make => you must not cause; worry => ; much. => much worry.
+M015_015 M015 dialogue
+If we don't catch the sheep quickly, the wolves will eat them! /
+  variant2: the wolves will eat them! => they'll be eaten by wolves!
+  variant3: eat => devour
+M015_016 M015 dialogue
+We can't leave Abby to die! /
+  variant2: We mustn't abandon Abby! /
+  variant3: We cannot let Abby die! /
+M016_000 M016 dialogue
+This won't be a troublesome job, will it? /
+  variant2: It isn't going to be difficult, is it? /
+  variant3: I hope this will not be a troublesome assignment. /
+M016_001 M016 dialogue
+Oh? What do they do? /
+M016_002 M016 dialogue
+A painter? /
+M016_003 M016 dialogue
+Right, let's go. /
+  variant2: Yes, let's set off. /
+  variant3: Agreed. Let us depart. /
+M016_004 M016 dialogue
+It's getting late. Let's stay at this village's inn tonight. /
+  variant2: It's getting late. Shall we stay at the village inn tonight? /
+  variant3: It's getting late. We should spend the night at the inn here. /
+M016_005 M016 dialogue
+Are those people idiots? /
+  variant2: What's wrong with those people? /
+  variant3: What is the matter with them? /
+M016_006 M016 dialogue
+Spirits of color? There are spirits like that? /
+  variant2: Spirits of color? I didn't know such spirits existed. /
+  variant3: Spirits of color? Do such spirits really exist? /
+M016_007 M016 dialogue
+Is that so... /
+  variant2: I see... /
+  variant3: So that is how it is... /
+M016_008 M016 dialogue
+What? /
+M016_009 M016 dialogue
+Thanks. My throat was just getting parched. /
+  variant2: Thanks. => How lovely.
+  variant3: Thanks. => Thank you.

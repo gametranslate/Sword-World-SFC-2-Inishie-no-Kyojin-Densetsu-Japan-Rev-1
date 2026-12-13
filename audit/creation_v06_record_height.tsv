@@ -1,0 +1,8 @@
+id	en_old	en_new	reason
+U01167C	[c09:020214042001][c03:0903]Begin Adventure	[c09:020213032001][c03:0903]Begin Adventure	CREATE-018: align left bottom with six-member HUD; native 5-row header uses single-line prompts within 19-cell interior. ok:tokens
+U011725	[c09:020214042001][c03:0303]Create Character	[c09:020213032001][c03:0303]Create Character	CREATE-018: align left bottom with six-member HUD; native 5-row header uses single-line prompts within 19-cell interior. ok:tokens
+U0117E0	[c09:020214042001][c03:0303]Erase Adventure Record	[c09:020213032001][c03:0303]Erase Adventure Record	CREATE-018: align left bottom with six-member HUD; native 5-row header uses single-line prompts within 19-cell interior. ok:tokens
+U011837	[c09:020214042001][c03:0303]Copy Adventure Record	[c09:020213032001][c03:0303]Copy Adventure Record	CREATE-018: align left bottom with six-member HUD; native 5-row header uses single-line prompts within 19-cell interior. ok:tokens
+U01189E	[c09:020214042001][c03:0902]Choose the[n]destination slot.	[c09:020213032001][c03:0303]Choose the destination slot.	CREATE-018: align left bottom with six-member HUD; native 5-row header uses single-line prompts within 19-cell interior. ok:tokens
+U0118C0	[c09:020214042001][c03:0902]This slot already[n]has a record![c05:00]	[c09:020213032001][c03:0303]This slot already has a record![c05:00]	CREATE-018: align left bottom with six-member HUD; native 5-row header uses single-line prompts within 19-cell interior. ok:tokens
+U0118E0	[c09:020214042001][c03:0902]This slot has no[n]record![c05:00]	[c09:020213032001][c03:0303]This slot has no record![c05:00]	CREATE-018: align left bottom with six-member HUD; native 5-row header uses single-line prompts within 19-cell interior. ok:tokens

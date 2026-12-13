@@ -1,0 +1,414 @@
+M180_003 M180 dialogue
+The boss's own assault team should be slaughtering her by now. /
+M181_000 M181 dialogue
+Just in time! /
+M181_001 M181 dialogue
+Shadow Blade controls spirits to hide freely in darkness... / then reads his prey's aura and strikes. He's the most powerful assassin hunter! /
+M181_002 M181 dialogue
+Thank you. This buys us a few weeks. /
+M181_003 M181 dialogue
+We plan to turn to a friend in Oran. /
+M181_004 M181 dialogue
+If you're heading west, watch out for Drecknoor's movements. / Once someone defies them, they pursue that person relentlessly. /
+M181_005 M181 dialogue
+Silence! You're Drecknoor's pursuers! /
+M181_006 M181 dialogue
+...No. But perhaps you're right... /
+M181_007 M181 dialogue
+...The assassin hunter, Shadow Blade! /
+M181_008 M181 dialogue
+He uses spirits to hide in darkness and can distinguish even an assassin's aura before striking. A terrifying killer who specializes in hunting assassins! /
+M181_009 M181 dialogue
+We escaped all this way... /
+M181_00A M181 dialogue
+Mmm... Ngh... /
+M182_000 M182 dialogue
+Hmph. Enough of your insolence! /
+M183_000 M183 dialogue
+Looking for work? /
+M183_001 M183 dialogue
+Well, make yourselves comfortable. Those adventurers over there are eager to hunt undead in the catacombs. / I warned them not to try it at such low levels. /
+M183_002 M183 dialogue
+Near town lies the underground tomb of Palmar, who built the Freeman's Road. / They say the laborers who worked for him are buried there too. /
+M183_003 M183 dialogue
+Yes. Rumor says the dead there have recently awakened. / Apparently the place is crawling with undead. I'll pay a fair reward if you investigate. /
+M183_004 M183 dialogue
+Ah, there you are. Well done. Here is your reward. Please accept it. /
+M184_000 M184 dialogue
+At last... I have a body... /
+M184_001 M184 dialogue
+I have so much to say... /
+M184_002 M184 dialogue
+You're in the way. Move. /
+M184_003 M184 dialogue
+Do you want to be possessed too? /
+M184_004 M184 dialogue
+What, a living human? /
+M184_005 M184 dialogue
+Don't interrupt. We're having an important discussion. /
+M184_007 M184 dialogue
+I see. The road is finished. /
+M184_008 M184 dialogue
+It's no longer a matter for us to debate. /
+M184_009 M184 dialogue
+Can't be helped. I'll forgive you for that missing lunch too. /
+M185_000 M185 dialogue
+Wait! /
+M185_001 M185 dialogue
+Forgive us... We have repeated this endless argument for a long time. / It is because we do not know what became of the road we were building after our deaths. / You can tell us, can you not? The road... How far did the road I began reach? / Or did it crumble away after I died? /
+M185_003 M185 dialogue
+I see. The road is complete. /
+M185_004 M185 dialogue
+Thank you... Now I have no regrets... /
+M185_005 M185 dialogue
+Palmar's... village? /
+M185_006 M185 dialogue
+Thank you... /
+M185_007 M185 dialogue
+We did not awaken... We were awakened. /
+M185_008 M185 dialogue
+Someone... who opposes the road... /
+M186_000 M186 dialogue
+You may not leave town for the time being. /
+M186_001 M186 dialogue
+Yesterday, a number of giants arrived from the east. /
+M186_002 M186 dialogue
+They disappeared from the vicinity of the road. We don't know where they are now. / Until we locate them, we cannot guarantee travelers' safety. / We're investigating, so please remain in town for now. /
+M186_003 M186 dialogue
+Please do. Our public baths are unlike anything you'll find elsewhere. Why not relax there? /
+M186_004 M186 dialogue
+We're searching for the giants. Please remain in town for now. /
+M186_005 M186 dialogue
+We've tracked the giants. They seem to have moved far from Zarn. / You're free to leave now. Travel safely. /
+M187_000 M187 dialogue
+Wait a moment. If you're going to bathe, pay first. /
+M187_001 M187 dialogue
+Welcome. It's 5 Gamel per person. /
+M187_002 M187 dialogue
+The men's and women's baths are separate. Go to the proper side. /
+M187_003 M187 dialogue
+You defeated the demons? Thank you. /
+M187_004 M187 dialogue
+But we can't have this happening again. I know! Could I ask you a favor? / Follow the tunnel. If there are any more demons, please defeat them all. /
+M187_005 M187 dialogue
+Customers will be too frightened to come. Please follow the hole in the baths and make sure it's safe. /
+M187_006 M187 dialogue
+Thank you! I'm counting on you. /
+M187_007 M187 dialogue
+Why did demons come from underground? / The only underground dwellers I've heard about are dwarves. /
+M187_008 M187 dialogue
+Oh, it's you. /
+M187_009 M187 dialogue
+We've a bigger problem. A customer has gone missing. / They went to look at the hole the demons made, just out of curiosity, and never came back. Did you see anyone? /
+M187_00A M187 dialogue
+What shall we do? It must be the demons. They've kidnapped the customer. I'm sure of it. /
+M187_00B M187 dialogue
+You defeated the demons, then? /
+M187_00C M187 dialogue
+I'm so glad you were here. I'll have that hole sealed at once. /
+M187_00D M187 dialogue
+Not that way. /
+M187_00E M187 dialogue
+Everyone's in a panic about demons in the baths. What should I do? /
+M188_000 M188 dialogue
+Apparently, Zarn's hot springs were all discovered by accident while people were looking for mineral veins. / Look. Even the walls are bare, natural rock. /
+M188_001 M188 dialogue
+Aaaah! D-d-demons! There are demons in the baths! /
+M188_002 M188 dialogue
+H-hurry! Do something! /
+M189_000 M189 dialogue
+Ahh. That was a lovely bath. You should take your time too. It'll warm you right up. /
+M189_001 M189 dialogue
+Eeeek! D-d-demons! Demons have appeared in the baths! /
+M189_002 M189 dialogue
+Q-quickly! Please do something! /
+M18A_000 M18A dialogue
+We live together with demons. /
+M18B_000 M18B dialogue
+Disobey the demons, and you'll be imprisoned. What is Lord Godo thinking...? /
+M18C_000 M18C dialogue
+Every day is hell. Why must we take orders from demons? /
+M18D_000 M18D dialogue
+The demons work us to the bone every day. /
+M18D_001 M18D dialogue
+About a week ago, I think. Our chief, Godo, suddenly brought the demons here. / He said they'd be living in the village from then on, and we must obey them quietly. /
+M18D_002 M18D dialogue
+Of course we wanted to. But demons are frightening. / They haven't really done anything wicked yet, but who knows what they'd do if we resisted... /
+M18D_003 M18D dialogue
+Something is definitely wrong with Godo. His wife Teem has seemed downhearted too. / We hardly see her outside anymore. /
+M18D_004 M18D dialogue
+What will become of our village if this continues? /
+M18D_005 M18D dialogue
+Godo had his close friend Darim imprisoned. /
+M18D_006 M18D dialogue
+To Godo, rather. He said, "Godo sold his soul to the demons." Harsh words indeed. /
+M18D_008 M18D dialogue
+Darim? The demons have him locked up. /
+M18D_009 M18D dialogue
+Teem died once? That's impossible. She's perfectly healthy now. /
+M18E_000 M18E dialogue
+You're in the way. Outsiders, get out. /
+M18F_000 M18F dialogue
+Move. Do you want to be locked up too? /
+M190_000 M190 dialogue
+Shall we put you to work as well? Hahahaha. /
+M191_000 M191 dialogue
+Humans? How unusual. /
+M192_001 M192 dialogue
+...Yes, I had an accident at the construction site. / But look, I'm perfectly well now. It's all thanks to my husband. /
+M192_002 M192 dialogue
+Please don't blame him. He did this only because he wanted to save me. / Please, just leave us alone. /
+M192_004 M192 dialogue
+...Ugh? /
+M192_005 M192 dialogue
+Gyaaaah! /
+M193_000 M193 dialogue
+You there. Stop acting suspiciously. /
+M193_001 M193 dialogue
+Unusual guests indeed. I am Godo, chief of this village. / This is my wife Teem, and this is the demon Meizeron. /
+M193_002 M193 dialogue
+...Is it really so wrong? They aren't doing anything evil. /
+M193_003 M193 dialogue
+I have no choice. I'm indebted to the demons... /
+M193_004 M193 dialogue
+...This does not concern outsiders. Please leave. /
+M193_005 M193 dialogue
+You're still here? I've had the demons behave themselves. Please go home now. /
+M193_006 M193 dialogue
+...I can't. I cannot do it. If I do, Teem... Teem, who has finally returned to life, will vanish again... /
+M193_007 M193 dialogue
+Stop! Teem is alive, right here before you. Are you asking her to die again? /
+M193_008 M193 dialogue
+Leave us alone! /
+M193_009 M193 dialogue
+Yes, I promise. I won't let the demons do that. /
+M193_00A M193 dialogue
+You've come again? Haven't you had enough? /
+M193_00B M193 dialogue
+Impossible. All the demons here obey Meizeron. / They were supposed to have stopped going to the surface to attack humans. /
+M193_00C M193 dialogue
+Do you have any proof? If not, stop making accusations! /
+M193_00D M193 dialogue
+Your words upset Teem. She's withdrawn to the back. Poor thing... /
+M193_00E M193 dialogue
+Stop! Please, don't kill Teem! /
+M193_00F M193 dialogue
+Teem? Teem! You recognize me, don't you? Teem? /
+M193_010 M193 dialogue
+Ah... This... isn't Teem. It's not Teem at all! /
+M193_011 M193 dialogue
+Give me the contract! The contract you were carrying! /
+M193_012 M193 dialogue
+I was a fool to rely on demons... They could never truly restore the dead to life. / How dare you... desecrate Teem like this! /
+M193_013 M193 dialogue
+...That's how it must be. Now we must drive the demons from the village... Will you help us? /
+M193_014 M193 dialogue
+Thank you so much. I said terrible things to you. I'm truly sorry. /
+M193_015 M193 dialogue
+I've decided to pass leadership to Darim. I'll spend some time alone and reflect. /
+M194_000 M194 dialogue
+Any complaints? We're here at the village chief's request. Hahaha. /
+M194_001 M194 dialogue
+I've no interest in humans. Get out of the village. /
+M194_002 M194 dialogue
+Godo wrote that contract of his own free will. No amount of interference from you can break it. / Begone! /
+M194_003 M194 dialogue
+Get out of this village, now! /
+M194_004 M194 dialogue
+Persistent, aren't you? Count yourselves lucky we hate the taste of humans. /
+M194_005 M194 dialogue
+You never give up. Come as often as you like; Godo won't change his mind. /
+M194_006 M194 dialogue
+That won't be necessary! /
+M194_007 M194 dialogue
+Hmph. You were just beginning to get in our way. / We're grateful you woke us from our long sleep. But using you has become tiresome. / We'll kill you, make you undead, and control you that way. / You adventurers will regret involving yourselves with us too! /
+M194_008 M194 dialogue
+Defeated... by mere foolish humans... Urgh. /
+M195_000 M195 dialogue
+We imprison those who disobey our orders here. /
+M195_001 M195 dialogue
+You're an eyesore. Go away! /
+M195_002 M195 dialogue
+No. Nobody may enter. /
+M195_003 M195 dialogue
+Enough! Be quiet! /
+M196_000 M196 dialogue
+Hmph! I'd rather die than obey a demon! /
+M196_001 M196 dialogue
+That's right. What do you want? /
+M196_002 M196 dialogue
+Oh, that? It's the truth. Godo agreed to obey the demons in exchange for Teem's resurrection. /
+M196_003 M196 dialogue
+Yes. Teem died in an accident while we were expanding the village. / A few days later, Godo returned from the construction site with Teem and the demons. / He claimed we'd been mistaken about her death, that she'd narrowly survived. But that's impossible. / I saw the earth and rubble swallow Teem with my own eyes. / He must have sold his soul to the demons to bring her back! /
+M196_004 M196 dialogue
+The construction site is east of the village. Work has stopped because of the accident. /
+M196_005 M196 dialogue
+I see. So Godo really did make a pact with the demons... /
+M196_006 M196 dialogue
+This is a token of the village's gratitude. Please accept it. /
+M197_001 M197 dialogue
+Yeah. Sorry, mister. Bye! /
+M197_002 M197 dialogue
+Gah! Y-you're the fellow from before. W-what's wrong? You look scary. /
+M197_003 M197 dialogue
+What are you talking about? I don't know anything. /
+M197_004 M197 dialogue
+A-all right. You mean that letter I got from you? /
+M197_005 M197 dialogue
+I couldn't understand a word of it, so I threw it in the sewer. /
+M197_006 M197 dialogue
+Remember the sewer entrance beside us when you were chasing me? That one. /
+M197_007 M197 dialogue
+Sorry. /
+M197_008 M197 dialogue
+It's true. With my gift of gab, fooling adventurers is easy. /
+M197_009 M197 dialogue
+Just today, some people demanded their stolen property back. I lied and said I'd tossed it in the sewer. Right now, they're probably down there... /
+M197_00A M197 dialogue
+Gah! When did you...? /
+M197_00B M197 dialogue
+I don't know anything. Threaten me all you want; I won't tell! /
+M197_00C M197 dialogue
+You blabbermouth! /
+M198_000 M198 dialogue
+Ah, the grassrunner thief? I know him. / But information isn't free. 100 Gamel. /
+M198_001 M198 dialogue
+His name's Limp. / At this hour, he's probably shooting his mouth off at the Drunken Elf Inn. /
+M198_002 M198 dialogue
+Then find him yourself. /
+M198_003 M198 dialogue
+The Drunken Elf Inn. Get going. /
+M198_006 M198 dialogue
+Hmm? What are you talking about? / Adventurers or whatever you are, don't get too full of yourselves in Drecknoor. Not if you value your lives... /
+M198_007 M198 dialogue
+Don't get too full of yourselves in Drecknoor. Not if you value your lives... /
+M199_000 M199 dialogue
+Our booze is poor quality, but we're proud of how cheap it is. /
+M199_001 M199 dialogue
+Welcome. It's a filthy tavern, but enjoy yourselves. /
+M19A_000 M19A dialogue
+Me? I've never been drunk in my life! Heeheehee! /
+M19B_000 M19B dialogue
+It's all over for me! She dumped me! /
+M19C_000 M19C dialogue
+Meow. /
+M19C_001 M19C dialogue
+Mew. /
+M19C_002 M19C dialogue
+Hiss! /
+M19C_003 M19C dialogue
+Meoow. /
+M19D_000 M19D dialogue
+You there. That cat is my familiar. Would you let it go? /
+M19D_001 M19D dialogue
+I sent it to find a scroll I accidentally threw away. /
+M19D_002 M19D dialogue
+The chimeras I was raising underground stopped obeying me, so I needed that scroll. /
+M19D_003 M19D dialogue
+Yes. Though none of them was the scroll I sought. /
+M19D_004 M19D dialogue
+No, I didn't see it. /
+M19D_005 M19D dialogue
+Good grief. I'll have to start raising them all over again. /
+M19E_000 M19E dialogue
+Really? I don't believe you. /
+M19E_001 M19E dialogue
+Don't know anything. /
+M19E_002 M19E dialogue
+A letter? Oh, that... / I can't tell you for free. I'm a little short of cash. / How about 100 Gamel? Unlike this fellow, I don't sell false information. /
+M19E_003 M19E dialogue
+Well, come back anytime if you change your mind. /
+M19E_004 M19E dialogue
+That's more like it. You're looking for a rolled-up paper about this big, right? / Limp gave it to a thief named Zank. /
+M19E_005 M19E dialogue
+Better than being a liar. Zank's house is straight down this street. Why not visit? /
+M19E_006 M19E dialogue
+Zank's house is straight down this street. Why not visit? /
+M19E_00A M19E dialogue
+Long time no see. /
+M19E_00B M19E dialogue
+You remember me? I still laugh when I think of how you panicked over that missing letter. /
+M19E_00C M19E dialogue
+Of course not. My taste isn't that bad. Actually, I have a favor to ask. /
+M19E_00D M19E dialogue
+At least hear me out. It's about those giants that passed near town the other day. /
+M19E_00E M19E dialogue
+Huh? You already know about them? /
+M19E_00F M19E dialogue
+Hold on. What are you planning to do with that information? /
+M19E_010 M19E dialogue
+Oh! You should've said so. / I was just going to ask you to watch them. / That makes things simple. I've got useful information about their destination... /
+M19E_011 M19E dialogue
+That's the spirit. We can't stand talking here. Come with me to the guild. /
+M19E_012 M19E dialogue
+Nice room, isn't it? Wait here. I'll fetch the fellow who saw the giants. /
+M19E_013 M19E dialogue
+If you don't want to, fine. I won't force you. /
+M19F_001 M19F dialogue
+H-hold on. I'm not foolish enough to fight a whole party of adventurers. Can't be helped... /
+M1A0_000 M1A0 dialogue
+You've traveled far, to this western edge of the world. /
+M1A0_001 M1A0 dialogue
+Hmm. Parmia has told me the broad outline. / I'll take my time reading this letter. Please rest tonight. /
+M1A0_002 M1A0 dialogue
+Oh, Parmia! It's you! /
+M1A0_003 M1A0 dialogue
+I'm glad to see you well. And who are your companions? /
+M1A0_004 M1A0 dialogue
+Hmm. It seems there's much I must hear. But rest well tonight. / I'll read the letter carefully tomorrow. Parmia, I'd also like to hear about what you've seen across the continent. /
+M1A0_005 M1A0 dialogue
+Arvel, you've come to take Palmar's secret treasure back with you. /
+M1A0_006 M1A0 dialogue
+A book. The techniques for building roads are collected in a single volume. /
+M1A0_007 M1A0 dialogue
+Of course, I have no objection. But would you do us one favor? /
+M1A0_008 M1A0 dialogue
+About 10 days ago, lizardmen moved into the western marsh. That area is an important hunting ground for our village. / If they continue occupying it, Palmar will run short of food. /
+M1A0_009 M1A0 dialogue
+No, that's not what I mean. I want you to persuade them to return to their former home in the western wilderness. / There are several dozen of them. We could drive them out by force, but as descendants of the freemen, we wish to avoid needless conflict... /
+M1A0_00A M1A0 dialogue
+Now is not the time to dwell on that. Arvel, will you accept? /
+M1A0_00B M1A0 dialogue
+Go to the western marsh and speak with the lizardmen. / Afterward, I promise to entrust Palmar's treasure to you. /
+M1A0_00C M1A0 dialogue
+...Parmia... Is that you...? /
+M1A0_00D M1A0 dialogue
+The giants attacked... Palmar's treasure... /
+M1A0_00E M1A0 dialogue
+They're planning some sort of ritual... They took... so many villagers... / Don't worry about us. Hurry... Save them... /
+M1A0_00F M1A0 dialogue
+They're planning some sort of ritual... They took... so many villagers... /
+M1A0_010 M1A0 dialogue
+Ah... They took Parmia too. Forget about us... Hurry... Save everyone... /
+M1A0_014 M1A0 dialogue
+Words cannot express our gratitude for saving the villagers of Palmar. / It is overdue, but as promised, I will give you Palmar's journal. /
+M1A0_015 M1A0 dialogue
+What? Wasn't bringing this back your mission from the king of Oran? /
+M1A0_016 M1A0 dialogue
+I understand. Then I shall keep Palmar's journal here. / What do you intend to do now? If you abandon your mission, surely you cannot return to Oran? /
+M1A0_017 M1A0 dialogue
+We would be very grateful. Though we cannot offer much in return... /
+M1A0_018 M1A0 dialogue
+Hahaha... /
+M1A1_000 M1A1 dialogue
+We haven't hunted in days. Our stores are nearly exhausted. /
+M1A1_001 M1A1 dialogue
+Oh, Parmia... You're late... /
+M1A1_002 M1A1 dialogue
+...The giants. They... attacked us... /
+M1A1_006 M1A1 dialogue
+Oh, there's so much to do! /
+M1A1_007 M1A1 dialogue
+Many of our friends died. But we're descendants of Palmar the freeman. Nothing will break our spirit! /
+M1A2_000 M1A2 dialogue
+We and the lizardmen have lived without harming one another. Why have they suddenly come so close...? /
+M1A2_001 M1A2 dialogue
+Parmia! Please save everyone. The giants... took them away. /
+M1A2_002 M1A2 dialogue
+East... back the way they came... They said something about sacrificing them in a ritual... /
+M1A2_003 M1A2 dialogue
+The children... Save everyone. The giants... took them away. /
+M1A4_000 M1A4 dialogue
+I understand your words. A little. /
+M1A4_001 M1A4 dialogue
+Not here. Leader not here. /

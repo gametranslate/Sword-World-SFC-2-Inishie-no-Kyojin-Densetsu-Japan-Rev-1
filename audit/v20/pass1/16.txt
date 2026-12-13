@@ -1,0 +1,468 @@
+M018_047 M018 dialogue
+J 奴ら、 何が目的だったんだ? /
+  variant2: 奴ら、 何が目的だったの? /
+  variant3: 奴ら、 何が目的だったんです? /
+  variant4: 奴ら、 何が目的だったんじゃ? /
+E What were those people after? /
+  variant2: What did they want? /
+  variant3: What was their objective? /
+M018_048 M018 dialogue
+J ちょっと待ってくれ。 さっきの奴らのことが気になるんだ。 店にもどって、 ナテイラに聞いてみよう。 /
+  variant2: ちょっと待って。 さっきの奴らのことが気になるの。 店にもどって、 ナテイラに聞いてみましょう。 /
+  variant3: ちょっと待ってください。 さっきの奴らのことが気になります。 店にもどって、 ナテイラに聞いてみましょう。 /
+  variant4: さっきの奴らのことが気になるんだ。 => さっきの奴らのことが気になるんじゃ。
+E Hold on. Those people are bothering me. Let's go back and ask Nateira about them. /
+  variant2: Hold on. => Wait a moment.
+  variant3: Hold on. => Please wait.
+M018_049 M018 dialogue
+J それがおかしいんだ。 どうやら、誰かが角笛を ほしがってるみたいなんだが... /
+  variant2: それがおかしいのよ。 どうやら、誰かが角笛を ほしがってるみたいなんだけど... /
+  variant3: それがおかしいんです。 どうやら、誰かが角笛を ほしがってるみたいなんですが... /
+  variant4: それがおかしいんだ。 => それがおかしいんじゃ。
+E That's the strange part. It seems someone wants the horn... /
+  variant2: the strange part. => what's so odd.
+  variant3: That's the strange part. => That is what puzzles me.
+M018_04A M018 dialogue
+J もしかしたらおれたち、 ユニコーンの角を買った奴と まちがえられてるんじゃないのか? /
+  variant2: もしかしたら私たち、 ユニコーンの角を買った奴と まちがえられてるんじゃない? /
+  variant3: もしかしたら私たち、 ユニコーンの角を買った奴と まちがえられてるんじゃないですか? /
+  variant4: もしかしたらおれたち、 => もしかしたらわしたち、
+E Could they have mistaken us for whoever bought the unicorn horn? /
+  variant2: Perhaps they think we bought the unicorn horn? /
+  variant3: Could they have confused us with the unicorn horn's buyer? /
+M018_04B M018 dialogue
+J なるほど。 あっちがねらわれるんなら、 話はわかる。 / 何せ20万ガメルの 貴重品だからな。 /
+  variant2: 話はわかる。 => 話はわかるわ。; 貴重品だからな。 => 貴重品ですものね。
+  variant3: 話はわかる。 => 話はわかります。; 貴重品だからな。 => 貴重品ですものね。
+E I see. That would make sense as a target. / After all, it's worth 200,000 Gamel. /
+  variant2: That would make sense as a target. => I can see why they'd want that.
+  variant3: make sense as a => be an understandable
+M018_04C M018 dialogue
+J となると、 本物の買い手が危ないんじゃ...... /
+E Then the real buyer could be in danger... /
+M018_04D M018 dialogue
+J 買ったのはどんな奴だったか、 ナテイラに聞いてみよう! /
+  variant2: ナテイラに聞いてみよう! => ナテイラに聞いてみましょう!
+E Let's ask Nateira who bought it! /
+  variant2: We should ask Nateira about the buyer! /
+  variant3: Let us ask Nateira to describe the buyer! /
+M018_04E M018 dialogue
+J ナテイラがいないぞ。 裏口から出て行ったのか? /
+  variant2: ナテイラがいないわ。 裏口から出て行ったのかしら? /
+  variant3: ナテイラがいません。 裏口から出て行ったのでしょうか? /
+E Nateira isn't here. Did they go out the back? /
+  variant2: Did => I wonder if; go out => used; back? => back door.
+  variant3: Did => Might; go out => have left through; back? => rear entrance?
+M018_04F M018 dialogue
+J 不用心だなあ。 ユニコーンの角が売れたなら、 20万ガメルの 大金があるはずだ。 / 角をほしがってる奴も、 角じゃなくて金をねらえば かんたんなのに。 /
+  variant2: 不用心だなあ。 => 不用心ねぇ。; 大金があるはずだ。 => 大金があるはずよ。
+  variant3: 不用心だなあ。 => 不用心ですね。; 大金があるはずだ。 => 大金があるはずです。
+  variant4: 大金があるはずだ。 => 大金があるはずじゃ。
+E That's careless. If the unicorn horn sold, there should be 200,000 Gamel here. / Whoever wants the horn could have an easier time stealing the money instead. /
+  variant2: That's => How
+  variant3: That's careless. => That is rather imprudent.
+M018_050 M018 dialogue
+J とにかく、 ナテイラを探しに行こう。 /
+  variant2: とにかく、 ナテイラを探しに行きましょう。 /
+E Anyway, let's find Nateira. /
+  variant2: let's find => we should look for
+  variant3: let's find => let us go in search of
+M018_051 M018 dialogue
+J ひめいだ! /
+  variant2: ひめいだわ! /
+  variant3: ひめいです! /
+  variant4: ひめいじゃ! /
+E A scream! /
+  variant2: Someone screamed! /
+  variant3: A => That was a
+M018_052 M018 dialogue
+J 行ってみよう! /
+  variant2: 行ってみましょう! /
+E Let's check it out! /
+  variant2: Let's go and see! /
+  variant3: We should investigate! /
+M018_053 M018 dialogue
+J 待て! /
+  variant2: 待ちなさい! /
+E Stop! /
+  variant2: Wait right there! /
+  variant3: Halt! /
+M018_054 M018 dialogue
+J どうしてこんな奴らが、 ユニコーンの角をほしがるんだ? 誰かに頼まれたのか......? /
+  variant2: どうしてこんな奴らが、 ユニコーンの角をほしがるの? 誰かに頼まれたのかしら......? /
+  variant3: ユニコーンの角をほしがるんだ? => ユニコーンの角をほしがるんです?
+  variant4: ユニコーンの角をほしがるんだ? => ユニコーンの角をほしがるんじゃ?
+E Why would people like that want a unicorn horn? Did someone put them up to it? /
+  variant2: Did => Could; put => have asked; up => ;  => get
+  variant3: Did someone put them up to it? => Perhaps they were acting on someone's instructions?
+M018_055 M018 dialogue
+J あんたが? /
+  variant2: あなたが? /
+E You did? /
+  variant2: It was you? /
+  variant3: You were responsible? /
+M018_056 M018 dialogue
+J なるほど。 そうやって高い品物を盗ませ、 ほとぼりがさめたら、 また売ってたってわけか。 /
+  variant2: また売ってたってわけか。 => また売ってたってわけね。
+  variant3: また売ってたってわけか。 => また売ってたってわけですね。
+E I see. You had them steal back expensive goods, then sold them again once things cooled down. /
+  variant2: sold => resold; again once things cooled => after the fuss died
+  variant3: things cooled down. => suspicion had subsided.
+M018_057 M018 dialogue
+J どうりで、もうかるはずだ。 /
+  variant2: どうりで、もうかるはずだわ。 /
+  variant3: どうりで、もうかるはずです。 /
+  variant4: どうりで、もうかるはずじゃ。 /
+E No wonder you make a fortune. /
+  variant2: That explains all your profits. /
+  variant3: No wonder your business is so profitable. /
+M018_058 M018 dialogue
+J あっ! ナテイラが持ってるのは、 封印のツボだぞ! /
+  variant2: 封印のツボだぞ! => 封印のツボよ!
+  variant3: 封印のツボだぞ! => 封印のツボです!
+E Ah! Nateira's holding a sealing jar! /
+  variant2: sealing jar! => jar of sealing!
+  variant3: sealing jar! => jar used for sealing!
+M018_059 M018 dialogue
+J あきらめるんだな。 /
+  variant2: あきらめるのね。 /
+  variant3: あきらめるんですね。 /
+E So you're giving up. /
+  variant2: You're finally surrendering. /
+  variant3: So you are prepared to surrender. /
+M018_05A M018 dialogue
+J 人が一生けんめい はたらいてためた金で、 しふくを こやそうなんてするからだ。 /
+  variant2: こやそうなんてするからだ。 => こやそうなんてするからよ。
+  variant3: こやそうなんてするからだ。 => こやそうなんてするからです。
+  variant4: こやそうなんてするからだ。 => こやそうなんてするからじゃ。
+E That's what you get for lining your pockets with other people's hard-earned savings. /
+  variant2: That's what you get for trying to enrich yourself with money others worked hard to save. /
+  variant3: lining your pockets with => seeking profit from
+M018_05B M018 dialogue
+J さあ、 盗賊ギルドにつき出そうぜ。 さぞ恐ろしいバツが 待ってるだろうよ。 /
+  variant2: さあ、 盗賊ギルドにつき出しましょう。 さぞ恐ろしいバツが 待ってるでしょうよ。 /
+E Let's turn them over to the Thieves' Guild. I'm sure a terrible punishment awaits. /
+  variant2: Let's turn => We should hand
+  variant3: Let's turn => Let us deliver; over => 
+M018_05C M018 dialogue
+J あの冒険者たちは? /
+E What about those adventurers? /
+M018_05D M018 dialogue
+J あんたが気にすることはない。 冒険者は、これが仕事なんだ。 /
+  variant2: あなたが気にすることはないわ。 冒険者は、これが仕事なのよ。 /
+  variant3: あなたが気にすることはありません。 冒険者は、これが仕事なんです。 /
+  variant4: あんたが気にすることはない。 冒険者は、これが仕事なんじゃ。 /
+E Don't worry about it. This is what adventurers do. /
+  variant2: Don't worry about it. => You needn't worry.
+  variant3: Don't worry about it. => Please do not concern yourself.
+M018_05E M018 dialogue
+J ああ。 気をつけて村に帰るんだぞ。 /
+  variant2: ええ。 気をつけて村に帰るのよ。 /
+  variant3: ええ。 気をつけて村に帰るんですよ。 /
+E Yeah. Get back to your village safely. /
+  variant2: Yes. Take care on the way back to your village. /
+  variant3: Yes. Please return safely to your village. /
+M018_05F M018 dialogue
+J その品物は、 もう買ったじゃないか。 /
+  variant2: その品物は、 もう買ったじゃない。 /
+  variant3: その品物は、 もう買ったじゃないですか。 /
+E We already bought that. /
+  variant2: We've bought that already. /
+  variant3: Have we not already purchased that item? /
+M018_060 M018 dialogue
+J もう、おみやげは十分だ。 早くマズルさんに報告に行こう。 /
+  variant2: もう、おみやげは十分よ。 早くマズルさんに報告に行きましょう。 /
+  variant3: もう、おみやげは十分です。 早くマズルさんに報告に行きましょう。 /
+  variant4: もう、おみやげは十分だ。 => もう、おみやげは十分じゃ。
+E We've got enough gifts. Let's hurry back to Muzzle. /
+  variant2: hurry back => report; Muzzle. => Muzzle quickly.
+  variant3: We've got enough gifts. We should report to Muzzle at once. /
+M018_061 M018 dialogue
+J まだ、買物はすんでないぞ。 /
+  variant2: まだ、買物はすんでないわよ。 /
+  variant3: まだ、買物はすんでませんよ。 /
+E We haven't finished shopping yet. /
+  variant2: There's still shopping to do. /
+  variant3: We have not completed our purchases. /
+M018_062 M018 dialogue
+J まだ、闇市を出るのはまずいぞ。 /
+  variant2: まだ、闇市を出るのはまずいわ。 /
+  variant3: まだ、闇市を出るのはまずいですよ。 /
+E We shouldn't leave the black market yet. /
+  variant2: It's too soon to leave the black market. /
+  variant3: We should remain in the black market for now. /
+M019_000 M019 dialogue
+J あれが、 ドゥーデントの巨人...... /
+E So that's the giant from Dudent... /
+M019_001 M019 dialogue
+J ......いや。 闘技場に行ってみよう。 /
+  variant2: ......いえ。 闘技場に行ってみましょう。 /
+E ...No. Let's go to the arena. /
+  variant2: ...No, let's visit the arena. /
+  variant3: Let's => We should
+M019_002 M019 dialogue
+J そこを何とか...... 頼むよ。 /
+  variant2: 頼むよ。 => おねがい。
+  variant3: 頼むよ。 => 頼みます。
+E Can't you make an exception? Come on. /
+  variant2: Come on. => Please.
+  variant3: Come on. => We would be grateful.
+M019_004 M019 dialogue
+J ワイロを渡せって言いたいんだ。 /
+  variant2: ワイロを渡せって言いたいのよ。 /
+  variant3: ワイロを渡せって言いたいんです。 /
+  variant4: ワイロを渡せって言いたいんじゃ。 /
+E They want a bribe. /
+  variant2: They're asking for a bribe. /
+  variant3: want => mean we should offer
+M019_005 M019 dialogue
+J やっぱり、あの巨人から 話を聞いたほうが いいんじゃないか? /
+  variant2: いいんじゃないか? => いいんじゃない?
+  variant3: いいんじゃないか? => いいんじゃないですか?
+E Shouldn't we talk to that giant after all? /
+  variant2: Wouldn't it be better to hear what the giant has to say? /
+  variant3: Should we not speak to the giant? /
+M019_006 M019 dialogue
+J そうですか...... /
+E I see... /
+M019_008 M019 dialogue
+J じゃあ、 ゆっくりと休むとするか。 /
+  variant2: じゃあ、 ゆっくりと休みましょうか。 /
+E Then let's get some rest. /
+  variant2: Then shall we have a good rest? /
+  variant3: Then let us take some time to rest. /
+M019_009 M019 dialogue
+J ちがうよ。 おれたちは係員じゃない。 あんたは、 ドゥーデントの巨人だね? /
+  variant2: ちがうわ。 私たちは係員じゃないわ。 あなたは、 ドゥーデントの巨人ね? /
+  variant3: ちがいます。 私たちは係員じゃありません。 あなたは、 ドゥーデントの巨人ですね? /
+  variant4: おれたちは係員じゃない。 => わしたちは係員じゃない。
+E No, we're not staff. You're the giant from Dudent, aren't you? /
+  variant2: we're not staff. => we don't work here.
+  variant3: we're => we are; staff. => attendants here.
+M019_00A M019 dialogue
+J もどってきたら また話を聞かせてくれるだろう。 ここで待つか? /
+  variant2: もどってきたら また話を聞かせてくれるでしょう。 ここで待つ? /
+  variant3: もどってきたら また話を聞かせてくれるでしょう。 ここで待ちますか? /
+E When he returns, he'll probably tell us more. Shall we wait here? /
+  variant2: Shall => Should; here? => here for him?
+  variant3: Shall we => Would you like to
+M019_00B M019 dialogue
+J いや。 あの巨人が勝つとは限らないぞ。 試合を見に行った方が いいんじゃないか? /
+  variant2: いえ。 あの巨人が勝つとは限らないわ。 試合を見に行った方が いいんじゃない? /
+  variant3: いえ。 あの巨人が勝つとは限りません。 試合を見に行った方が いいんじゃないですか? /
+E No, the giant might not win. Shouldn't we go and watch the match? /
+  variant2: the giant might not => he isn't certain to
+  variant3: No, => No. There is no guarantee; might not => will
+M019_00C M019 dialogue
+J もう少し待つことにしよう。 /
+  variant2: もう少し待つことにしましょう。 /
+E Let's wait a little longer. /
+  variant2: We should wait just a bit more. /
+  variant3: Let's => Let us
+M019_00D M019 dialogue
+J それにしても、 神聖なる、いやしの力を 見せ物のために使うとは! /
+E But to use the sacred power of healing for a spectacle like this! /
+M019_00E M019 dialogue
+J だめだ。 かなり傷ついていて、 話のできるじょうたいじゃない。 なおしてやらなければ...... /
+  variant2: だめだ。 => だめだわ。; 話のできるじょうたいじゃない。 => 話のできるじょうたいじゃないわ。
+  variant3: 話のできるじょうたいじゃない。 => 話のできるじょうたいじゃありません。
+E No good. He's too badly hurt to speak. We have to heal him... /
+  variant2: No good. => It's no use.
+  variant3: No good. => This will not do.
+M019_00F M019 dialogue
+J ヒールストーンを買ってこよう。 /
+  variant2: ヒールストーンを買ってきましょう。 /
+E Let's buy a Heal Stone. /
+  variant2: Let's => We should go and
+  variant3: Let's buy => Let us purchase
+M019_010 M019 dialogue
+J どうだい。 楽になったかい? /
+  variant2: どう。 楽になった? /
+  variant3: どうです。 楽になりましたか? /
+E How's that? Feeling better? /
+  variant2: How do you feel? Any better? /
+  variant3: How are you feeling? Has the pain eased? /
+M019_011 M019 dialogue
+J どうして、 ロマールはドゥーデントに 攻めこんだんだろう? /
+  variant2: 攻めこんだんだろう? => 攻めこんだんでしょう?
+E Why did Romarl invade Dudent? /
+  variant2: I wonder why Romarl attacked Dudent. /
+  variant3: Why did => What prompted;  => to
+M019_012 M019 dialogue
+J 略奪...... /
+E Plunder... /
+M019_013 M019 dialogue
+J もう少し、 話を聞いてみよう。 /
+  variant2: もう少し、 話を聞いてみましょう。 /
+E Let's hear a little more. /
+  variant2: Let's ask him to tell us more. /
+  variant3: We should hear more of his story. /
+M019_014 M019 dialogue
+J それは無理だろう。 ここの警備はげんじゅうだ。 /
+  variant2: それは無理でしょう。 ここの警備はげんじゅうだわ。 /
+  variant3: それは無理でしょう。 ここの警備はげんじゅうです。 /
+  variant4: それは無理だろう。 ここの警備はげんじゅうじゃ。 /
+E That won't work. Security here is too tight. /
+  variant2: That won't work. => I don't think that's possible.
+  variant3: won't work. => would be difficult.
+M019_016 M019 dialogue
+J もうひとつ方法がある。 おれたちも出場して、 優勝すればいいんだ。 / そして、 賞金の代わりに自由を求めるんだ。 /
+  variant2: もうひとつ方法があるわ。 私たちも出場して、 優勝すればいいのよ。 / そして、 賞金の代わりに自由を求めるの。 /
+  variant3: もうひとつ方法があります。 私たちも出場して、 優勝すればいいんです。 / そして、 賞金の代わりに自由を求めるんです。 /
+  variant4: もうひとつ方法がある。 わしたちも出場して、 優勝すればいいんじゃ。 / そして、 賞金の代わりに自由を求めるんじゃ。 /
+E There's another way. We can enter and win. / Then we ask for his freedom instead of prize money. /
+  variant2: can enter => could join the tournament
+  variant3: can => could;  => the tournament ourselves; win. => become champions.
+M019_018 M019 dialogue
+J いずれにせよ、何とかして この「地を裂く剣」を助けてやりたい。 [c19:00]、どうだろう? /
+  variant2: いずれにせよ、何とかして この「地を裂く剣」を助けてあげたい。 [c19:00]、どうかしら? /
+  variant3: [c19:00]、どうだろう? => [c19:00]、どうでしょう?
+E In any case, I want to help Earthcleaver somehow. What do you think, [c19:00]? /
+  variant2: I want => I'd like to find a way; Earthcleaver somehow. => Earthcleaver.
+  variant3: want => would like; help Earthcleaver somehow. => secure Earthcleaver's freedom.
+M019_019 M019 dialogue
+J アーヴェル...... /
+E Arvel... /
+M019_01A M019 dialogue
+J 気をつけろ。 あいつの武器には毒がぬってあるぞ! /
+  variant2: 気をつけて。 あいつの武器には毒がぬってあるわ! /
+  variant3: 気をつけて。 あいつの武器には毒がぬってある! /
+E Watch out! His weapon's poisoned! /
+  variant2: Be careful! There's poison on his weapon! /
+  variant3: Take care! His weapon is coated with poison! /
+M019_01B M019 dialogue
+J 言いたくないんだったら、 この毒を、 おまえさん自身の体で 試してもいいんだぞ。 /
+  variant2: 言いたくないんだったら、 この毒を、 あなた自身の体で 試してもいいのよ。 /
+  variant3: 言いたくないんだったら、 この毒を、 あなた自身の体で 試してもいいんですよ。 /
+E If you won't talk, we can test this poison on you. /
+  variant2: can test => could try; you. => you instead.
+  variant3: can => could; this => the; you. => your own body.
+M019_01C M019 dialogue
+J 巨人が勝った! /
+  variant2: 巨人が勝ったわ! /
+E The giant won! /
+  variant2:  => He won!
+  variant3:  => has
+M019_01D M019 dialogue
+J デュナス卿? /
+E Lord Dynas? /
+M019_01E M019 dialogue
+J あー、よく寝た。 今日は試合のある日だな。 試合場へ行こうか。 /
+  variant2: あー、よく寝た。 今日は試合のある日ね。 試合場へ行きましょうか。 /
+  variant3: あー、よく寝た。 今日は試合のある日ですね。 試合場へ行きましょうか。 /
+E Ah, I slept well. There's a match today. Shall we head to the arena? /
+  variant2: Shall we head => Let's go; arena? => arena.
+  variant3: head => proceed
+M019_01F M019 dialogue
+J この試合では、 使わないことに なってるんじゃないか? /
+  variant2: なってるんじゃないか? => なってるんじゃない?
+  variant3: なってるんじゃないか? => なってるんじゃないですか?
+E Aren't we supposed to avoid using it in this match? /
+  variant2: Isn't its use forbidden in this match? /
+  variant3: Is it not prohibited in this match? /
+M019_020 M019 dialogue
+J 「地を裂く剣」は あいかわらず、 傷を治してもらってないようだ。 /
+  variant2: 「地を裂く剣」は あいかわらず、 傷を治してもらってないようね。 /
+  variant3: 「地を裂く剣」は あいかわらず、 傷を治してもらってないようです。 /
+  variant4: 「地を裂く剣」は あいかわらず、 傷を治してもらってないようじゃ。 /
+E Looks like they still haven't healed Earthcleaver. /
+  variant2: Earthcleaver's wounds still haven't been treated. /
+  variant3: It appears Earthcleaver has still received no healing. /
+M019_021 M019 dialogue
+J むう...... /
+E Hmm... /
+M019_022 M019 dialogue
+J 街の人に話を聞いてみよう。 /
+  variant2: 街の人に話を聞いてみましょう。 /
+E Let's ask around town. /
+  variant2: We should speak to the townspeople. /
+  variant3: Let us ask the people in town. /
+M019_023 M019 dialogue
+J 賞金だって? 「地を裂く剣」を 助けてやろうと思わないのか? /
+  variant2: 賞金ですって? 「地を裂く剣」を 助けてやろうと思わないの? /
+  variant3: 賞金だって? 「地を裂く剣」を 助けてやろうと思わないのですか? /
+E Prize money? Don't you want to help Earthcleaver? /
+  variant2: Don't you want => Aren't we trying; help => save
+  variant3: Don't => Do; want => not wish
+M019_024 M019 dialogue
+J このままでは人数がたりない。 闘技場に、仲間になってくれる 冒険者がいるはずだ。 /
+  variant2: このままでは人数がたりないわ。 闘技場に、仲間になってくれる 冒険者がいるはずよ。 /
+  variant3: 冒険者がいるはずだ。 => 冒険者がいるはずです。
+  variant4: 冒険者がいるはずだ。 => 冒険者がいるはずじゃ。
+E We don't have enough people. There must be adventurers at the arena who'll join us. /
+  variant2: We don't have enough people. Someone at the arena should be willing to join. /
+  variant3: must => should; who'll join => willing to assist
+M019_025 M019 dialogue
+J よし、試合場へ行こう。 /
+  variant2: いいわ、試合場へ行きましょう。 /
+  variant3: よし、試合場へ行きましょう。 /
+E All right, let's head to the arena. /
+  variant2: Right, let's go to the arena. /
+  variant3: Very well. Let us proceed to the arena. /
+M01A_000 M01A dialogue
+J ......わかったよ。 帰ればいいんだろう。 /
+  variant2: ......わかったわよ。 帰ればいいんでしょう。 /
+  variant3: ......わかりましたよ。 帰ればいいんでしょう。 /
+E ...Fine. You want us to leave, right? /
+  variant2: ...All right. We'll leave, then. /
+  variant3: ...Understood. You wish us to leave. /
+M01A_001 M01A dialogue
+J ええ、まあね。 /
+E Yes, more or less. /
+M01A_002 M01A dialogue
+J この村の村長さんを? /
+E The elder of this village? /
+M01A_003 M01A dialogue
+J ふ〜ん...... /
+E Hmm... /
+M01A_004 M01A dialogue
+J 危ない! ユカにワナのスイッチが しかけられているぞ。 一定のコース以外を通ると 作動するようだ。 /
+  variant2: しかけられているぞ。 => しかけられているわ。; 作動するようだ。 => 作動するようよ。
+  variant3: しかけられているぞ。 => しかけられています。; 作動するようだ。 => 作動するようです。
+  variant4: 作動するようだ。 => 作動するようじゃ。
+E Look out! There are trap switches in the floor. Step off the right path and they'll trigger. /
+  variant2: Step => They'll go;  => if we stray from; right path and they'll trigger. => safe route.
+  variant3: Step off the right path and they'll trigger. => They appear to activate if we leave a specific route.
+M01A_005 M01A dialogue
+J そのコースはわからないのか? /
+  variant2: そのコースはわからないの? /
+  variant3: そのコースはわからないのですか? /
+E Can't you work out the route? /
+  variant2: Don't you know which way is safe? /
+  variant3: Can you not determine the safe route? /
+M01A_006 M01A dialogue
+J いや、それよりも ワナ自体をつぶしてしまおう。 /
+  variant2: いえ、それよりも ワナ自体をつぶしてしまいましょう。 /
+E No, let's just disable the trap. /
+  variant2: No, why not destroy the trap itself? /
+  variant3: No. We should disable the trap itself instead. /
+M01A_007 M01A dialogue
+J これで、通っても だいじょうぶなはずだ。 /
+  variant2: これで、通っても だいじょうぶなはずよ。 /
+  variant3: これで、通っても だいじょうぶなはずです。 /
+  variant4: これで、通っても だいじょうぶなはずじゃ。 /
+E Should be safe to cross now. /
+  variant2: We ought to be able to cross safely now. /
+  variant3: It should now be safe to proceed. /
+M01A_008 M01A dialogue
+J いたっ! だいじょうぶじゃないぞ! /
+  variant2: いたっ! だいじょうぶじゃないわよ! /
+  variant3: いたっ! だいじょうぶじゃないですよ! /
+E Ow! It's not safe at all! /
+  variant2: Ow! That wasn't safe! /
+  variant3: Ow! It is certainly not safe! /
+M01A_009 M01A dialogue
+J しかし、もう矢はつきたようだ。 後は自由に通れるぞ。 /
+  variant2: しかし、もう矢はつきたようよ。 後は自由に通れるわ。 /
+  variant3: しかし、もう矢はつきたようです。 後は自由に通れます。 /
+  variant4: しかし、もう矢はつきたようじゃ。 後は自由に通れるぞ。 /
+E But it seems to be out of arrows now. We can pass freely. /
+  variant2: can pass freely. => should be able to walk through.
+  variant3: can pass freely. => should now be able to proceed unhindered.
+M01A_00A M01A dialogue
+J いたっ! ワナにかかってしまった! /
+  variant2: いたっ! ワナにかかってしまったわ! /
+  variant3: いたっ! ワナにかかってしまいました! /
+E Ow! I set off the trap! /
+  variant2: set off => got caught in
+  variant3: set off => have triggered

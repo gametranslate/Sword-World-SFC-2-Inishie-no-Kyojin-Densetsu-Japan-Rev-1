@@ -1,0 +1,434 @@
+M019_00A M019 dialogue
+When he returns, he'll probably tell us more. Shall we wait here? /
+  variant2: Shall => Should; here? => here for him?
+  variant3: Shall we => Would you like to
+M019_00B M019 dialogue
+No, the giant might not win. Shouldn't we go and watch the match? /
+  variant2: the giant might not => he isn't certain to
+  variant3: No, => No. There is no guarantee; might not => will
+M019_00C M019 dialogue
+Let's wait a little longer. /
+  variant2: We should wait just a bit more. /
+  variant3: Let's => Let us
+M019_00D M019 dialogue
+But to use the sacred power of healing for a spectacle like this! /
+M019_00E M019 dialogue
+No good. He's too badly hurt to speak. We have to heal him... /
+  variant2: No good. => It's no use.
+  variant3: No good. => This will not do.
+M019_00F M019 dialogue
+Let's buy a Heal Stone. /
+  variant2: Let's => We should go and
+  variant3: Let's buy => Let us purchase
+M019_010 M019 dialogue
+How's that? Feeling better? /
+  variant2: How do you feel? Any better? /
+  variant3: How are you feeling? Has the pain eased? /
+M019_011 M019 dialogue
+Why did Romarl invade Dudent? /
+  variant2: I wonder why Romarl attacked Dudent. /
+  variant3: Why did => What prompted;  => to
+M019_012 M019 dialogue
+Plunder... /
+M019_013 M019 dialogue
+Let's hear a little more. /
+  variant2: Let's ask him to tell us more. /
+  variant3: We should hear more of his story. /
+M019_014 M019 dialogue
+That won't work. Security here is too tight. /
+  variant2: That won't work. => I don't think that's possible.
+  variant3: won't work. => would be difficult.
+M019_016 M019 dialogue
+There's another way. We can enter and win. / Then we ask for his freedom instead of prize money. /
+  variant2: can enter => could join the tournament
+  variant3: can => could;  => the tournament ourselves; win. => become champions.
+M019_018 M019 dialogue
+In any case, I want to help Earthcleaver somehow. What do you think, [c19:00]? /
+  variant2: I want => I'd like to find a way; Earthcleaver somehow. => Earthcleaver.
+  variant3: want => would like; help Earthcleaver somehow. => secure Earthcleaver's freedom.
+M019_019 M019 dialogue
+Arvel... /
+M019_01A M019 dialogue
+Watch out! His weapon's poisoned! /
+  variant2: Be careful! There's poison on his weapon! /
+  variant3: Take care! His weapon is coated with poison! /
+M019_01B M019 dialogue
+If you won't talk, we can test this poison on you. /
+  variant2: can test => could try; you. => you instead.
+  variant3: can => could; this => the; you. => your own body.
+M019_01C M019 dialogue
+The giant won! /
+  variant2:  => He won!
+  variant3:  => has
+M019_01D M019 dialogue
+Lord Dynas? /
+M019_01E M019 dialogue
+Ah, I slept well. There's a match today. Shall we head to the arena? /
+  variant2: Shall we head => Let's go; arena? => arena.
+  variant3: head => proceed
+M019_01F M019 dialogue
+Aren't we supposed to avoid using it in this match? /
+  variant2: Isn't its use forbidden in this match? /
+  variant3: Is it not prohibited in this match? /
+M019_020 M019 dialogue
+Looks like they still haven't healed Earthcleaver. /
+  variant2: Earthcleaver's wounds still haven't been treated. /
+  variant3: It appears Earthcleaver has still received no healing. /
+M019_021 M019 dialogue
+Hmm... /
+M019_022 M019 dialogue
+Let's ask around town. /
+  variant2: We should speak to the townspeople. /
+  variant3: Let us ask the people in town. /
+M019_023 M019 dialogue
+Prize money? Don't you want to help Earthcleaver? /
+  variant2: Don't you want => Aren't we trying; help => save
+  variant3: Don't => Do; want => not wish
+M019_024 M019 dialogue
+We don't have enough people. There must be adventurers at the arena who'll join us. /
+  variant2: We don't have enough people. Someone at the arena should be willing to join. /
+  variant3: must => should; who'll join => willing to assist
+M019_025 M019 dialogue
+All right, let's head to the arena. /
+  variant2: Right, let's go to the arena. /
+  variant3: Very well. Let us proceed to the arena. /
+M01A_000 M01A dialogue
+...Fine. You want us to leave, right? /
+  variant2: ...All right. We'll leave, then. /
+  variant3: ...Understood. You wish us to leave. /
+M01A_001 M01A dialogue
+Yes, more or less. /
+M01A_002 M01A dialogue
+The elder of this village? /
+M01A_004 M01A dialogue
+Look out! There are trap switches in the floor. Step off the right path and they'll trigger. /
+  variant2: Step => They'll go;  => if we stray from; right path and they'll trigger. => safe route.
+  variant3: Step off the right path and they'll trigger. => They appear to activate if we leave a specific route.
+M01A_005 M01A dialogue
+Can't you work out the route? /
+  variant2: Don't you know which way is safe? /
+  variant3: Can you not determine the safe route? /
+M01A_006 M01A dialogue
+No, let's just disable the trap. /
+  variant2: No, why not destroy the trap itself? /
+  variant3: No. We should disable the trap itself instead. /
+M01A_007 M01A dialogue
+Should be safe to cross now. /
+  variant2: We ought to be able to cross safely now. /
+  variant3: It should now be safe to proceed. /
+M01A_008 M01A dialogue
+Ow! It's not safe at all! /
+  variant2: Ow! That wasn't safe! /
+  variant3: Ow! It is certainly not safe! /
+M01A_009 M01A dialogue
+But it seems to be out of arrows now. We can pass freely. /
+  variant2: can pass freely. => should be able to walk through.
+  variant3: can pass freely. => should now be able to proceed unhindered.
+M01A_00A M01A dialogue
+Ow! I set off the trap! /
+  variant2: set off => got caught in
+  variant3: set off => have triggered
+M01A_00B M01A dialogue
+Sorry, looks like I failed. But it's out of arrows now, so we can walk through freely. /
+  variant2: Sorry, looks like I failed. => I'm sorry. It didn't work.
+  variant3: Sorry, looks like => My apologies.;  => appear to have
+M01A_00C M01A dialogue
+Well, at least it's out of arrows. /
+  variant2: But it seems to have run out of arrows. /
+  variant3: However, its supply of arrows seems exhausted. /
+M01A_00D M01A dialogue
+Hey, isn't that old man the kidnapped elder? /
+  variant2: Isn't that the village elder who was abducted? /
+  variant3: Could that elderly man be the abducted village elder? /
+M01A_00E M01A dialogue
+We're not suspicious people. You're the elder of Denderga, aren't you? We've come to rescue you. /
+  variant2: We're => We are
+M01A_00F M01A dialogue
+Let's go, elder. /
+  variant2: Come along, elder. /
+  variant3: Please come with us, elder. /
+M01A_010 M01A dialogue
+Aren't we rescuing the elder? /
+  variant2: Are we leaving without the elder? /
+  variant3: Do you not intend to rescue the elder? /
+M01A_011 M01A dialogue
+??? Elder, I don't see anything. /
+  variant2: ??? Elder, there doesn't seem to be anything there. /
+  variant3: ??? Elder, there appears to be nothing there. /
+M01A_012 M01A dialogue
+Huh? What's that? /
+  variant2: Oh? What's over there? /
+  variant3: Hmm? What is that? /
+M01A_013 M01A dialogue
+Who are you? /
+M01A_014 M01A dialogue
+Were you kidnapped by the bandits too? /
+M01A_015 M01A dialogue
+Could he be the elder who's hard of hearing?! /
+M01A_016 M01A dialogue
+Then who's this elder we've been escorting? /
+  variant2: Then who is this man we've brought along? /
+  variant3: Then who is the elder accompanying us? /
+M01A_017 M01A dialogue
+Hey! Stop! /
+M01A_018 M01A dialogue
+What? He wasn't the elder?! /
+  variant2: Oh, so he wasn't the elder! /
+  variant3: What? That man was not the elder? /
+M01A_019 M01A dialogue
+Probably one of the surviving bandits. Let's let one old man go. /
+  variant2: Let's let => We can overlook; man go. => man.
+  variant3: Let's let => We should show; old => elderly; go. => some mercy.
+M01A_01A M01A dialogue
+WHO... ARE... YOU? /
+M01A_01B M01A dialogue
+WE... CAME... TO RESCUE YOU! /
+M01A_01C M01A dialogue
+...Come on, let's take the elder home. /
+  variant2: ...Let's hurry and bring the elder back. /
+  variant3: ...Let us return the elder to his village without delay. /
+M01A_01D M01A dialogue
+You're the elder who was kidnapped, aren't you? /
+M01A_01E M01A dialogue
+You're the elder of Denderga Village, correct? /
+M01A_01F M01A dialogue
+He's hard of hearing. We have to speak more slowly. /
+  variant2: He's hard of hearing. => He can't hear very well.
+  variant3: He's => He is
+M01A_021 M01A dialogue
+Song lyrics? /
+M01A_022 M01A dialogue
+Lyrics... That sounds interesting. What are they about? /
+  variant2: That sounds interesting. => I'm rather curious.
+  variant3: sounds interesting. => is of some interest.
+M01A_023 M01A dialogue
+Just a moment, please. We can't understand such complicated language. What, exactly, are the lyrics about? /
+  variant2: We => I; understand such complicated language. => follow when you put it so elaborately.
+  variant3: We can't understand such complicated language. => Such complex language makes it impossible to follow.
+M01A_024 M01A dialogue
+Is that really true? /
+M01A_025 M01A dialogue
+But if it's true, we might get the Giant-Slaying Sword. / What do you think, [c19:00]? Shall we search for that labyrinth too? /
+  variant2: might get => could obtain
+  variant3: might get => may be able to obtain
+M01A_026 M01A dialogue
+We're friends of Earthcleaver. We'd like to ask the elder of Tsunzem a few questions. /
+  variant2: We're => We are
+M01A_027 M01A dialogue
+...Oh, a simple explanation will be fine. /
+M01A_028 M01A dialogue
+Huh? That's a lot shorter than Denderga's version. /
+  variant2: Huh? It's much shorter than the song passed down in Denderga. /
+  variant3: Huh? It is considerably shorter than the version preserved in Denderga. /
+M01A_029 M01A dialogue
+Denderga's lyrics said that the ancient kingdom's army once invaded Dudent, remember? / Could this be the Giant-Slaying Sword they used? /
+  variant2: remember? => didn't they?
+  variant3: remember? => did they not?
+M01A_02A M01A dialogue
+Yes. We'd like to know the lyrics passed down through the elders of this village. /
+M01A_02B M01A dialogue
+We did it! /
+M01A_02C M01A dialogue
+That's all? /
+M01A_02D M01A dialogue
+That's it! If it's a gorge where the sun sets, it must be to the west. /
+  variant2: That's it! => Of course!
+  variant3: That's => That must be
+M01A_02E M01A dialogue
+Palmar! Then you're descended from the freemen. /
+M01B_000 M01B dialogue
+An illusion after all! /
+  variant2: So it was an illusion! /
+  variant3: As suspected, an illusion! /
+M01B_001 M01B dialogue
+That's powerful magic! /
+  variant2: What incredible magic! /
+  variant3: That is remarkable magic! /
+M01B_002 M01B dialogue
+Hey, no dropping us without warning! /
+  variant2: We weren't supposed to fall without warning! /
+  variant3: An unexpected fall was hardly part of the plan! /
+M01B_003 M01B dialogue
+A flower as red as blood. /
+  variant2: It's a blood-red flower. /
+  variant3: A => This;  => is
+M01B_004 M01B dialogue
+Stay back! That's a Bloody Petal. It looks beautiful, but it's a plant monster! / If it catches you, it'll drain your nutrients and leave you dried out! /
+  variant2: Stay back! => Don't go near it!
+  variant3: Stay back! => Keep your distance!
+M01B_005 M01B dialogue
+I thought it was just a flower, but it's a monster! Best leave it alone, then. /
+  variant2: Best leave it alone, then. => Then we should avoid it.
+  variant3: Best leave it alone, then. => In that case, we would be wise not to disturb it.
+M01B_006 M01B dialogue
+I see! You may be right. So the labyrinth's entrance is beyond here? /
+  variant2: You may be right. => Now that you mention it, perhaps so.
+  variant3: You may be right. => That is certainly possible.
+M01B_007 M01B dialogue
+But what do we do? Come any closer and they'll attack. / Taking on this many would be difficult. /
+  variant2: Come any closer and they'll attack. => They look ready to attack if we approach.
+  variant3: Come => They seem likely to attack if we move; closer and they'll attack. => closer.
+M01B_008 M01B dialogue
+Does this hole lead to the labyrinth in the three songs? /
+  variant2: Does => Could; in => ; songs? => songs describe?
+  variant3: Does => Might; hole => opening;  => mentioned; the => all
+M01B_009 M01B dialogue
+These look like ancient ruins. The ceiling's awfully high, though. The passages are wide too. /
+  variant2: The ceiling's awfully high, though. => But the ceiling is remarkably high.
+  variant3: ceiling's awfully => ceiling is unusually; though. => however.
+M01B_00A M01B dialogue
+Huh? I can feel magic from the door. /
+  variant2: Oh? There's magic coming from the door. /
+  variant3: I sense magical power emanating from the door. /
+M01B_00B M01B dialogue
+Sorry, I can't tell that much. /
+  variant2: I'm sorry, I don't know that much. /
+  variant3: My apologies. I cannot determine that. /
+M01B_00C M01B dialogue
+So magic can't do everything. Fine, we'll find out by looking. /
+  variant2: So magic can't do everything. That's all right. We can investigate. /
+  variant3: So magic can't do everything. No matter. An examination should tell us. /
+M01B_00D M01B dialogue
+W-what? Again?! /
+  variant2: Wh-what?! Not again! /
+  variant3: What is this? Again?! /
+M01B_00E M01B dialogue
+Another Door Imitator! Everyone, attack the door! /
+  variant2: Everyone, => Let's; door! => door together!
+  variant3: attack => strike
+M01B_00F M01B dialogue
+I can feel magic from the door. /
+  variant2: I can feel => There's;  => coming
+  variant3: can feel magic => sense magical power
+M01B_010 M01B dialogue
+Maybe... What do we do? Try attacking it? /
+  variant2: Maybe... Shall we try to attack it? /
+  variant3: do => should; Try attacking => Shall we attack
+M01B_011 M01B dialogue
+Whoa, spiderwebs! /
+  variant2: Eek! Spiderwebs! /
+  variant3: Whoa, => Ah! These are
+M01B_012 M01B dialogue
+What?! We're going into that room? /
+M01B_013 M01B dialogue
+Get back out of the room! /
+  variant2: Get back => Let's get
+  variant3: Retreat outside the room! /
+M01B_014 M01B dialogue
+Hey... Did you hear something in the other room? /
+  variant2: Listen... Wasn't there a sound in the next room? /
+  variant3: Did you hear a noise from the room beyond? /
+M01B_015 M01B dialogue
+If there are webs here... /
+M01B_016 M01B dialogue
+Spiders. It has to be. /
+  variant2: It must be a spider. /
+  variant3: It is almost certainly a spider. /
+M01B_017 M01B dialogue
+We nearly became spider food. /
+  variant2: We almost ended up as a spider's meal. /
+  variant3: We came very close to being eaten by a spider. /
+M01B_018 M01B dialogue
+Honestly, let's get out of this room. /
+  variant2: Honestly, let's leave this room quickly. /
+  variant3: Honestly, we should leave this room at once. /
+M01B_019 M01B dialogue
+Heave... ho... /
+M01B_01A M01B dialogue
+Ah! It's so hard to move! /
+M01B_01B M01B dialogue
+Are we going back in there? Forget it. It's a waste of time. /
+  variant2: Forget it. It's a waste of => Let's not. We'd only be wasting
+  variant3: Forget it. It's => We should refrain. It would be
+M01B_01C M01B dialogue
+The labyrinth wall collapsed and let the soil outside spill in. Even stone walls crumble with age. /
+  variant2:  => a; walls crumble with age. => wall can collapse when it's old.
+  variant3: crumble => deteriorate
+M01B_01D M01B dialogue
+Oh, earthworms have got in. I wonder if there are moles too? /
+M01B_01E M01B dialogue
+What's this thing? It's covered in mushrooms! /
+  variant2: What's this thing? => What is that?
+  variant3: What's => What is; thing? => creature?
+M01B_01F M01B dialogue
+That's a Fungus! Get close and it'll release spores. Breathe them in and you'll become one of them! /
+  variant2: Get close and it'll release spores. => It gives off spores if you approach.
+  variant3: Get close and it'll release spores. => It releases spores when approached.
+M01B_020 M01B dialogue
+Cough! Cough! I breathed in its spores! /
+  variant2: Cough! Cough! I've inhaled the spores it scattered! /
+  variant3: Cough! Cough! I have inhaled the spores it released! /
+M01B_021 M01B dialogue
+The Fungus's spores have poisoned me! We have to neutralize the poison in my body, quickly... /
+  variant2: The => I've been poisoned by the; spores have poisoned me! => spores!
+  variant3: The => I have been poisoned by the; spores have poisoned me! => spores!
+M01B_022 M01B dialogue
+Why's there a giant worm in here?! /
+  variant2: What's a giant worm doing here?! /
+  variant3: Why's => Why is; here?! => this place?!
+M01B_023 M01B dialogue
+It must have come in through the collapsed earth. /
+  variant2: It probably got in through the cave-in. /
+  variant3: It most likely entered through the collapsed section. /
+M01B_024 M01B dialogue
+Is this the Giant-Slaying Sword? /
+  variant2: Is => Could;  => be
+  variant3:  => truly
+M01B_025 M01B dialogue
+Where's the real one, then? /
+  variant2: Where could the genuine sword be? /
+  variant3: Where, then, is the true sword? /
+M01B_026 M01B dialogue
+But... Something feels different from an ordinary zombie. /
+  variant2: But... It doesn't seem quite like a normal zombie. /
+  variant3: But... It seems somehow unlike an ordinary zombie. /
+M01B_027 M01B dialogue
+So what? Smash it and it's all rotten meat. /
+  variant2: Once we crush it, it'll just be rotten flesh. /
+  variant3: Once destroyed, it will be nothing but rotten flesh. /
+M01B_028 M01B dialogue
+The flow of magic in this room is strange. Stay sharp! /
+  variant2: Stay sharp! => Be careful!
+  variant3: Stay sharp! => Remain on your guard!
+M01B_029 M01B dialogue
+Hold on. Before we go on, let's cure everyone who's poisoned. /
+  variant2: Hold on. => Wait a moment.
+  variant3: Hold on. => One moment, please.
+M01B_02A M01B dialogue
+Nothing to worry about. Just a giant's mummy. /
+  variant2: It's nothing. Only a mummified giant. /
+  variant3: There is nothing unusual. It is merely a giant's mummy. /
+M01B_02B M01B dialogue
+Hey, there's magic at work in this corpse! /
+  variant2: Listen, this body has magic acting on it! /
+  variant3: There is magical power at work within this corpse! /
+M01B_02C M01B dialogue
+What?! Then it's undead? /
+  variant2: Then => Does that mean
+  variant3: it's => is this creature
+M01B_02D M01B dialogue
+I can't tell, but... /
+M01B_02E M01B dialogue
+Whoa! The giant's mummy is moving! /
+  variant2: Aah! The mummified giant started moving! /
+  variant3: Ah! The giant's mummy has begun to move! /
+M01B_02F M01B dialogue
+What about the sword? /
+  variant2: Where's the sword? /
+  variant3: about => happened to
+M01B_030 M01B dialogue
+I left it! I barely got away... /
+  variant2: I left it behind! I could only just escape... /
+  variant3: I had to leave it! Escaping was all I could manage... /
+M01B_031 M01B dialogue
+The giant's mummy was probably ordered to attack anyone who enters this room and pulls the sword from its pedestal. /
+  variant2: pulls => takes; its => the
+  variant3: pulls => removes; its => the
+M01B_032 M01B dialogue
+Then what do we do? /
+  variant2: do => should
+  variant3: Then how should we proceed? /
+M01B_033 M01B dialogue
+Blast! Can't we use magic or an item? /
+  variant2: Honestly! Isn't there a spell or item that could help? /
+  variant3: Confound it! Could magic or an item provide a solution? /

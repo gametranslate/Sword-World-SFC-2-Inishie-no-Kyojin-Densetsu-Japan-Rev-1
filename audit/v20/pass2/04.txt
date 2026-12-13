@@ -1,0 +1,716 @@
+U06E8D9 UI_0D menu
+/ [c0E:0180]Defense Rune
+U06E93C UI_0D menu
+Talk Buy Magic Items Buy Mage Staff Buy Common Runes[c09:010B170C0001]
+U06E9EB UI_0D menu
+/ Buy a Mana Crystal (10 MP)?
+U06EA2C UI_0D menu
+/ Buy a Mana Crystal (20 MP)?
+U06EA6D UI_0D menu
+/ Buy a Mage's Heart?
+U06EAA4 UI_0D menu
+/ Buy a Mage Staff for whom?[c09:010717100001]
+U06EB2B UI_0D menu
+/ Buy an Enchantment Rune?
+U06EB68 UI_0D menu
+/ Buy a Warding Rune?
+U06EBA5 UI_0D menu
+/ Buy a Defense Rune?
+U06ED99 UI_0D menu
+Talk Buy Items[c09:010717100001]
+U06EE0A UI_0D menu
+Buy Thief's Wisdom?
+U06F42B UI_0D menu
+Talk / Buy Items / Buy Instrument / Sell Items[c09:010717120001]
+U06F511 UI_0D menu
+Buy a Mana Crystal (30 MP)?
+U06F552 UI_0D menu
+Buy a Warrior's Potion?
+U06F58B UI_0D menu
+Buy an Antidote?
+U06F5C4 UI_0D menu
+Buy Smelling Salts?
+U06F5FD UI_0D menu
+Buy a Heal Stone?
+U06F63C UI_0D menu
+Buy a Heal Rod?
+U06F6BE UI_0D menu
+Buy a Harp?
+U06F6F9 UI_0D menu
+Buy a Lute?
+U06F732 UI_0D menu
+Buy a Flute?
+U06F7C3 UI_0D menu
+/ Owned / [c06:04607F0222] / Sell Qty /
+U06FAD6 UI_0D menu
+Wind Crystal
+U06FAE5 UI_0D menu
+Earth Crystal
+U06FAF6 UI_0D menu
+Water Crystal
+U06FB05 UI_0D menu
+Fire Crystal
+U06FB14 UI_0D menu
+Darkness Crystal
+U06FB23 UI_0D menu
+Ice Crystal
+U06FCEB UI_0D menu
+[c00:000402120403000000][c01:00] / [c08:01011706][c0E:0180]Talk Hire Mercenaries[c09:010717100001]
+U06FD70 UI_0D menu
+Hire mercenaries?
+U070CEB UI_0E battle
+Weapons... If Count Larnos is planning a rebellion, he may be gathering weapons. /
+U070D50 UI_0E battle
+Who knows? That may not be the case... /
+U070FC8 UI_0E battle
+If anything unusual has happened lately, I'd like to hear about it. /
+U07257B UI_0E battle
+Please rescue the village elder. /
+U079021 UI_0F menu
+Focus on Evasion Focus on Resistance[c08:01071708][c09:010717080001]
+U079DC8 UI_0F menu
+Your magic is sealed. / [c08:01071708][c09:010717080001]
+U07C0B9 UI_0F menu
+Development Staff: [c05:00] You jerk! You did that on purpose!
+U07C10D UI_0F menu
+Don't mess with us![c09:010517120001][c05:00]
+U07C13E UI_0F menu
+We won't forgive a liar!![c09:010517120001][c05:00]
+U07C26A UI_0F menu
+Keep concentrating? /
+U07C2C0 UI_0F menu
+Continue the song?
+U07C48C UI_0F menu
+readied.
+U07CC69 UI_0F menu
+waited in place.
+U07CC8B UI_0F menu
+stood up.
+U07CCA9 UI_0F menu
+woke up.
+U07CCC5 UI_0F menu
+unequipped it.
+U07CCDF UI_0F menu
+fled.
+U07CCFB UI_0F menu
+returns to the original position!
+U07CD25 UI_0F menu
+attacked
+U07CD3D UI_0F menu
+shrieked.
+U07CD5B UI_0F menu
+breathed fire.
+U07CD75 UI_0F menu
+glared.
+U07CD91 UI_0F menu
+fired a beam.
+U07CDB3 UI_0F menu
+succeeded automatically.
+U07CDD3 UI_0F menu
+failed automatically.
+U07CDF3 UI_0F menu
+dodged.
+U07CE0B UI_0F menu
+had no effect!
+U07CE2D UI_0F menu
+Critical hit!
+U07CE88 UI_0F menu
+damage taken.
+U07CE9F UI_0F menu
+recovered [c06:A71E000140] HP.
+U07CEC5 UI_0F menu
+took no damage.
+U07CF26 UI_0F menu
+MP damage taken.
+U07CF41 UI_0F menu
+recovered [c06:A81E000140] MP.
+U07CF67 UI_0F menu
+became diseased.
+U07CF85 UI_0F menu
+became afraid.
+U07CF9D UI_0F menu
+became confused.
+U07CFB5 UI_0F menu
+was poisoned.
+U07CFD1 UI_0F menu
+was paralyzed.
+U07CFE9 UI_0F menu
+fell asleep.
+U07CFFF UI_0F menu
+fell unconscious.
+U07D017 UI_0F menu
+was petrified.
+U07D02F UI_0F menu
+collapsed.
+U07D045 UI_0F menu
+vanished.
+U07D05F UI_0F menu
+picked it up and equipped it.
+U07D083 UI_0F menu
+picked it up.
+U07D09B UI_0F menu
+lost it.
+U07D0B3 UI_0F menu
+regained consciousness.
+U07D0CF UI_0F menu
+is separated and can't fight!
+U07DE4E UI_0F menu
+: maximum MP +1.
+U07DE7D UI_0F menu
+No effect.[c05:00]
+U07DF4D UI_0F menu
+: Agility +1.
+U07E021 UI_0F menu
+: Strength +1.
+U07E0F3 UI_0F menu
+: maximum HP +1.
+U07E1CB UI_0F menu
+: Intelligence +1.
+U07E29D UI_0F menu
+: Dexterity +1.
+U07EBA4 UI_0F menu
+used.
+U07EBD1 UI_0F menu
+began singing.
+U07EBEF UI_0F menu
+Cannot use this now![c05:00]
+U07EC15 UI_0F menu
+The two songs overlapped, canceling their effects.[c05:00]
+U07EC55 UI_0F menu
+cast.
+U07EC7B UI_0F menu
+had no effect.
+U07EC99 UI_0F menu
+tried to resist.
+U07ECB5 UI_0F menu
+can no longer move.
+U07ECD3 UI_0F menu
+disappeared.
+U07ECE9 UI_0F menu
+: lock opened.
+U07ED0B UI_0F menu
+: magic dispelled.
+U07ED35 UI_0F menu
+: Power +5.
+U07ED61 UI_0F menu
+: Mental Resist +2.
+U07ED91 UI_0F menu
+: Damage Reduction +1.
+U07EDC7 UI_0F menu
+: Power +10.
+U07EDF5 UI_0F menu
+: Dexterity +6.
+U07EE21 UI_0F menu
+: Dexterity -6.
+U07EE4D UI_0F menu
+: Strength +6.
+U07EE77 UI_0F menu
+: Strength -6.
+U07EEA1 UI_0F menu
+: Agility +6.
+U07EECD UI_0F menu
+: Agility -6.
+U07EF04 UI_0F menu
+: Agility halved.
+U07EF30 UI_0F menu
+: Agility doubled.
+U07EF66 UI_0F menu
+: Dexterity, Strength, and Agility +6.
+U07EFA1 UI_0F menu
+created a wall against attacks.
+U07EFCB UI_0F menu
+created a wall against magic.
+U07EFFB UI_0F menu
+fell over.
+U07F019 UI_0F menu
+: concentration disrupted.
+U07F037 UI_0F menu
+created a barrier against fire.
+U07F061 UI_0F menu
+: Accuracy +2, Evasion -2.
+U07F0A4 UI_0F menu
+: poison and disease cured.
+U07F0CE UI_0F menu
+: disease cured.
+U07F0F4 UI_0F menu
+: fully healed.
+U07F112 UI_0F menu
+: sound silenced.
+U07F12E UI_0F menu
+is protected from projectiles by a spirit.
+U07F163 UI_0F menu
+: song controlled.
+U07F189 UI_0F menu
+: luminous protective gear appeared.
+U07F207 UI_0F menu
+went berserk.
+U07F21A UI_0F menu
+: movements slowed.
+U07F235 UI_0F menu
+can no longer act.
+U07F24C UI_0F menu
+crumbled away.
+U07F26E UI_0F menu
+regained sanity.
+U07F294 UI_0F menu
+: 1 failure may be averted.
+U07F2C8 UI_0F menu
+: sight restored.
+U07F2EE UI_0F menu
+: hearing restored.
+U07F314 UI_0F menu
+: Power against undead +10.
+U07F359 UI_0F menu
+: poison removed.
+U07F37B UI_0F menu
+: weakness exposed.
+U07F3A3 UI_0F menu
+: fire damage reduced by 2.
+U07F3E0 UI_0F menu
+: cold damage reduced by 2.
+U07F41F UI_0F menu
+: curse lifted.
+U07F443 UI_0F menu
+: Accuracy +2.
+U07F469 UI_0F menu
+: luminous armor appeared.
+U07F48D UI_0F menu
+: luminous sword appeared.
+U07F4B3 UI_0F menu
+returned to life.
+U07F4D1 UI_0F menu
+: Accuracy, Evasion, and Bonus Damage +2.
+U07F518 UI_0F menu
+lost sanity.
+U07F53C UI_0F menu
+was blinded.
+U07F578 UI_0F menu
+lost consciousness.
+U07F611 UI_0F menu
+: hearing impaired.
+U07F628 UI_0F menu
+: sight impaired.
+U07F63D UI_0F menu
+: legs impaired.
+U07F652 UI_0F menu
+: speech impaired.
+U07F667 UI_0F menu
+: hands impaired.
+U07F67C UI_0F menu
+: mind impaired.
+U07F6C9 UI_0F menu
+: Accuracy +1.
+U07F6F5 UI_0F menu
+: Accuracy -1.
+U07F721 UI_0F menu
+: resistance +1.
+U07F777 UI_0F menu
+began dancing.
+U07F7E6 UI_0F menu
+was unaffected.
+U07F86C UI_0F menu
+A greater earth spirit is present.[c09:010517130001]
+U07F8BC UI_0F menu
+A greater water spirit is present.[c09:010517130001]
+U07F90A UI_0F menu
+A greater fire spirit is present.[c09:010517130001]
+U07F958 UI_0F menu
+A greater wind spirit is present.[c09:010517130001]
+U07F9A6 UI_0F menu
+A greater plant spirit is present.[c09:010517130001]
+U07F9F6 UI_0F menu
+A greater ice spirit is present.[c09:010517130001]
+U07FA44 UI_0F menu
+An earth spirit is present.[c09:010517130001]
+U07FA90 UI_0F menu
+A water spirit is present.[c09:010517130001]
+U07FADA UI_0F menu
+A fire spirit is present.[c09:010517130001]
+U07FB24 UI_0F menu
+A wind spirit is present.[c09:010517130001]
+U07FB6E UI_0F menu
+A light spirit is present.[c09:010517130001]
+U07FBB8 UI_0F menu
+A dark spirit is present.[c09:010517130001]
+U07FC02 UI_0F menu
+A plant spirit is present.[c09:010517130001]
+U07FC4E UI_0F menu
+An ice spirit is present.[c09:010517130001]
+U07FC90 UI_0F menu
+A life spirit is present.[c09:010517130001]
+U07FCD4 UI_0F menu
+A mind spirit is present.[c09:010517130001]
+U07FD18 UI_0F menu
+Another spirit is present.[c09:010517130001]
+U07FD8B UI_0F menu
+Earth Spirit
+U07FD96 UI_0F menu
+Water Spirit
+U07FD9F UI_0F menu
+Fire Spirit
+U07FDA8 UI_0F menu
+Wind Spirit
+U07FDB4 UI_0F menu
+suppressed.
+U07FDF5 UI_0F menu
+was not present.
+U07FE2E UI_0F menu
+Suppress Elemental has already been cast.[c05:00][c09:010717110001]
+M000_000 M000 choice
+Go to the Ruins Decline
+M000_001 M000 choice
+Climb the Shaft Leave It
+M000_002 M000 choice
+Pay 100 Gamel Refuse
+M000_003 M000 choice
+Pay 200 Gamel Refuse
+M000_004 M000 dialogue
+Arvel explained the circumstances of Lord Norn's murder. /
+M000_005 M000 choice
+Help Arvel Decline
+M000_006 M000 choice
+Threaten Them Persuade Them
+M000_007 M000 dialogue
+Obtained 1500 Gamel. /
+M000_008 M000 choice
+Watch the Harbor Leave It
+M000_00C M000 dialogue
+With that, Arvel let out a deep sigh. /
+M000_00D M000 dialogue
+Arvel knelt respectfully. /
+M000_00E M000 choice
+Accept the Man's Request Decline
+M000_010 M000 dialogue
+[c19:00]'s party retrieved the cargo and returned to the man waiting on the road. /
+M000_011 M000 dialogue
+The man shouted something in an unfamiliar language. /
+M000_012 M000 dialogue
+Taking the Cyclops Statuette, [c19:00]'s party returned to the man waiting on the road. /
+M000_013 M000 dialogue
+[c19:00]'s party returned the cargo to the man. /
+M000_018 M000 choice
+Accept the Elder's Request Decline
+M000_019 M000 choice
+Return to the Elder Pay the Fare
+M000_01A M000 dialogue
+Obtained a Water Talisman. /
+M000_01B M000 dialogue
+Placed the Mana Crystal in the altar. /
+M000_01C M000 dialogue
+Holding the Water Talisman aloft, you asked permission of the spirit dwelling in the waterfall. /
+M000_01D M000 dialogue
+Obtained a Mana Crystal enchanted with a consecration spell. /
+M000_01E M000 dialogue
+Obtained a Water Spirit Stone. /
+M001_000 M001 choice
+Visit the Village Hurry On
+M001_001 M001 choice
+Leave the Village Stay
+M001_002 M001 choice
+Accept the Ringmaster's Request Decline
+M001_003 M001 choice
+Take the Animals to the Village Leave It
+M001_007 M001 choice
+Investigate the Mist Hurry On
+M001_008 M001 choice
+Fight the Harpy Leave It
+M001_009 M001 choice
+Stay the Night Decline
+M001_00A M001 choice
+Leave the Forest Stay in the Forest
+M001_00B M001 choice
+Accept Elbart's Request Decline
+M001_00C M001 choice
+Fight Elbart Persuade Him
+M001_00D M001 dialogue
+A yellow aura radiates from the villagers. /
+M001_010 M001 choice
+Accept the Job Decline
+M001_011 M001 dialogue
+The ship set sail for the island mine. /
+M002_000 M002 dialogue
+[c19:00] and the others introduced themselves. /
+M002_001 M002 dialogue
+Moving the rug revealed a hidden stairway. /
+M002_002 M002 dialogue
+Now deserted, the Silver Fox Inn lay silent, as if the murders had never happened. /
+M002_005 M002 choice
+Follow the Merchant Decline
+M002_006 M002 choice
+Visit the Smiths' Guild Visit the Leatherworkers' Guild
+M002_007 M002 choice
+Accept Nalman's Claim Reject It
+M002_008 M002 choice
+Accept the Guild's Request Decline
+M002_009 M002 choice
+Recruit Chit Decline
+M002_00A M002 choice
+Wait Here Until Nightfall Leave It
+M002_00E M002 dialogue
+Lunand lowered his voice. /
+M002_00F M002 choice
+Go with Lunand Decline
+M002_010 M002 dialogue
+The golem seems to have stopped moving. /
+M002_011 M002 choice
+Take the Orb Leave It
+M002_012 M002 dialogue
+Picked up 3 dragon fangs. /
+M002_013 M002 choice
+Take This Orb Along Leave It
+M002_014 M002 choice
+Place the Orb in the Pedestal Leave It
+M002_015 M002 dialogue
+As the orb settled into place, a strange power filled the area. /
+M003_001 M003 dialogue
+[c19:00]'s party treated the man's wounds. /
+M003_006 M003 dialogue
+As Arvel was about to speak, Talva gave him a discreet look. /
+M003_007 M003 dialogue
+The giant glared at [c19:00]'s party and let out a threatening roar. /
+M003_008 M003 dialogue
+The man shouted something in the language of spirits. /
+M003_009 M003 dialogue
+[c19:00]'s party defeated the giant and the man. /
+M003_00A M003 choice
+Leave Zain Keep Helping Talva
+M003_00B M003 choice
+Make Small Talk Ask About the Weapons Leave
+M003_00C M003 choice
+Follow Sigurd Leave It
+M003_00D M003 choice
+Make Small Talk Ask Where He Went Leave
+M003_00E M003 choice
+Follow the Man Leave It
+M003_00F M003 dialogue
+After locking the man in the post, [c19:00]'s party returned to the adventurers' inn. /
+M003_010 M003 choice
+Make Small Talk Confront Him Return the Ring Leave
+M003_011 M003 dialogue
+Larnos poured a glass of wine for each of you. /
+M003_012 M003 choice
+Drink the Wine Decline
+M003_013 M003 dialogue
+Larnos raised his glass to his lips. /
+M003_014 M003 choice
+We Found It Dvergr the Plague-Bringer Wore It
+M003_015 M003 choice
+That's Right That's Not True
+M003_016 M003 dialogue
+Larnos collapsed. /
+M003_017 M003 dialogue
+Unaware that [c19:00]'s party was following him, Sigurd entered a house on the outskirts of town. /
+M003_018 M003 dialogue
+Found a Short Sword and Hard Leather. /
+M003_019 M003 choice
+Confront Him Leave
+M003_01D M003 choice
+Help the Boy Leave It
+M003_01E M003 choice
+Help Abby Leave It
+M004_000 M004 choice
+Accept the Request Decline
+M004_001 M004 choice
+Accept the Dinner Invitation Decline
+M004_002 M004 dialogue
+Hiding her tears, Merry Bell ran into the kitchen. /
+M004_003 M004 choice
+Follow Merry Bell Leave Her Alone
+M004_004 M004 choice
+Stay at Joshua's House Decline
+M004_005 M004 dialogue
+Merry Bell's scream rang out from the kitchen. /
+M004_006 M004 dialogue
+[c19:00] used a Heal Stone on Merry Bell. /
+M004_007 M004 dialogue
+Received a map showing where the 7 plants grow. /
+M004_008 M004 dialogue
+At the sight of [c19:00]'s party, Geiss and his companions slipped out of the shop. /
+M004_009 M004 choice
+Accept Joshua's Request Decline
+M004_00A M004 dialogue
+And so, the night passed. /
+M004_00B M004 dialogue
+Joshua handed Merry Bell a thin cape shimmering in 7 colors. /
+M004_00C M004 dialogue
+Despite repeated treatment of her wounds, Merry Bell grew weaker and weaker... /
+M004_010 M004 choice
+Warn the Neighboring Village Leave It Alone
+M004_011 M004 choice
+Help the Villagers Abandon Them
+M004_013 M004 choice
+Rest Here Decline
+M004_014 M004 choice
+Cross the River by Raft Leave It
+M004_015 M004 choice
+Return from the Cave to the Village Stay
+M004_016 M004 choice
+Accept the Elder's Request Abandon the Village
+M004_017 M004 choice
+Set a Trap on This Side of the Bridge Leave It
+M004_018 M004 choice
+Ambush Them and Collapse the Passage Leave It
+M004_019 M004 choice
+Ambush Them with Falling Rocks Leave It
+M004_01A M004 choice
+Ambush Them on the Far Bank Leave It
+M004_01B M004 choice
+Block This Teleporter Leave It
+M004_01C M004 choice
+Summon a Dark Spirit Leave It
+M004_01D M004 choice
+Shroud the Room in Darkness Leave It
+M004_01E M004 choice
+Set the Trap After All Leave It
+M004_01F M004 choice
+Go See the Villagers Abandon the Village
+M004_023 M004 choice
+Hear Them Out Decline
+M004_025 M004 choice
+Buy This Item Don't Buy
+M004_026 M004 choice
+Silver Chain 4000 Gamel Heavy Crossbow 380 Gamel Long Spear 200 Gamel
+M004_027 M004 menu
+One Man 2500 Gamel
+M004_028 M004 choice
+Arnica Flower 100 Gamel Love Passion 5000 Gamel
+M004_029 M004 choice
+Gold Brooch 500 Gamel Amethyst Earrings 750 Gamel Pearl Necklace 1000 Gamel
+M004_02A M004 choice
+Pig 100 Gamel Chicken 50 Gamel Horse 4000 Gamel
+M004_02B M004 choice
+"Kingdom's End" Painting 1500 Gamel "Raging Dragon" Statue 1000 Gamel Jewel Box 800 Gamel
+M004_02C M004 choice
+Warding Rune 4000 Gamel Flying Boots 3500 Gamel Flute of Serenity 2000 Gamel Everlasting Bouquet 500 Gamel
+M004_02D M004 choice
+Smoked Fish 10 Gamel 1 Basket of Fruit 10 Gamel
+M004_02E M004 choice
+Break Up the Fight Stay Out of It
+M004_02F M004 dialogue
+Handed the goods to Muzzle. /
+M004_030 M004 dialogue
+Received a 1000-Gamel voucher for Nateira's Shop. /
+M004_031 M004 choice
+Unicorn Horn 200000 Gamel Satyr's Horn 1000 Gamel
+M004_032 M004 choice
+Buy the Satyr's Horn Don't Buy
+M004_033 M004 choice
+Show the Satyr's Horn Refuse
+M004_034 M004 choice
+Follow the Man Decline
+M004_035 M004 choice
+Hand Over the Satyr's Horn Refuse
+M004_036 M004 dialogue
+[c19:00]'s party trusted Muzzle and left their money with him. /
+M004_037 M004 dialogue
+You returned Muzzle's remaining money and got back the funds you had left with him. /
+M005_000 M005 choice
+Fight as Gladiators Decline
+M005_001 M005 choice
+Bet on Group A Bet on Group B Don't Bet
+M005_002 M005 dialogue
+The receptionist gave you a knowing smile. /
+M005_003 M005 choice
+Offer a Bribe Don't
+M005_004 M005 dialogue
+Paid XXX Gamel. /
+M005_005 M005 choice
+Enter Kazack's Bracket Enter Earthcleaver's Bracket
+M005_006 M005 choice
+Rest in the Room Leave It
+M005_007 M005 choice
+Go Watch the Match Wait Here
+M005_008 M005 dialogue
+[c19:00]'s party decided to wait for the giant's return. / The cheers of the arena crowd could be heard faintly in the distance. /
+M005_009 M005 choice
+Wait a Little Longer Stop Waiting
+M005_00A M005 dialogue
+The man trying to enter Earthcleaver's cell hastily attempted to flee. /
+M005_00B M005 dialogue
+After defeating the gladiator, the giant slowly left the arena. / A man in the guest of honor's seat glared after him with hatred... /
+M005_00C M005 dialogue
+[c19:00]'s party obtained XXX Gamel. /
+M005_00D M005 choice
+Claim the Prize Demand the Giant's Freedom
+M005_00E M005 dialogue
+[c19:00]'s party obtained 10000 Gamel. /
+M005_00F M005 choice
+Part Ways with Parmia Stay Together
+M005_012 M005 dialogue
+The man lost consciousness. /
+M005_013 M005 dialogue
+The man readied his weapon. /
+M005_014 M005 choice
+Go Rescue the Elder Decline
+M005_015 M005 choice
+Disarm the Trap Leave It
+M005_016 M005 choice
+Take the Old Man Along Leave Him
+M005_01A M005 choice
+Attack the Door Leave It
+M005_01B M005 dialogue
+Obtained the Regal Blade. /
+M005_01C M005 dialogue
+The magic sword was drawn to the feet of [c19:00]'s party! /
+M006_000 M006 dialogue
+As [c19:00]'s party slept, someone knocked at the door. /
+M006_001 M006 dialogue
+Jean gave [c19:00]'s party a list of the herbs he wanted them to gather. /
+M006_002 M006 dialogue
+Jean gave [c19:00]'s party 500 Gamel. /
+M006_003 M006 choice
+Go to the Abandoned House Decline
+M006_004 M006 dialogue
+With that, Jean ushered [c19:00]'s party out of the room. /
+M006_005 M006 choice
+Ask Around Trust Jean
+M006_006 M006 dialogue
+By the time [c19:00]'s party entered the room, the others had already vanished like mist. /
+M006_007 M006 dialogue
+Suddenly... The sounds of a violent struggle came from the abandoned house. /
+M006_008 M006 dialogue
+[c19:00]'s party obtained a Wind Spirit Stone. /
+M006_009 M006 dialogue
+The abandoned house stood silently in the woods outside Reid. /
+M006_00A M006 choice
+Try to Persuade Them Fight
+M006_00B M006 dialogue
+With those final words, the young woman breathed her last. /
+M006_00C M006 dialogue
+A low, muffled laugh came from somewhere nearby... /
+M006_00D M006 dialogue
+Then the laughter stopped. Before [c19:00]'s party lay the lifeless bodies of two former assassins. /
+M006_00E M006 dialogue
+Found Autumn Crocus. /
+M006_00F M006 dialogue
+Found Medick. /
+M006_010 M006 dialogue
+Found Kouou Herb. /
+M006_011 M006 dialogue
+Found Belladonna. /
+M006_012 M006 dialogue
+That night, [c19:00]'s party decided to visit the abandoned house marked on the map. /
+M006_016 M006 choice
+Pay the Fee Decline
+M006_018 M006 choice
+Agree to Defeat the Demon Decline
+M006_019 M006 choice
+Burn the Contract Leave It
+M006_01A M006 dialogue
+Received an Opal. /
+M006_01B M006 dialogue
+[c19:00]'s party handed the contract to Godo. /
+M007_000 M007 choice
+Search the Rubbish Leave It
+M007_001 M007 choice
+Catch the Cat Leave It
+M007_002 M007 choice
+Release the Cat Take It Along
+M007_003 M007 choice
+Hand Over 100 Gamel Refuse
+M007_005 M007 dialogue
+Recovered the royal letter from Zank. /
+M007_009 M007 choice
+Rest Leave It
+M007_00A M007 choice
+Take the Mirror Leave It

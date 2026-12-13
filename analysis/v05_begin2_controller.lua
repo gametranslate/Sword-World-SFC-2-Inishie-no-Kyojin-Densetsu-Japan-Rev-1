@@ -1,0 +1,75 @@
+-- Fresh boot with copied SRAM; controller-only Begin Adventure route.
+local phase='boot'
+local since=0
+local events={}
+local function enter(s)
+ if phase~=s then phase=s;since=frame;events[#events+1]=string.format('%d\t%s',frame,s) end
+end
+emu.addMemoryCallback(function() enter('main') end,emu.callbackType.exec,0x8294EC)
+emu.addMemoryCallback(function() enter('slot') end,emu.callbackType.exec,0x829620)
+emu.addMemoryCallback(function() enter('field') end,emu.callbackType.exec,0x829656)
+local function probe_input(input,f)
+ local t=f-since
+ if phase=='boot' and f%120==0 then input.start=true
+ elseif phase=='main' and t>=150 and t<=165 then input.a=true end
+end
+emu.addEventCallback(function()
+ if frame%100==0 then
+  local f=assert(io.open(out..'controller_phases.tsv','w'));f:write(table.concat(events,'\n'));f:close()
+ end
+end,emu.eventType.endFrame)
+
+local anchor_checks={}
+local anchor_map={
+[0xC4FA35]={key="U01159F",x={3},y=2},
+[0xC4FAF7]={key="U01167C",x={9},y=3},
+[0xC4FB19]={key="U011725",x={9},y=3},
+[0xC4FB3D]={key="U0117E0",x={9},y=2},
+[0xC4FB6C]={key="U011837",x={9},y=2},
+[0xC5A3A3]={key="U03A4CF",x={3},y=2},
+[0xC5A59E]={key="U03AA54",x={3},y=2},
+[0xC5A5DC]={key="U03AA9B",x={3},y=2},
+[0xC5A94E]={key="U03AD82",x={3},y=2},
+[0xC5B1DE]={key="U03B64B",x={3},y=2},
+[0xC5B771]={key="U03BAB7",x={4},y=2},
+[0xC5BAE1]={key="U03BCEB",x={4},y=2},
+[0xC5BEF2]={key="U03BFAC",x={7},y=2},
+[0xC5A685]={key="U03AB66",x={2},y=2},
+[0xC5AAD0]={key="U03AE62",x={2},y=2},
+[0xC5AB03]={key="U03AE82",x={2,3},y=2},
+[0xC4FA5C]={key="U01159F_body",x={3},y=5},
+[0xC5A3DB]={key="U03A4CF_body",x={3},y=7},
+[0xC5A5C1]={key="U03AA54_body",x={3},y=7},
+[0xDAEDBC]={key="U03AAFE_body",x={3},y=7},
+[0xC5A981]={key="U03AD82_body",x={3},y=7},
+[0xC5B208]={key="U03B64B_body",x={3},y=7},
+[0xC5B795]={key="U03BAB7_body",x={4},y=7},
+[0xC5BB16]={key="U03BD28_body",x={4},y=7},
+[0xDAF559]={key="D03AEE0_body",x={3},y=8},
+[0xC5A698]={key="U03AB80_body",x={2},y=7},
+[0xC5A9AE]={key="U03ADC8_body",x={2},y=7},
+[0xC5B291]={key="U03B72C_body",x={2},y=7},
+[0xDAF6C1]={key="D03B3CF_body",x={2},y=7},
+[0xC4FBA0]={key="U01189E",x={9},y=2},
+[0xC4FBE2]={key="U0118C0",x={9},y=2},
+[0xC4FC2C]={key="U0118E0",x={9},y=2},
+[0x87AE82]={key="U03AE82",x={2,3},y=2},
+[0x87AE62]={key="U03AE62",x={2},y=2},
+[0x87AB66]={key="U03AB66",x={2},y=2},
+[0x87AAFE]={key="U03AAFE_body",x={3},y=7},
+[0x87BD28]={key="U03BD28_body",x={4},y=7},
+[0x87AB80]={key="U03AB80_body",x={2},y=7},
+[0x87ADC8]={key="U03ADC8_body",x={2},y=7},
+[0x87B72C]={key="U03B72C_body",x={2},y=7},
+}
+emu.addMemoryCallback(function()
+ local p=emu.readWord(0xA1,emu.memType.snesMemory)+emu.read(0xA3,emu.memType.snesMemory)*65536
+ local e=anchor_map[p];if not e then return end
+ local pos=emu.readWord(0x05C2,emu.memType.snesMemory)
+ local x=(pos%64)//2;local y=pos//64
+ local ok=false;for _,allowed in ipairs(e.x) do if x==allowed then ok=true end end
+ assert(ok and y==e.y,string.format('Header/body anchor mismatch %s: %d,%d',e.key,x,y))
+ anchor_checks[e.key..'_'..x..'_'..y]=true
+ local keys={};for k,_ in pairs(anchor_checks) do keys[#keys+1]='"'..k..'"' end
+ local f=assert(io.open(out..'header_checks.json','w'));f:write('['..table.concat(keys,',')..']');f:close()
+end,emu.callbackType.exec,0x82E058)

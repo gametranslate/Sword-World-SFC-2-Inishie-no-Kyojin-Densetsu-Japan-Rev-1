@@ -1,0 +1,9 @@
+id	en_old	en_new	reason
+U03B5A4	Fighter[c03:1409]1[n]	Fighter 1[n]	ok:tokens Keep job level on its own dynamic row; preserve line origin for multiple skills
+U03B5B4	Thief[c03:1409]1[n]	Thief 1[n]	ok:tokens Keep job level on its own dynamic row; preserve line origin for multiple skills
+U03B5C4	Ranger[c03:1409]1[n]	Ranger 1[n]	ok:tokens Keep job level on its own dynamic row; preserve line origin for multiple skills
+U03B5D6	Sage[c03:1409]1[n]	Sage 1[n]	ok:tokens Keep job level on its own dynamic row; preserve line origin for multiple skills
+U03B5E8	Bard[c03:1409]1[n]	Bard 1[n]	ok:tokens Keep job level on its own dynamic row; preserve line origin for multiple skills
+U03B5FC	Sorcerer[c03:1409]1[n]	Sorcerer 1[n]	ok:tokens Keep job level on its own dynamic row; preserve line origin for multiple skills
+U03B60C	Shaman[c03:1409]1[n]	Shaman 1[n]	ok:tokens Keep job level on its own dynamic row; preserve line origin for multiple skills
+U03B61C	Priest[c03:1409]1[n]	Priest 1[n]	ok:tokens Keep job level on its own dynamic row; preserve line origin for multiple skills

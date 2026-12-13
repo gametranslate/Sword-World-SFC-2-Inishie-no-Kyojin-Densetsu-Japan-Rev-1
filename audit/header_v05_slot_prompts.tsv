@@ -1,0 +1,4 @@
+id	en_old	en_new	reason
+U01189E	Choose the destination slot.	[c09:020213040001][c03:0902]Choose the[n]destination slot.	CREATE-017: align slot prompts with record names; clear all four interior header rows before replacing two-line text. ok:tokens
+U0118C0	This slot already has a record![c05:00]	[c09:020213040001][c03:0902]This slot already[n]has a record![c05:00]	CREATE-017: align slot prompts with record names; clear all four interior header rows before replacing two-line text. ok:tokens
+U0118E0	This slot has no record![c05:00]	[c09:020213040001][c03:0902]This slot has no[n]record![c05:00]	CREATE-017: align slot prompts with record names; clear all four interior header rows before replacing two-line text. ok:tokens

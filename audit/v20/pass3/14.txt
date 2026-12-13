@@ -1,0 +1,388 @@
+M020_024 M020 dialogue
+Looks like most of the villagers were taken away. /
+  variant2: Most of the villagers seem to have been abducted. /
+  variant3: It appears that most of the villagers were carried off. /
+M020_025 M020 dialogue
+If they were giants... They probably went to Dudent. /
+  variant2: probably went to => must have headed for
+  variant3: probably went => most likely returned;  => the land of
+M020_026 M020 dialogue
+For giants to attack Palmar Village... /
+M020_027 M020 dialogue
+Even Parmia was taken! Isn't there something we can do? /
+  variant2: Even Parmia was taken! Can't we do anything to help? /
+  variant3: Isn't => Is; something => nothing
+M020_028 M020 dialogue
+We have to rescue as many villagers as we can... Let's go to Dudent! /
+  variant2: Let's go to => We must head for
+  variant3: Let's go to => Let us make for
+M020_029 M020 dialogue
+You were staying at the Silver Fox Inn in Elemia... / We both had a rough time then, but you look well. /
+  variant2: look well. => seem well now.
+  variant3: look => appear to have recovered
+M020_02A M020 dialogue
+Then that mirror will help us reflect the light. /
+  variant2: The mirror we found should reflect the light. /
+  variant3: In that case, the earlier mirror should serve to reflect its light. /
+M020_02B M020 dialogue
+A lizardman. Turned to stone. /
+  variant2: It's a lizardman. Petrified. /
+  variant3: This lizardman has been petrified. /
+M021_000 M021 dialogue
+Giants? Did they come from the west, by any chance? /
+  variant2: Giants? They didn't happen to come from the west, did they? /
+  variant3: Giants? Might they have arrived from the west? /
+M021_001 M021 dialogue
+Wait. Shouldn't we hear what Fanz has to say? /
+  variant2: Wait. Shouldn't we listen to Fanz first? /
+  variant3: Wait. Would it not be wise to hear Fanz's account? /
+M021_002 M021 dialogue
+Hmm? That's odd. It's locked. /
+  variant2: Hmm? How strange. The door is locked. /
+  variant3: Hmm? That is unusual. It has been locked. /
+M021_003 M021 dialogue
+He'll probably be back soon. We shouldn't wander off, should we? /
+  variant2: We shouldn't => Wouldn't it be rude to; off, should we? => about?
+  variant3: He'll probably be back soon. Would it not be improper to walk about uninvited? /
+M021_004 M021 dialogue
+What? What's going on? /
+  variant2: What is it? What's happening? /
+  variant3: What is this? What is happening? /
+M021_005 M021 dialogue
+No, that's not it. I just noticed: the whole room is slowly sinking underground! /
+  variant2: the whole => this entire; slowly sinking => descending
+  variant3: whole => ;  => itself; sinking underground! => descending below ground!
+M021_006 M021 dialogue
+We don't even know how it works. No chance. /
+  variant2: We can't do that without knowing the mechanism. /
+  variant3: We do not understand the mechanism. It would be impossible. /
+M021_007 M021 dialogue
+Where are we being taken? /
+  variant2: Where is this taking us? /
+  variant3: taken? => transported?
+M021_008 M021 dialogue
+It stopped. /
+  variant2: It's stopped now. /
+  variant3: It has come to a halt. /
+M021_009 M021 dialogue
+This place... Looks like an underground tunnel. /
+  variant2: This place... It seems to be a tunnel underground. /
+  variant3: This place... This appears to be a subterranean tunnel. /
+M021_00A M021 dialogue
+No good. A stone wall blocks the way. We can't climb up. /
+  variant2: No good. => It's no use.
+  variant3: No good. => That is impossible.
+M021_00B M021 dialogue
+A manticore! /
+  variant2: A => It's a
+  variant3: A => That is a
+M021_00C M021 dialogue
+This manticore's become a vampire! /
+  variant2: The manticore has turned into a vampire! /
+  variant3: This manticore has undergone vampiric transformation! /
+M021_00D M021 dialogue
+Did we get it? /
+  variant2: Have we defeated it? /
+  variant3: Have we destroyed it? /
+M021_00E M021 dialogue
+No. It turned to mist and escaped. / This is trouble. Vampires can recover their strength by resting on soil called "tainted earth." / However often we defeat it, it will soon return. /
+  variant2: is trouble. => could be difficult.
+  variant3: trouble. => a serious problem.
+M021_011 M021 dialogue
+We have to purify all the tainted earth in this dungeon. / Then the vampire won't be able to revive... /
+  variant2: have to purify all the => must cleanse every patch of; in this dungeon. => here.
+  variant3: have to => must; the => ; in => within
+M021_012 M021 dialogue
+No doubt. This must be tainted earth. /
+  variant2: There's no mistake. This is tainted earth. /
+  variant3: No => There can be no
+M021_013 M021 dialogue
+I can definitely feel twisted, negative spirit energy. /
+  variant2: There's certainly a distorted, negative spiritual force. /
+  variant3: I can indeed sense distorted, negative spiritual energy. /
+M021_014 M021 dialogue
+All right, let's purify it. / Cleanse the accursed power dwelling within this earth. /
+  variant2: All right, let's purify => Right. Let's cleanse
+  variant3: All right, let's => Very well. Let us
+M021_019 M021 dialogue
+All right! It's purified. /
+  variant2: We did it! It's clean now. /
+  variant3: Success. The purification is complete. /
+M021_01A M021 dialogue
+Yes. I can feel normal earth energy now. /
+  variant2: Yes. The earth's spiritual energy feels normal now. /
+  variant3: Yes. I now sense the natural spiritual power of the earth. /
+M021_01B M021 dialogue
+Sunlight will do it. Let's gather it and take it with us for now. /
+  variant2: Sunlight will do it. We should collect it and carry it out. /
+  variant3: Let's => For now, let us; us for now. => us.
+M021_01C M021 dialogue
+No doubt. This is tainted earth too. /
+  variant2: This is definitely more tainted earth. /
+  variant3: This too is unquestionably tainted earth. /
+M021_01D M021 dialogue
+Those stairs were an illusion spell! /
+  variant2: The staircase was only a magical illusion! /
+  variant3: The staircase was an illusion created by a spell! /
+M021_01E M021 dialogue
+Hmm? Looks like there's a hidden door in the north wall. /
+  variant2: Hmm? There seems to be a secret door to the north. /
+  variant3: Hmm? The northern wall appears to contain a concealed door. /
+M021_01F M021 dialogue
+It's no use! It'll keep coming back until we find all the tainted earth! /
+  variant2: It's no use! Unless we find every patch of tainted earth, it will revive again! /
+  variant3: It's no use! It will revive indefinitely until all the tainted earth is found! /
+M021_020 M021 dialogue
+All right. The tainted earth is purified. /
+  variant2: We did it. The tainted earth has been cleansed. /
+  variant3: All right. => Success.; is => has been
+M021_021 M021 dialogue
+No chance. They'll never tell us who their client is. /
+  variant2: No chance. => I doubt that's possible.
+  variant3: No chance. => That would be impossible.
+M022_000 M022 dialogue
+What? Don't tell me they're from Dudent... /
+  variant2: What? => What did you say?
+  variant3: What? => Pardon?
+M022_001 M022 dialogue
+Those must be the people taken from Palmar Village! /
+  variant2: They must be the abducted villagers from Palmar! /
+  variant3: must be => are surely; taken => abducted
+M022_002 M022 dialogue
+The giants that person saw must be from Dudent. They're the ones who raided Palmar Village and took its people. /
+  variant2: They're the ones who raided => They attacked; took its people. => carried off the villagers.
+  variant3: They're the ones => They must be those; raided => attacked; took => abducted; people. => inhabitants.
+M022_003 M022 dialogue
+What do we do, [c19:00]? /
+  variant2: do => should
+  variant3: How should we proceed, [c19:00]? /
+M022_004 M022 dialogue
+But there are over 100 of them! We can't do this alone... /
+  variant2: can't do this alone... => couldn't possibly manage by ourselves...
+  variant3: We can't do this alone... => With our numbers alone, we could never...
+M022_005 M022 dialogue
+That's a good idea! Reid is called the city of mercenaries, after all. / Shall we go straight to its Mercenaries' Guild? /
+  variant2: Shall => Should; go straight to its => head for Reid's; Guild? => Guild now?
+  variant3: straight => immediately; its => the; Guild? => Guild in Reid?
+M022_006 M022 dialogue
+No, I think we should check the giants' route first. / If they were headed for the southeastern mountains, they're probably returning to Dudent. / Shouldn't we scout out a place to attack them? /
+  variant2: they're probably returning => they must be on their way back
+  variant3: they're probably => they are most likely
+M022_007 M022 dialogue
+About 10 giants could fit here. Let's remember this spot. /
+  variant2: There seems to be room for about 10 giants. Let's remember this spot. /
+  variant3: This area could hold approximately 10 giants. Let's remember this spot. /
+M022_008 M022 dialogue
+Hill Giants! There are 10! /
+  variant2: There are 10 Hill Giants! /
+  variant3: Ten Hill Giants are here! /
+M022_009 M022 dialogue
+About 10 giants could fit here. /
+  variant2: There seems to be room for about 10 giants. /
+  variant3: This area could hold approximately 10 giants. /
+M022_00A M022 dialogue
+The grass here could provide cover. / There's room for about 15 giants, but we might catch them off guard. /
+  variant2: might catch => could take; off guard. => by surprise.
+  variant3: might catch them off guard. => may be able to launch a surprise attack.
+M022_00B M022 dialogue
+About 15 giants could fit here. /
+  variant2: There seems to be room for about 15 giants. /
+  variant3: This area could hold approximately 15 giants. /
+M022_00C M022 dialogue
+About 5 giants could fit here. /
+  variant2: There seems to be room for about 5 giants. /
+  variant3: This area could hold approximately 5 giants. /
+M022_00D M022 dialogue
+It's spacious here. About 70 giants could fit. /
+  variant2: It's spacious here. There would be room for about 70 giants. /
+  variant3: It's spacious here. It could accommodate approximately 70 giants. /
+M022_00E M022 dialogue
+They'll probably hold the villagers here. Guards could surround them on all sides. /
+  variant2: They'll => This is; hold the villagers here. => where they'll keep their prisoners.
+  variant3: They'll probably hold the => The;  => will most likely be confined
+M022_00F M022 dialogue
+From the west? Right, on their way back from raiding Palmar Village. /
+  variant2: From the west? They must have been returning from the raid on Palmar Village. /
+  variant3: From the west? Then they were likely returning from their attack on Palmar Village. /
+M022_010 M022 dialogue
+Hmm... It's all so big, it doesn't quite feel real... /
+  variant2: Hmm... It's such an enormous story, I can hardly take it in... /
+  variant3: Hmm... The scale of this is so vast that it is difficult to comprehend... /
+M022_011 M022 dialogue
+But we must rescue the captive villagers from Palmar as soon as possible... /
+M022_012 M022 dialogue
+But it sounds so far-fetched. The people of Reid won't help. /
+  variant2: But it sounds so far-fetched. I doubt the townspeople will cooperate. /
+  variant3: won't help. => are unlikely to offer assistance.
+M022_013 M022 dialogue
+That's it. Let's contact Master Balen in Oran. / He'll surely understand how serious this is. /
+  variant2: Let's contact => We should get in touch with
+  variant3: Let's => Let us
+M022_014 M022 dialogue
+Good idea, but... How? /
+  variant2: Good => That's a good
+  variant3: An excellent idea, however... How? /
+M022_015 M022 dialogue
+We can ask the Mages' Guild. They can send a letter by Teleport. / Master Balen should be able to come by Teleport too. /
+  variant2: can send => could use Teleport to carry; letter by Teleport. => letter.
+  variant3: They => We; send => have them deliver; by => with
+M022_016 M022 dialogue
+Please collect the payment from Master Balen. /
+M022_017 M022 dialogue
+Hey, is that all right? /
+  variant2: Are you sure that's all right? /
+  variant3: Is that really acceptable? /
+M022_018 M022 dialogue
+Don't worry. Master Balen will understand how serious this is. /
+  variant2: Don't worry. Master Balen is sure to see the gravity of it. /
+  variant3: Don't worry. Master Balen will surely appreciate the seriousness of the situation. /
+M022_019 M022 dialogue
+Weren't we sending Master Balen a letter from the Mages' Guild? /
+  variant2: Aren't we supposed to send a letter through the Mages' Guild? /
+  variant3: Were we not going to contact Master Balen through the Mages' Guild? /
+M023_000 M023 dialogue
+This isn't the time for detours. We have to reach Dudent quickly... /
+  variant2: This isn't => We can't stop along; time for detours. => way now.
+  variant3: This isn't the time for detours. => We cannot afford any diversions.
+M023_001 M023 dialogue
+You're... Earthcleaver! /
+  variant2: You're... => It's you...
+  variant3: You're... => You are...
+M023_002 M023 dialogue
+You don't know? /
+  variant2:  => mean you
+  variant3: You cannot say? /
+M023_003 M023 dialogue
+I see... /
+  variant2: Oh... /
+  variant3: So that is how it is... /
+M023_004 M023 dialogue
+Even so, we can't just leave. /
+  variant2: just leave. => simply go away.
+  variant3: Even so, we cannot withdraw. /
+M023_005 M023 dialogue
+The "Gentle Giant"? /
+M023_006 M023 dialogue
+Where is that palace? /
+M023_007 M023 dialogue
+So we still have seven days... /
+  variant2: That gives us seven more days... /
+  variant3: Then seven days remain... /
+M023_008 M023 dialogue
+A mass of Killer Creepers grows here... /
+M023_009 M023 dialogue
+But we have to get through to reach the palace at the top. /
+  variant2: But we can't reach the palace on the summit without passing here. /
+  variant3: have to get => must pass;  => here; top. => summit.
+M023_00A M023 dialogue
+We'll have to fight our way through. /
+  variant2: There's no choice but to fight our way past. /
+  variant3: We have no alternative but to clear a path by force. /
+M023_00B M023 dialogue
+Ugh! What a stink! Breathe that too long and we'll get sick. /
+  variant2: Ugh! What a stink! If we stay in this smell, we'll feel ill. /
+  variant3: Ugh! What a stink! Prolonged exposure to this odor may cause illness. /
+M023_00C M023 dialogue
+I don't want to stay here long. Let's get through quickly. /
+  variant2: This isn't a place to linger. Let's get through quickly. /
+  variant3: We should not remain here any longer than necessary. Let's get through quickly. /
+M023_00D M023 dialogue
+...The swamp gas is making me sick. /
+  variant2: ...I'm starting to feel ill from the gas. /
+  variant3: ...The marsh gas is beginning to make me ill. /
+M023_00E M023 dialogue
+We can't walk along this bank. Let's cross and watch out for drifting logs. /
+  variant2: We can't walk along this bank. We'll have to cross, avoiding the driftwood. /
+  variant3: We can't walk along this bank. Let us cross the river, taking care to avoid the driftwood. /
+M023_00F M023 dialogue
+Ouch! /
+M023_010 M023 dialogue
+A cave! Let's hope it leads up the mountain. /
+  variant2: Let's => I; leads => goes farther
+  variant3: Let's => I; up => to a higher part of
+M023_011 M023 dialogue
+What was that cry? /
+  variant2: I wonder what made that sound. /
+  variant3: was => could have made
+M023_012 M023 dialogue
+Danger! That cry is shaking rocks loose from the cliff! Dodge, quickly! /
+  variant2: Dodge, quickly! => Get out of the way!
+  variant3: Dodge, quickly! => Avoid the falling rocks at once!
+M023_013 M023 dialogue
+The wind's picking up. /
+  variant2: It's getting windy. /
+  variant3: The wind appears to be strengthening. /
+M023_014 M023 dialogue
+Whoa! I'm being swept away! /
+  variant2: Aah! I'm being blown away! /
+  variant3: Ah! The wind is carrying me away! /
+M023_015 M023 dialogue
+Lightning seems to strike here from time to time. Let's get through quickly. /
+  variant2: Let's get through quickly. => We should hurry past.
+  variant3: Let's get => We should pass; quickly. => as quickly as possible.
+M023_016 M023 dialogue
+This is bad! We have to end this quickly... /
+  variant2: This is bad! => We're in trouble!
+  variant3: bad! => dangerous!
+M023_017 M023 dialogue
+We could be blown right off the path. When the wind strengthens, stop and cling to the wall. /
+  variant2: stop => stay still; cling => hold tight
+  variant3: stop and cling to => remain motionless against
+M023_018 M023 dialogue
+Don't move! Stay still! /
+  variant2: Keep still! Don't move! /
+  variant3: Remain still! Do not move! /
+M023_019 M023 dialogue
+Don't move yet! / Aaaaaaah! /
+  variant2: Stay still a little longer! / Aaaaaaah! /
+  variant3: Don't => Do not
+M023_01A M023 dialogue
+It should be safe to move now. But stay sharp until we're off this path. /
+  variant2: stay sharp => we must be careful; off this path. => through.
+  variant3: But stay sharp => However, we must remain alert; we're off => we have passed
+M023_01B M023 dialogue
+That cry again. It sounds closer than before... /
+  variant2: That cry => There's that sound
+  variant3: cry again. => is the same cry.
+M023_01C M023 dialogue
+Sounds like it's coming from the palace we're headed for. /
+  variant2: It seems to be coming from our destination, the palace. /
+  variant3: It appears to originate from the palace we are approaching. /
+M023_01D M023 dialogue
+Rocks are falling from the cliff! Get out of the way! /
+  variant2: Get out of the way! => Dodge them, quickly!
+  variant3: Get out of the way! => Avoid them immediately!
+M023_01E M023 dialogue
+With footing this bad, we'd have a hard time dodging an attack... /
+  variant2: we'd have a hard time dodging => we couldn't easily evade
+  variant3: With footing this bad, evading an attack would be difficult... /
+M023_01F M023 dialogue
+Don't say things like that. /
+  variant2: Please, don't tempt fate. /
+  variant3: Please refrain from such ominous remarks. /
+M023_020 M023 dialogue
+That scream...!! /
+M023_021 M023 dialogue
+Looks like we've still got something to do before entering the palace... /
+  variant2: There seems to be something left to do before we enter... /
+  variant3: It appears we have unfinished business before entering the palace... /
+M023_022 M023 dialogue
+Who are you?! Show yourself! /
+  variant2: Who are you?! Come out! /
+  variant3: Show => Reveal
+M023_023 M023 dialogue
+So this was the Giant-Slaying Sword! Forged by Regal, enchanter of the ancient kingdom... /
+  variant2: So this was => This is; Sword! => Sword after all!
+  variant3: was => is indeed
+M023_024 M023 dialogue
+You're... Earthcleaver! You're safe! /
+  variant2: You're safe! => You made it safely!
+  variant3: You're safe! => You are unharmed!
+M023_025 M023 dialogue
+We can't advance in this wind. We'll need something heavy enough to resist it, and push it ahead as a windbreak. / But we can only push it forward. Plan the route carefully, or we'll get stuck. / If we choose the wrong route, we can return to the cave and start again. /
+  variant2: we => it; push it => be pushed
+  variant3: push => move it by pushing
+M023_026 M023 dialogue
+[c19:00]! What are you thinking?! Give a proper answer this time! /
+  variant2: thinking?! Give a proper answer => doing?! Answer properly
+  variant3: thinking?! Give => thinking? Please give

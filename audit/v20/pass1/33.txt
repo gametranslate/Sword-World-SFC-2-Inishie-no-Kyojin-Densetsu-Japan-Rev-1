@@ -1,0 +1,360 @@
+M07C_021 M07C dialogue
+J ええ、 あなたのしそんが住む村です。 / 私たちは あなたの名前のついた村でくらし、 今でもあなたの成しとげたことを、 ほこりに思っていますから...... /
+E Yes, the village where your descendants live. / We live in a village that bears your name, and we're still proud of what you accomplished... /
+M07C_026 M07C dialogue
+J じゃあ、村長の家に あいさつに行きましょう。 /
+E Then let's go to the Village Elder's house and greet him. /
+M07C_027 M07C dialogue
+J みなさん、おひさしぶりです。 やっと到着なさったんですね。 /
+E It's been a while, everyone. You've finally arrived. /
+M07C_028 M07C dialogue
+J ええ、まあ...... 村長にお話があるんでしょう? 案内しますから、 ついてきてください。 /
+E Yes, well... You wanted to speak to the Village Elder, didn't you? I'll show you the way. Please follow me. /
+M07C_029 M07C dialogue
+J 村長は奥の部屋にいるはずです。 まずはあいさつに行きましょう。 /
+E The Elder should be in the back room. Let's greet him first. /
+M07C_02A M07C dialogue
+J ただいまもどりました。 /
+E I'm home. /
+M07C_02B M07C dialogue
+J ......確かに私たちは、 平和を愛しています。 / でも私たちのせんぞが 道を造ったばかりに、 ロマールは巨人の国ドゥーデントに 攻めこむことになったのですよ。 /
+E ...It's true that we love peace. / But the road our ancestors built enabled Romarl to invade Dudent, the land of giants. /
+M07C_02C M07C dialogue
+J よろしくお願いします。 このままでは、 村の人たちが苦しい生活を しいられてしまうんです。 /
+E Please help us. If this continues, the villagers will be forced to live in hardship. /
+M07C_02D M07C dialogue
+J ......ひどい! 何があったの? /
+E ...How awful! What happened? /
+M07C_02E M07C dialogue
+J 一体、どうしたの! /
+E What on earth happened!? /
+M07C_02F M07C dialogue
+J 一体、どこへ! /
+E Where did they go!? /
+M07C_030 M07C dialogue
+J 村長! /
+E Elder! /
+M07C_031 M07C dialogue
+J しっかりしてください! /
+E Please, hold on! /
+M07C_032 M07C dialogue
+J どうやら巨人たちが 私の村をおそったようね...... /
+E It seems the giants attacked my village... /
+M07C_033 M07C dialogue
+J そんなに私たちを うらんでいたなんて...... 自由人がなしとげたことは、 そんなにいけないことだったの? /
+E I had no idea they hated us so much... Was what the freemen accomplished really so terrible? /
+M07C_034 M07C dialogue
+J 村の人たちも助け出さなくちゃ。 ドゥーデントへ急ぎましょう! /
+E We have to rescue the villagers too. Let's hurry to Dudent! /
+M07C_038 M07C dialogue
+J ちょっと待って。 ファンズの話を 聞いた方がいいんじゃない? /
+E Wait a moment. Shouldn't we hear what Fanz has to say? /
+M07C_039 M07C dialogue
+J 村人たちを連れているとなると、 それほど速くは進めないはずです。 話だけでも 聞いておきましょう。 /
+E With the villagers in tow, they can't be moving very quickly. Let's at least hear him out. /
+M07C_03A M07C dialogue
+J やっぱり、 話を聞くことにします。 /
+E We've decided to listen after all. /
+M07C_03F M07C dialogue
+J [c19:00]! /
+E [c19:00]! /
+M07C_040 M07C dialogue
+J たくさんの村人が 殺されてしまったわ...... /
+E So many villagers were killed... /
+M07C_041 M07C dialogue
+J ......ええ。 /
+E ...Yes. /
+M07C_042 M07C dialogue
+J 終わったのね? こんどこそ...... /
+E It's over, isn't it? This time, truly... /
+M07C_043 M07C dialogue
+J ええ...... /
+E Yes... /
+M07C_047 M07C dialogue
+J [c19:00]さんたちには、 何とお礼を言っていいか...... /
+E [c19:00], I don't know how to thank you and the others... /
+M07C_048 M07C dialogue
+J 私の仲間たちの手によって 造られた街道が、 ドゥーデントの人々に 悲しみをもたらしてしまった...... /
+E The road my people built brought sorrow to the people of Dudent... /
+M07C_04A M07C dialogue
+J [c19:00]さん、 本当にありがとう...... /
+E [c19:00], thank you so much... /
+M07C_04B M07C dialogue
+J そうですか......私は、 村が完全にもとの姿を取りもどすまで、 ここにとどまるつもりです。 / [c19:00]さんたちも、 お気を付けて...... /
+E I see... I intend to stay until the village is fully restored. / Take care of yourselves, [c19:00]... /
+M07D_000 M07D dialogue
+J よう。冒険の仲間を探してるのか? 戦士が入り用なら、 おれが仲間になるぜ。 /
+E Hey. Looking for traveling companions? If you need a fighter, I'll join you. /
+M07D_001 M07D dialogue
+J おれの名前は バートってんだ。 これから、 よろしく頼むぜ。 /
+E Name's Bart. Good to be working with you. /
+M07D_002 M07D dialogue
+J そうか...... 気がむいたら、 また声をかけてくれ。 /
+E I see... Come talk to me if you change your mind. /
+M07D_003 M07D dialogue
+J おれが入ると、 パーティの人数が 多すぎるようだな。 /
+E If I joined, your party would be too large. /
+M07E_000 M07E dialogue
+J ぼくの名前はリザン。 魔術の修業をつむために 旅をしています。 / よかったら 君たちの仲間に加えてくれませんか? /
+E My name is Rizan. I'm traveling to further my study of magic. / Would you consider letting me join you? /
+M07E_001 M07E dialogue
+J ありがとう、 これからよろしく。 /
+E Thank you. I'm glad to join you. /
+M07E_002 M07E dialogue
+J そうですか。 魔術師が必要になったら、 また声をかけてください。 /
+E I see. If you need a sorcerer, come speak to me again. /
+M07E_004 M07E dialogue
+J 泊まり客のなかに、 シングがまぎれこんでるって? / でも、シングの外見が どんなに人間そっくりでも センスオーラで調べれば、 必ずちがいがあるはずです。 /
+E A Thing is hiding among the guests? / But however human a Thing appears, Sense Aura should always reveal a difference. /
+M07F_000 M07F dialogue
+J 私はシラルムといいます。 エルフの精霊使いです。 仲間にしてもらえませんか? /
+E My name is Shiralm. I'm an elven shaman. May I join you? /
+M07F_001 M07F dialogue
+J ありがとう。 では、おともしましょう。 /
+E Thank you. Then I shall accompany you. /
+M07F_002 M07F dialogue
+J ............まあ、 しかたないですね。 /
+E ...Well, I suppose it can't be helped. /
+M07F_003 M07F dialogue
+J パーティの人数が 多すぎませんか? /
+E Isn't your party too large already? /
+M080_000 M080 dialogue
+J あたしはプラムっていうの。 盗賊としてのウデには ちょっとばかり自信があるわ。 どう、あたしを仲間にしてみない? /
+E I'm Plum. I'm pretty confident in my skills as a thief. How about taking me along? /
+M080_001 M080 dialogue
+J やったあ! よろしくねっ。 /
+E Hooray! Glad to join you! /
+M080_002 M080 dialogue
+J ちぇっ...... /
+E Aw, rats... /
+M080_003 M080 dialogue
+J ねぇねぇ、 パーティがいっぱいだよ。 /
+E Hey, hey! Your party's full already. /
+M081_000 M081 dialogue
+J 私はラムザといいます。 マイリーにお仕えする 旅の神官戦士です。 / ともに旅をする仲間を 探しているんですが...... /
+E My name is Ramza. I'm a traveling warrior priest in the service of Myrii. / I'm looking for companions to travel with... /
+M081_001 M081 dialogue
+J では、ともに戦いましょう。 /
+E Then let us fight together. /
+M081_002 M081 dialogue
+J 私は役に立つのに...... /
+E But I could be useful... /
+M081_003 M081 dialogue
+J パーティが いっぱいのようですね。 /
+E Your party seems to be full. /
+M082_000 M082 dialogue
+J 私の名はシンシア。 賢者の学院の魔術師です。 冒険に出られるのなら ごいっしょさせてください。 /
+E My name is Cynthia. I'm a sorcerer from the Academy of Sages. If you're setting out on an adventure, please let me join you. /
+M083_000 M083 dialogue
+J 私はガイウスという。 ファリスの正義を伝えるため 各地を旅している。 / ともに旅をする仲間を 探しているのだが...... /
+E I am Gaius. I travel from place to place spreading the justice of Falis. / I seek companions to join me on my travels... /
+M083_001 M083 dialogue
+J 感謝する。 /
+E You have my thanks. /
+M083_002 M083 dialogue
+J そうか。 気が向いたら、 また声をかけてくれ。 /
+E I see. Speak to me again if you change your mind. /
+M083_003 M083 dialogue
+J パーティの人数が 多すぎるようじゃ。 /
+E Your party appears to have too many members. /
+M084_000 M084 dialogue
+J あらら、見つかってしまいましたね。 いやあ、尾行は苦手なもんで。 /
+E Oh dear, you spotted me. I'm not very good at following people. /
+M084_001 M084 dialogue
+J ごかいしないでくださいよ。 私はれっきとした冒険者で、 チットといいます。 / ある方から依頼を受けて、 不良品がでまわってる件を 調べてるんです。 / あなたがたも同じ調査をしている ようなので、ちょっとお話を うかがおうとしたんですが。 /
+E Please don't misunderstand. I'm a proper adventurer. My name is Chit. / Someone hired me to investigate the defective goods being circulated. / You seem to be investigating the same matter, so I was hoping to ask you a few questions. /
+M084_002 M084 dialogue
+J まあ、こうして知り合ったのも 何かのエンじゃないですか。 どうです? 共同調査といきませんか? / そうすればおたがい、 情報交換もできますし。 /
+E Perhaps it's fate that we've met. What do you say to investigating together? / That would allow us to exchange information. /
+M084_003 M084 dialogue
+J 倉庫街に行ってみましたか? 不良品はすべて、 あそこから出ているようです。 調べてみる価値はあると思いますが。 /
+E Have you been to the warehouse district? All the defective goods seem to come from there. I think it's worth investigating. /
+M084_004 M084 dialogue
+J それは残念ですね。 またお会いすることもあるでしょう。 調査のほう、がんばってください。 /
+E That's a shame. I'm sure we'll meet again. Good luck with your investigation. /
+M084_005 M084 dialogue
+J ええ、協力させていただいてます。 /
+E Yes, I'm helping with the investigation. /
+M084_006 M084 dialogue
+J そんなはずは...私みたいな顔は、 どこにでも転がってますからねえ。 /
+E Surely not... Mine is a very common face, you know. /
+M084_007 M084 dialogue
+J そういうあなたは? ギルド員には見えませんが...... /
+E And what about you? You don't look like a guild member... /
+M084_008 M084 dialogue
+J そんなに自信のある商品なら、 どうどうと見せてくれてもいいと 思いますがねぇ。 /
+E If you're so confident in your goods, surely you wouldn't mind showing them openly. /
+M084_009 M084 dialogue
+J 夜の倉庫街を見張ってみませんか? まさかとは思いますけど、 品物をすりかえられてるんじゃ...... /
+E Shall we watch the warehouses at night? It's hard to imagine, but perhaps someone is switching the goods... /
+M084_00A M084 dialogue
+J さあ、おもしろくなってきましたね。 誰か来てくれるといいんですが。 /
+E Now things are getting interesting. Let's hope someone comes. /
+M084_00B M084 dialogue
+J 馬車ギルドの見張りは 何をしているのでしょう? どうどうと正面から 盗賊たちが忍びこむとは。 /
+E What are the Carters' Guild's guards doing? Those thieves are entering right through the front. /
+M084_00C M084 dialogue
+J 待ってください。 馬車ギルドの見張りが何をしてるか、 気になりませんか? / 馬車ギルドの倉庫を のぞいてみましょうよ。 /
+E Wait. Aren't you curious what the Carters' Guild's guards are doing? / Let's take a look inside their warehouse. /
+M084_00D M084 dialogue
+J 馬車ギルドへ行って、 幹部にかけあいましょう! /
+E Let's go to the Carters' Guild and confront its officials! /
+M084_00E M084 dialogue
+J とりあえず、 馬車ギルドへ行くのが先決です。 /
+E For now, going to the Carters' Guild is our first priority. /
+M084_00F M084 dialogue
+J かまうものですか。 馬車ギルドの幹部に 会わせてもらいましょう。 /
+E That doesn't matter. We must see the Carters' Guild's officials. /
+M084_010 M084 dialogue
+J ぐずぐずしてはいられません。 ゴードンと馬車ギルドの幹部が いっしょにいるところを、 おさえましょう。 / 何よりのしょうこになります。 /
+E There's no time to waste. Let's catch Gordon together with the Carters' Guild's officials. / That would be the strongest evidence of all. /
+M084_011 M084 dialogue
+J 早くゴードンのやしきへ行きましょう。 /
+E Let's hurry to Gordon's mansion. /
+M084_012 M084 dialogue
+J このやしきには、 かくし通路があると 聞いたことがあります。 /
+E I've heard there's a hidden passage in this mansion. /
+M084_013 M084 dialogue
+J まあ、いいじゃないですか。 とにかく、ライーネとゴードンを 捜しましょう。 /
+E Well, never mind that. Let's find Laine and Gordon. /
+M084_015 M084 dialogue
+J ゴードン、あきらめなさい。 私はエレミア品質向上委員会の 調査員、ナマル・チットです。 / 委員会のきりつにそむいたので、 あなたの商業証を取り上げます! /
+E Give up, Gordon. I am Namal Chit, an investigator for the Elemia Quality Improvement Committee. / For violating the committee's regulations, your trading license is revoked! /
+M084_016 M084 dialogue
+J ごまかして、すみませんでした。 ゴードンと馬車ギルドが きょうぼうしているってことは、 / 以前から うすうすわかっていたんですが、 / どうどうと調査するわけに いかなかったので、ちょっと身分を いつわらせていただきました。 / [c19:00]さんたち、 ほんとうにご協力、 ありがとうございました。 / これでエレミアの職人ギルドの ひょうばんも、 また元にもどることでしょう。 /
+E I'm sorry I deceived you. I had suspected for some time that Gordon and the Carters' Guild were working together. / However, I had only my suspicions. / I couldn't investigate openly, so I concealed my identity. / Thank you for all your help, [c19:00] and friends. / Now the reputation of Elemia's Artisans' Guild should recover. /
+M085_000 M085 dialogue
+J た、助けてくれ......植物が...... /
+E H-help me... The plants... /
+M085_003 M085 dialogue
+J あれはマンドレイクという 植物のモンスターだ。 いろいろな薬の 材料になったりするんだが...... /
+E That was a mandrake, a plant monster. It's used as an ingredient in various medicines, but... /
+M085_004 M085 dialogue
+J 私の村が とつぜん植物に おおわれてしまったんだ。 / 私は、あわてて逃げ出したけど、 村にはまだたくさんの 人が残っている。 お願いだ、助けてくれ。 /
+E Plants suddenly overran my village. / I fled in a panic, but many people are still there. Please, help them. /
+M085_005 M085 dialogue
+J セロの村だ。 /
+E The village of Sero. /
+M085_006 M085 dialogue
+J ありがとう、助かるよ。 村までは、私が案内する。 私の名前はランドだ。 よろしく。 /
+E Thank you. That's a relief. I'll show you the way. My name is Land. Pleased to meet you. /
+M085_007 M085 dialogue
+J いや、それは...... 私にはかいもく...... とりあえず、今は 村人を救ってほしい。 /
+E Well, that... I have no idea... For now, please just save the villagers. /
+M085_009 M085 dialogue
+J ......わかった。 君たちに助けを求めておきながら、 わけを話さないのは、 失礼になるだろう。実は...... /
+E ...All right. It would be rude to ask for your help without explaining. The truth is... /
+M085_00A M085 dialogue
+J 何をする、はなせ! /
+E What are you doing? Let go! /
+M085_00B M085 dialogue
+J そのとおりだ。私は、 より効能の強い マンドレイクを産みだすため、 あらゆる方法を試みてきた。 / その副産物として、 とくしゅな液体につけ、 速成さいばいする方法も見つけだした。 しかし、その結果がこれだった。 /
+E That's right. I tried every method I could to produce mandrakes with stronger medicinal properties. / Along the way, I discovered that a special liquid could accelerate their growth. But this was the result. /
+M085_00C M085 dialogue
+J 品種かいりょうした中で、 高い知性をもった1匹が、 今まで育ててきた マンドレイクたちを集めて、 / あっというまに村を支配したんだ。 /
+E One of the improved specimens developed great intelligence. It gathered all the mandrakes I had raised... / and took over the village in no time. /
+M085_00D M085 dialogue
+J 今回の一件は、 私の研究の行きすぎが原因だ。 めいわくをかけてすまなかった。 / マンドレイクのリーダーを やっつけたから、 もし生き残りがいても、 私が薬でしょぶんできるよ。 /
+E This happened because I took my research too far. I'm sorry for the trouble I've caused. / Now that their leader is defeated, I can dispose of any remaining mandrakes with chemicals. /
+M085_00E M085 dialogue
+J マンドレイクたちには もう手は出さんよ。 だが、新しい薬ができれば、 それだけ助かる人間も多くなる。 / そのためにも、 ふつうの薬草の研究は 続けていくがね。 / できれば、マンドレイクたちを とらなくてもいいような 薬をつくってみせるよ。 / 今回のような事件を 二度と起こさないためにも...... これは、お礼の薬草だ。 /
+E I won't meddle with mandrakes again. But every new medicine can help more people. / For that reason, I will continue researching ordinary medicinal herbs. / If possible, I'll create medicines that don't require harvesting mandrakes at all. / That should prevent anything like this from happening again... Here are some medicinal herbs as thanks. /
+M085_00F M085 dialogue
+J だいじょうぶ、 ふつうの薬草からとったものだよ。 /
+E Don't worry. These were made from ordinary medicinal herbs. /
+M086_000 M086 dialogue
+J 林で? あの近くには、 木こりたちの集落があったはずだ。 まずいな。巨人に おそわれていなければいいが...... /
+E In the woods? There should be a woodcutters' settlement nearby. This is bad. I hope the giant hasn't attacked it... /
+M086_001 M086 dialogue
+J おい! アーヴェルじゃないか? /
+E Hey! Isn't that Arvel? /
+M086_002 M086 dialogue
+J そうだが...... 彼らに何の用なのだ? /
+E Yes, but... What do you want with them? /
+M086_003 M086 dialogue
+J 密入国? 何かのまちがいだろう。 この人たちは私の友人だ。 彼らの身分は、 このタルヴァが保証しよう。 /
+E Illegal entry? There must be some mistake. These people are my friends. I, Talva, vouch for them. /
+M086_004 M086 dialogue
+J さあ、もういいだろう。 私は、彼らと話がしたいのだ。 /
+E There, that should settle it. I'd like to speak with them. /
+M086_005 M086 dialogue
+J 何があったんだ、アーヴェル? /
+E What happened, Arvel? /
+M086_006 M086 dialogue
+J ああ、こちらこそ。 ところで、アーヴェル。 密入国したというのは、 本当なのか? /
+E Likewise. But Arvel, is it true you entered the country illegally? /
+M086_007 M086 dialogue
+J そうか......まあ、 事情があってのことなのだろう。 騎士である私が保証すれば、 とがめられることはなかろう。 /
+E I see... Well, I'm sure you had your reasons. With a knight like me to vouch for you, you shouldn't face punishment. /
+M086_008 M086 dialogue
+J いいさ。 ザインの封鎖が解かれるまで、 あと1ヶ月はかかるだろう。 / 急ぎの旅とあれば、 密入国のひとつもしたくなる。 /
+E It's all right. It will be at least another month before Zain's blockade is lifted. / If your journey is urgent, it's understandable that you'd want to sneak in. /
+M086_009 M086 dialogue
+J 気持ちはわかるよ、アーヴェル。 いっこくも早く、失われた名誉を 回復させたいだろうにな。 /
+E I know how you feel, Arvel. You must want to restore your lost honor as soon as possible. /
+M086_00A M086 dialogue
+J そうか。 そうしてくれればありがたい。 ......というのはな、アーヴェル。 / 私が今日ここに来たのは 今かかえている任務の事で 冒険者に協力をたのもうと 思ったからなんだ。 /
+E I see. I'd appreciate that. You see, Arvel... / I came here today hoping to enlist some adventurers to help with my current mission. /
+M086_00B M086 dialogue
+J そうだ。 最近、街の近くに巨人が現れ、 人をおそっているんだ。 / そして、その巨人に命令していた あやしい男がいたという。 私の任務というのは、その巨人を / 見つけて、退治することなんだ。 /
+E That's right. Recently, a giant has appeared near town and attacked people. / A suspicious man was reportedly giving it orders. My mission... / is to find and slay that giant. /
+M086_00C M086 dialogue
+J ここザインの南には、 ドゥーデントという半島がある。 そこにはたくさんの巨人が 住んでいて、 / 「巨人たちの王国」と呼ばれている。 たぶん、その巨人は ドゥーデントから来たんだろう。 / だが、何のためかがわからない。 その真相をつきとめるのも、 任務のうちなんだ。 /
+E South of Zain lies the Dudent Peninsula, home to many giants. / It's known as the Kingdom of Giants. That's probably where this one came from. / But we don't know why. Discovering the truth is also part of my mission. /
+M086_00D M086 dialogue
+J それに、気になることが もうひとつある。 /
+E There's one other thing that worries me. /
+M086_00E M086 dialogue
+J 巨人が現れるようになったのは、 この街に疫病がはやり始めたのと、 ほぼ同じ時期なんだ。 / ぐうぜんかもしれないが、 巨人と疫病とは、 何か関係があるのかもしれない...... /
+E The giant began appearing at almost exactly the same time the plague broke out in town. / It may be a coincidence, but perhaps the giant and the plague are connected... /
+M086_00F M086 dialogue
+J それはわからんが...... どうだろう、[c19:00]たち。 引き受けてはもらえないだろうか? もちろん、報酬は用意させてもらう。 / それから、 少しでも早く街を出られるように 取り計らってもいいが...... /
+E I don't know about that... What do you say, [c19:00] and friends? Will you accept? Naturally, there will be a reward. / I could also arrange for you to leave town a little sooner... /
+M086_010 M086 dialogue
+J ありがとう。では、よろしく頼む。 まずは、最近になって 巨人を見かけた者がいないかどうか、 聞いてまわることにしよう。 /
+E Thank you. I'm counting on you. First, let's ask around to see whether anyone has spotted the giant recently. /
+M086_011 M086 dialogue
+J 最近になって、 誰かがおそわれるという事件は 起きていないかな? / 実は、この近くで 巨人のものらしい足跡を 見かけたそうなんだが。 /
+E Has anyone been attacked lately? / Apparently, tracks believed to belong to a giant were seen nearby. /
+M086_012 M086 dialogue
+J この近くで 巨人が出たそうなんだが、 何か知っている事はないかな。 /
+E A giant was reportedly seen nearby. Do you know anything about it? /
+M086_013 M086 dialogue
+J この近くで 巨人のものらしい足跡が 見つかったそうなんだが、 何か知らないかな? /
+E Tracks thought to belong to a giant were found nearby. Do you know anything about them? /
+M086_014 M086 dialogue
+J そうはいかないんだ。 その巨人を退治するのが、 私たちの役目なんでね。 /
+E We can't do that. It's our duty to slay the giant. /
+M086_015 M086 dialogue
+J おそらく、こいつが ザインの人々をおそっているに ちがいない! /
+E This must be the one attacking the people of Zain! /
+M086_016 M086 dialogue
+J 私たちは、 近ごろザインの街の人々を おそっている巨人を退治するために やってきたのだ。 / おまえと巨人とは、 どういう関係があるのだ? /
+E We've come to slay the giant that has been attacking the people of Zain. / What is your connection to it? /
+M086_017 M086 dialogue
+J きさま、その力で ザインに疫病をはやらせたんだな! /
+E You used that power to spread the plague in Zain! /
+M086_018 M086 dialogue
+J 何か、魔法の力でも 使っていたのかもしれない。 探ってみよう。 /
+E He may have been using some kind of magic. Let's search him. /
+M086_019 M086 dialogue
+J ちょっと見せてくれ。 これは...... /
+E Let me see. This is... /
+M086_01A M086 dialogue
+J ああ。 これは、ラーノス伯爵の紋章だ。 /
+E Yes. This is Count Larnos's crest. /
+M086_01B M086 dialogue
+J そうだ。ラーノス伯爵は、 このザインの貴族だ。 だが、なぜこの男が、 こんなものを持っているんだろう...... /
+E That's right. Count Larnos is a noble of Zain. But why would this man have such a thing...? /
+M086_01C M086 dialogue
+J ......わからん。 ともかく巨人は倒したんだ。 ザインの街にもどろう。 /
+E ...I don't know. In any case, the giant is dead. Let's return to Zain. /
+M086_01D M086 dialogue
+J 協力を感謝するよ。 君たちのおかげで、 この男と巨人を倒すことができた。 これは約束の報酬だ。 /
+E Thank you for your help. Thanks to you, we defeated the man and the giant. Here is the reward I promised. /
+M086_01E M086 dialogue
+J だが...... この男が持っていた指輪は このザインの貴族、 ラーノス伯爵のものだった。 / 街に疫病をもたらしたこの男と、 ラーノス伯爵...... どんなつながりがあるのだろう。 /
+E But... the ring he carried belonged to Count Larnos, a noble of Zain. / What could connect the man who brought the plague to this town with Count Larnos...? /
+M086_01F M086 dialogue
+J ザインは今、内乱の危機を はらんでいるんだ。 / ラーノス伯爵は 旧王家の血を引く人だから、 ひょっとしたらザイン王家に対して 反乱をくわだてているのかもしれない。 / 疫病でザインの街が混乱すれば、 すきが生じるからな。 それに、疫病でザインが封鎖されれば 外国からかいにゅうされることもない。 /
+E Zain is on the brink of civil war. / Count Larnos descends from the former royal family. He may be plotting rebellion against Zain's current rulers. / A plague would throw the city into chaos and create an opening. And with Zain sealed off, foreign powers couldn't intervene. /

@@ -1,0 +1,390 @@
+M0FC_000 M0FC dialogue
+J ザインの方で疫病がはやってるって 聞いたけど本当かな? このままじゃ 宿代を使いはたしちゃうよ。 /
+E Is it true there's a plague in Zain? At this rate, I'll spend all my money on lodging. /
+M0FC_001 M0FC dialogue
+J 鉱山で事故があったって本当ですか? どうして、 こう悪いことばかり続くんだろう。 /
+E Was there really an accident in the mine? Why does one bad thing keep following another? /
+M0FD_000 M0FD dialogue
+J 一体、どうしたんですか? /
+E What on earth happened? /
+M0FE_000 M0FE dialogue
+J 何だ、おまえたちは! 勝手に入ってきて、失礼じゃないか! /
+E Who are you!? It's rude to barge in like that! /
+M0FF_000 M0FF dialogue
+J 生命ばかりは助けてください! えっ? 強盗じゃないの? /
+E Please spare my life! Huh? You're not robbers? /
+M100_000 M100 dialogue
+J あたしに何か用? /
+E Do you want something from me? /
+M100_001 M100 dialogue
+J あ〜あ、 女の1人旅ってつかれるわ。 /
+E Oh dear... Traveling alone is exhausting for a woman. /
+M100_002 M100 dialogue
+J あなたたち、 勝手に人の部屋に入らないでよ。 /
+E Don't just walk into someone else's room. /
+M100_003 M100 dialogue
+J あんたたち、冒険者なの? ふ〜ん、おもしろそうね。 /
+E You're adventurers? Hmm, that sounds interesting. /
+M100_004 M100 dialogue
+J 神殿には行った? ケガをなおしてくれたり、 死んだ人まで生き返らせてくれるのよ。 /
+E Have you visited a temple? They can heal wounds and even bring the dead back to life. /
+M101_000 M101 dialogue
+J なによ、あなたたち。 勝手に人の部屋に入らないでよ。 /
+E What's with you? Don't enter my room without permission. /
+M102_001 M102 dialogue
+J 恐ろしい...... 黒い、どろどろしたものが みんなをおそって...... みんな、いなくなってしまった...... /
+E Terrible... Something black and slimy attacked everyone... They're all gone... /
+M102_002 M102 dialogue
+J !! /
+E !! /
+M103_000 M103 dialogue
+J あんたたち冒険者かね。 ちょうどいいところに来てくれた。 / あんたたちに、 ちょっと仕事を頼みたいんだが、 いいかね? /
+E You're adventurers? You've arrived at just the right time. / I'd like to offer you a job. Interested? /
+M103_001 M103 dialogue
+J そうか、それならしかたがない。 誰か別の人を捜すとしよう。 /
+E I see. Then it can't be helped. I'll find someone else. /
+M103_002 M103 dialogue
+J ありがとう、たすかるよ。 さっそくで悪いが、 宿の2階に上がってくれ。 話はそこでしよう。 /
+E Thank you. That's a relief. Sorry to rush you, but please go upstairs. We'll talk there. /
+M103_003 M103 dialogue
+J 悪いが、2階へは行かないでくれ。 /
+E Sorry, but please don't go upstairs. /
+M103_004 M103 dialogue
+J これから話すことは、 内密にしてくれ。 実は刀やヨロイ職人のギルドから 依頼があってな。 / 1週間ほど前から 材料の鉄が運ばれてこないと言うんだ。 / そこで調査隊を送ったところ、 ここにいるヤードをのぞいて 全滅してしまったらしい。 /
+E Keep what I'm about to tell you confidential. The weaponsmiths' and armorers' guild asked me for help. / They haven't received any iron for about a week. / They sent an expedition to investigate, but apparently everyone except Yard here was wiped out. /
+M103_005 M103 dialogue
+J それが、はっきりせんのだ。 ヤードは精神が不安定になっていて 同じことをくり返すばかりで。 /
+E We don't know for certain. Yard is deeply shaken and just keeps repeating the same thing. /
+M103_006 M103 dialogue
+J いつもこの調子なんだ。 それで、あんたたちに 鉱山を調べてきてほしいんだ。 /
+E He's always like this. That's why I want you to investigate the mine. /
+M103_007 M103 dialogue
+J 鉱山は、エレミア沖の小さな島にある。 船の手配はこちらでしておくから、 港に行ってくれ。 /
+E The mine is on a small island off Elemia's coast. I'll arrange a boat, so go to the harbor. /
+M103_008 M103 dialogue
+J 今、2階は客がいっぱいなんだ。 すまんが、上がらないでくれ。 /
+E All the upstairs rooms are occupied. Sorry, but please don't go up. /
+M103_009 M103 dialogue
+J ヤードかい? 泊まり客がいっぱいなんでな。 下の部屋に移ってもらったよ。 /
+E Yard? We're full of guests, so I moved him to a room downstairs. /
+M103_00A M103 dialogue
+J おい、2階には...... /
+E Hey, upstairs is... /
+M103_00B M103 dialogue
+J そうか...... 結局、調査隊は全滅してたのか。 ごくろうだったな。 これが約束の報酬だ。 /
+E I see... So the entire expedition was lost after all. Thank you for your efforts. Here is the reward I promised. /
+M103_00C M103 dialogue
+J どうしたんだ? エライいきおいで、ヤードが2階に かけ上がって行ったが...... /
+E What's happened? Yard just rushed upstairs in a terrible hurry... /
+M103_010 M103 dialogue
+J そうさな、ちょうど いい話があるよ。 / この街の近くに、つい最近になって 古代王国の遺跡が見つかったんだ。 行ってみたらどうだい。 /
+E Well, I have just the thing. / Ruins of the ancient kingdom were discovered near town recently. Why not investigate? /
+M104_000 M104 dialogue
+J あんたらが、ドイマールさんの 言ってた冒険者かい? さあ、乗った乗った。 すぐに出港するぜ。 /
+E Are you the adventurers Doimar told me about? Come aboard. We're sailing right away. /
+M105_000 M105 dialogue
+J 私たちは、 この鉱山を調べに来た調査隊です。 でも、怪物にやられて、 命からがら逃げてきたところです。 /
+E We're the expedition sent to investigate this mine. A monster attacked us, and we barely escaped with our lives. /
+M105_001 M105 dialogue
+J そういうあなたたちは一体? /
+E Who are you, then? /
+M105_002 M105 dialogue
+J 全滅? 誰がそんなことを。 /
+E Wiped out? Who told you that? /
+M105_003 M105 dialogue
+J ヤード! やっぱりあいつか。 あいつは、 ここで怪物におそわれた時、 1人で逃げ帰ったんだ! /
+E Yard! I knew it. When the monster attacked us here, he ran off alone! /
+M105_004 M105 dialogue
+J 怪物についてですか? どろどろしていて、 ヘドロみたいなんですが、 / なんでもかんでも、 のみこんでしまうんです。 /
+E The monster? It's slimy, like sludge... / and it swallows anything and everything. /
+M105_005 M105 dialogue
+J そうですか、それはよかった。 /
+E I see. That's good to hear. /
+M105_006 M105 dialogue
+J せっかく、 奴がおびきよせてくれたエサだ。 ここで逃がすわけにはいかん。 /
+E He went to the trouble of luring this prey here. We can't let it escape now. /
+M106_000 M106 dialogue
+J 気をつけてください。 あいつは手ごわいですよ。 /
+E Be careful. That creature is dangerous. /
+M107_000 M107 dialogue
+J 助かった。食べ物がなくなって、 どうしようかと 思ってたところだったんです。 /
+E We're saved. We were running out of food and didn't know what to do. /
+M108_000 M108 dialogue
+J おれはタックってんだ。 魔術をきわめようと オランの賢者の学院に いたこともあったんだが...... / やっぱり冒険者稼業のほうがいいぜ。 なあ? /
+E Name's Tack. I once studied at Oran's Academy of Sages to master magic... / But the adventurer's life is better. Don't you think? /
+M108_001 M108 dialogue
+J まったく、 じょうだんじゃないぜ。 / この宿に泊まってる誰かが、 あのおっさんを殺したのかも しれないんだろ? /
+E This is no joke. / Someone staying at this inn might have killed that man, right? /
+M108_002 M108 dialogue
+J ああ。 それが、どうかしたのか。 /
+E Yeah. What about it? /
+M108_003 M108 dialogue
+J ............ だったら、どうだって言うんだ? まさか、おまえたち、 おれをうたがってやがるのか! /
+E ...So what? Don't tell me you suspect me! /
+M108_004 M108 dialogue
+J うるさい! おれは、 ずっとこの部屋で寝てたんだよ。 帰れ、帰れ! /
+E Shut up! I was asleep in this room the whole time. Get out! Out! /
+M108_005 M108 dialogue
+J しつこい奴だな。 おれじゃないって言ってるだろ! /
+E You're persistent. I told you it wasn't me! /
+M108_006 M108 dialogue
+J 何だよ。 まだ、おれをうたがってるのか? おれは、殺された2人とは 何の関係もないんだぜ! /
+E What? You still suspect me? I had nothing to do with those two victims! /
+M108_009 M108 dialogue
+J だから言ったろう。 あの事件は、 おれが犯人じゃないって。 /
+E I told you. I wasn't the killer. /
+M109_000 M109 dialogue
+J ザイン方面の街道が封鎖されてるのは、 ザインで疫病が はやってるからなんだぜ。 /
+E The road to Zain is closed because there's a plague there. /
+M109_001 M109 dialogue
+J だいじょうぶ。 おれが守ってやるさ、サイファ。 /
+E It's all right, Saifa. I'll protect you. /
+M109_002 M109 dialogue
+J 人が殺されたって? 知らないね。 / おれたちはきのう、 ず〜っといっしょにいたんだからな。 なあ、サイファ。 /
+E Someone was murdered? We know nothing about it. / We were together all day yesterday. Right, Saifa? /
+M109_003 M109 dialogue
+J ケルヴィンも、ジェイクも ファイアボールの呪文で 殺されたんだろ? なら、犯人は魔法使いじゃないか。 /
+E Kelvin and Jake were both killed with Fireball, right? Then the killer must be a sorcerer. /
+M109_004 M109 dialogue
+J 例えば、あんたとか...... /
+E Someone like you, for instance... /
+M109_005 M109 dialogue
+J 殺された2人には、 何か関係があったんだろうか...... /
+E Was there some connection between the two victims...? /
+M109_006 M109 dialogue
+J 実は...... おれたちは盗賊ギルドをぬけて、 かけおちしたんだ。 / 3人が殺されたのは、 盗賊ギルドの放った 殺し屋のしわざかと 思ったんだが...... / だとしたら、 まっ先におれたちを ねらうはずだしな...... /
+E The truth is... we left the Thieves' Guild and eloped. / I thought the three murders might be the work of an assassin sent by the guild... / But if that were true, we'd be the first targets... /
+M109_007 M109 dialogue
+J だいじょうぶさ、サイファ。 おれがおまえを守ってやる。 /
+E It's all right, Saifa. I'll keep you safe. /
+M109_008 M109 dialogue
+J バカなことを言うんじゃない。 おれたちとは何の関係もないさ。 /
+E Don't be ridiculous. It has nothing to do with us. /
+M109_009 M109 dialogue
+J 関係ないさ。 話すようなことは何もない。 /
+E It's unrelated. There's nothing to tell you. /
+M109_00A M109 dialogue
+J よお。 ありがとうよ、 幽霊を退治してくれて。 /
+E Hey. Thanks for getting rid of the ghost. /
+M10A_000 M10A dialogue
+J この宿屋には幽霊が出るんだって...... 怖いわあ、フィル。 /
+E They say this inn is haunted... I'm scared, Phil. /
+M10A_001 M10A dialogue
+J ええ...... フィルの言うとおりよ。 /
+E Yes... It's just as Phil says. /
+M10A_002 M10A dialogue
+J あたしたちは、何の関係もないわよ。 ケルヴィンとかいうおじさんとは、 会ったこともないんだから。 /
+E We have nothing to do with it. We've never even met that Kelvin fellow. /
+M10A_003 M10A dialogue
+J フィル、怖いわ...... /
+E Phil, I'm scared... /
+M10A_004 M10A dialogue
+J ねえ、フィル。 この宿屋には、 殺人鬼が泊まってるんじゃないの? /
+E Phil... Could a murderer be staying at this inn? /
+M10A_005 M10A dialogue
+J でも、2人が殺されたのは、 ひょっとして...... あたしたちのせいなのかしら......? /
+E But could those two deaths... somehow be our fault...? /
+M10A_006 M10A dialogue
+J えっ、いえ...... /
+E Oh, no... /
+M10A_007 M10A dialogue
+J フィル、逃げましょう。 このままじゃ、 あたしたちだって殺されちゃうわ! / この宿屋は、 きっと呪われてるのよ! /
+E Phil, let's run away. If we stay, we'll be killed too! / This inn must be cursed! /
+M10A_008 M10A dialogue
+J 前の主人が人殺しだったなんて...... /
+E To think the previous owner was a murderer... /
+M10B_000 M10B dialogue
+J 私は旅の神官戦士ジェイク。 ファリスの正義を広めるべく 各地を旅してまわっている。 /
+E I am Jake, a traveling warrior priest. I journey from place to place to spread the justice of Falis. /
+M10B_001 M10B dialogue
+J どんな事情があるにせよ、 人殺しはゆるせん。 犯人には、 ファリスのさばきをあたえてやらねば。 /
+E Whatever the circumstances, murder cannot be forgiven. The killer must face the judgment of Falis. /
+M10B_002 M10B dialogue
+J 死者に魂のやすらぎあれ。 /
+E May the souls of the departed find peace. /
+M10C_000 M10C dialogue
+J ザインが封鎖されてるおかげで こまっちまいますよ...... お客さん、一曲いかがですか? /
+E Zain's blockade is causing me no end of trouble... Would you care for a song? /
+M10C_001 M10C dialogue
+J まったく、衛兵のなまけぶりには こまったものです。 犯人は、この宿屋の 泊まり客かもしれないのに...... /
+E These lazy guards are hopeless. The murderer could be a guest at this very inn... /
+M10C_002 M10C dialogue
+J まったく、 衛兵は何をやってるんでしょうね。 2人も殺されたんだから、 早く捜査を始めてくれないと...... /
+E What are the guards doing? Two people have been killed. They need to start investigating... /
+M10C_003 M10C dialogue
+J またひがい者が...... あの魔法使いが殺されたんですね。 ぼくは、あの人が怪しいと 思ってたんですが...... / こんなとこに閉じこめて...... あの衛兵は、 ぼくたちを殺すつもりか! /
+E Another victim... That sorcerer was killed. I thought he was suspicious... / Keeping us locked in here... Does that guard want us dead!? /
+M10C_005 M10C dialogue
+J どんどん殺されていく。 ああ、このままじゃあ、 ぼくも殺されてしまう......! / あんたたちが、 みんなを殺したんじゃないんですか! /
+E People keep dying. At this rate, I'll be killed too...! / Weren't you the ones who killed them all!? /
+M10C_006 M10C dialogue
+J えっ? 中庭で何をしていたか、 ですって? / このままじゃあ、 ぼくも殺されそうなんで、 ここから逃げられないかと思って 見て回ってたんですよ。 / 信じてください。 ぼくは殺してない! あんたたちの方こそ......! /
+E What? What was I doing in the courtyard? / I thought I'd be killed if I stayed, so I was looking for a way out. / Believe me! I didn't kill anyone! Maybe it was you...! /
+M10C_007 M10C dialogue
+J 見事なごかつやくでしたね。 /
+E You did splendidly. /
+M10D_000 M10D dialogue
+J この宿屋には、 最近幽霊が出るらしい...... /
+E Apparently a ghost has been appearing at this inn lately... /
+M10E_000 M10E dialogue
+J いらっしゃい。 お泊まりかね? /
+E Welcome. Staying the night? /
+M10E_001 M10E dialogue
+J おおい、起きてくれ。 大変だ、人が殺された! /
+E Hey, wake up! It's terrible! Someone's been murdered! /
+M10E_002 M10E dialogue
+J 大変なんだ...... 部屋の中からうめき声が聞こえるので、 鍵を開けて入ってみたら...... / ケルヴィンさんが 殺されていたんだ......! /
+E It's awful... I heard moaning from the room, so I unlocked the door and went in... / Kelvin had been murdered...! /
+M10E_003 M10E dialogue
+J あ、ああ......朝のパンを やこうと思って準備をしていたら、 ケルヴィンさんの部屋で すごいひめいがしたんだ。 / 何かあったのかと思って 行ってみたら、部屋の中から うめき声が聞こえて...... / 合鍵を使って中に入ってみたら、 ケルヴィンさんが...... 黒こげになって、死んでいたんだ...... /
+E Y-yes... I was getting ready to bake the morning bread when I heard a terrible scream from Kelvin's room. / I went to see what had happened and heard moaning inside... / When I opened the door with my spare key, Kelvin was... burned black. Dead... /
+M10E_004 M10E dialogue
+J あ、ああ...... /
+E Y-yes... /
+M10E_005 M10E dialogue
+J ああ、それはまちがいないよ。 /
+E Yes, I'm certain of that. /
+M10E_006 M10E dialogue
+J お、おい...... /
+E H-hey... /
+M10E_007 M10E dialogue
+J 何てこった。 うちのお客が殺されるなんて...... / 宿代はいいから、 衛兵さんがいいと言うまで 外に出ないでくださいよ。 /
+E How could this happen? A guest murdered in my inn... / I won't charge you for lodging, but please stay inside until the guard says you may leave. /
+M10E_008 M10E dialogue
+J さっき、 どこかで恐ろしいうめき声が 聞こえてきたんだ......恐ろしい...... /
+E I heard a terrible moan somewhere a moment ago... Frightening... /
+M10E_009 M10E dialogue
+J さあ。 はっきりとは、わからないが...... /
+E Well... I'm not really sure... /
+M10E_00A M10E dialogue
+J 大変だ! こんどはジェイクさんが殺された! /
+E It's terrible! Jake has been murdered! /
+M10E_00B M10E dialogue
+J ケルヴィンさんの時と同じ手口だ。 ああ、おれの宿屋は どうなっちまったんだ! /
+E The same way as Kelvin. What's happening to my inn!? /
+M10E_00C M10E dialogue
+J 大変だ! こんどはタックさんが殺された! /
+E It's terrible! Tack has been murdered! /
+M10E_00D M10E dialogue
+J 大変だ! こんどはフィルさんと サイファさんが殺された! /
+E It's terrible! Phil and Saifa have been murdered! /
+M10E_00E M10E dialogue
+J 大変だ! こんどはルカスさんが殺された! /
+E It's terrible! Lucas has been murdered! /
+M10E_00F M10E dialogue
+J まさか、地下2階にも部屋が あったなんて......先代の主人は、 愛人である女性を妻に見つかった というので殺したそうです。 / そして、地下2階の部屋に 死体をかくし、化けて出ないように 封印をほどこしていたとか。 / ジャイアントアントが封印を やぶったため、彼女は幽霊となって 出てきたのでしょう...... / とにかく、あなたたちのおかげで 事件は解決しました。 どうもありがとう。 これは幽霊を退治してくれた報酬です。 /
+E I never imagined there was a room on the second basement level... Apparently, the previous owner killed his mistress after his wife discovered their affair. / He hid the body in that room and placed a seal on it to prevent her from haunting him. / A giant ant must have broken the seal, allowing her ghost to emerge... / In any case, you've solved the mystery. Thank you. Here is your reward for defeating the ghost. /
+M10E_010 M10E dialogue
+J みんな同じ殺され方だ。 ああ、おれの宿屋は どうなっちまったんだ! /
+E They were all killed the same way. What's happening to my inn!? /
+M10E_011 M10E dialogue
+J あなたたちのおかげで 事件は解決しました。 どうもありがとう。 /
+E You've solved the case. Thank you very much. /
+M10F_000 M10F dialogue
+J 犯人を捕まえるまで、 外に出てはならんぞ。 / 今、ザインでは疫病が流行していて 街道が封鎖されているのだが、 密入国する者も多くてな。 / 我々は、そういう奴らを とりしまるのにいそがしいのだ。 しばらく捜査にはかかれんが、 この宿屋から出てはならんぞ。 /
+E You must stay inside until the killer is caught. / Zain's roads are closed because of the plague, but plenty of people still enter illegally. / We're busy dealing with them. We won't be able to investigate for a while, but you must not leave this inn. /
+M10F_001 M10F dialogue
+J また殺されたか...... とにかく犯人を捕まえるまで、 外に出てはならんぞ。 /
+E Another murder... In any case, no one leaves until the killer is caught. /
+M10F_003 M10F dialogue
+J この人殺しどもめ! /
+E You murderers! /
+M10F_004 M10F dialogue
+J みんな殺された。 宿の主人のハルセンもだ。 / 生き残っているのはきさまらだけだ! つまり、きさまらが犯人だ! /
+E Everyone is dead, including Halsen, the innkeeper. / You're the only survivors! That means you're the killers! /
+M10F_006 M10F dialogue
+J 言いわけは詰所で聞く。 来い! /
+E Save your excuses for the guardhouse. Come! /
+M10F_007 M10F dialogue
+J 釈放だ。帰っていいぞ。 /
+E You're released. You may leave. /
+M10F_008 M10F dialogue
+J そうだ。あの宿屋には、 地下2階にかくし部屋があってな、 そこにスペクターがひそんでいたんだ。 /
+E Yes. There was a hidden room on the inn's second basement level. A specter was lurking there. /
+M10F_009 M10F dialogue
+J 先代の主人に殺された女性が、 スペクターになったんだ。 うらみのあまり 死にきれなかったんだろう。 /
+E A woman murdered by the previous owner became a specter. Her hatred must have kept her from passing on. /
+M10F_00A M10F dialogue
+J よくやってくれた。 もう自由に出て行っていいぞ。 /
+E Well done. You're free to leave now. /
+M110_000 M110 dialogue
+J 憎い...... 生命ある者が憎い......! /
+E I hate them... I hate all who live...! /
+M110_001 M110 dialogue
+J 私は、この宿の先代の主人に殺された。 だから...... おまえたちも殺してやるう! /
+E The previous owner of this inn murdered me. So... I'll kill you too! /
+M111_000 M111 dialogue
+J ああ、こまってるんだ。 /
+E Yes, I'm in quite a fix. /
+M111_001 M111 dialogue
+J 何言っとるんだ。 この車輪は、エレミアで 取りかえたばかりの新品なんだぞ。 / 品物を仕入れたんで、 さっそく商売に出ようとしていたのに。 /
+E What are you saying? This wheel is brand-new. I just replaced it in Elemia. / I'd stocked up on goods and was about to set out to sell them. /
+M111_002 M111 dialogue
+J ば、ばかな。 質は保証すると、ギルドが...... /
+E I-impossible. The guild guaranteed the quality... /
+M111_003 M111 dialogue
+J エレミアの職人ギルドは 信用できると思っとったのに。 ええい、怒ったぞ。 / 鍛冶ギルドと皮細工ギルドに かけあってやる! あんたがたが証人だ。 いっしょに来てくれないか? /
+E I thought Elemia's Artisans' Guild could be trusted. That's it! I'm furious! / I'll complain to the Smiths' Guild and the Leatherworkers' Guild! You're my witnesses. Will you come with me? /
+M111_004 M111 dialogue
+J そうか、 わしが悪いと言うのだな。 仕方ない、わし一人で行こう。 /
+E I see. So you're saying it's my fault. Fine, I'll go alone. /
+M111_005 M111 dialogue
+J 旅の途中に、すまんな。 礼はさせてもらうから。 わしのことはナルマンと呼んどくれ。 さてと、どちらのギルドから行こう? /
+E Sorry to interrupt your journey. I'll reward you. Call me Nalman. Now, which guild should we visit first? /
+M111_007 M111 dialogue
+J ゆずってもらったばかりの 車輪がこわれたんだ。 一体、どういうことだ? /
+E The wheel I just bought has broken. What's the meaning of this? /
+M111_008 M111 dialogue
+J ふん、ここにいる者たちが証人だ。 なあ、あんたがた? /
+E Hmph. These people witnessed it. Didn't you? /
+M111_009 M111 dialogue
+J 何だと? なんにもない道で いきなりこわれたのを、 あんたがたも見たじゃないか。 / ......もういい、 あんたがたの手は借りん! /
+E What!? You saw it break on a perfectly clear road! / ...Forget it. I don't need your help! /
+M111_00A M111 dialogue
+J とにかく、 今ここにある車輪をくれ。 /
+E Anyway, give me a wheel from your stock here. /
+M111_00B M111 dialogue
+J くれぐれも、質のいい奴をな。 でないと、 エレミアの職人ギルドの名がなくぞ。 /
+E And make sure it's good quality. Otherwise, Elemia's Artisans' Guild will be a laughingstock. /
+M111_00C M111 dialogue
+J よし。 こんどは皮細工ギルドに行こう! /
+E Right. Now to the Leatherworkers' Guild! /
+M111_00D M111 dialogue
+J いや、助かったよ。 こんなことは二度とごめんだ。 少ないが、謝礼だ。受け取ってくれ。 /
+E You've been a great help. I never want to go through that again. This isn't much, but please accept it as thanks. /
+M111_00E M111 dialogue
+J これを見ろ。 とどいた手綱のなかに、 不良品があったぞ。 /
+E Look at this. There were defective reins in my delivery. /
+M111_00F M111 dialogue
+J そんなことをして何の得がある! わしは商売に 出かけるところだったんだぞ。 / この手綱を見て どれだけあわてたことか。 ここにいる者たちが証人だ。 なあ、あんたがた? /
+E What would I gain by doing that!? I was about to leave on business! / Imagine my shock when I saw these reins. These people were there. Weren't you? /
+M111_010 M111 dialogue
+J 何だと? わしはあの時はじめて、 手綱が不良品であることを 知ったんだぞ。 / ......もういい、 あんたがたの手は借りん! /
+E What!? That was the first moment I learned the reins were defective! / ...Forget it. I don't need your help! /
+M111_011 M111 dialogue
+J とにかく、 今ここにある手綱をくれ。 /
+E Anyway, give me some reins from your stock here. /
+M111_012 M111 dialogue
+J よし。 こんどは鍛冶ギルドに行こう! /
+E Right. Now to the Smiths' Guild! /
+M111_013 M111 dialogue
+J ふうう。 危ないところだったわい。 /
+E Whew. That was close. /
+M112_000 M112 dialogue
+J おや、ナルマンさん? 出発されたんじゃなかったんですか。 /
+E Oh, Nalman? Hadn't you already left? /
+M112_001 M112 dialogue
+J ええっ? そんなはずは...... エレミアの職人ギルドに限って、 そんなことはありえません。 / お得意さんのあなたが ゆずってくれとおっしゃるから、 ふつうは個人的に売らないところを、 特別におわけしたんですよ。 / こわしたのは あなたの不注意でしょう? /
+E What? That can't be... Such a thing would never happen with Elemia's Artisans' Guild. / We don't normally sell to individuals. We made a special exception because you're a valued customer and asked us to. / Surely it broke because you were careless? /
+M112_002 M112 dialogue
+J それはもうしわけありませんでした。 在庫がなかったので、倉庫から、 直接お泊まりの宿に とどけさせたんですよね? /
+E I'm terribly sorry. We had none in stock here, so we sent it directly from the warehouse to your inn, correct? /
+M112_003 M112 dialogue
+J は、はい。すぐにおとどけします。 /
+E Y-yes. I'll have it delivered at once. /
+M112_004 M112 dialogue
+J 不良品なんか 作っているはずはありません。 ほんとうです。 /
+E We would never make defective goods. It's true. /
+M112_005 M112 dialogue
+J こんにちは、ナルマンさん。 きのうはお買い上げ...... /
+E Hello, Nalman. Thank you for yesterday's purchase... /

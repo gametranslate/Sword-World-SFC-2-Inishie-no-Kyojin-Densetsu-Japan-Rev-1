@@ -1,0 +1,72 @@
+{
+  "status": "completed",
+  "changed_rows": 101,
+  "master_sha256": "69f6f5513cf4a01bdecd9741ae14ece2acec5cbc7bfe1d4dc27838a5655f4efc",
+  "baseline_sha256": "301a3f93085956efd08403b7ec201f2926978c683210c7542da3823f12172d90",
+  "passes": [
+    {
+      "number": 1,
+      "method": "Manual JP/EN semantic review with all effective variants and duplicate linkage",
+      "chunks": 45,
+      "unique_entries": 5221
+    },
+    {
+      "number": 2,
+      "method": "Manual English read for grammar, flow and character voice with duplicate linkage",
+      "chunks": 29,
+      "unique_entries": 5144
+    },
+    {
+      "number": 3,
+      "method": "Whole-corpus voice/style screening plus manual contextual resolution of flagged rows and companion/story arcs; not a third line-by-line reread.",
+      "voice_rows": 1408,
+      "short_candidates": 33,
+      "style_candidates": 37
+    },
+    {
+      "number": 4,
+      "method": "Whole-corpus Japanese, placeholder, normalized glossary, control/pixel and duplicate checks with manual adjudication.",
+      "active_japanese": 0,
+      "excluded_japanese": 17,
+      "normalized_glossary_candidates": 79
+    }
+  ],
+  "check_counts": {
+    "GLOSSARY": 186,
+    "NUMBER": 131,
+    "INCONSISTENT": 6
+  },
+  "block": 0,
+  "unresolved_notes": [
+    {
+      "id": "G019AE5",
+      "note": "? Plant name コウオウソウ has no verified botanical identification."
+    },
+    {
+      "id": "U00A52C",
+      "note": "? Proper name for the unusual stone formation; confirm visual landmark."
+    },
+    {
+      "id": "M006_00B",
+      "note": "audit: ? Source reads 言切れた, apparently a typo for 息切れた; death is supported by the following corpse narration. | User v13: measured dialogue reflow; control/paragraph boundaries retained."
+    },
+    {
+      "id": "M138_008",
+      "note": "? Source has literal counter placeholders; verify runtime counter substitutions and their offsets before release."
+    },
+    {
+      "id": "M149_00F",
+      "note": "? Source literal placeholder; verify whether unused or runtime-substituted before release."
+    },
+    {
+      "id": "M16B_000",
+      "note": "? Source contains literal monster-name and odds placeholders; verify runtime use before release."
+    }
+  ],
+  "limitations": [
+    "Passes 3/4 are whole-corpus automated screening with manual adjudication and contextual checks, not two further line-by-line manual reads.",
+    "Coverage is the extracted catalog, not proof of every source string/graphic in ROM.",
+    "Source placeholders remain; runtime substitution/reachability unverified.",
+    "Full playthrough and all character/story branches not run."
+  ]
+}

@@ -1,0 +1,506 @@
+M009_010 M009 choice
+J 彼らは剣の力によって、 新たな国々をおこした。 ラムリアース、ファン、ロマール、
+E By the sword, they built new kingdoms: Ramliearth, Fahn, Romarl, and Oran...
+M009_011 M009 choice
+J そしてオラン...... いくつもの国々が興亡をくり返し、 現在に至っている。国々を支えるのは、
+E Kingdoms rose and fell, until the present day. Their strength
+M009_012 M009 choice
+J 今なお剣の力である。 よって、今の時代を「剣の時代」 剣の力によって支えられたこの世界を
+E still rests upon the sword. Thus ours is called the Age of Swords. This world, upheld by the sword,
+M009_013 M009 choice
+J 剣の世界、ソード・ワールドと呼ぶ。 そして......
+E is known as Sword World. And now...
+M009_014 M009 choice
+J 新王国暦520年。 アレクラスト大陸最大の王国オランに、 国王カイアルタード7世じきじきの
+E The year is 520 of the New Kingdom Era. In Oran, Alecrast's greatest kingdom, a handful of young adventurers
+M009_015 M009 choice
+J 使命を受けた数人の若者たちがいた。 大陸を東西に横断する 「自由人たちの街道」
+E received a mission from King Kaialtard VII himself. They set out along the Freeman's Road, which crosses the continent,
+M009_016 M009 choice
+J その西の果てにあるパルマーの村を 目指して彼らは旅立つ。 およそ数カ月におよぶ道のりとはいえ
+E bound for Palmar, a village at its far western end. Though the journey would take months,
+M009_017 M009 choice
+J 街道を行く旅は、 それほど危険なものでは ないはずだった。
+E travelling the road should not have been especially dangerous.
+M009_018 M009 choice
+J しかし、彼らは 思いもかけなかったこんなんに 直面することになる。
+E But they would soon face hardships they had never imagined.
+M009_019 M009 choice
+J 彼らの行く手に立ちふさがる、 恐るべき敵。 それは......
+E A terrible foe stood in their path. It was...
+M00A_000 M00A dialogue
+J そういえば、あんたは あの遺跡のまわりをうろついていた 2人の男を見たんだってな。 /
+  variant2: そういえば、あなたは あの遺跡のまわりをうろついていた 2人の男を見たんですってね。 /
+E By the way, you saw 2 men lurking around those ruins, right? /
+  variant2: By the way, => Come to think of it,; right? => didn't you?
+M00A_001 M00A dialogue
+J その2人組の男が どうかしたのかい? /
+  variant2: その2人組の男が どうかしたの? /
+  variant3: その2人組の男が どうかしたのですか? /
+E What about those two men, then? /
+  variant2: men, then? => men?
+  variant3: then? => may I ask?
+M00A_002 M00A dialogue
+J 何のために? /
+E What for? /
+M00A_003 M00A dialogue
+J 暗殺......! /
+E Assassination...! /
+M00A_004 M00A dialogue
+J 逃げ出した? /
+E They escaped? /
+M00A_005 M00A dialogue
+J でも、アーヴェルさん。 手がかりはあるのかい? /
+  variant2: でも、アーヴェルさん。 手がかりはあるの? /
+  variant3: でも、アーヴェルさん。 手がかりはあるのですか? /
+E But Arvel, do you have any leads at all? /
+  variant2: leads at all? => leads?
+  variant3: at all? => to follow?
+M00A_006 M00A dialogue
+J おそいな。 /
+  variant2: おそいわね。 /
+  variant3: おそいですね。 /
+E They're taking a while. /
+  variant2: a while. => so long.
+  variant3: a while. => quite some time.
+M00A_007 M00A dialogue
+J 何かあったのかもしれない。 /
+  variant2: 何かあったのかもしれないわ。 /
+E Something may have happened. /
+  variant2: Something => Oh, something
+M00A_008 M00A dialogue
+J スケルトン・ウォリアーだ! /
+  variant2: スケルトン・ウォリアーよ! /
+  variant3: スケルトン・ウォリアーじゃ! /
+E Skeleton Warriors! /
+  variant2: Skeleton Warriors, eh! /
+M00A_009 M00A dialogue
+J おれたちより先に、 誰かがこの遺跡に 入ったのかな? /
+  variant2: 私たちより先に、 誰かがこの遺跡に 入ったのかしら? /
+  variant3: 私たちより先に、 誰かがこの遺跡に 入ったのでしょうか? /
+  variant4: おれたちより先に、 => わしたちより先に、
+E I wonder if someone entered these ruins ahead of us? /
+  variant2: ahead of us? => before we arrived?
+  variant3: ahead of us? => before we did?
+M00A_00A M00A dialogue
+J あれ? 足跡があるぞ。 西の方に続いている...... /
+  variant2: あれ? 足跡があるぞ。 => あら? 足跡があるわ。
+  variant3: 足跡があるぞ。 => 足跡がありますよ。
+  variant4: あれ? => おや?
+E Huh? Footprints. They lead west... /
+  variant2: Oh my? There are footprints. They lead west... /
+  variant3: Footprints. => I see footprints.
+  variant4: Huh? => Oh?
+M00A_00B M00A dialogue
+J 足跡は北に向かっている。 /
+  variant2: 足跡は北に向かっているわ。 /
+  variant3: 足跡は北に向かっています。 /
+E The tracks head north. /
+  variant2: These tracks go north. /
+  variant3: The footprints lead north. /
+M00A_00C M00A dialogue
+J 足跡は、まだ北に続いているぞ。 /
+  variant2: 足跡は、まだ北に続いているわ。 /
+  variant3: 足跡は、まだ北に続いています。 /
+E The tracks keep going north. /
+  variant2: They're still heading north. /
+  variant3: The footprints continue north. /
+M00A_00D M00A dialogue
+J 足跡は、ここで東におれている。 /
+  variant2: 足跡は、ここで東におれているわ。 /
+  variant3: 足跡は、ここで東におれています。 /
+E The tracks turn east here. /
+  variant2: The tracks => They
+  variant3: tracks => footprints
+M00A_00E M00A dialogue
+J これは...... つい最近になって、 誰かが作ったものだと思う。 /
+  variant2: 誰かが作ったものだと思う。 => 誰かが作ったものだと思うわ。
+  variant3: 誰かが作ったものだと思う。 => 誰かが作ったものだと思います。
+E This... I think someone made it quite recently. /
+  variant2: This... Someone made this quite recently, I think. /
+  variant3: think => believe; it => this
+M00A_00F M00A dialogue
+J どこに続いているんだろう? /
+  variant2: どこに続いているんでしょう? /
+E Where does this lead? /
+  variant2: I wonder where this leads? /
+M00A_010 M00A dialogue
+J 道はどんどん下っているな。 /
+  variant2: 道はどんどん下っているわ。 /
+  variant3: 道はどんどん下っています。 /
+E This path just keeps going down. /
+  variant2: We're heading farther and farther down. /
+  variant3: The path continues to descend. /
+M00A_011 M00A dialogue
+J ここで行きどまりだ。 /
+  variant2: ここで行きどまりだわ。 /
+  variant3: ここで行きどまりです。 /
+  variant4: ここで行きどまりじゃ。 /
+E A dead end. /
+  variant2: A => It's a
+  variant3: The path ends here. /
+  variant4: end. => end, eh.
+M00A_012 M00A dialogue
+J どこだろう、ここは? /
+  variant2: どこでしょう、ここは? /
+E Where are we? /
+  variant2: Where could we be? /
+M00A_013 M00A dialogue
+J 貴族のやしき? それがどうして、古代王国の遺跡と つながってるんだ? /
+  variant2: つながってるんだ? => つながってるの?
+  variant3: つながってるんだ? => つながってるんです?
+  variant4: つながってるんだ? => つながってるんじゃ?
+E A noble's mansion? Why is it connected to ancient ruins? /
+  variant2: is => does; connected => connect
+  variant3: connected => linked;  => the
+  variant4: is => would; connected => connect
+M00A_014 M00A dialogue
+J う〜ん、 どう説明すればいいんだ? /
+  variant2: う〜ん、 どう説明すればいいの? /
+  variant3: う〜ん、 どう説明すればいいんでしょう? /
+  variant4: う〜ん、 どう説明すればいいんじゃ? /
+E Hmm... How do I explain this? /
+  variant2: do => can; this? => it?
+  variant3: do => should
+  variant4: do => shall
+M00A_015 M00A dialogue
+J 本当だとも。 何なら、これから案内しようか? /
+  variant2: 本当よ。 何なら、これから案内しましょうか? /
+  variant3: 本当です。 何なら、これから案内しましょうか? /
+E It's true. Want us to show you the way? /
+  variant2: It's the truth. Shall we take you there now? /
+  variant3: That is correct. Shall we take you there now? /
+M00A_016 M00A dialogue
+J な、 おれたちの 言ったとおりだっただろう? /
+  variant2: ね、 私たちの 言ったとおりだったでしょう? /
+  variant3: ほら、 私たちの 言ったとおりだったでしょう? /
+  variant4: おれたちの => わしたちの
+E See? We told you, didn't we? /
+  variant2: you, => you so,
+  variant3: You see? We told you so, did we not? /
+M00A_017 M00A dialogue
+J 殺された? /
+E Murdered? /
+M00A_018 M00A dialogue
+J そのノルン卿という人は、 殺されるような理由が あったのかな? /
+  variant2: あったのかな? => あったのかしら?
+  variant3: あったのかな? => あったのでしょうか?
+E Was there a reason to kill this Lord Norn? /
+  variant2: Why would anyone murder Lord Norn? /
+  variant3: to => someone might; this => 
+M00A_019 M00A dialogue
+J ノルン卿っていう貴族を殺したのは あんたたちのしわざかい? /
+  variant2: あんたたちのしわざかい? => あなたたちのしわざなの?
+  variant3: あんたたちのしわざかい? => あなたたちのしわざですか?
+E Tell me, did you kill that noble, Lord Norn yourselves? /
+  variant2: me, => us,; yourselves? => after all?
+  variant3: me, => us,; Norn yourselves? => Norn, by any chance?
+M00A_01A M00A dialogue
+J おれたちは今、そいつらの行方を 追ってるところなんだ。 何か知ってたら教えてくれないか? /
+  variant2: 私たちは今、そいつらの行方を 追ってるところなの。 何か知ってたら教えてくれない? /
+  variant3: 私たちは今、そいつらの行方を 追ってるところなんです。 何か知ってたら教えてくれませんか? /
+  variant4: わしたちは今、そいつらの行方を 追ってるところなんじゃ。 何か知ってたら教えてくれないか? /
+E We are tracking those men down. If you know anything, tell us, will you? /
+  variant2: down. => right now.;  => won't you; us, will you? => us?
+  variant3: down. => at the moment.;  => would you please; us, will you? => us?
+  variant4: down. => at present.
+M00A_01B M00A dialogue
+J スラムか...... それはやっかいだ。 /
+  variant2: スラムか...... それはやっかいだわ。 /
+  variant3: スラムか...... それはやっかいですね。 /
+  variant4: スラムか...... それはやっかいじゃ。 /
+E The slums... That's trouble. /
+  variant2: The slums... That makes things difficult. /
+  variant3: The slums... That will be difficult. /
+  variant4: The slums... That is troublesome. /
+M00A_01C M00A dialogue
+J スラムは 盗賊ギルドのなわばりだろう。 手がかりはないのか? /
+  variant2: スラムは 盗賊ギルドのなわばりでしょう。 手がかりはないの? /
+  variant3: スラムは 盗賊ギルドのなわばりでしょう。 手がかりはないのですか? /
+E The slums are Thieves' Guild territory. Don't you have any leads at all? /
+  variant2: The slums belong to the Thieves' Guild. Don't you have any leads? /
+  variant3: are => belong to the; Guild territory. => Guild.; at all? => to follow?
+M00A_01D M00A dialogue
+J どうする? /
+  variant2: どうするの? /
+  variant3: どうします? /
+E What now? /
+  variant2: What should we do? /
+  variant3: What shall we do? /
+M00A_01E M00A dialogue
+J ちょっと待てよ。 せっかくの仕事をことわるのか? 冒険者の名がすたるぜ。 /
+  variant2: ちょっと待ってよ。 せっかくの仕事をことわるの? 冒険者の名がすたるわよ。 /
+  variant3: ちょっと待ってください。 せっかくの仕事をことわるのですか? 冒険者の名がすたりますよ。 /
+E Hold on. You're turning down a job like this? You'll give adventurers a bad name! /
+  variant2: Wait a moment. You're turning down a job? What will people think of us as adventurers! /
+  variant3: Please wait. You're turning down a job after all this? It will tarnish our reputation as adventurers! /
+M00A_01F M00A dialogue
+J まずは、 オランで仕事を捜そう。 /
+  variant2: まずは、 オランで仕事を捜しましょう。 /
+E First, let's find work in Oran. /
+  variant2: let's find => we should look for
+M00A_020 M00A dialogue
+J 仕事の途中なので、 街を出ない方がいいぞ。 /
+  variant2: 仕事の途中なので、 街を出ない方がいいわよ。 /
+  variant3: 仕事の途中なので、 街を出ない方がいいですよ。 /
+E We're in the middle of a job. We shouldn't leave town. /
+  variant2: We shouldn't leave => Let's stay in
+  variant3: We shouldn't leave => It would be best to remain in
+M00A_021 M00A dialogue
+J もう少し、 オランで仕事を捜そう。 /
+  variant2: もう少し、 オランで仕事を捜しましょう。 /
+E Let's look for more work in Oran. /
+  variant2: Let's look for => We should seek a little
+M00A_022 M00A dialogue
+J 急いではいるが、 この街で少し休んで行こう。 /
+  variant2: 急いではいるけど、 この街で少し休んで行きましょう。 /
+E We're in a hurry, but let's rest in this town a while. /
+  variant2: We may be in a hurry, but we should rest here for a while. /
+M00A_023 M00A dialogue
+J 後もどりしているヒマはないぞ。 /
+  variant2: 後もどりしているヒマはないわ。 /
+  variant3: 後もどりしているヒマはありませんよ。 /
+E We don't have time to turn back. /
+  variant2: We don't have => There's no
+  variant3: We cannot afford to turn back now. /
+M00B_000 M00B dialogue
+J 王さまが? すごいじゃないか、 [c19:00]。 /
+  variant2: すごいじゃないか、 => すごいじゃない、
+  variant3: すごいじゃないか、 => すごいじゃないですか、
+E The king? That's incredible, isn't it, [c19:00]? /
+  variant2: That's => Isn't that; isn't it, => 
+  variant3: isn't it, => wouldn't you say,
+M00B_001 M00B dialogue
+J どうかしたのか? /
+  variant2: どうかしたの? /
+  variant3: どうかしたのですか? /
+E Is something wrong here? /
+  variant2: Is something wrong? /
+  variant3: Is something wrong, may I ask? /
+M00B_002 M00B dialogue
+J しかられるだって? あの事件は、 みごとに解決したじゃないか。 /
+  variant2: しかられるですって? あの事件は、 みごとに解決したじゃないの。 /
+  variant3: しかられるですって? あの事件は、 みごとに解決したじゃないですか。 /
+E A scolding? You solved that case perfectly! /
+  variant2: A reprimand? You solved that case beautifully! /
+  variant3: A reprimand? You solved that case admirably! /
+M00B_003 M00B dialogue
+J 山賊が? /
+E Bandits? /
+M00B_004 M00B dialogue
+J いくつもの足跡が 南の方に続いているぞ。 これをたどれば、 山賊どものアジトに着くはずだ。 /
+  variant2: いくつもの足跡が 南の方に続いているわ。 これをたどれば、 山賊どものアジトに着くはずよ。 /
+  variant3: いくつもの足跡が 南の方に続いています。 これをたどれば、 山賊どものアジトに着くはずです。 /
+  variant4: 山賊どものアジトに着くはずだ。 => 山賊どものアジトに着くはずじゃ。
+E A lot of tracks lead south. They should take us to the bandits' hideout. /
+  variant2: A lot => There are lots; lead => heading; take => lead
+  variant3: Numerous footprints lead south. Following them should reveal the bandits' hideout. /
+  variant4: They => Following them; take us => lead; hideout. => den.
+M00B_006 M00B dialogue
+J ここに、どうして トロールがいるんだろう? 人間といっしょに いられるはずがないのに...... /
+  variant2: トロールがいるんだろう? => トロールがいるんでしょう?
+E Why is there a troll here? It shouldn't be able to live alongside humans... /
+  variant2: Why => What; there => ;  => doing
+M00B_008 M00B dialogue
+J それにしても...... どうしてトロールなんかが 人間といっしょにいたんだろう。 気になるな...... /
+  variant2: それにしても...... どうしてトロールなんかが 人間といっしょにいたんでしょう。 気になるわ...... /
+  variant3: 人間といっしょにいたんだろう。 => 人間といっしょにいたんでしょう。
+E Still... Why was a troll living with humans? It bothers me quite a bit... /
+  variant2: was => would;  => be; quite a bit... => somehow...
+  variant3: was => would;  => be
+M00B_009 M00B dialogue
+J あれは......ジャイアント語だ! 「こいつらをやっつけろ」と 言ってるぞ! /
+  variant2: あれは......ジャイアント語よ! 「こいつらをやっつけろ」と 言ってるわ! /
+  variant3: あれは......ジャイアント語です! 「こいつらをやっつけろ」と 言ってます! /
+  variant4: あれは......ジャイアント語だ! => あれは......ジャイアント語じゃ!
+E That's Giant! He said, "Get them!" /
+  variant2: It's Giant! He's saying, "Get them!" /
+  variant3: That is the language of giants! He is saying, "Get them!" /
+  variant4: That's Giant! => The giant tongue!
+M00B_00D M00B dialogue
+J ん? ここの壁は何だか怪しいぞ。 /
+  variant2: ん? ここの壁は何だか怪しいわ。 /
+  variant3: ん? ここの壁は何だか怪しいです。 /
+E Hmm? There's something odd about this wall. /
+  variant2: Hmm? This wall seems suspicious. /
+  variant3: Hmm? This wall looks rather suspicious. /
+M00B_00E M00B dialogue
+J この部屋は何だろう? 祭壇みたいな所に、 サイクロプスの像が置かれているぞ。 /
+  variant2: この部屋は何でしょう? 祭壇みたいな所に、 サイクロプスの像が置かれているわ。 /
+  variant3: この部屋は何でしょう? 祭壇みたいな所に、 サイクロプスの像が置かれています。 /
+E What's this room for? There's a Cyclops Statuette on what looks like an altar. /
+  variant2: What could this room be? A Cyclops Statuette is sitting on something like an altar. /
+  variant3: What could this room be? A Cyclops Statuette rests on what appears to be an altar. /
+M00B_00F M00B dialogue
+J あれが、 山賊たちが盗んだ荷物かな? /
+  variant2: あれが、 山賊たちが盗んだ荷物かしら? /
+  variant3: あれが、 山賊たちが盗んだ荷物でしょうか? /
+E Is that the stolen cargo? /
+  variant2: Is => Could;  => be
+  variant3: Might that be the cargo the bandits stole? /
+M00B_010 M00B dialogue
+J うん。 これにまちがいないだろう。 /
+  variant2: うん。 これにまちがいないでしょう。 /
+E Yes. This has to be it. /
+  variant2: Yes. This must be what we're looking for. /
+M00B_011 M00B dialogue
+J どうかしましたか。 /
+E Is something the matter? /
+M00B_012 M00B dialogue
+J 何が? /
+E What is it? /
+M00B_013 M00B dialogue
+J さっきの洞窟には なかったと思うが...... /
+  variant2: さっきの洞窟には なかったと思うけど...... /
+  variant3: さっきの洞窟には なかったと思いますが...... /
+E I don't think it was in that cave... /
+  variant2: that => the
+  variant3: think => believe; that => the
+M00B_014 M00B dialogue
+J 他の荷物? 女の子? さあ、見つからなかったな。 /
+  variant2: 他の荷物? 女の子? さあ、見つからなかったわ。 /
+  variant3: 他の荷物? 女の子? さあ、見つからなかったですね。 /
+E Other cargo? A girl? No, we didn't find anything like that. /
+  variant2: No, we => We; find => see
+  variant3: Other cargo? A girl? I'm afraid we found nothing of the sort. /
+M00B_015 M00B dialogue
+J だめだ。 もう死んでいる。 /
+  variant2: だめだわ。 もう死んでいるわ。 /
+  variant3: だめだ。 もう死んでいます。 /
+E It's no use. Already dead. /
+  variant2: Oh, it's no use. Already dead, I'm afraid. /
+  variant3: It's no use. Life has already left the body. /
+M00B_016 M00B dialogue
+J 盗まれた荷物を捜さないのか? /
+  variant2: 盗まれた荷物を捜さないの? /
+  variant3: 盗まれた荷物を捜さないのですか? /
+E Aren't we going to look for the stolen cargo then? /
+  variant2: cargo then? => cargo?
+  variant3: then? => first?
+M00C_000 M00C dialogue
+J 何か、あったんですか? /
+E Has something happened? /
+M00C_001 M00C dialogue
+J そうです。 おれたちは、西への旅を いそいでいるのですが、 これでは、お手上げですね。 /
+  variant2: おれたちは、西への旅を => 私たちは、西への旅を
+  variant3: おれたちは、西への旅を => わしたちは、西への旅を
+E Yes. We're in a hurry to travel west, but this has left us at a loss. /
+  variant2: We're => We are
+M00C_002 M00C dialogue
+J そうですね。 /
+E Quite right. /
+M00C_003 M00C dialogue
+J へぇぇ...... /
+E Oh, really... /
+M00C_004 M00C dialogue
+J 川がはんらんして、こまっているのは おたがいさまです。 引き受けましょう。 /
+E The flooding affects us all. We'll accept the job. /
+M00C_005 M00C dialogue
+J わかりました。 できるだけ早くなんとかしましょう。 /
+E Understood. We'll deal with it as soon as we can. /
+M00C_006 M00C dialogue
+J 悪いが、 船を出してもらいたい。 いそいで川を渡りたいんだ。 /
+  variant2: 悪いけど、 船を出してほしいの。 いそいで川を渡りたいの。 /
+  variant3: 悪いけど、 船を出してください。 いそいで川を渡りたいんです。 /
+  variant4: いそいで川を渡りたいんだ。 => いそいで川を渡りたいんじゃ。
+E Sorry to trouble you, but we need you to take us across. We're in a hurry. /
+  variant2: I'm sorry, but we'd like you to take us across. We need to hurry across the river. /
+  variant3: I'm sorry, but please take us across. We need to cross the river urgently. /
+  variant4: We're in a hurry. => We must cross without delay.
+M00C_007 M00C dialogue
+J 一体、いくらになるんだ? /
+  variant2: 一体、いくらになるの? /
+  variant3: 一体、いくらになるんです? /
+  variant4: 一体、いくらになるんじゃ? /
+E How much is it, then? /
+  variant2: Just how much will it cost? /
+  variant3: What is the total fare? /
+  variant4: How much would that be? /
+M00C_008 M00C dialogue
+J それは、ちょっと高いな。 /
+  variant2: それは、ちょっと高いわね。 /
+  variant3: それは、ちょっと高いですね。 /
+E That's a bit steep. /
+  variant2: That's rather expensive. /
+  variant3: That's a little expensive. /
+M00C_009 M00C dialogue
+J これだったら、 村長の依頼を引き受けた方が いいんじゃないか? /
+  variant2: いいんじゃないか? => いいんじゃない?
+  variant3: いいんじゃないか? => いいんじゃないですか?
+E Wouldn't it be better to accept the elder's request instead? /
+  variant2: request instead? => request?
+  variant3: instead? => in that case?
+M00C_00A M00C dialogue
+J しかたがないな。 支払おう。 /
+  variant2: しかたがないわ。 支払いましょう。 /
+  variant3: しかたがない。 支払いましょう。 /
+E There's no choice, then. Let's pay. /
+  variant2: then. Let's pay. => is there. We should pay the fare.
+  variant3: There's no choice. We should pay the fare. /
+M00C_00B M00C dialogue
+J あ! 若い女の人が 流されているぞ。 /
+  variant2: あ! 若い女の人が 流されているわ。 /
+  variant3: あ! 若い女の人が 流されていますよ。 /
+  variant4: 若い女の人が => 若い女が
+E Look! A young woman out there! She's being swept away! /
+  variant2: She's being swept away! => The current's carrying her off!
+  variant3: swept away! => carried away by the current!
+  variant4: woman out there! => woman!
+M00C_00C M00C dialogue
+J 助けよう。 船頭さん、船を近づけてくれ! /
+  variant2: 助けましょう。 船頭さん、船を近づけて! /
+  variant3: 助けましょう。 船頭さん、船を近づけてください! /
+E Let's save her! Boatman, get us closer! /
+  variant2: Let's save => We must help; get => please take
+M00C_00D M00C dialogue
+J ああ! 助けてやる。 /
+  variant2: ええ! 助けてあげるわ。 /
+  variant3: ええ! 助けてあげます。 /
+E Yeah! We'll save you! /
+  variant2: Yes! We'll help you! /
+  variant3: Yes! We will rescue you! /
+M00C_00E M00C dialogue
+J ......ふぅぅ、死ぬかと思った。 /
+  variant2: ......ふぅぅ、死ぬかと思ったわ。 /
+  variant3: ......ふぅぅ、死ぬかと思いました。 /
+E Whew... I thought I was going to die. /
+  variant2:  => really; going to die. => done for.
+  variant3: Whew... I feared for my life. /
+M00C_00F M00C dialogue
+J やっぱり女は、こわいなぁ。 /
+  variant2: やっぱり女は、こわい。 /
+  variant3: やっぱり女は、こわいですね。 /
+E Women really are frightening, aren't they. /
+  variant2: Women really are frightening. /
+  variant3: aren't they. => I must say.
+M00C_010 M00C dialogue
+J ......何ですって? /
+E ...What did you say? /
+M00C_011 M00C dialogue
+J いや、その、つまり、 なんだな、え〜と...... /
+E No, well, I mean... You know, er... /
+M00C_012 M00C dialogue
+J ふん! /
+E Hmph! /
+M00C_013 M00C dialogue
+J げぇぇ、 ひどい船旅だったなぁ。 船によってしまった。 /
+  variant2: ふぅー、 ひどい船旅だったわね。 船によってしまったわ。 /
+  variant3: ふぅー、 ひどい船旅でしたね。 船によってしまいました。 /
+E Urgh... What a rotten boat trip. I'm seasick. /
+  variant2: Whew... That was a dreadful trip. I feel seasick. /
+  variant3: Whew... That was a rather unpleasant crossing. I'm afraid I feel seasick. /
+M00C_014 M00C dialogue
+J ......気持ちわるい。 /
+E ...I feel sick. /
+M00C_015 M00C dialogue
+J さあ。 西へ向かって旅を続けよう。 /
+  variant2: さあ。 西へ向かって旅を続けましょう。 /
+E Well, let's carry on west. /
+  variant2: Well, we should continue our journey west. /
+M00C_016 M00C dialogue
+J この中州は、我々の住む現世と 亡者がすむ常世のはざまに 横たわっているのかも知れない。 /
+  variant2: 横たわっているのかも知れない。 => 横たわっているのかも知れないわ。
+  variant3: 横たわっているのかも知れない。 => 横たわっているのかも知れませんね。
+E This island may lie between the world of the living and the world of the dead. /
+  variant2: This => Perhaps this; may lie => lies; the => our; of the living => 
+  variant3: the => our mortal; of the living => ; world => realm

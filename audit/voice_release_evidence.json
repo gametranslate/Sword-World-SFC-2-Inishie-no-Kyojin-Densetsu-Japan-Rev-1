@@ -1,0 +1,287 @@
+[
+  {
+    "id": "M00A_007",
+    "before": [
+      " something may have happened.[wait]",
+      "Oh, something may have happened.[wait]",
+      " something may have happened.[wait]",
+      " something may have happened.[wait]"
+    ],
+    "after": [
+      "Something may have happened.[wait]",
+      "Oh, something may have happened.[wait]",
+      "Something may have happened.[wait]",
+      "Something may have happened.[wait]"
+    ]
+  },
+  {
+    "id": "M00A_016",
+    "before": [
+      "See? We told you, didn't we?[wait]",
+      "There? We told you it was so?[wait]",
+      "You see? We told you it was so?[wait]",
+      "See? We told you, didn't we?[wait]"
+    ],
+    "after": [
+      "See? We told you, didn't we?[wait]",
+      "See? We told you so, didn't we?[wait]",
+      "You see? We told you so, did we not?[wait]",
+      "See? We told you, didn't we?[wait]"
+    ]
+  },
+  {
+    "id": "M00A_018",
+    "before": [
+      "Was there a reason to kill this Lord Norn ?[wait]",
+      "Why would anyone murder Lord Norn ?[wait]",
+      "Was there a reason someone might kill Lord Norn ?[wait]",
+      "Was there a reason to kill this Lord Norn ?[wait]"
+    ],
+    "after": [
+      "Was there a reason to kill this Lord Norn?[wait]",
+      "Why would anyone murder Lord Norn?[wait]",
+      "Was there a reason someone might kill Lord Norn?[wait]",
+      "Was there a reason to kill this Lord Norn?[wait]"
+    ]
+  },
+  {
+    "id": "M00B_000",
+    "before": [
+      "The king? That's incredible, isn't it, [c19:00]?[wait]",
+      "The king? That's incredible, [c19:00]?[wait]",
+      "The king? That's incredible, wouldn't you say, [c19:00]?[wait]",
+      "The king? That's incredible, isn't it, [c19:00]?[wait]"
+    ],
+    "after": [
+      "The king? That's incredible, isn't it, [c19:00]?[wait]",
+      "The king? Isn't that incredible, [c19:00]?[wait]",
+      "The king? That's incredible, wouldn't you say, [c19:00]?[wait]",
+      "The king? That's incredible, isn't it, [c19:00]?[wait]"
+    ]
+  },
+  {
+    "id": "M00B_015",
+    "before": [
+      " it's no use. Already dead.[wait]",
+      "Oh, it's no use. Already dead, I'm afraid.[wait]",
+      " it's no use. Life has already left the body.[wait]",
+      " it's no use. Already dead.[wait]"
+    ],
+    "after": [
+      "It's no use. Already dead.[wait]",
+      "Oh, it's no use. Already dead, I'm afraid.[wait]",
+      "It's no use. Life has already left the body.[wait]",
+      "It's no use. Already dead.[wait]"
+    ]
+  },
+  {
+    "id": "M00C_01A",
+    "before": [
+      "We can't reach Elemia without crossing the Siril River .[wait]",
+      "We have to cross the Siril River to get to Elemia .[wait]",
+      "We cannot reach Elemia unless we cross the Siril River .[wait]",
+      "We can't reach Elemia without crossing the Siril River .[wait]"
+    ],
+    "after": [
+      "We can't reach Elemia without crossing the Siril River.[wait]",
+      "We have to cross the Siril River to get to Elemia.[wait]",
+      "We cannot reach Elemia unless we cross the Siril River.[wait]",
+      "We can't reach Elemia without crossing the Siril River.[wait]"
+    ]
+  },
+  {
+    "id": "M00C_01D",
+    "before": [
+      "Let's go back to the spirit of the Siril River?[wait]",
+      "Shall we return to the spirit of the Siril River?[wait]",
+      "Shall we return to the spirit of the Siril River?[wait]",
+      "Let's go back to the spirit of the Siril River?[wait]"
+    ],
+    "after": [
+      "Shall we go back to the spirit of the Siril River?[wait]",
+      "Shall we return to the spirit of the Siril River?[wait]",
+      "Shall we return to the spirit of the Siril River?[wait]",
+      "Shall we go back to the spirit of the Siril River?[wait]"
+    ]
+  },
+  {
+    "id": "M00D_01C",
+    "before": [
+      "It's completely overgrown, isn't it? No wonder we missed it.[wait]",
+      "It's completely overgrown? Of course we didn't notice it.[wait]",
+      "It's completely overgrown, wouldn't you say? That explains why we overlooked it.[wait]",
+      "It's completely overgrown, isn't it? No wonder we failed to spot it.[wait]"
+    ],
+    "after": [
+      "It's completely overgrown, isn't it? No wonder we missed it.[wait]",
+      "It's completely overgrown. No wonder we didn't notice it.[wait]",
+      "It's completely overgrown, wouldn't you say? That explains why we overlooked it.[wait]",
+      "It's completely overgrown, isn't it? No wonder we failed to spot it.[wait]"
+    ]
+  },
+  {
+    "id": "M00D_043",
+    "before": [
+      "That should do it. Let's head back to the village?[wait]",
+      "That should be enough. Shall we return to the village?[wait]",
+      "That should be enough. Shall we return to the village?[wait]",
+      "That should do it. Let's head back to the village?[wait]"
+    ],
+    "after": [
+      "That should do it. Shall we head back to the village?[wait]",
+      "That should be enough. Shall we return to the village?[wait]",
+      "That should be enough. Shall we return to the village?[wait]",
+      "That should do it. Shall we head back to the village?[wait]"
+    ]
+  },
+  {
+    "id": "M00E_022",
+    "before": [
+      "That's the spirit! Let's head farther in?[wait]",
+      "That's the spirit! Shall we continue farther in?[wait]",
+      "That's the spirit! Shall we continue farther in?[wait]",
+      "That's the spirit! Let's head farther in?[wait]"
+    ],
+    "after": [
+      "That's the spirit! Shall we head farther in?[wait]",
+      "That's the spirit! Shall we continue farther in?[wait]",
+      "That's the spirit! Shall we continue farther in?[wait]",
+      "That's the spirit! Shall we head farther in?[wait]"
+    ]
+  },
+  {
+    "id": "M00F_005",
+    "before": [
+      "That's odd. I can't tell if the spell worked .[wait]",
+      "How strange. I'm not sure the spell did anything .[wait]",
+      "This is unusual. I cannot determine whether the spell took effect .[wait]",
+      "That's odd. I can't tell if the spell worked .[wait]"
+    ],
+    "after": [
+      "That's odd. I can't tell if the spell worked.[wait]",
+      "How strange. I'm not sure the spell did anything.[wait]",
+      "This is unusual. I cannot determine whether the spell took effect.[wait]",
+      "That's odd. I can't tell if the spell worked.[wait]"
+    ]
+  },
+  {
+    "id": "M00F_016",
+    "before": [
+      "No time to stand around thinking![wait]  here it comes![wait]",
+      "There's no time to think about it![wait] Look, here it comes![wait]",
+      "We have no time to contemplate it![wait]  here it comes![wait]",
+      "No time to stand around thinking![wait]  here it comes![wait]"
+    ],
+    "after": [
+      "No time to stand around thinking![wait] Here it comes![wait]",
+      "There's no time to think about it![wait] Look, here it comes![wait]",
+      "We have no time to contemplate it![wait] Here it comes![wait]",
+      "No time to stand around thinking![wait] Here it comes![wait]"
+    ]
+  },
+  {
+    "id": "M010_00A",
+    "before": [
+      " burned to death...[wait]",
+      "Oh, burned to death...[wait]",
+      " burned to death...[wait]",
+      " burned to death...[wait]"
+    ],
+    "after": [
+      "Burned to death...[wait]",
+      "Oh, burned to death...[wait]",
+      "Burned to death...[wait]",
+      "Burned to death...[wait]"
+    ]
+  },
+  {
+    "id": "M010_00F",
+    "before": [
+      "Kelvin was burned to death. Looks like a Fireball killed him .[wait]",
+      "Kelvin was killed, burned to a crisp. It seems he was killed with Fireball .[wait]",
+      "Kelvin's body was burned black. He appears to have been killed by a Fireball spell .[wait]",
+      "Kelvin was found charred and dead. Looks like a Fireball killed him .[wait]"
+    ],
+    "after": [
+      "Kelvin was burned to death. Looks like a Fireball killed him.[wait]",
+      "Kelvin was killed, burned to a crisp. It seems he was killed with Fireball.[wait]",
+      "Kelvin's body was burned black. He appears to have been killed by a Fireball spell.[wait]",
+      "Kelvin was found charred and dead. Looks like a Fireball killed him.[wait]"
+    ]
+  },
+  {
+    "id": "M010_027",
+    "before": [
+      "I thought a fancy rug looked suspicious in a place like this .[wait]",
+      "I thought it odd to find a decorative rug here .[wait]",
+      "I suspected something when I saw a decorative rug in such a place .[wait]",
+      "A decorative rug seemed strange in such a place .[wait]"
+    ],
+    "after": [
+      "I thought a fancy rug looked suspicious in a place like this.[wait]",
+      "I thought it odd to find a decorative rug here.[wait]",
+      "I suspected something when I saw a decorative rug in such a place.[wait]",
+      "A decorative rug seemed strange in such a place.[wait]"
+    ]
+  },
+  {
+    "id": "M011_02B",
+    "before": [
+      "Now that this is settled, let's report to the Smiths' Guild.[wait]",
+      "Now that this is settled, shall we report back to the Smiths' Guild.[wait]",
+      "Now that this is settled, we should report to the Smiths' Guild.[wait]",
+      "Now that this is settled, let's report to the Smiths' Guild.[wait]"
+    ],
+    "after": [
+      "Now that this is settled, let's report to the Smiths' Guild.[wait]",
+      "Now that this is settled, shall we report back to the Smiths' Guild?[wait]",
+      "Now that this is settled, we should report to the Smiths' Guild.[wait]",
+      "Now that this is settled, let's report to the Smiths' Guild.[wait]"
+    ]
+  },
+  {
+    "id": "M011_02C",
+    "before": [
+      "Now that this is settled, let's report to the Leatherworkers' Guild.[wait]",
+      "Now that this is settled, shall we report back to the Leatherworkers' Guild.[wait]",
+      "Now that this is settled, we should report to the Leatherworkers' Guild.[wait]",
+      "Now that this is settled, let's report to the Leatherworkers' Guild.[wait]"
+    ],
+    "after": [
+      "Now that this is settled, let's report to the Leatherworkers' Guild.[wait]",
+      "Now that this is settled, shall we report back to the Leatherworkers' Guild?[wait]",
+      "Now that this is settled, we should report to the Leatherworkers' Guild.[wait]",
+      "Now that this is settled, let's report to the Leatherworkers' Guild.[wait]"
+    ]
+  },
+  {
+    "id": "M014_007",
+    "before": [
+      "Even so, why didn't the giant attack this man?[wait]",
+      "Even so, I wonder why the giant left this man alone.[wait]",
+      "Even so, How did this man escape being attacked by the giant?[wait]",
+      "Even so, why didn't the giant attack this man?[wait]"
+    ],
+    "after": [
+      "Even so, why didn't the giant attack this man?[wait]",
+      "Even so, I wonder why the giant left this man alone.[wait]",
+      "Even so, how did this man escape being attacked by the giant?[wait]",
+      "Even so, why didn't the giant attack this man?[wait]"
+    ]
+  },
+  {
+    "id": "M06A_017",
+    "before": [
+      " it's no use. Already dead.[wait]",
+      "Oh, it's no use. Already dead, I'm afraid.[wait]",
+      " it's no use. Life has already left the body.[wait]",
+      " it's no use. Already dead.[wait]"
+    ],
+    "after": [
+      "It's no use. Already dead.[wait]",
+      "Oh, it's no use. Already dead, I'm afraid.[wait]",
+      "It's no use. Life has already left the body.[wait]",
+      "It's no use. Already dead.[wait]"
+    ]
+  }
+]

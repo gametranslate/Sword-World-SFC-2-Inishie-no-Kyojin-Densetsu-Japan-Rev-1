@@ -1,0 +1,175 @@
+"""Prepare guarded audit TSV; never edits master directly."""
+from pathlib import Path
+import csv,json,re,sys,collections,hashlib
+R=Path(__file__).resolve().parents[1];sys.path[:0]=[str(R/'tools'),str(R/'adapter')]
+import lean,layout
+rows=lean.read_tsv(R/'analysis/v20_baseline/data/master.tsv');by={r['id']:r for r in rows};T=lean.Text(lean.load_cfg(R),R)
+edits={};reasons={}
+def flat(s):return s.replace('[n]',' ')
+def put(id,s,why):
+    edits[id]=s;reasons[id]=why
+def rep(id,a,b,why='Natural English; preserve source meaning and voice.'):
+    original=flat(by[id]['en']) if T.limit(by[id]['kind']).get('auto_wrap') else by[id]['en']
+    s=edits.get(id,original);assert a in s,(id,a)
+    put(id,s.replace(a,b),why)
+def vrep(id,a,b):
+    vs=layout.variants(edits.get(id,flat(by[id]['en'])));assert len(vs)==4
+    assert any(a in v for v in vs),(id,a)
+    vs=[v.replace(a,b) for v in vs]
+    put(id,''.join(f'[c{21+i:02X}]'+v for i,v in enumerate(vs))+'[c14]',
+        'Correct question punctuation in every voice; ok:tokens selector layout regenerated, effective controls unchanged.')
+rep('G01319B','moderate time.','moderate amount of time.')
+rep('G01DE34','Ring of Magic Ward','Magic Ward Ring','Natural noun phrase; glossary update.')
+rep('G01DE52','Ring of Fire Ward','Fire Ward Ring','Natural noun phrase; glossary update.')
+put('M005_00A',"The man trying to enter Earthcleaver's cell panicked and tried to flee.[wait]",'Natural narration; retain panic and attempted flight.')
+put('M009_001','Its flesh became the earth, its breath[n]the wind, its blood the sea.[n]Its grieving, angry heart became fire.[n]Thus the world took shape.','All four elements form the world, not fire alone; four-line opening card.')
+rep('M009_010','Ramliearth','Ramurias','Match glossary and all other references to this kingdom.')
+rep('M009_014','New Kingdom Era','New Kingdom Calendar','Consistent calendar terminology.')
+rep('M00A_00A','Oh my','Oh')
+rep('M00A_019','yourselves','')
+rep('M00A_019',' after all','')
+rep('M00A_019',', by any chance','', 'Remove artificial qualifiers from accusation without altering voice controls.')
+rep('M00A_019','Lord Norn[c15][c18] [c16]','Lord Norn[c15][c18][c16]')
+vrep('M00C_00A',", is there.",", is there?")
+vrep('M00C_00F',", aren't they.",", aren't they?")
+rep('M00C_020','We must take the climb more slowly','We must climb more slowly')
+rep('M00D_013','We should ask them to forgive one escaped dog',"We should ask them to forgive us for losing one dog",'The party seeks forgiveness for losing the dog; the dog is not being forgiven.')
+rep('M00D_013','They can forgive us one missing dog','They can forgive us for losing one dog')
+rep('M00D_016','Do we really leave now','Are we really leaving now')
+rep('M00D_024',', I ask',', eh')
+rep('M00D_024',', may I ask',' just now')
+rep('M00D_028',', I ask',', eh')
+vrep('M00D_02B',", aren't there.",", aren't there?")
+vrep('M00D_032',", are they.",", are they?")
+vrep('M00D_03E',', did it.',', did it?')
+rep('M00D_03F',', I ask',', then')
+rep('M00D_040','Why are you speaking so imperiously','Why are you ordering us about')
+rep('M00D_041','star girl','star attraction')
+rep('M00E_015','An illusion, this is',"It's an illusion, all right")
+put('M00E_02B','At least let us help you rest in peace.[wait]','Natural phrasing for releasing a spirit.')
+rep('M00F_004','A terrible ordeal he must have endured','He must have been through a terrible ordeal')
+rep('M00F_009','About Yard','It was Yard','Answer to M105_002 Who told you that, confirmed by M105_003.')
+rep('M00F_028','This person seems different',"This person doesn't seem to be a Thing",'Spell result rules this person out as the Thing.')
+rep('M010_017',"They said this inn was haunted lately, didn't they","They said a ghost had been appearing here lately, didn't they",'Correct tense for recent repeated appearances.')
+rep('M012_014',"That's what lay behind the golem","So that was the secret behind the golem")
+rep('M016_009','My throat was just getting parched.',"I was parched.",'JP says already thirsty, not just beginning to be.')
+rep('M016_016',"I think the problem's in her heart...","I think it's something weighing on her heart...")
+rep('M016_016',"I think it's something within her heart...","I think something is troubling her...")
+rep('M016_016','I believe the cause lies in her heart...','I believe her distress is the cause...','Emotional distress, not physical heart disease.')
+rep('M017_003','somewhere to escape?','somewhere to escape to?')
+rep('M018_01D','The Fall of the Kingdom',"Kingdom's End",'Match painting title in M004_02B.')
+rep('M018_028','the western waters of Coria','the waters of Coria, to the west','The source locates Coria in the west, not a western part of its waters.')
+rep('M018_030','Two who would pledge themselves, hold me, and their future shall shine like the sun.',
+    'If two who would pledge themselves to each other hold me, their future shall shine like the sun.',
+    'Restore conditional inscription and consistent third-person reference.')
+rep('M01A_00E','not suspicious people','not here to harm you')
+rep('M01B_004',"it'll drain your nutrients and leave you dried out!","it'll suck you dry!",'Natural warning retaining draining and desiccation.')
+rep('M01C_01F','Your pursuers are after you!',"Your pursuers are coming for you!")
+rep('M01D_000',"No, we're in the middle of a journey.","No, we're just traveling through.")
+rep('M01E_029',"It's no use. He has no intention of changing his mind.",
+    "It's no use. He has no intention of changing his mind. We can't spend any more time on this.",
+    'Restore omitted final thought in female voice.')
+rep('M01F_00C','be among it?','be in there?')
+rep('M01F_01E','put a foot!','set foot!')
+rep('M020_02A','the earlier mirror should serve to reflect its light','the mirror we found should reflect its light')
+rep('M021_00C','has undergone vampiric transformation','has become a vampire')
+rep('M021_01B',"Let's gather it","Let's gather the soil",'Clarify soil rather than sunlight as object.')
+rep('M021_01B','We should collect it','We should collect the soil')
+rep('M021_01B','let us gather it','let us gather the soil')
+rep('M021_01D','Those stairs were an illusion spell!','Those stairs were an illusion made by a spell!','The stairs are created by magic, not themselves a spell.')
+rep('M022_010',"It's such an enormous story, I can hardly take it in...","It's so much to take in, it hardly seems real...")
+rep('M023_00B','Prolonged exposure to this odor may cause illness.',"We'll feel ill if we breathe this for too long.")
+rep('M023_00B',"If we stay in this smell, we'll feel ill.","If we breathe this for too long, we'll feel ill.")
+rep('M024_008','an eyepatch over one eye','eyepatches')
+rep('M024_038','It is considerably larger than the usual specimen!','It is much larger than an ordinary hydra!')
+rep('M025_003',"if you don't take this back, you won't become a knight...","if you don't take this back, how will you regain your knighthood...?",'Arvel was stripped of an existing knighthood, M078_050/M0CF_003/00F.')
+rep('M025_003','without this, your qualification for knighthood...','without this, how will your knighthood be restored...?')
+rep('M025_006','Only once in a very great while, though.','Only once in a long while, though.')
+rep('M06A_006',"Same to you. You've saved us some time.","Thank you too. You've saved us some time.")
+rep('M06A_006',"Likewise. You've spared us a wasted trip.","Thank you too. You've spared us a wasted trip.")
+rep('M06A_006','Likewise. Thanks to you, we have avoided wasting time.','We should thank you as well. You have saved us time.')
+rep('M06B_006','Why did it attack us?','Why did it attack?','The attack victim is Land; do not invent an attack on the party.')
+rep('M06C_026',"Oh... No, I don't really drink...","Oh... No, the wine...",'Keep unfinished refusal; no invented drinking habit.')
+rep('M06E_00D','Hey, a moment.','Hey, wait a moment.')
+rep('M06E_00D','Excuse me, a moment.','Excuse me, wait a moment.')
+rep('M06E_011','meet and exchange things','meet and connect with one another','交流 is social contact/exchange, not merely trading objects.')
+rep('M06E_012',"Dudent's invasion",'the invasion of Dudent','Dudent was invaded, not the invading power.')
+rep('M06E_016','Entering the tournament ourselves would be safer, but...',"We'd have a better chance if we entered too, but...")
+rep('M06E_016','It might be surer if we entered as well...',"We might have a better chance if we entered too...")
+rep('M06E_016','Our own participation would make success more certain, but...','Entering the tournament ourselves would improve our chances, but...')
+rep('M06F_00C',"Then let's try speaking.","Then let's speak to them.")
+rep('M06F_00C','Very well. Let us try talking.','Very well. Let us speak to them.')
+rep('M06F_00E','leaves little room for poetic feeling','takes all the poetry out of it')
+rep('M070_011','draws a sword','draws the sword','The specific sword on the pedestal, per M01B_031/037.')
+rep('M071_000',"Don't you possess me!","Stay out of my body!")
+rep('M072_00A','In exchange, however...','But instead...')
+rep('M074_00A','Do you think we can return above?','Do you think we can get back up?')
+rep('M074_00A','Does it appear possible to return upward?','Does there seem to be a way back up?')
+rep('M074_00D','Then the whole room suddenly sank underground and brought us here...',
+    'Before we knew it, the whole room had descended underground and brought us here...',
+    'Unnoticed descent rather than sudden sinking.')
+rep('M074_01A',"They're not coming back...", "It's not coming back...",'Singular vampire manticore in M021_00C/00E.')
+rep('M074_01A',"They aren't reviving anymore...", "It isn't reviving anymore...")
+rep('M074_01A','They no longer revive...','It no longer revives...')
+rep('M077_00C','Does it create a volcano?','What makes a volcano?')
+rep('M077_00C','Does this create a volcano?','What creates a volcano?','Reflect the two-element riddle, not ask whether the pedestal creates a volcano.')
+rep('M077_011','Does this make a storm?','What makes a storm?')
+rep('M077_011','Does this create a storm?','What creates a storm?','Reflect the two-element riddle.')
+rep('M077_019','Awaken! Come here immediately!','Wake up! Please, hurry over here!')
+put('M078_026','Your Majesty! I am Arvel, knight of Oran, reporting as commanded.[wait]','Natural formal report to the king; retain name and rank.')
+put('M078_080',"They even buy and sell people... No matter how pleased someone might be to receive such a gift, I refuse to buy a person.[wait]",'Preserve Arvel opposition to slavery without ambiguous it.')
+put('M078_0E6','Arvel reporting back, Your Majesty.[wait]','Natural formal return report to the king.')
+put('M07B_001',"Here's to working together again.[wait]",'Natural recurring companion greeting.')
+rep('M07C_042','This time, truly...','For good this time...')
+put('M084_016',"I'm sorry I deceived you. As for Gordon and the Carters' Guild...[wait][n]I'd suspected for some time that they were working together.[wait][n]But I couldn't investigate openly, so I concealed my identity.[wait][n]Thank you for all your help, [c19:00] and friends.[wait][n]Now the reputation of Elemia's Artisans' Guild should recover.[wait]",'Improve connective flow across native waits; preserve duration and concealed investigation.')
+rep('M08A_009','at least three levels','about three levels','Source 3層くらい is approximate, not minimum.')
+rep('M08B_005',"Look at Yuzu's build.","Just look at your build, Yuzu.",'Consistent direct address to Yuzu, a bard.')
+rep('M08C_000','I can cast Lightning, at least.','I can even cast Lightning!','Preserve youthful boast rather than self-doubt.')
+put('M0DE_000',"After Palmar performed the rite to calm the souls, those who died in the Siril River no longer wandered lost.[wait][n]But a mischievous leprechaun destroyed the altar, and the dead began to roam.[wait][n]To calm the river, the altar must be rebuilt.[wait]",'Natural tense sequence before and after destruction of altar.')
+rep('M0F3_00D','Now only we remain.',"Now it's just us left.")
+rep('M0F6_000','How are the wife and child I left in Oran?','I wonder how my wife and child are doing back in Oran.')
+rep('M113_00B',"I'm counting on your investigation.","I'm counting on you to investigate.")
+rep('M128_006','to Sia,','to Shia,','Match Shia Village location label.')
+rep('M128_00A','reach Sia','reach Shia','Match Shia Village location label.')
+put('M136_014',"Nonsense. You must be dreaming.[wait]",'Natural contemptuous dismissal; preserve dream metaphor.')
+rep('M149_009','We who serve him are proud of him. Which makes choosing a worthy gift all the harder.',
+    'All of us who serve him take pride in him, which makes choosing a worthy gift all the harder.')
+rep('M168_003','Can you not understand the suffering of my invaded people?',
+    'Can you not understand what my people suffered in the invasion?')
+put('M168_026','Though he has lost his way, I find it hard to call for the destruction of one of our own.[wait]',
+    'Natural conflict between duty and kinship, not a reversal of his decision.')
+put('M17B_000',"Looks like too much medicine. A hard thing to bear at such a young age.[wait]",'Natural observation; no extra medical diagnosis beyond source.')
+rep('M19E_011',"We can't stand talking here.","This is no place for a conversation.",'立ち話 idiom, not inability to tolerate talking.')
+rep('M1A5_004','exhausts all his prey','hunts his prey to extinction','Preserve ominous metaphor in idiomatic English.')
+rep('U0126D4','equipment item(s).','pieces of equipment.','Match existing equipment sell counter wording.')
+rep('U06E342','Myrii\'s Blessing"',"Myrii's Blessing",'Remove unmatched quote; dedicated item-label entry.')
+put('U00D238','Transferred [c06:E91B000240] Gamel[n]from party funds to[n]','Caller 81:D1F5..D213 prints prefix, recipient name, suffix; correct concatenation.')
+put('U00D25B','.','Close the transfer sentence after dynamically inserted recipient name.')
+put('U06E421','O Lord, grant [c0E:0200]','Prayer caller 8D:DD2D follows prefix with recipient name; recipient is not addressed as the deity.')
+put('U06E42E','[n]your blessing and the strength[n]to fulfill this sacred duty![c09:0109150E0001]','Native prayer continuation after NAME; retain UI controls and line breaks.')
+put('U06E431','[n]your blessing and the strength[n]to fulfill this sacred duty![c09:0109150E0001]','Alias of prayer continuation; consistent sentence and recipient.')
+
+# Propagate only exact pre-audit JP+EN duplicates, preserving intentional alternatives.
+for id in list(edits):
+ for other in rows:
+  if other['id'] not in edits and other['jp']==by[id]['jp'] and other['en']==by[id]['en']:
+   edits[other['id']]=edits[id];reasons[other['id']]=reasons[id]+' Exact-source/translation duplicate of '+id+'.'
+output=[];checks=[]
+for id,s in edits.items():
+ r=by[id];oldvs=layout.variants(r['en']);newvs=layout.variants(s)
+ # Every effective dynamic/control stream must stay identical, independently of selectors.
+ def controls(v):return re.findall(r'\[(?!n\])[^\]]+\]',v)
+ assert len(oldvs)==len(newvs),(id,'voice count')
+ for i,(a,b) in enumerate(zip(oldvs,newvs),1):assert controls(a)==controls(b),(id,i,controls(a),controls(b))
+ s=T.wrap(s,r['kind'])
+ checks.append(dict(id=id,voices=len(newvs),effective_controls_identical=True))
+ annotations=' '.join(dict.fromkeys(re.findall(r'ok:[A-Za-z_]+',r['note'])))
+ reason=(annotations+' '+reasons[id]+' | Baseline: '+r['note']).strip()
+ output.append(dict(id=id,en_new=s,reason=reason,en_old=r['en']))
+ rr=dict(r,en=s,note=r['note']+' '+reasons[id])
+ blocks=[x for x in lean.check_rows([rr],T,None) if x['severity']=='BLOCK']
+ assert not blocks,(id,blocks)
+path=R/'audit/v20/fixes.tsv'
+lean.write_tsv(path,output,['id','en_new','reason','en_old'])
+(R/'audit/v20/fix_controls.json').write_text(json.dumps(checks,indent=2),'utf8')
+print('Prepared',len(output),'guarded fixes; per-voice controls and pixel widths checked.')

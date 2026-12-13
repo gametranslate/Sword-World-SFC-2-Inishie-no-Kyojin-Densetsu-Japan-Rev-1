@@ -1,0 +1,62 @@
+{
+  "G019AE5": {
+    "variants": 1,
+    "max_width": 67,
+    "limit": 112
+  },
+  "G020AA2": {
+    "variants": 1,
+    "max_width": 39,
+    "limit": 112
+  },
+  "M00A_01E": {
+    "variants": 4,
+    "max_width": 198,
+    "limit": 216
+  },
+  "M01A_02D": {
+    "variants": 4,
+    "max_width": 209,
+    "limit": 216
+  },
+  "M06F_018": {
+    "variants": 1,
+    "max_width": 171,
+    "limit": 216
+  },
+  "M07C_020": {
+    "variants": 1,
+    "max_width": 199,
+    "limit": 216
+  },
+  "M176_002": {
+    "variants": 1,
+    "max_width": 205,
+    "limit": 216
+  },
+  "M176_004": {
+    "variants": 1,
+    "max_width": 189,
+    "limit": 216
+  },
+  "M1A1_007": {
+    "variants": 1,
+    "max_width": 212,
+    "limit": 216
+  },
+  "M006_010": {
+    "variants": 1,
+    "max_width": 99,
+    "limit": 216
+  },
+  "M01C_009": {
+    "variants": 1,
+    "max_width": 179,
+    "limit": 216
+  },
+  "M17A_001": {
+    "variants": 1,
+    "max_width": 213,
+    "limit": 216
+  }
+}

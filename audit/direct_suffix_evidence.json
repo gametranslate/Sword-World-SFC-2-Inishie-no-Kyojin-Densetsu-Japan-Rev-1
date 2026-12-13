@@ -1,0 +1,9 @@
+{
+  "id": "U03AF84",
+  "caller": "87:A182",
+  "source": "87:AF84",
+  "parent": "U03AF7A",
+  "jp": "所持金[n][c03:1316]作成[c03:1816][c05:02]説明[c05:00]",
+  "en": "Money[n][c03:1316]Create[c03:1816][c05:02]Help[c05:00]",
+  "unchanged_control_only_entry": "87:A69D = 01 01 02 0F; no printable text"
+}

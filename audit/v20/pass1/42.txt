@@ -1,0 +1,333 @@
+M169_002 M169 dialogue
+J 我が神、自由なるファラリスは かんだいでいらっしゃるのでね。 /
+E Our god Falaris, god of freedom, is most generous. /
+M169_003 M169 dialogue
+J おっと。 手荒なマネはよしていただこう。 私はこれでも ちゃんとした契約を結んでいる。 / ファラリスの司祭だというだけで 私を手にかければ、 この闘技場の主催者が だまっていませんぞ。 /
+E Now, no violence. I have a perfectly valid contract here. / If you attack me merely for being a priest of Falaris, the arena's sponsors will not stand for it. /
+M16A_001 M16A dialogue
+J くっ...... デュ、デュナス卿に頼まれたんだ...... おかかえの剣闘士を倒したこの巨人を ひどく憎んでおられたから...... /
+E Ugh... L-Lord Dynas hired me... He hated this giant for defeating his gladiator... /
+M16A_002 M16A dialogue
+J 何か、他にも目的が あるのかもしれんが、 おれは知らん。 ......本当だ! /
+E Maybe he had another motive, but I don't know. ...It's true! /
+M16B_000 M16B dialogue
+J あんたたち、 賭けをするのかい? / 次の戦いは、 (モンスターA)と、 (モンスターB)の 組み合せだ。配当は、 / (モンスターA)が勝てば (??)倍、 (モンスターB)が勝てば (??)倍だ。 /
+E Want to place a bet? / The next match is Monster A against Monster B. The payouts are... / ?? times your stake if Monster A wins, and ?? times your stake if Monster B wins. /
+M16B_001 M16B dialogue
+J 運が良かったな。 ほら、これが配当金だ。 /
+E Lucky you. Here's your payout. /
+M16B_002 M16B dialogue
+J 残念だったな。 またかけてくれよ。 /
+E Bad luck. Come bet again. /
+M16B_003 M16B dialogue
+J 今の戦いのかけりつは、 巨人対剣闘士で2対4だ。 / 巨人が勝ったから、 かけ金は2倍になって 帰ってくることになるな。 / 剣闘士の方は デュナス卿おかかえの つわものだったんだが...... /
+E The last match paid 2 times for the giant and 4 for the gladiator. / The giant won, so bets on him pay double. / The gladiator was one of Lord Dynas's champions, though... /
+M16B_004 M16B dialogue
+J この闘技場を支援している 貴族の1人だよ。 貴賓席に座っている方だ。 /
+E He's one of the nobles supporting this arena. He's seated in the box of honor. /
+M16B_005 M16B dialogue
+J 卿の50さいのたんじょう日を 記念して、 もうすぐトーナメントが 行われることになっているんだ。 /
+E A tournament will be held soon to celebrate his fiftieth birthday. /
+M16C_000 M16C dialogue
+J こんど開催されるトーナメントには、 デュナス卿おかかえの剣闘士の なかでも、一番強いと言われる カザックが出るのさ。 /
+E Kazack is entering the next tournament. They say he's the strongest of Lord Dynas's gladiators. /
+M16D_000 M16D dialogue
+J 闘技場を支援している貴族たちには、 それぞれ おかかえの剣闘士がいるんだ。 / 強い剣闘士を かかえているということは、 その貴族の名声につながるんだぜ。 /
+E Each noble who sponsors the arena has personal gladiators. / Having strong gladiators brings the noble prestige. /
+M16D_001 M16D dialogue
+J さあ、デュナス卿後援の トーナメントが、 いよいよ始まります。 / まずは1回戦、 東から来た冒険者と ほりょの兵士です! /
+E At last, the tournament sponsored by Lord Dynas begins! / Our first-round match: adventurers from the east against captured soldiers! /
+M16D_002 M16D dialogue
+J さて、次なる戦いは 南の半島からきた巨人と、 ミノタウロスです! /
+E Next, the giant from the southern peninsula faces a minotaur! /
+M16D_003 M16D dialogue
+J あの巨人の武器? さあな。デュナス卿の意向で 使わせないことに なってるんじゃないか。 /
+E The giant's weapon? Who knows? Lord Dynas probably ordered that he couldn't use it. /
+M16D_004 M16D dialogue
+J きょうは、2回戦が行われます! 対戦者は 東から来た冒険者と さすらいの剣闘士です! /
+E Today is the second round! Adventurers from the east face wandering gladiators! /
+M16D_005 M16D dialogue
+J さて、次なる戦いは 南の半島からきた巨人と、 アイアンゴーレムです! /
+E Next, the giant from the southern peninsula faces an iron golem! /
+M16D_006 M16D dialogue
+J きょうは、準決勝が行われます! 対戦者は 東から来た冒険者と 剣闘士です! /
+E Today we hold the semifinals! Adventurers from the east face gladiators! /
+M16D_007 M16D dialogue
+J さて、準決勝の次なる戦いは 南の半島からきた巨人と、 バジリスクです! /
+E In the next semifinal, the giant from the southern peninsula faces a basilisk! /
+M16D_008 M16D dialogue
+J いよいよ、決勝戦が行われます! 対戦者は 東から来た冒険者と カザックです! /
+E At last, the final! Adventurers from the east face Kazack! /
+M16D_009 M16D dialogue
+J さて、決勝戦の次なる戦いは 南の半島からきた巨人と、 剣闘士です! /
+E In our next final, the giant from the southern peninsula faces gladiators! /
+M16D_00A M16D dialogue
+J 東から来た冒険者、 [c19:00]の一行が みごと勝利しました! / ......さて、今回のトーナメントでは、 優勝者に対して、 10000ガメルもの賞金が もらえるのですが...... /
+E The eastern adventurers led by [c19:00] have won a splendid victory! / Now, the champions of this tournament receive a prize of 10,000 Gamel... /
+M16D_00B M16D dialogue
+J 何ですって? かまわないんですか、デュナス様? /
+E What? Is that acceptable, Lord Dynas? /
+M16D_00C M16D dialogue
+J そして、もう1人の優勝者、 ドゥーデントの巨人には、 自由があたえられます! /
+E And our other champion, the giant of Dudent, is granted his freedom! /
+M16D_00D M16D dialogue
+J 優勝者である ドゥーデントの巨人には、 自由があたえられます! /
+E The champion, the giant of Dudent, is granted his freedom! /
+M16D_011 M16D dialogue
+J ドゥーデントの巨人も 優勝しているので、 その必要はありません。 賞金をもらったらどうですか? /
+E There's no need. The giant of Dudent has also won his division. Why not take the prize money? /
+M16E_000 M16E dialogue
+J 勇敢な者たちよ。 受け取るがいい。 /
+E Brave warriors. Accept this. /
+M16E_001 M16E dialogue
+J ......まあ、いいだろう。 認めよう。 /
+E ...Very well. I approve. /
+M16E_002 M16E dialogue
+J ......仕方あるまい。 認めよう。 /
+E ...It cannot be helped. I approve. /
+M16F_000 M16F dialogue
+J 何だと。 じゃまするんなら、 ようしゃしないぞ! /
+E What!? Get in our way, and we won't show mercy! /
+M16F_001 M16F dialogue
+J きさまら、何者だ!! 何しにきやがった! /
+E Who the hell are you!? What do you want!? /
+M16F_002 M16F dialogue
+J しゃらくせぇ! やっちまえ!! /
+E Enough nonsense! Get them! /
+M16F_003 M16F dialogue
+J 侵入者だ! 生かして返すな!! /
+E Intruders! Don't let them leave alive! /
+M170_000 M170 dialogue
+J ううっ...... /
+E Ugh... /
+M170_001 M170 dialogue
+J うう......いけない...... 外の世界の者は......(ガクッ) /
+E Ugh... You mustn't... People from outside... (Collapses.) /
+M170_002 M170 dialogue
+J 先ほどはどうもありがとう。 おかげで命びろいしました。 /
+E Thank you for earlier. You saved my life. /
+M170_003 M170 dialogue
+J デンデルガの村の使いで来たと言えば、 村長はわかってくれるはずです。 ただ...... /
+E Tell the Village Elder you're messengers from Denderga, and he should understand. But... /
+M170_004 M170 dialogue
+J 村長は、かなり耳が遠いんです。 ですから、 ゆっくり話しかけてください。 /
+E He's very hard of hearing. Please speak slowly. /
+M170_009 M170 dialogue
+J 外の世界とつながる道ができた時、 おれたちは期待した。 彼らと、うまくやっていけるのでは ないかって...... / でも、その期待は裏切られてしまった。 「優しき巨人」様の決定は やっぱり正しいんだろう。 /
+E When the road to the outside world opened, we had hopes. Perhaps we could live in harmony with them... / But those hopes were betrayed. The Gentle Giant's decision must be right. /
+M171_000 M171 dialogue
+J 待て! 外から来た侵略者どもめ。 きさまらを通すわけにはいかん! /
+E Halt! Invaders from the outside world! You may not pass! /
+M171_001 M171 dialogue
+J おお、アッデンじゃないか? 好意には感謝する。 だが、外の世界の者を 入れるわけにはいかない。 / あとのめんどうはおれが見る。 立ち去ってくれ。 /
+E Oh, isn't that Adden? I appreciate your kindness, but we cannot admit outsiders. / I'll take care of him from here. Please leave. /
+M171_002 M171 dialogue
+J ちょっと待ってくれ。 「地を裂く剣」様を知っているのか? それに、そちらの人は [c19:00]というのか? /
+E Wait. You know Earthcleaver? And is this person called [c19:00]? /
+M171_003 M171 dialogue
+J なんと! あなたがたが、 「地を裂く剣」様を 救ってくださった [c19:00]さんたちだったのか。 / 「地を裂く剣」様は、あなたがたを みずからの友だと言っておられた。 あの方の友であれば、 我々は礼をもってかんげいします。 / さっきは失礼しました。 どうぞ、我らの村においでください。 /
+E What!? You're [c19:00] and the companions who saved Earthcleaver! / Earthcleaver spoke of you as his friends. Any friend of his will be welcomed with respect. / Forgive my earlier rudeness. Please enter our village. /
+M171_004 M171 dialogue
+J 「地を裂く剣」様の友は、 我らの友。 ゆっくりしていってください。 /
+E Earthcleaver's friends are our friends. Please make yourselves at home. /
+M172_000 M172 dialogue
+J 外の世界から来たんですね。 あなたたちが、 村の仲間を助けてくれたとか? /
+E You're from the outside world. I hear you saved one of our villagers? /
+M172_001 M172 dialogue
+J 北の街から来た侵略者に この村はおそわれたんです。 あいつらは村の財宝を略奪すると 帰って行ったんですが...... / 一部の者が残って、 このあたりで悪さをはたらいている。 実は、きのうもそいつらがやってきて、 村の長をさらってしまったんです。 /
+E Invaders from the northern city attacked us. Most left after plundering our treasures... / But some remained and have been causing trouble nearby. Just yesterday, they kidnapped our elder. /
+M172_002 M172 dialogue
+J はい。 どうでしょう、お礼はいたしますから、 長を助け出してはもらえますまいか? / このようなことを、 頼めた筋合いではないのですが...... /
+E Yes. Would you rescue him? We will reward you. / I know we have little right to ask this of you... /
+M172_003 M172 dialogue
+J そうですか......残念です。 /
+E I see... That's unfortunate. /
+M172_005 M172 dialogue
+J たぶん、この村から東に 少し行ったところにある 洞窟でしょう。 / そのあたりで、奴らを 見かけたことがあります。 /
+E Probably the cave a short distance east of this village. / We've seen them around there. /
+M172_006 M172 dialogue
+J おお、村長! あなたたちが 助けてくださったんだね! これはほんの気持ちです。 受け取ってください。 /
+E Elder! You rescued him! This is a small token of our thanks. Please accept it. /
+M172_00F M172 dialogue
+J 多くの村人が この前の侵略に傷ついている。 わしの友も、友の友も、 殺されてしまった...... /
+E Many villagers were wounded in the invasion. My friend, and my friend's friend, were killed... /
+M173_000 M173 dialogue
+J 山賊たちが村長をさらったのは、 きっとドゥーテントに伝わる 「歌」が目当てでしょう。 そのことをしつこくたずねていたから。 /
+E The bandits probably kidnapped the elder for the song passed down in Dudent. They kept asking about it. /
+M173_001 M173 dialogue
+J そうです。 ツンゼムとロイモン、 そしてこのデンデルガの村に 代々伝わっている3つの歌詞です。 /
+E Yes. Three sets of lyrics passed down in Tsunzem, Roimon, and our own Denderga. /
+M173_002 M173 dialogue
+J その内容は村長しか知らないんです。 /
+E Only the Village Elder knows the words. /
+M173_003 M173 dialogue
+J さあ......3つの歌詞を合わせると、 財宝のありかがわかる...... とか言う人もいるけど、 たぶんウソでしょうね。 /
+E Well... Some say combining the three verses reveals the location of treasure... But that's probably just a story. /
+M173_009 M173 dialogue
+J 「地を裂く剣」様の客人だから、 おれたちは君たちをかんげいするよ。 /
+E You're Earthcleaver's guests, so we welcome you. /
+M173_00A M173 dialogue
+J 外の世界では かたちのない神様を信仰してるって 本当なの? /
+E Is it true that people in the outside world worship gods without physical form? /
+M174_000 M174 dialogue
+J はあ? 何ですかな? /
+E Eh? What is it? /
+M174_001 M174 dialogue
+J はあ? 何とおっしゃったのかな? /
+E Eh? What did you say? /
+M174_002 M174 dialogue
+J わしは デンデルガの村長じゃ。 /
+E I am the elder of Denderga. /
+M174_003 M174 dialogue
+J そうですかあああ ありがとう ございますううううううう。 /
+E Is that sooo? Thank you very muuuch! /
+M174_004 M174 dialogue
+J どうもありがとう。 何とお礼をもうしあげたらよいか...... / これは村に伝わる品じゃが、 何かのお役に立つかどうか...... どうぞ受け取ってくだされ。 /
+E Thank you. I hardly know how to express my gratitude... / This has been passed down in our village. Perhaps it will be useful... Please accept it. /
+M174_005 M174 dialogue
+J あいつらは、この村に伝わる歌詞を 知りたがっておりました。 /
+E They wanted to know the words of our village's song. /
+M174_006 M174 dialogue
+J さよう。我がデンデルガと、 ツンデム、ロイモンという 3つの村の村長に、 代々語りつがれておるのです。 /
+E Indeed. They are handed down through the elders of three villages: Denderga, Tsunzem, and Roimon. /
+M174_007 M174 dialogue
+J あ〜、ちょっと待ってくだされ。 すぐには思い出せんのでな。 え〜っと...... /
+E Ah, give me a moment. I can't recall them at once. Let's see... /
+M174_008 M174 dialogue
+J おお、そうじゃそうじゃ。 このような内容です。 / 「はるか昔、 我らがドゥーデントの地をおそいし、 邪悪なる者どもあり...... /
+E Ah yes, that's it. The words go like this. / "Long ago, evil ones descended upon our land of Dudent..." /
+M174_009 M174 dialogue
+J ......かんたんに言うと、ですな。 かつてこのドゥーデントに、 外の世界からの侵略者が 攻めこんできたのです。 / 彼らは、魔力のこもった武器によって 何人もの巨人を倒した。 / しかし、我らがあるじである 「優しき巨人」のかつやくによって 侵略者どもは打ち倒された......と、 言ってしまえばそんな内容です。 /
+E ...To put it simply, invaders from the outside world once attacked Dudent. / They slew many giants with enchanted weapons. / But our lord, the Gentle Giant, defeated the invaders... That's the gist of it. /
+M174_00A M174 dialogue
+J ......さあ。ただ、 3つの村に伝わる歌詞を合わせると、 かつての戦いの時に 侵略者どもが持っていた、 / 「巨人殺しの魔剣」を封じた 迷宮の場所がわかるという うわさがあります。 それを信じたんではありませんかな。 /
+E ...Who knows? There is a rumor that combining the three villages' verses reveals where a certain labyrinth lies... / The labyrinth where the invaders' Giant-Slaying Sword was sealed after that ancient battle. Perhaps they believed it. /
+M174_00B M174 dialogue
+J さあ、どうでしょうか。 あってもふしぎはありませんが、 うわさですからなあ...... /
+E Who can say? It wouldn't surprise me, but it's only a rumor... /
+M174_00C M174 dialogue
+J それはだいじょうぶでしょう。 あなたがたは我々のおんじん、 そして「地を裂く剣」様の友。 / ツンゼム、ロイモンの村長にも、 あなたたちのことは 伝わっているはずです。 /
+E That should be fine. You are our benefactors and friends of Earthcleaver. / The elders of Tsunzem and Roimon should already have heard about you. /
+M174_00D M174 dialogue
+J わしの知っているのはそれだけじゃ。 /
+E That's all I know. /
+M174_00E M174 dialogue
+J 歌詞は集められましたか? /
+E Have you gathered the verses? /
+M174_012 M174 dialogue
+J このデンデルガの村は、 もっと南の方に場所を移します。 / 巨人たちに守られて、 閉ざされた世界のなかで、 我々、ドゥーデントの民は 生きてゆきます。 / 侵略を受けたことから立ち直るには、 かなりの時間がかかるでしょうが。 /
+E Our village of Denderga will move farther south. / We people of Dudent will live in a closed world, protected by the giants. / It will take a long time to recover from the invasion. /
+M175_000 M175 dialogue
+J 外の世界の奴らだな。 このツンゼムを荒らしにきたのか! /
+E Outsiders! Have you come to ravage Tsunzem!? /
+M175_001 M175 dialogue
+J なんと! まさか、 あなたが[c19:00]様か? /
+E What!? Could you be [c19:00]? /
+M175_002 M175 dialogue
+J 「地を裂く剣」様から 話は聞いております。 私に聞きたいことがおありとか? なんなりとおたずねくだされ。 /
+E Earthcleaver told us about you. You have something to ask me? Please, ask anything. /
+M175_003 M175 dialogue
+J 歌詞? ああ、知っております。 本来なら、村長以外の者には 秘密とされているのですが...... / あなたがたは「地を裂く剣」様の友、 お教えしましょう。 /
+E The lyrics? Yes, I know them. Normally, they're kept secret from everyone except the elder... / But you're Earthcleaver's friends. I will tell you. /
+M175_004 M175 dialogue
+J もとより、 それほどややこしいものでは ありませんよ。 / 「そこには何がある? かつての戦いで得た いまわしき数々の力がある / それはどこにある? 血の色の滝の向こうにある」 ......以上です。 /
+E They aren't particularly complicated. / "What lies there? Dreadful powers gained in battles long ago. / Where do they lie? Beyond the blood-red waterfall." That's all. /
+M175_005 M175 dialogue
+J そうなのですか? 私も、 他の村の歌詞は知りませんからな。 /
+E Is that so? I don't know the other villages' verses myself. /
+M175_006 M175 dialogue
+J さあ。歌詞の意味については よく知らんのです。 /
+E I'm afraid I don't know much about what the words mean. /
+M175_007 M175 dialogue
+J さあ......そのような滝は知りません。 /
+E Well... I know of no waterfall like that. /
+M175_008 M175 dialogue
+J 私の知っているのはそれだけです。 /
+E That's everything I know. /
+M176_000 M176 dialogue
+J [c19:00]......おお、 これは失礼しました。 「地を裂く剣」様より、 あなたのことはうかがっています。 / 私に聞きたいこと......とは? /
+E [c19:00]... Oh, forgive me. Earthcleaver has told me of you. / What did you wish to ask? /
+M176_001 M176 dialogue
+J あの歌詞を? う〜む、 あれは村長だけに伝えられる、 秘密の詞なのだが...... / 「地を裂く剣」様の友とあっては 仕方がない。 お教えしましょう。 /
+E Those lyrics? Hmm. They're secret words passed down only to the Village Elder... / But since you're Earthcleaver's friends, I will tell you. /
+M176_002 M176 dialogue
+J このわしに伝えられたのは、 こんな内容です。 「日のしずむ峡谷、幻によりて それを封じる」 /
+E The words entrusted to me are these: "In the valley where the sun sets, an illusion seals it away." /
+M176_003 M176 dialogue
+J はあ? そうですが...... /
+E Eh? Yes, but... /
+M176_004 M176 dialogue
+J ああ、デンデルガの西の方は、 いちおう峡谷になっていますが...... /
+E Well, there is a valley west of Denderga... /
+M176_005 M176 dialogue
+J わしの知っているのはそれだけです。 /
+E That is all I know. /
+M177_000 M177 dialogue
+J ......そうだ。 /
+E ...Yes. /
+M177_001 M177 dialogue
+J ............ おれは、パルマーの村から来た。 /
+E ...I came from Palmar's village. /
+M177_002 M177 dialogue
+J 自由人だと......? ただのバカモノだ。 道を造ったばっかりに、 争いがおこることもある。 / おれは、 ロマールからこのドゥーデントに 道を造る工事にさんかしてたんだ。 そして、 / この国が侵略されるありさまも 見てきた。 だから、おれたちのしたことが どれほどの / わざわいを引き起こしたのか 思い知ってるんだよ! だから、 もうパルマーにはもどらない...... /
+E Freemen...? Just fools. Building roads can bring conflict. / I helped build the road from Romarl to Dudent. And... / I saw this country invaded. I know just how much... / suffering our work caused! That's why I'll never return to Palmar... /
+M177_006 M177 dialogue
+J あんたたちは? 助けにきてくれたのか? /
+E Who are you? Have you come to rescue us? /
+M177_007 M177 dialogue
+J パーミア? あの娘なら、 パルマーの村にいるんじゃないのか? /
+E Parmia? Isn't she in Palmar's village? /
+M177_008 M177 dialogue
+J いかにも、 我々はパルマーの者だ。 ドゥーデントにいたんだが、 逃げてきたんだ。 /
+E Yes, we're from Palmar. We were in Dudent, but fled. /
+M177_009 M177 dialogue
+J ドゥーデントから 逃げだそうとしたところを、 西からやってきた巨人たちに 捕まってしまったんだ。 /
+E While trying to escape Dudent, we were caught by giants coming from the west. /
+M177_00A M177 dialogue
+J ドゥーデントの巨人は、 恐ろしいことをたくらんでいるんだ。 /
+E The giants of Dudent are plotting something terrible. /
+M177_00B M177 dialogue
+J ドゥーデントの巨人たちの中で、 もっとも偉大だとされている 「墜とされし巨人」という 巨人がいるんだ。 / そいつは、外の世界の人間を使って 生けにえの儀式を 行おうとしているんだ。 / 連れ去られたパルマーの村人たちは、 たぶんその生けにえに...... /
+E There is a giant called the Fallen Giant, regarded as the greatest of Dudent's giants. / He intends to perform a sacrificial ritual using humans from the outside world. / The villagers taken from Palmar will probably be the sacrifices... /
+M177_00C M177 dialogue
+J 「墜とされし巨人」は、はるかな昔、 神に近いほどの力を持っていたそうだ。 だが、彼は自分の力をほこるあまり、 みずからが神になろうとした。 / それを知った至高神ファリスは、 彼の力を奪ってしまったという...... / 「墜とされし巨人」は、 その失われた力を、 生けにえの儀式によって 取りもどそうとしているらしい。 / そして、外の世界の者たちを 滅ぼそうというんだ......! / おれたちは、 ロマールからドゥーデントに至る道を 造った。 / だが、そのせいでドゥーデントは ロマールの軍隊に侵略されてしまった。 おれたちの造った道が、 / わざわいの原因と なってしまったんだ...... 道は人々の交流をうながすが、 時に争いの原因ともなる。 / だから、「自由人たちの街道」を 分断しようとする ドゥーデントの計画に さんせいしてたんだ。 / だが、 「墜とされし巨人」を始めとする 一部の巨人が、そんな恐ろしいことを たくらんでいたなんて...... /
+E Long ago, the Fallen Giant supposedly possessed power close to that of a god. Pride in his strength led him to try to become a god himself. / When Falis, the supreme god, learned of this, he stripped away the giant's power... / The Fallen Giant apparently intends to regain that power through the sacrificial ritual. / Then he means to destroy everyone in the outside world...! / We built the road from Romarl to Dudent. / But because of it, Romarl's army invaded Dudent. Our road... / became the source of disaster. Roads encourage exchange between people, but they can also bring conflict. / That's why we supported Dudent's plan to sever the Freeman's Road. / But we never imagined that the Fallen Giant and some of the others were planning something so terrible... /
+M177_00E M177 dialogue
+J おれたちは、 パルマーの村にもどっているよ。 村の様子が気がかりだから...... /
+E We'll return to Palmar's village. We're worried about what's happened there... /
+M177_012 M177 dialogue
+J 君たちは、 パルマーの手記を借りるために オランから旅をしてきたんだって? /
+E I hear you traveled from Oran to borrow Palmar's journal? /
+M177_013 M177 dialogue
+J 何のために、オラン王が そんな物を欲しがっているか 考えたことはあるか? /
+E Have you considered why the king of Oran wants it? /
+M177_014 M177 dialogue
+J 我々、自由人のまつえいは、 大陸の各地にちらばって、 現在も道を造り続けている。 / その仲間の1人から聞いたんだが、 オランは今、 ひょっとしたら戦争に 巻きこまれるかもしれないんだろう。 /
+E We descendants of the freemen are scattered across the continent, still building roads. / One of our fellows told me Oran might soon be drawn into a war. /
+M177_015 M177 dialogue
+J オランからプリシス間の街道は、 ほとんど整備されていない。 / オラン王は、 パルマーの記した技術をもって 街道を整備するつもりじゃないのか。 /
+E The road between Oran and Prisis is barely developed. / Doesn't Oran's king intend to improve it using the techniques in Palmar's writings? /
+M177_016 M177 dialogue
+J そうだ。 国境の街道を整備して、 大軍を送りこむつもりなんだ。 そうは思わないのか? /
+E Exactly. He plans to improve the border roads and send in a great army. Don't you think? /
+M177_017 M177 dialogue
+J そうと気付いてて、 あんたはオラン王に 秘宝をとどけるのか? / 自分のする事が、 大きな戦いにつながると知りながら! /
+E Knowing that, will you still deliver the treasure to Oran's king? / Even knowing your actions will lead to a great war!? /
+M177_018 M177 dialogue
+J 騎士の使命だって? / 戦いに巻きこまれて死んでゆく 人々の生命よりも 騎士の名誉とやらが大事なら、 パルマーの秘宝を持ち帰るがいいさ。 /
+E A knight's mission? / If a knight's honor matters more than the lives of people who will die in that war, then take Palmar's treasure home. /
+M178_000 M178 dialogue
+J 我は、いまわしき剣を守る者...... /
+E I am the guardian of the accursed sword... /
+M178_001 M178 dialogue
+J その剣を置いて、 すぐに立ち去るがいい...... /
+E Put down that sword and leave at once... /
+M179_000 M179 dialogue
+J さっき急病で行き倒れた娘さんが 運びこまれていたが、 だいじょうぶかな? /
+E A young woman who collapsed from sudden illness was just carried in. Will she be all right? /
+M179_001 M179 dialogue
+J 最近、レイドの路上に、 死体がひんぱんに 転がっているのだそうですよ。 ぶっそうな世の中になりましたな。 /
+E I hear bodies have been turning up on Reid's streets lately. These are dangerous times. /
+M179_002 M179 dialogue
+J ああ。あの2人ねぇ。 宿に入って来た時から、 なんだか周囲をけいかいしていたな。 /
+E Ah, those two. They seemed wary of their surroundings from the moment they arrived. /

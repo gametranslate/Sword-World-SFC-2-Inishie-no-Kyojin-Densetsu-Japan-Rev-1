@@ -1,0 +1,481 @@
+M00F_00E M00F dialogue
+J 見ろよ、これ! /
+  variant2: 見て、これ! /
+  variant3: 見てください、これ! /
+E Look at this! /
+  variant2: Take a look! /
+  variant3: Look => Please look
+M00F_00F M00F dialogue
+J なんだ、これは? /
+  variant2: なによ、これは? /
+  variant3: なんです、これは? /
+  variant4: なんじゃ、これは? /
+E What is this? /
+  variant2: What's this supposed to be? /
+  variant3: What might this be? /
+  variant4: What have we here? /
+M00F_010 M00F dialogue
+J たぶん、 ツルハシだと思うんだが、 かんじんの金属の部分が、 ボロボロになってるんだ。 /
+  variant2: たぶん、 ツルハシだと思うんだけど、 かんじんの金属の部分が、 ボロボロになってるの。 /
+  variant3: たぶん、 ツルハシだと思うんですが、 かんじんの金属の部分が、 ボロボロになってるんです。 /
+  variant4: ボロボロになってるんだ。 => ボロボロになってるんじゃ。
+E I think it's a pickaxe, but the metal part's falling to pieces. /
+  variant2: It looks like a pickaxe, but the metal part is crumbling. /
+  variant3: I believe this is a pickaxe, but the essential metal part has disintegrated. /
+  variant4: I think it's a pickaxe, but its metal head has crumbled away. /
+M00F_011 M00F dialogue
+J 奥にいる怪物のしわざか? /
+  variant2: 奥にいる怪物のしわざ? /
+  variant3: 奥にいる怪物のしわざですか? /
+E Did the monster farther in do this, then? /
+  variant2: this, then? => this?
+  variant3: then? => perhaps?
+M00F_012 M00F dialogue
+J たぶん、そうだろう。 /
+  variant2: たぶん、そうよ。 /
+  variant3: たぶん、そうですよ。 /
+E Probably. /
+  variant2: I think so. /
+  variant3: That seems likely. /
+M00F_013 M00F dialogue
+J あの黒いのが、 そうじゃないか? /
+  variant2: あの黒いのが、 そうじゃない? /
+  variant3: あの黒いのが、 そうじゃないですか? /
+E Isn't that black thing the monster we're after? /
+  variant2: monster we're after? => monster?
+  variant3: we're after? => in question?
+M00F_014 M00F dialogue
+J ヤードが言ってた通りだ。 気持ちの悪い奴め。 /
+  variant2: ヤードが言ってた通りだわ。 気持ちの悪い奴ね。 /
+  variant3: ヤードが言ってた通りですね。 気持ちの悪い奴ですね。 /
+  variant4: ヤードが言ってた通りじゃ。 気持ちの悪い奴め。 /
+E Just like Yard said. What a disgusting thing. /
+  variant2: It's exactly as Yard said. What a revolting creature. /
+  variant3: It is just as Yard described. A most unpleasant creature. /
+  variant4: Just like => It is as; said. => described.
+M00F_015 M00F dialogue
+J あの怪物は、確か...... /
+E That monster... I think it's... /
+M00F_016 M00F dialogue
+J 考え込んでるヒマはないぞ! / .........来た! /
+  variant2: 考え込んでるヒマはないわよ! / .........来たわ! /
+  variant3: 考え込んでるヒマはないですよ! / .........来た! /
+E No time to stand around thinking! / Here it comes! /
+  variant2: There's no time to think about it! / Look, here it comes! /
+  variant3: We have no time to contemplate it! / Here it comes! /
+M00F_01A M00F dialogue
+J おまえたちは?! /
+  variant2: あなたたちは?! /
+E You lot?! /
+  variant2: You people?! /
+M00F_01B M00F dialogue
+J 人間そっくりに化けるなんて、 何て奴だ! /
+  variant2: 何て奴だ! => 何て奴なの!
+  variant3: 何て奴だ! => 何て奴じゃ!
+E It can disguise itself as a human! /
+  variant2: It can look exactly like a human! /
+  variant3: It takes on a perfect human form! /
+M00F_01C M00F dialogue
+J これは、確か シングとかいう魔法生物だ。 古代王国期にすてられたものが 野性化したものだと聞いている。 /
+  variant2: これは、確か シングとかいう魔法生物だわ。 古代王国期にすてられたものが 野性化したものだと聞いているわ。 /
+  variant3: これは、確か シングとかいう魔法生物です。 古代王国期にすてられたものが 野性化したものだと聞いています。 /
+  variant4: シングとかいう魔法生物だ。 => シングとかいう魔法生物じゃ。
+E That's a magical creature called a Thing. I've heard they were abandoned in the ancient kingdom's age and went wild. /
+  variant2: That's => I think it's; I've heard => They say; in => during; kingdom's age => kingdom; went => became
+  variant3: That's => This is; called => known as; I've heard => I understand; age => era;  => subsequently; wild. => feral.
+  variant4: That's a => A; creature => being; Thing. => Thing, I believe.
+M00F_01D M00F dialogue
+J もしかすると、 宿にいるヤードも こいつらの仲間なんじゃないか? /
+  variant2: もしかすると、 宿にいるヤードも こいつらの仲間なんじゃない? /
+  variant3: もしかすると、 宿にいるヤードも こいつらの仲間なんじゃないですか? /
+E Could Yard at the inn be one of them too? /
+  variant2: them too? => them?
+  variant3: too? => as well?
+M00F_01E M00F dialogue
+J やっぱり、 シングの仲間だったんだな! /
+  variant2: やっぱり、 シングの仲間だったのね! /
+E So it really was another Thing! /
+  variant2: So it was one of the Things after all! /
+M00F_01F M00F dialogue
+J 大変なんだ! 上がらせてもらうよ! /
+  variant2: 大変なの! 上がらせてもらうわよ! /
+  variant3: 大変なんです! 上がらせてもらいますよ! /
+  variant4: 大変なんだ! => 大変なんじゃ!
+E It's an emergency! We're coming upstairs! /
+  variant2: Something terrible's happened! Let us upstairs! /
+  variant3: It's => This is; We're coming => Please allow us
+  variant4: It's an emergency! => There is urgent trouble!
+M00F_020 M00F dialogue
+J いえ、何でもありません。 /
+E No, it's nothing. /
+M00F_021 M00F dialogue
+J どうも、すいません。 /
+E We're very sorry. /
+M00F_022 M00F dialogue
+J おれたちのどこが、 強盗に見えるんだよ。 /
+  variant2: 私たちのどこが、 強盗に見えるのよ。 /
+  variant3: 私たちのどこが、 強盗に見えるんです。 /
+  variant4: わしたちのどこが、 強盗に見えるんじゃ。 /
+E What about us looks like a bunch of robbers? /
+  variant2: What about us makes you think we're robbers? /
+  variant3: looks => makes us look; a bunch of => 
+  variant4: What about us suggests that we are robbers? /
+M00F_023 M00F dialogue
+J 顔だろ? /
+  variant2: 顔でしょう? /
+E Our faces, probably? /
+  variant2: Perhaps it's our faces? /
+M00F_024 M00F dialogue
+J あ、いえ。 /
+E Ah, no. /
+M00F_025 M00F dialogue
+J あ、いや、その...... 失礼しましたー! /
+E Oh, no, well... Excuse us! /
+M00F_026 M00F dialogue
+J シングの外見が どんなに人間そっくりでも、 センスオーラで調べれば、 必ずちがいがあるはずだ。 /
+  variant2: 必ずちがいがあるはずだ。 => 必ずちがいがあるはずよ。
+  variant3: 必ずちがいがあるはずだ。 => 必ずちがいがあるはずです。
+  variant4: 必ずちがいがあるはずだ。 => 必ずちがいがあるはずじゃ。
+E No matter how human a Thing looks, Sense Aura ought to reveal a difference. /
+  variant2: Even if a Thing looks perfectly human, Sense Aura should show something different. /
+  variant3: However closely a Thing resembles a human, Sense Aura should reveal a difference. /
+  variant4: However human a Thing appears, Sense Aura must reveal its true nature. /
+M00F_027 M00F dialogue
+J これは! おまえが、シングだな! /
+  variant2: これは! おまえが、シングなのね! /
+E This aura! You're a Thing! /
+  variant2: You're a => So you're the
+M00F_028 M00F dialogue
+J この人は、ちがうみたいだ。 /
+  variant2: この人は、ちがうみたいだわ。 /
+  variant3: この人は、ちがうみたいです。 /
+  variant4: この人は、ちがうみたいじゃ。 /
+E This person doesn't seem to be one. /
+  variant2: This person seems different. /
+  variant3: This person does not appear to be a Thing. /
+  variant4: This one seems innocent. /
+M00F_029 M00F dialogue
+J そうか...... どうも失礼しました。 /
+E I see... Please forgive us. /
+M00F_02A M00F dialogue
+J まだ帰るには早いぞ。 /
+  variant2: まだ帰るには早いわよ。 /
+  variant3: まだ帰るには早いですよ。 /
+E Too early to leave yet. /
+  variant2: We shouldn't leave just yet. /
+  variant3: It is still too soon to leave. /
+M00F_02B M00F dialogue
+J 2階へ逃げたぞ。 追いかけよう。 /
+  variant2: 2階へ逃げたわ。 追いかけましょう。 /
+  variant3: 2階へ逃げました。 追いかけましょう。 /
+E It fled upstairs! Let's follow it. /
+  variant2: It ran up to the second floor! We should pursue it. /
+  variant3: It escaped to the second floor! We should pursue it. /
+M010_000 M010 dialogue
+J やれやれ...... /
+E Good grief... /
+M010_001 M010 dialogue
+J うーん......むにゃむにゃ まだ夜明け前じゃないか。 /
+  variant2: まだ夜明け前じゃないか。 => まだ夜明け前じゃないの。
+  variant3: まだ夜明け前じゃないか。 => まだ夜明け前じゃないですか。
+E Mmm... Zzz... It's not even dawn yet, is it? /
+  variant2: is it? => you know?
+  variant3: it? => it now?
+M010_002 M010 dialogue
+J とにかく行ってみよう。 /
+  variant2: とにかく行ってみましょう。 /
+E Let's go and see, anyway. /
+  variant2: We should take a look regardless. /
+M010_003 M010 dialogue
+J もう少し、くわしく話して もらえませんか? /
+E Could you explain in a little more detail? /
+M010_004 M010 dialogue
+J 黒こげになって? /
+E Burned to a crisp? /
+M010_005 M010 dialogue
+J ファイアボールの呪文 かもしれない...... /
+E It could have been a Fireball spell... /
+M010_006 M010 dialogue
+J 鍵は閉まっていたんだな? /
+  variant2: 鍵は閉まっていたのね? /
+  variant3: 鍵は閉まっていたんですね? /
+E The door was locked, right? /
+  variant2: right? => wasn't it?
+  variant3: right? => is that correct?
+M010_007 M010 dialogue
+J じゃあ、密室というわけか...... /
+  variant2: じゃあ、密室というわけね...... /
+  variant3: じゃあ、密室というわけですか...... /
+E So it was a locked room... /
+  variant2: A locked room, then... /
+  variant3: So the room was sealed from within... /
+M010_008 M010 dialogue
+J ちょっと現場を見せてください。 /
+E Please let us examine the scene. /
+M010_009 M010 dialogue
+J どの辺から聞こえてきたんです? /
+E Where did the sound come from? /
+M010_00A M010 dialogue
+J 黒こげになって死んでいる...... /
+  variant2: 黒こげになって死んでいるわ...... /
+E Burned to death... /
+  variant2: Burned => Oh, burned
+M010_00B M010 dialogue
+J やはり、 どうみてもファイアボールの呪文を かけられたんだろう。 /
+  variant2: かけられたんだろう。 => かけられたんでしょう。
+E It certainly looks like a Fireball spell. /
+  variant2: It does appear to have been a Fireball spell. /
+M010_00C M010 dialogue
+J ...ということは、 犯人は魔法使いだろうか? /
+  variant2: ...ということは、 犯人は魔法使いかしら? /
+  variant3: ...ということは、 犯人は魔法使いでしょうか? /
+E Then is the killer a mage? /
+  variant2: is => could;  => be
+  variant3: Then might the culprit be a magic user? /
+M010_00D M010 dialogue
+J そこでおれを見ないでくれ。 きのうの夜はずっと、 おまえたちと いっしょだっただろう? /
+  variant2: そこで私を見ないでよ。 きのうの夜はずっと、 あなたたちと いっしょだったでしょう? /
+  variant3: そこで私を見ないでください。 きのうの夜はずっと、 あなたたちと いっしょだったでしょう? /
+  variant4: そこでおれを見ないでくれ。 => そこでわしを見ないでくれ。
+E Don't look at me! I was with you lot all last night, wasn't I? /
+  variant2: Stop looking at me! I was with all of you all last night, remember? /
+  variant3: Don't => Please don't;  => all of; lot => ; wasn't I? => remember?
+M010_00E M010 dialogue
+J タックさん。 確か、あんたは 魔法が使えるんだったね。 /
+  variant2: タックさん。 確か、あなたは 魔法が使えるんだったわね。 /
+  variant3: タックさん。 確か、あなたは 魔法が使えるんでしたね。 /
+E Tack, you can use magic, can't you? /
+  variant2: can't you? => isn't that right?
+  variant3: can't you? => if I recall correctly?
+M010_00F M010 dialogue
+J ケルヴィンさんは、 黒こげになって殺されてたんだ。 どうやら、ファイアボールの呪文で 殺されたらしいな。 /
+  variant2: ケルヴィンさんは、 黒こげになって殺されてたのよ。 どうやら、ファイアボールの呪文で 殺されたらしいわね。 /
+  variant3: ケルヴィンさんは、 黒こげになって殺されてたんです。 どうやら、ファイアボールの呪文で 殺されたらしいですね。 /
+  variant4: 黒こげになって殺されてたんだ。 => 黒こげになって殺されてたんじゃ。
+E Kelvin was burned to death. Looks like a Fireball killed him. /
+  variant2: Kelvin was killed, burned to a crisp. It seems he was killed with Fireball. /
+  variant3: Kelvin's body was burned black. He appears to have been killed by a Fireball spell. /
+  variant4: burned to death. => found charred and dead.
+M010_010 M010 dialogue
+J いや。 そういうわけじゃないが...... /
+  variant2: いえ。 そういうわけじゃ...... /
+E No. That's not what I meant... /
+  variant2: No, no. That's not... /
+M010_011 M010 dialogue
+J 何だって! /
+  variant2: 何ですって! /
+E What?! /
+  variant2: What did you say?! /
+M010_012 M010 dialogue
+J ......ん? このシキモノが どうも気になるな。 /
+  variant2: どうも気になるな。 => どうも気になるわね。
+  variant3: どうも気になるな。 => どうも気になりますね。
+E Hmm...? Something about this rug bothers me. /
+  variant2: Hmm...? This rug seems odd somehow. /
+  variant3: Hmm...? There is something suspicious about this rug. /
+M010_013 M010 dialogue
+J まさか。 よしてくれよ。 /
+  variant2: まさか。 よしてよ。 /
+  variant3: まさか。 よしてくださいよ。 /
+E Surely not. Don't say that, come on. /
+  variant2: that, come on. => that.
+  variant3: come on. => please.
+M010_014 M010 dialogue
+J 何か、心当たりでも......? /
+E Does anything come to mind...? /
+M010_015 M010 dialogue
+J あれ? この人、 手に聖印をにぎりしめてるぞ。 /
+  variant2: あれ? この人、 手に聖印をにぎりしめてるわ。 /
+  variant3: あれ? この人、 手に聖印をにぎりしめてますよ。 /
+E Huh? This person is clutching a holy symbol. /
+  variant2: Huh? There's a holy symbol clenched in this person's hand. /
+  variant3: Huh? This person has a holy symbol clasped in their hand. /
+M010_016 M010 dialogue
+J ファイアボールの呪文を かけられたというのに...... どういうつもりだったんだろう? /
+  variant2: どういうつもりだったんだろう? => どういうつもりだったのかしら?
+  variant3: どういうつもりだったんだろう? => どういうつもりだったんでしょう?
+E Even though they were struck by a Fireball... What were they trying to do? /
+  variant2: were => could; trying to do? => have intended?
+  variant3: were => might; trying to do? => have been attempting?
+M010_017 M010 dialogue
+J この宿屋には、 最近、幽霊が出るって 言ってただろう? / この人は、幽霊を目撃して ターン・アンデッドを かけるつもりだったのかも...... /
+  variant2: 言ってただろう? => 言ってたでしょう?
+E They said this inn was haunted lately, didn't they? / Perhaps this person saw the ghost and meant to cast Turn Undead... /
+  variant2: They said => We were told a ghost had appeared in; was haunted lately, didn't they? => recently?
+M010_018 M010 dialogue
+J じゃあ、 幽霊が犯人だと言うのか? /
+  variant2: じゃあ、 幽霊が犯人だと言うの? /
+  variant3: じゃあ、 幽霊が犯人だと言うのですか? /
+E So you're saying a ghost is the killer, then? /
+  variant2: killer, then? => killer?
+  variant3: killer, then? => killer in this case?
+M010_019 M010 dialogue
+J さあ。 それは、わからないけど...... /
+E Well, I don't know about that... /
+M010_01A M010 dialogue
+J やっぱり、黒こげになって 殺されている。 /
+  variant2: 殺されている。 => 殺されているわ。
+  variant3: 殺されている。 => 殺されています。
+E Burned to death, just like the other one. /
+  variant2: Another body burned to death. /
+  variant3: This victim was also burned to death. /
+M010_01B M010 dialogue
+J ファイアボールの呪文だろうか? /
+  variant2: ファイアボールの呪文かしら? /
+  variant3: ファイアボールの呪文でしょうか? /
+E Was it Fireball? /
+  variant2: Was => Could;  => have been
+  variant3: Might this be the result of a Fireball spell? /
+M010_01C M010 dialogue
+J うーん...... でも、少し引っかかるな。 /
+  variant2: うーん...... でも、少し引っかかるわね。 /
+  variant3: うーん...... でも、少し引っかかりますね。 /
+E Hmm... Something doesn't quite add up. /
+  variant2: Hmm... Something about this bothers me. /
+  variant3: Hmm... There is something troubling about this. /
+M010_01D M010 dialogue
+J というと? /
+E What do you mean? /
+M010_01E M010 dialogue
+J こんなせまい部屋で ファイアボールを使えば、 呪文をかけた本人だって まきぞえをくらってしまう...... /
+E Casting Fireball in such a small room would catch the caster in the blast as well... /
+M010_01F M010 dialogue
+J あれは...... 吟遊詩人のルカスだ。 何をしてるんだろう? /
+  variant2: あれは...... 吟遊詩人のルカスだわ。 何をしてるのかしら? /
+  variant3: あれは...... 吟遊詩人のルカスです。 何をしてるんでしょう? /
+  variant4: 吟遊詩人のルカスだ。 => 吟遊詩人のルカスじゃ。
+E That's Lucas the bard... What's he doing? /
+  variant2: Lucas => Lucas,; What's => What could;  => be
+  variant3: What's => I wonder what;  => is
+  variant4: Lucas => ; bard... => bard Lucas...
+M010_020 M010 dialogue
+J 何を言うんだ。 おれたちは...... /
+  variant2: 何を言うの。 私たちは...... /
+  variant3: 何を言うんです。 私たちは...... /
+  variant4: 何を言うんだ。 わしたちは...... /
+E What are you talking about? We... /
+  variant2: What do you mean? We... /
+  variant3: talking about? => saying?
+M010_021 M010 dialogue
+J そんなばかな。 おれたちは無実だ。 /
+  variant2: そんなばかな。 私たちは無実よ。 /
+  variant3: そんなばかな。 私たちは無実です。 /
+  variant4: そんなばかな。 わしたちは無実じゃ。 /
+E That's ridiculous! We are innocent. /
+  variant2: innocent. => innocent, you know.
+  variant3:  => entirely
+  variant4: innocent. => blameless.
+M010_022 M010 dialogue
+J おれたちじゃないって、 やっと、わかってくれたのか。 /
+  variant2: 私たちじゃないって、 やっと、わかってくれたのね。 /
+  variant3: 私たちじゃないって、 やっと、わかってくれたのですね。 /
+  variant4: おれたちじゃないって、 => わしたちじゃないって、
+E So you finally believe us? We didn't do it. /
+  variant2: We didn't do it. => It wasn't us.
+  variant3: didn't => had nothing to;  => with
+M010_023 M010 dialogue
+J スペクター...... そいつがみんなを殺したのか? /
+  variant2: スペクター...... そいつがみんなを殺したの? /
+  variant3: スペクター...... そいつがみんなを殺したのですか? /
+E A specter... Was that what killed everyone, then? /
+  variant2: everyone, then? => everyone?
+  variant3: then? => after all?
+M010_024 M010 dialogue
+J そうだったのか...... おれたちが、もっと宿屋を 捜していれば...... /
+  variant2: そうだったの私たちが、もっと宿屋を 捜していれば...... /
+  variant3: おれたちが、もっと宿屋を => 私たちが、もっと宿屋を
+  variant4: おれたちが、もっと宿屋を => わしたちが、もっと宿屋を
+E So that was it... If we'd searched the inn more thoroughly... /
+  variant2: we'd => we had
+M010_025 M010 dialogue
+J ......ん? あのシキモノが どうも気になるな。 /
+  variant2: どうも気になるな。 => どうも気になるわね。
+  variant3: どうも気になるな。 => どうも気になりますね。
+E Hmm...? Something about that rug bothers me. /
+  variant2: Hmm...? That rug seems strange somehow. /
+  variant3: Hmm...? There is something suspicious about that rug. /
+M010_026 M010 dialogue
+J 階段だ! 下に続いているぞ。 /
+  variant2: 階段だわ! 下に続いているわ。 /
+  variant3: 階段です! 下に続いていますよ。 /
+  variant4: 階段だ! => 階段じゃ!
+E Stairs! They lead down. /
+  variant2: There are stairs! They're going down. /
+  variant3: A staircase! It leads below. /
+  variant4: Stairs! => A stairway!
+M010_027 M010 dialogue
+J こんな場所に、 そうしょく用のシキモノがあるなんて、 怪しいと思ったんだ。 /
+  variant2: 怪しいと思ったんだ。 => 怪しいと思ったのよ。
+  variant3: 怪しいと思ったんだ。 => 怪しいと思ったんです。
+  variant4: 怪しいと思ったんだ。 => 怪しいと思ったんじゃ。
+E I thought a fancy rug looked suspicious in a place like this. /
+  variant2: I thought it odd to find a decorative rug here. /
+  variant3: I suspected something when I saw a decorative rug in such a place. /
+  variant4: A decorative rug seemed strange in such a place. /
+M010_028 M010 dialogue
+J つかれたから、 銀ギツネ亭で一泊しようよ。 /
+  variant2: つかれたから、 銀ギツネ亭で一泊しましょうよ。 /
+E We're tired. Let's spend the night at the Silver Fox Inn. /
+  variant2: We're tired. We should stay at the Silver Fox Inn tonight. /
+M011_004 M011 dialogue
+J 車輪がこわれたんだな。 取りかえるしかないだろう。 /
+  variant2: 車輪がこわれたのね。 取りかえるしかないわね。 /
+  variant3: 車輪がこわれたんですね。 取りかえるしかないでしょう。 /
+E The wheel's broken. We'll have to replace it. /
+  variant2: We'll => It'll; replace it. => be replaced.
+  variant3: We'll => We;  => no choice but
+M011_005 M011 dialogue
+J このちらばってる手綱が 仕入れたばかりの 品物ってわけか。 / ん? それにしちゃ、 えらく質の悪いのがまじってるな。 これじゃこの手綱、 すぐに切れてしまうぞ。 /
+  variant2: このちらばってる手綱が 仕入れたばかりの 品物ってわけね。 / ん? それにしちゃ、 えらく質の悪いのがまじってるわね。 これじゃこの手綱、 すぐに切れてしまうわ。 /
+  variant3: このちらばってる手綱が 仕入れたばかりの 品物ってわけですね。 / ん? それにしちゃ、 えらく質の悪いのがまじってますね。 これじゃこの手綱、 すぐに切れてしまいますよ。 /
+E So these scattered reins are the goods you just bought, eh? / Hmm? Some of them are really shoddy. These reins will snap in no time! /
+  variant2: eh? => then?; really shoddy. => awfully poor quality.
+  variant3: eh? => is that right?; really shoddy. => of very poor quality.
+M011_006 M011 dialogue
+J 車輪はこわれるし、 手綱は切れかかってるし、 えらく不良品を つかまされたみたいだな。 /
+  variant2: つかまされたみたいだな。 => つかまされたみたいね。
+  variant3: つかまされたみたいだな。 => つかまされたみたいですね。
+E A broken wheel and reins that are about to snap... Looks like you were sold some real junk. /
+  variant2: Looks like you were sold => You seem to have bought; real junk. => shoddy goods.
+  variant3: Looks like => It seems someone sold; were sold some real junk. => defective goods.
+M011_007 M011 dialogue
+J おれたちはエレミアを 出て行くところなんだぜ。 より道してるヒマはないけどなあ。 /
+  variant2: 私たちはエレミアを 出て行くところなのよ。 より道してるヒマはないわ。 /
+  variant3: 私たちはエレミアを 出て行くところなんですよ。 より道してるヒマはないですよ。 /
+  variant4: おれたちはエレミアを => わしたちはエレミアを
+E We're just leaving Elemia. We haven't got time for a detour. /
+  variant2: haven't got => don't have; for a detour. => to stop along the way.
+  variant3: haven't got => have no
+M011_008 M011 dialogue
+J なんだ? さっきの不良品の話に 関係あるのか? /
+  variant2: なに? さっきの不良品の話に 関係あるの? /
+  variant3: なんです? さっきの不良品の話に 関係あるのですか? /
+E What is it? Does it have something to do with those defective goods? /
+  variant2: What is it? => What?
+  variant3: is it? => do you mean?
+M011_009 M011 dialogue
+J 馬車道具の不良品が 出回っているというウワサを 聞いたんですが? /
+E We've heard rumors of defective carriage supplies being sold. /
+M011_00A M011 dialogue
+J おい、 誰かに後をつけられてるぞ。 /
+  variant2: ねぇ、 誰かに後をつけられてるわ。 /
+  variant3: ねぇ、 誰かに後をつけられてますよ。 /
+E Hey, someone's following us. /
+  variant2: Hey, => Listen,
+  variant3: Excuse me, someone seems to be following us. /
+M011_00B M011 dialogue
+J 誰だ、出てこい! /
+  variant2: 誰、出てきなさい! /
+  variant3: 誰だ、出てきなさい! /
+  variant4: 誰じゃ、出てこい! /
+E Who's there? Come out! /
+  variant2: Come out! => Show yourself!
+  variant3: Come out! => Please show yourself!
+M011_00C M011 dialogue
+J さては馬車ギルドから つけていたな。 何が目的だ? /
+  variant2: さては馬車ギルドから つけていたわね。 何が目的なの? /
+  variant3: さては馬車ギルドから つけていましたね。 何が目的です? /
+  variant4: 何が目的だ? => 何が目的じゃ?
+E So you've been following us since the Carters' Guild. What do you want? /
+  variant2: do => are; want? => after?
+  variant3: do you want? => is your purpose?

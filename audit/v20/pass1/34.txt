@@ -1,0 +1,435 @@
+M086_020 M086 dialogue
+J ともかく、私はこれから 騎士団の詰所にもどるよ。 / 巨人を倒したことを報告してから、 ラーノス伯爵の身辺を 調べてみるつもりだ。 / 君たちはどうする? ザインを出るつもりなら、 手配しておくが...... /
+E In any case, I'll return to the knights' guardhouse. / Once I've reported the giant's defeat, I intend to investigate Count Larnos. / What will you do? If you're leaving Zain, I'll make the arrangements... /
+M086_021 M086 dialogue
+J そうか。 では、私は詰所にもどっているよ。 明日には手配をすませておくので、 「ひとときの夢亭」で待っていてくれ。 /
+E I see. I'll return to the guardhouse, then. I'll have everything arranged by tomorrow. Please wait at the Fleeting Dream Inn. /
+M086_022 M086 dialogue
+J それはありがたい。 だが、いいのか? /
+E I'd appreciate that. But are you sure? /
+M086_023 M086 dialogue
+J すまんな。 では、もう少し協力してくれ。 /
+E Thank you. I'll ask you to help a little longer, then. /
+M086_024 M086 dialogue
+J いや。それはもっと しょうこを集めてからの方が いいだろう。 / 伯爵が、もしも 反乱をくわだてているとしたら、 色々と準備をしているはずだ。 それを探すことから始めよう。 /
+E No. We'd better gather more evidence first. / If the count is planning a rebellion, he must be making preparations. Let's start by looking for those. /
+M086_028 M086 dialogue
+J 騎士? おかしいな。 騎士の武具は、 すべて国王陛下から たまわるはずなのに...... /
+E A knight? That's odd. A knight's arms and armor should all be provided by His Majesty... /
+M086_029 M086 dialogue
+J ......ちょっとしゃがれた声の? /
+E ...With a slightly hoarse voice? /
+M086_02A M086 dialogue
+J まあね。 それはたぶん、 シグルドという騎士だろう。 /
+E More or less. That was probably a knight named Sigurd. /
+M086_02C M086 dialogue
+J 何か気になるな。 尾けてみるか? /
+E Something bothers me. Shall we follow him? /
+M086_02D M086 dialogue
+J シグルド! 私たちは街はずれの家に ふみこんだ。 / そして、おまえが 反乱を起こそうとするたくらみに かたんしているしょうこをつかんだ! /
+E Sigurd! We entered the house on the edge of town. / We found proof that you're involved in a plot to rebel! /
+M086_02F M086 dialogue
+J 王家をくつがえす......だと! シグルドが武器を仕入れていたのは、 やはり反乱に そなえるためだったのか。 /
+E Overthrow the royal family!? So Sigurd really was buying weapons to prepare for a rebellion. /
+M086_030 M086 dialogue
+J いや。 今はまだしょうこがたりない。 それに、黒マクがいるようなことを 言っていたしな。 /
+E No. We don't have enough evidence yet. Besides, he hinted that someone else was behind it. /
+M086_032 M086 dialogue
+J 私はザインの騎士タルヴァ。 きさまたちのたくらみ、 しっかり聞かせてもらったぞ。 /
+E I am Talva, a knight of Zain. I've heard every word of your scheme. /
+M086_035 M086 dialogue
+J そうだな。 とりあえず、この男は 詰所にぶちこんでおこう。 /
+E Yes. For now, let's lock this man up at the guardhouse. /
+M086_036 M086 dialogue
+J もう少し調べれば、 事件のかくしんにせまれるだろう。 アーヴェル、[c19:00]、 もう少しだけ協力してくれ。 /
+E A little more investigation should bring us to the heart of this affair. Arvel, [c19:00], help me just a little longer. /
+M086_037 M086 dialogue
+J 私はこれから詰所にもどるよ。 事件のけいかを 報告しなければならない。 / 明日の朝に会おう。 「ひとときの夢亭」で待っていてくれ。 /
+E I'm returning to the guardhouse. I must report our progress. / I'll see you tomorrow morning. Wait for me at the Fleeting Dream Inn. /
+M086_038 M086 dialogue
+J あなたは、 何かをたくらんでいますね。 /
+E You're plotting something, aren't you? /
+M086_039 M086 dialogue
+J 私たちは、街はずれの家で たくわえられた武器と 数人の人間を捕まえたんだ。 / そいつらは、 内乱を起こす相談をしていた。 あなたは、ザインに内乱を起こそうと たくらんでいるんだ! /
+E At the house on the edge of town, we seized a stockpile of weapons and captured several men. / They were discussing plans for a rebellion. You're plotting to plunge Zain into civil war! /
+M086_03A M086 dialogue
+J おまえがたくわえさせていた 武器はおさえた。 / そして、あんたの部下として 反乱をくわだてていた シグルドも捕まえた。 / もう言いのがれはできないぞ、 ラーノス! /
+E We've seized the weapons you ordered stockpiled. / We've also captured Sigurd, who was plotting rebellion under your command. / You can't talk your way out of this, Larnos! /
+M086_03B M086 dialogue
+J 危ないところだったが、何とか、 いんぼうをあばくことができた。 アーヴェル、[c19:00]、 君たちのおかげだ。 / これはほんの気持ちだ。 受け取ってほしい。 /
+E It was dangerous, but we managed to expose the conspiracy. Arvel, [c19:00], we owe it to you. / This is a small token of my gratitude. Please accept it. /
+M086_03C M086 dialogue
+J アーヴェル。 これからの君の旅のために、 これをおくろう。 役立ててくれ。 /
+E Arvel. Take this for the journey ahead. Put it to good use. /
+M086_03D M086 dialogue
+J 呪文? そんな事ができるのか? /
+E A spell? Can magic really do that? /
+M086_041 M086 dialogue
+J [c19:00]! それにアーヴェル! ひさしぶりだな。 もう使命は果たせたのか? /
+E [c19:00]! And Arvel! It's been a long time. Have you completed your mission? /
+M086_042 M086 dialogue
+J 何だって......? /
+E What...? /
+M086_043 M086 dialogue
+J そうだったのか...... / しかし、アーヴェル。 君がそれを持ち帰らなかったところで、 どのみち戦いは 起こるんじゃないのか? /
+E I see... / But Arvel, even if you don't bring it back, won't war break out anyway? /
+M086_044 M086 dialogue
+J ......そうか。 アーヴェルが決めたのなら、 おれが口をはさむ事でもない。 / これからアーヴェルの進む道に、 神々の加護がありますように。 /
+E ...I understand. If that's your decision, Arvel, it's not my place to interfere. / May the gods watch over the path you choose. /
+M086_045 M086 dialogue
+J ああ。 /
+E Yes. /
+M087_000 M087 dialogue
+J 様子が変なので来てみたら、 こういうことだったんですか。 どうも、ごめいわくをかけました。 アビィはいっしょじゃないんですか? /
+E Something seemed wrong, so I came to look. Now I see what happened. I'm sorry for the trouble. Isn't Abby with you? /
+M087_001 M087 dialogue
+J はっ! まさかオオカミに! /
+E Ah! Could the wolves have...!? /
+M087_002 M087 dialogue
+J 西の森のようです。 行ってみましょう。 /
+E It seems to be the western forest. Let's go. /
+M087_003 M087 dialogue
+J アビィが心配だ。 ヒツジのなき声がした方へ もどりましょう。 /
+E I'm worried about Abby. Let's go back toward the bleating we heard. /
+M087_004 M087 dialogue
+J アビィ! ヒツジをオオカミにやって、 逃げるんだ! /
+E Abby! Leave the sheep to the wolves and run! /
+M087_005 M087 dialogue
+J ヒツジなど、どうでもいいのに。 [c19:00]さん、お願いです。 アビィを助けてください! /
+E The sheep don't matter! Please, [c19:00]. Save Abby! /
+M087_006 M087 dialogue
+J アビィ、無事だったか。 /
+E Abby! You're safe. /
+M087_007 M087 dialogue
+J もっと自分を大切にしてくれないと。 おまえのように有能な子は、 めったに、いないんだからな。 /
+E You must take better care of yourself. A child as capable as you is rare indeed. /
+M087_008 M087 dialogue
+J 本当にありがとうございました。 こんなにたくさんの オオカミが現れたことは、 今までなかったんですが。 /
+E Thank you so much. We've never had so many wolves appear before. /
+M087_009 M087 dialogue
+J まあ、みなさん。 旅を急がれる身とは思いますが、 どうぞ私の家で休んでいってください。 /
+E I'm sure you're all eager to continue your journey, but please rest at my house first. /
+M087_00A M087 dialogue
+J 本当にお世話になりました。 /
+E Thank you for everything. /
+M087_00B M087 dialogue
+J 少ないですが、 お礼をさせていただきます。 みなさん、お元気で。 /
+E It's not much, but please accept this as thanks. Take care, everyone. /
+M088_000 M088 dialogue
+J 画家をやってます。 あまり売れてはいませんが。 /
+E I'm a painter, though my work doesn't sell very well. /
+M088_001 M088 dialogue
+J ええ。 /
+E Yes. /
+M088_003 M088 dialogue
+J メリー・ベル! ガイス、らんぼうはやめろ! /
+E Merry Bell! Geiss, stop hurting her! /
+M088_004 M088 dialogue
+J メリー・ベルをはなせ! それ以上、 しつこくするようだと...... /
+E Let go of Merry Bell! Keep pestering her, and I'll... /
+M088_005 M088 dialogue
+J どこにでも、 あの手のクズはいますよ。 いちいち気にしていたら、 生きていけません。 /
+E There are scoundrels like him everywhere. You can't get through life if you let every one of them bother you. /
+M088_006 M088 dialogue
+J ガイスの奴は、 メリー・ベルが色彩の妖精だと 知って、虹のケープをよこせと しつこくせまってくるんです。 /
+E When Geiss learned Merry Bell was a fairy of color, he started demanding her Rainbow Cape. He won't leave her alone. /
+M088_007 M088 dialogue
+J メリー・ベル...... /
+E Merry Bell... /
+M088_008 M088 dialogue
+J あ、ちょっと待ってください。 報酬は、ぼくが支払うことに なってるんです。 /
+E Ah, wait a moment. I'm the one who's supposed to pay your reward. /
+M088_009 M088 dialogue
+J 助けていただいたお礼に 夕食でもいかがですか? /
+E Would you join us for dinner as thanks for your help? /
+M088_00A M088 dialogue
+J さあさあ。 家の中へお入りください。 /
+E Come, come. Please come inside. /
+M088_00B M088 dialogue
+J さあ、どうぞ。 /
+E Here you are. /
+M088_00C M088 dialogue
+J ざんねんですね。 大変お世話になったのに。 /
+E What a shame. You've done so much for us. /
+M088_00D M088 dialogue
+J くすくす。 かつがれてるんだよ。 /
+E Heh heh. You're being teased. /
+M088_00E M088 dialogue
+J これからも、 えんりょなく遊びにきてください。 /
+E Please feel free to visit again anytime. /
+M088_00F M088 dialogue
+J ......いえ。 それは習作時代の作品なので、 若さが絵にも 現れてしまっていて...... /
+E ...No. That painting is from my student days. My immaturity shows through in it... /
+M088_010 M088 dialogue
+J つたない絵なんです、これは! /
+E It's a poor painting, that's all! /
+M088_011 M088 dialogue
+J すみません、つい声を荒げてしまって。 今夜は、 この家に泊っていってください。 色々と話をしたいこともありますし。 /
+E I'm sorry. I shouldn't have raised my voice. Please stay here tonight. There's a great deal I'd like to discuss. /
+M088_012 M088 dialogue
+J そう......ですか。残念ですね。 村の宿にお泊りになるなら、 また明日にでも うかがわせていただきます。 /
+E Oh... I see. That's a shame. If you're staying at the village inn, I'll visit tomorrow. /
+M088_013 M088 dialogue
+J また明日にでも うかがわせていただきます。 /
+E I'll come to see you tomorrow. /
+M088_014 M088 dialogue
+J じゃあ、食事のあとで、 ゆっくりと酒でも くみかわしましょうか。 /
+E Then after dinner, let's take our time over a drink. /
+M088_015 M088 dialogue
+J メリー・ベル! /
+E Merry Bell! /
+M088_016 M088 dialogue
+J ここにヒールストーンがあります。 これを使ってください。 /
+E I have a Heal Stone here. Please use it. /
+M088_017 M088 dialogue
+J なぜです?! /
+E Why!? /
+M088_018 M088 dialogue
+J ......メリー・ベル。 /
+E ...Merry Bell. /
+M088_019 M088 dialogue
+J ......ここの絵は、メリー・ベルが、 ここにいることで保たれていたんです。 / しかし彼女は、 ぼくが最近金持ちたちを 満足させるためだけに 絵をかいていると、なげいていました。 /
+E ...The paintings here were sustained by Merry Bell's presence. / But she lamented that lately, I'd been painting only to satisfy the wealthy. /
+M088_01A M088 dialogue
+J この居間にかざられていた絵の染料は、 すべて連奇石にかかった 虹の光にてらされて育った 7種の植物からとったものです。 / ほぞんはきかないので、 もう一度、とりに行かなければ。 /
+E All the pigments in the painting that hung in this room came from seven plants grown in the rainbow light over the Linked Stones. / The dyes don't keep, so we'll have to gather the plants again. /
+M088_01B M088 dialogue
+J わかりました。 植物の生えている場所を、 地図にかきましょう。 /
+E All right. I'll mark where the plants grow on your map. /
+M088_01C M088 dialogue
+J 何でしょうか? /
+E What is it? /
+M088_01D M088 dialogue
+J 放っておいてください。 あなた方には 関係のないことでしょう! /
+E Leave me alone. This is none of your business! /
+M088_01E M088 dialogue
+J 美しい絵だけをかいて 生活して行ければ、 画家としては本望です。 / でも、そんな夢みたいなことが 現実にあるはずがないでしょう! /
+E As a painter, I'd love nothing more than to earn a living painting only beautiful things. / But a dream like that could never be reality! /
+M088_01F M088 dialogue
+J 世迷い言を! そんなことは、もう何年も前から、 私は考え続けて、 こういう結果になったんです! /
+E Nonsense! I've spent years thinking about that, and this is where it has led me! /
+M088_020 M088 dialogue
+J 出て行ってくれ。 君たちのような世間知らずとは 話をしたくない...... /
+E Get out. I don't want to talk to people who know nothing of the world... /
+M088_021 M088 dialogue
+J あんたたちの顔など、 2度と見たくない。 /
+E I never want to see your faces again. /
+M088_022 M088 dialogue
+J メリー・ベルが、 ガイスたちに連れ去られてしまった。 連れもどすのに 手を貸してくれないか? /
+E Geiss and his men have taken Merry Bell. Will you help me bring her back? /
+M088_023 M088 dialogue
+J 頼む。 君たちしか、 たよれる人間がいないんだ。 /
+E Please. You're the only people I can turn to. /
+M088_024 M088 dialogue
+J 仕方がない。 一人で取り返しに行く。 /
+E Then I have no choice. I'll rescue her alone. /
+M088_025 M088 dialogue
+J ありがとう。 まずガイスの父親である、 この村の村長に会いにいこう。 /
+E Thank you. First, let's see Geiss's father, the Village Elder. /
+M088_026 M088 dialogue
+J メリー・ベルを返してくれ! /
+E Give Merry Bell back! /
+M088_027 M088 dialogue
+J きさまァ! /
+E You monster! /
+M088_028 M088 dialogue
+J メリー・ベルっ! だいじょうぶか? /
+E Merry Bell! Are you all right? /
+M088_029 M088 dialogue
+J ......死なないでくれ。 メリー・ベル。 /
+E ...Please don't die, Merry Bell. /
+M088_02A M088 dialogue
+J なんとかならないのでしょうか? /
+E Isn't there anything we can do? /
+M088_02B M088 dialogue
+J ここの絵のかがやくような色は、 メリー・ベルの力によって 保たれていたんです。 / しかし、そのメリー・ベルが、 今、死にかけている...... /
+E The brilliant colors of the painting here were maintained by Merry Bell's power. / But now Merry Bell is dying... /
+M088_02C M088 dialogue
+J ......だめです。あの色は、 今、私が使っている 絵の具では出せません。 / あれは、連奇石にかかる虹の光に てらされた植物からとった 染料でないと出せない色なんです。 / そして、 その染料はほぞんがきかないので、 ここにはないんです。 /
+E ...It's no use. I can't create those colors with the paints I'm using now. / Only dyes from plants bathed in the rainbow light over the Linked Stones can produce them. / And those dyes cannot be stored, so I have none here. /
+M088_02D M088 dialogue
+J 待っていました。 準備は、すべてととのっています。 /
+E I've been waiting for you. Everything is ready. /
+M088_02E M088 dialogue
+J 完成しました。見て下さい。 /
+E It's finished. Please look. /
+M088_02F M088 dialogue
+J メリー・ベル。 君に渡さなければ ならないものがある。 /
+E Merry Bell. There's something I must give you. /
+M088_030 M088 dialogue
+J .........ちがうんだ。 君が出かけていた間に 虹のケープを盗んだのはぼくなんだ。 / これがないと、 きみが妖精界へ帰れないことを 知ったから...... /
+E ...No, that's not it. I stole the Rainbow Cape while you were out. / I learned that without it, you couldn't return to the fairy realm... /
+M088_031 M088 dialogue
+J いや。良くない。君が身近にいると、 ぼくは君にあまえてしまう。 そのあまえが、 君をこんな目に会わせた原因なんだ。 /
+E No. It's not all right. When you're close, I take you for granted. My selfishness is what brought this upon you. /
+M088_032 M088 dialogue
+J メリー・ベル。 君は、もう妖精界に帰りたまえ。 ぼくといっしょにいると、 またこんな目に...... /
+E Merry Bell. You should return to the fairy realm now. If you stay with me, something like this may happen again... /
+M088_034 M088 dialogue
+J ぼくからも礼を言わせてください。 本当に、ありがとうございました。 少ないですが、 これはせめてものお礼です。 /
+E Please let me thank you too. Thank you so much. This isn't much, but it's the least I can do. /
+M088_035 M088 dialogue
+J ええ。彼女のためにも、 心を入れかえて やり直すつもりです...... /
+E Yes. For her sake too, I intend to change my ways and start again... /
+M088_036 M088 dialogue
+J ありがとうございました。 /
+E Thank you very much. /
+M089_000 M089 dialogue
+J 待ってくれ。 洞窟の奥に、わしの知人が 捕らえられているんじゃ。 わし一人が逃げるわけにはいかん。 /
+E Wait. A friend of mine is being held deeper in the cave. I can't escape alone. /
+M089_001 M089 dialogue
+J な、何だ!? /
+E W-what!? /
+M089_002 M089 dialogue
+J そ、そうか。 いかにも、わしがデルデンガの長じゃ。 /
+E O-oh, I see. Yes, I am the elder of Deldenga. /
+M089_003 M089 dialogue
+J わしが村長だと言っておろうが。 /
+E I told you, I'm the Village Elder. /
+M089_004 M089 dialogue
+J この部屋の中に わしの知人が捕らえられているんじゃ。 しかし山賊どもが見張っておる。 / 助けてきてくれたなら、 お主らといっしょに村にもどろう。 /
+E My friend is being held in this room, but the bandits are guarding it. / If you rescue my friend, I'll return to the village with you. /
+M089_005 M089 dialogue
+J うはははははは! まんまとひっかかったな! わしは村長などではないわ! / 仲間のカタキめっ! 怪物のエサになってしまえ! /
+E Wahahahaha! You fell for it! I'm no Village Elder! / This is for my comrades! Let the monster feast on you! /
+M089_006 M089 dialogue
+J この部屋には、 入らないほうがいい。 中に怪物がかわれているんじゃ。 /
+E You'd better stay out of this room. There's a monster kept inside. /
+M089_007 M089 dialogue
+J ひいっ! /
+E Eek! /
+M08A_000 M08A dialogue
+J あたし、鍵開けやワナはずしが得意。 それになかなか物知りよ。 どう? あたしを連れて行く? /
+E I'm good at picking locks and disarming traps. I know quite a bit, too. Well? Will you take me along? /
+M08A_001 M08A dialogue
+J じゃあ、いっしょに がんばりましょう。 /
+E Then let's do our best together. /
+M08A_002 M08A dialogue
+J あたしじゃ、だめなのね。 /
+E So I'm not good enough for you. /
+M08A_003 M08A dialogue
+J パーティの人数が 多すぎるわ。 /
+E Your party is too large. /
+M08A_004 M08A dialogue
+J あんたたち、東から来たんだね。 オランって すごく大きな街なんでしょ? 行ってみたいなあ。 /
+E You're from the east, aren't you? Oran is a really big city, right? I'd love to see it. /
+M08A_005 M08A dialogue
+J あんたたちも、 自由人の墓に行くことにしたんだね。 あたしの名前はアリシアン。 よろしくね。 /
+E You've decided to visit the freemen's tomb too? My name's Alician. Pleased to meet you. /
+M08A_006 M08A dialogue
+J はああ。 ケインったらどうして、 そうデリカシーがないのかしら。 /
+E Honestly... Kane, why are you so tactless? /
+M08A_007 M08A dialogue
+J まあ、いいわ。 今に始まったことじゃないし。 / ねえ、あんたたち。 地下墓地に行くんなら、 あたしたちといっしょに行かない? /
+E Oh well. It's nothing new. / Say, if you're going to the catacombs, why not come with us? /
+M08A_008 M08A dialogue
+J あ〜あ、せっかくの冒険なのに。 まあ、いいや。 あんたたちにゆずったげる。 /
+E Aw, and I was looking forward to an adventure. Fine. We'll leave it to you. /
+M08A_009 M08A dialogue
+J 地下墓地はかなり深いって話よ。 3層くらいはあるみたい。 /
+E I hear the catacombs go pretty deep. There are at least three levels. /
+M08A_00A M08A dialogue
+J どうしたの? 1人じゃない! /
+E What's wrong? You're all alone! /
+M08A_00B M08A dialogue
+J あたりまえでしょ。 いちおう、墓場なんだから。 /
+E Of course it is. This is a graveyard, after all. /
+M08A_00C M08A dialogue
+J へえ、さっすが〜 じゃあさっそく先頭にたって、 みんなを引っ張ってもらいましょうか。 /
+E Oh, how impressive. Then why don't you go up front and lead us? /
+M08A_00D M08A dialogue
+J あら、どうして? すばらしい精霊魔法を、 目の前で見せてもらわなくっちゃ。 /
+E Why not? We simply must see your marvelous spirit magic in action. /
+M08A_00E M08A dialogue
+J しょうがないわね。 わかったから、 そんな死にそうな顔をしないでよ〜 /
+E Oh, all right. I understand, so stop looking like you're about to die. /
+M08A_00F M08A dialogue
+J あたしの装備品にさわらないで。 /
+E Keep your hands off my equipment. /
+M08A_014 M08A dialogue
+J あ〜あ。こんな時、 ディーボがもっと レベル高かったらなあ。 /
+E Oh, if only Deebo were a higher level at a time like this. /
+M08A_015 M08A dialogue
+J だってせっかくマイリーの神官なのに、 まだバトルソング歌えないんでしょ? あれがあれば、勇気が出るって 聞いたことあるのに〜 /
+E You're a priest of Myrii, but you still can't sing Battle Song, can you? I hear it fills you with courage! /
+M08A_016 M08A dialogue
+J いや〜、やめて〜! 来ないでったら〜! /
+E No! Stop! Don't come any closer! /
+M08A_017 M08A dialogue
+J 何よ、このおばさん。 死んだ人は、 おとなしくしてたらどう? /
+E What's with this old woman? If you're dead, why don't you stay quiet? /
+M08A_019 M08A dialogue
+J いいって。 アンデッドを退治したってことで、 街から報酬が出たから。 / あなたたちも、 宿のおやじに話してごらん。 彼がお金をあずかってるはずよ。 /
+E Don't worry about it. The town paid us for dealing with the undead. / You should speak to the innkeeper too. He should be holding your money. /
+M08B_000 M08B dialogue
+J ぼくは力はないけど、 精霊と話をすることはできるよ。 ぼくで役に立てるかな? /
+E I'm not strong, but I can speak to spirits. Do you think I could help? /
+M08B_001 M08B dialogue
+J 失敗しないように がんばるよ。 /
+E I'll do my best not to mess up. /
+M08B_002 M08B dialogue
+J やっぱり。 ぼくじゃ、だめか...... /
+E I knew it. I'm not good enough... /
+M08B_003 M08B dialogue
+J 人数が多すぎるよ。 /
+E There are too many people. /
+M08B_004 M08B dialogue
+J この街の近くに アンデッドが出るってウワサ、 聞きました? /
+E Have you heard the rumors of undead appearing near town? /
+M08B_005 M08B dialogue
+J ちがうよ、戦士だろう? ほら、ユズっていい体格してるよね。 ザボなんかより、 よっぽどキンニクがあるし。 /
+E No, you're a fighter, right? Look at Yuzu's build. You've got far more muscle than Zabo. /
+M08B_006 M08B dialogue
+J あれ? ぼく、悪いこと言ったのかな。 /
+E Huh? Did I say something wrong? /
+M08B_007 M08B dialogue
+J 墓地は奥に進むほど、 強力なアンデッドが出るそうです。 気をつけたほうがいいですよ。 /
+E They say the deeper you go into the catacombs, the stronger the undead become. You'd better be careful. /
+M08B_008 M08B dialogue
+J でも、全員で行くのはまずいよ。 何かあった時のために、 誰か残っていないと。 /
+E But we shouldn't all go. Someone needs to stay behind in case something happens. /
+M08B_009 M08B dialogue
+J うす気味悪いところだな〜 /
+E What a creepy place... /
+M08B_00A M08B dialogue
+J そんなこと、わかってるよ。 ただ、何が起こるかわからないし、 気持ちを引きしめようと...... /
+E I know that. I just mean we don't know what might happen, so we should stay alert... /
+M08B_00B M08B dialogue
+J えっ?ええ。 /
+E Huh? Oh, yes. /
+M08B_00C M08B dialogue
+J アリシアン、悪かった。 やっぱり一番前は怖いから、 後ろでえんごさせてくれよ。 /
+E Alician, I'm sorry. The front is too scary after all. Let me support you from the back. /
+M08B_00D M08B dialogue
+J ぼくの装備品にさわらないで。 /
+E Don't touch my equipment. /
+M08B_00F M08B dialogue
+J [c19:00]、手を貸すよ。 /
+E [c19:00], I'll help you. /
+M08C_000 M08C dialogue
+J あたしは魔法使い。 ライトニングくらいだったら、 飛ばせちゃうわよ。 ねえ、いっしょに行っていい? /
+E I'm a sorcerer. I can cast Lightning, at least. Hey, can I come along? /
+M08C_001 M08C dialogue
+J ヤッタァ。 ケッチャ、がんばるもんね。 /
+E Yay! Ketcha will do her best! /
+M08C_002 M08C dialogue
+J そう。 残念だなぁ。 /
+E Oh. That's a shame. /
+M08C_003 M08C dialogue
+J ねえねえ、 そんなにおおぜいじゃ、 行けないよ。 /
+E Hey, we can't go with that many people. /
+M08C_004 M08C dialogue
+J ねえねえ、あたしたち、 アンデッド退治に来たんだよ。 /
+E Hey, hey! We came to hunt undead! /
+M08C_005 M08C dialogue
+J あたしはケッチャ。 このネコは使い魔のザザっていうの。 これでもあたし、 りっぱな魔法使いなのよ。 /
+E I'm Ketcha. This cat is my familiar, Zaza. Believe it or not, I'm a proper sorcerer. /
+M08C_006 M08C dialogue
+J あら、ザボ。どういう意味? /
+E Oh, Zabo? What's that supposed to mean? /
+M08C_007 M08C dialogue
+J がんばってね! /
+E Good luck! /
+M08C_008 M08C dialogue
+J 帰ってきたら、 アンデッド退治の話、聞かせてね。 /
+E Tell me all about fighting the undead when you get back. /

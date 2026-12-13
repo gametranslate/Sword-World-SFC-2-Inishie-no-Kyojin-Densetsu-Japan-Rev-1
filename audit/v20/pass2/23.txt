@@ -1,0 +1,386 @@
+M0CF_00E M0CF dialogue
+Have you borrowed Palmar's secret treasure? /
+M0CF_00F M0CF dialogue
+Excellent. Well done, Arvel. As promised, I shall restore your knighthood. /
+M0CF_010 M0CF dialogue
+You who aided Arvel shall also receive ample rewards. You have served us well. /
+M0D0_000 M0D0 dialogue
+Ugh... They got us... Bandits took the cargo and the women... /
+M0D0_001 M0D0 dialogue
+I'll be all right... Please, recover the cargo and rescue the women... I'm begging you. /
+M0D0_002 M0D0 dialogue
+Thank you... I'll wait here. I'm counting on you... /
+M0D0_003 M0D0 dialogue
+No... How can you be so heartless...? /
+M0D0_004 M0D0 dialogue
+I see. Thank you... /
+M0D0_005 M0D0 dialogue
+Oh, thank you! I'll never forget your kindness. /
+M0D0_006 M0D0 dialogue
+...Hmm? /
+M0D0_007 M0D0 dialogue
+That's odd. Something's missing. /
+M0D0_008 M0D0 dialogue
+A cyclops statue I bought in Romarl. It's a rare piece, so it should fetch a high price in Oran... / Please recover that too. I'll give you a magic ring as a reward... /
+M0D0_009 M0D0 dialogue
+Please, I'm counting on you. /
+M0D0_00A M0D0 dialogue
+Yes, that's what I bought in Romarl. I was carrying it to Oran, hoping to sell it for a high price... / Did you find the rest of the cargo? And the two girls, Serena and Marita...? /
+M0D0_00B M0D0 dialogue
+Please recover the cargo and rescue those girls. / I'll give you a magic ring as a reward... /
+M0D0_00C M0D0 dialogue
+This is a small token of my thanks. Please accept it. It was stolen from me once already, after all... /
+M0D2_000 M0D2 dialogue
+Who the hell are you!? Don't think you'll leave here alive! /
+M0D3_000 M0D3 dialogue
+You came to rescue us! /
+M0D3_001 M0D3 dialogue
+Thank you! /
+M0D4_000 M0D4 dialogue
+I was so scared... /
+M0D6_000 M0D6 dialogue
+Yeah. The recent rains made the Siril River rise and washed the bridge away. / It's strange. We haven't had rain last this long in this region for 100 years. /
+M0D6_001 M0D6 dialogue
+Now we can rebuild the bridge. Thank you. /
+M0D7_000 M0D7 dialogue
+Palmar and his companions built this bridge when they made the Freeman's Road. / It was a splendid bridge. I doubt we could ever build another like it. /
+M0D7_001 M0D7 dialogue
+Wow. You came to an agreement with the river spirit? You adventurers are amazing. /
+M0D8_000 M0D8 dialogue
+Oh dear, oh dear. My business is ruined. /
+M0D8_001 M0D8 dialogue
+Now I can get back to business. Thank you all so much. /
+M0D9_000 M0D9 dialogue
+What a disaster. The bridge has washed away. /
+M0D9_001 M0D9 dialogue
+We're saved! The flooding has stopped. /
+M0DA_000 M0DA dialogue
+This is the landing, but... they can't launch any boats while the river is flooding. /
+M0DA_001 M0DA dialogue
+Now I can continue my journey. /
+M0DB_000 M0DB dialogue
+I am the elder of this village. Might you be adventurers? /
+M0DB_001 M0DB dialogue
+Yes. The ruined bridge is causing trouble for us and for you. /
+M0DB_002 M0DB dialogue
+I have a request for you as adventurers. I believe the Siril River is flooding so severely because... / the altar on its central island, where Palmar once made a pact with the water spirits, has somehow been destroyed. /
+M0DB_003 M0DB dialogue
+Would you inspect the Altar of the Pact and find a way to calm the flood? /
+M0DB_004 M0DB dialogue
+You accept? I'm most grateful. The Altar of the Pact stands on an island in the river. I'll show you a safe route there. /
+M0DB_005 M0DB dialogue
+If you're in a hurry, I can't insist. There's a skilled boatman north of the village. He should be able to take you across the flooded river. / ...But he's very greedy. /
+M0DB_007 M0DB dialogue
+The Water Talisman? Ah, wait a moment. /
+M0DB_008 M0DB dialogue
+Here is the Water Talisman. /
+M0DB_009 M0DB dialogue
+I'm sorry to ask so much of you, but if this flood continues, local farming and trade will be ruined. / Please do your best. /
+M0DB_00A M0DB dialogue
+Thank you. The river shouldn't flood again for some time. Here is your reward. Please accept it. /
+M0DB_00B M0DB dialogue
+Thank you. We owe it to you. /
+M0DC_000 M0DC dialogue
+Who are you...? Barging into my house without permission. /
+M0DC_001 M0DC dialogue
+You want me to take a boat onto those raging waters? I could do it, but it'll cost you. /
+M0DC_002 M0DC dialogue
+500 Gamel. /
+M0DC_003 M0DC dialogue
+I won't take even 1 Gamel less. /
+M0DC_004 M0DC dialogue
+Can't be helped. There goes my profit. /
+M0DC_005 M0DC dialogue
+Then I'll launch the boat. Follow me. /
+M0DC_006 M0DC dialogue
+What's that? I think the pole hit something soft... /
+M0DC_007 M0DC dialogue
+Good grief. /
+M0DC_008 M0DC dialogue
+...Here we are. Hurry up and get out. /
+M0DC_009 M0DC dialogue
+Hey, hey! Don't throw up in my boat! Get out already. /
+M0DD_000 M0DD dialogue
+Please help me... /
+M0DD_001 M0DD dialogue
+...I'm hungry! /
+M0DE_000 M0DE dialogue
+Since Palmar performed the rite to calm the souls, those who died in the Siril River had never wandered lost. / But a mischievous leprechaun destroyed the altar, and the dead began to roam. / To calm the river, the altar must be rebuilt. /
+M0DE_001 M0DE dialogue
+In the valley upstream lies the Hallowed Mana Crystal Palmar used for the rite. / It should restore the altar's power. / Would you borrow the crystal from the water spirits who dwell in the valley? / Carry the Water Talisman enshrined in the riverside village, and you should not incur the spirits' anger. /
+M0DE_002 M0DE dialogue
+Place the crystal in the altar. That will restore the barrier. /
+M0DE_003 M0DE dialogue
+I believe the river will no longer flood. /
+M0DF_000 M0DF dialogue
+Why have you come to our sacred ground? /
+M0DF_001 M0DF dialogue
+The Hallowed Mana Crystal? Palmar entrusted us with its protection... / But if you seek to preserve his wishes, we will lend it to you. /
+M0DF_002 M0DF dialogue
+You who carry on Palmar's will, accept this as a token of our friendship. /
+M0DF_003 M0DF dialogue
+Like morning dew, your lives form for a fleeting moment, then vanish. We pray those brief lives may be filled with happiness. /
+M0DF_004 M0DF dialogue
+You who disturb our sacred ground, leave at once! /
+M0E0_000 M0E0 dialogue
+Oh, it's you. The circus ringmaster was looking for you. He has a favor to ask. /
+M0E1_000 M0E1 dialogue
+The circus people say they're just stopping for a rest. They've no acts to waste on country folk. Hmph. Stuck-up lot. /
+M0E1_001 M0E1 dialogue
+The hills behind the village? People used to live there, but no one goes there now. /
+M0E1_002 M0E1 dialogue
+Heard the news? The circus is finally leaving. /
+M0E1_003 M0E1 dialogue
+Have you heard? The circus is delaying its departure to put on a show for our village. /
+M0E2_000 M0E2 dialogue
+I hear there's an amazing lady in the circus who's friends with the animals. I want to see her! /
+M0E2_001 M0E2 dialogue
+There are monsters in the hills. You look strong, though, so they won't be any trouble, right? /
+M0E2_002 M0E2 dialogue
+Hey! We can't see the circus? Why not? I was so excited! /
+M0E2_003 M0E2 dialogue
+We finally get to see the circus! I'm so happy! /
+M0E3_000 M0E3 dialogue
+Our next show is in Oran. Elemia was a big city, but Oran must be even more impressive. /
+M0E3_001 M0E3 dialogue
+I saw Reina, the animal trainer, taking the animals into the hills. She looked furious. /
+M0E3_002 M0E3 dialogue
+Reina was always arguing with the ringmaster about how he ran the circus. But she wouldn't just abandon the animals. /
+M0E3_003 M0E3 dialogue
+Why not, boss? We're not just performing for the money. /
+M0E4_000 M0E4 dialogue
+The villagers asked us to perform something, but the ringmaster's too stingy, so he refused. I feel sorry for the children. /
+M0E4_001 M0E4 dialogue
+All the ringmaster thinks about is money. He wasn't always like that. /
+M0E4_002 M0E4 dialogue
+They say they'll find someone to replace Reina, but I don't think it'll work. No one else is loved by the animals as she is. /
+M0E4_003 M0E4 dialogue
+That's right. Before we were famous, we used to bring joy to children in little villages, didn't we? /
+M0E5_000 M0E5 dialogue
+Nothing I say will change your mind!? /
+M0E5_001 M0E5 dialogue
+All you think about is profit. Fine, then I'll do things my way! /
+M0E5_002 M0E5 dialogue
+You're in the way! Move! /
+M0E5_003 M0E5 dialogue
+Who are you? Just get me out of here already. /
+M0E5_004 M0E5 dialogue
+Oh, I'm sorry. That fairy told me it knew a good hiding place. / I came to see what it was like, and it locked me up here. /
+M0E5_005 M0E5 dialogue
+As if I'd quietly do whatever it told me! / ...But there's no time to be angry. I left the animals unattended. I have to hurry. /
+M0E5_006 M0E5 dialogue
+...I see. I owe you my thanks. My recklessness caused trouble for the animals too... /
+M0E5_007 M0E5 dialogue
+You followed my scent, didn't you? Thank you. /
+M0E5_008 M0E5 dialogue
+Let me keep looking after the animals. Please... /
+M0E5_00A M0E5 dialogue
+The children here hardly ever get to see a circus. Entertaining big crowds in the cities is wonderful... / But I'm happier giving children in little villages a memory they'll treasure for life. /
+M0E5_00B M0E5 dialogue
+Thank you! We have certain people to thank for this. I'm truly grateful. /
+M0E5_00C M0E5 dialogue
+Good, I caught you in time. I wanted to thank you once more. You're heading west, aren't you? / Elemia is known as the Kingdom of Artisans. You can buy fine goods cheaply there. Zain is a farming country, but... / I hear a strange illness has been spreading lately. You might want to be careful. /
+M0E5_00D M0E5 dialogue
+Thank you too. If we meet again, please come and see our show. /
+M0E5_00E M0E5 dialogue
+Take care! /
+M0E6_000 M0E6 dialogue
+Now, Reina. I'm thinking of what's best for the Mactav Troupe's finances... /
+M0E6_001 M0E6 dialogue
+Who are you? If this doesn't concern you, get out. /
+M0E6_002 M0E6 dialogue
+I hear you're adventurers? /
+M0E6_003 M0E6 dialogue
+Our star attraction, Reina the animal trainer, got upset over a trifle and holed up in the hills. / Worse, she took all our precious animals with her. /
+M0E6_004 M0E6 dialogue
+That's right. Could you persuade Reina to come back? I can't pay much of a reward. /
+M0E6_005 M0E6 dialogue
+Thank you. Reina is apparently in the hills behind the village. I'm counting on you. /
+M0E6_006 M0E6 dialogue
+Please hurry. At least bring the animals back. /
+M0E6_007 M0E6 dialogue
+I see. Sorry to trouble you. /
+M0E6_008 M0E6 dialogue
+Would you persuade Reina to come back? /
+M0E6_009 M0E6 dialogue
+I hear you let the dog escape. Well, never mind. It's not much, but here's your reward. /
+M0E6_00A M0E6 dialogue
+She probably noticed you coming and ran away. I'll find her replacement soon enough. /
+M0E6_00B M0E6 dialogue
+We've wasted so much time. We need to get to Oran and make some money. /
+M0E6_00C M0E6 dialogue
+R-Reina! You've come back. /
+M0E6_00D M0E6 dialogue
+You won't insist on performing in the countryside where we can barely charge anything? /
+M0E6_00E M0E6 dialogue
+...You're right. We started this traveling circus because we wanted as many children as possible to see it. / All right. Let's return to that purpose and perform in all kinds of towns and villages. /
+M0E7_000 M0E7 dialogue
+Yip, yip! /
+M0E7_003 M0E7 dialogue
+Woof, woof! /
+M0E7_004 M0E7 dialogue
+Whine, whine... /
+M0E8_000 M0E8 dialogue
+Tch, you found me. You should've just left quietly. /
+M0E8_001 M0E8 dialogue
+W-what? I only gave you a little scare. /
+M0E8_002 M0E8 dialogue
+Hmph. No idea. /
+M0E8_003 M0E8 dialogue
+Whoa, all right! I can't be bothered dealing with people like you. / I was bored, so I caught a few humans and tried teaching them tricks, like those animals. / But they don't train as easily as I'd hoped. I'm going home. / That stubborn girl is over there. Take her with you. /
+M0E9_000 M0E9 dialogue
+I wandered into this house during my travels. / Damn that fairy. It made me balance on a ball. If I refused, it wouldn't feed me. /
+M0EA_000 M0EA dialogue
+That fairy whipped us whenever we disobeyed. / And if we tried anything, it turned invisible and escaped. You really saved us. /
+M0EB_000 M0EB dialogue
+Are you travelers? This village is called Palmar. /
+M0EB_001 M0EB dialogue
+Who are you? Yes, we built the road under Master Palmar, but... /
+M0EC_000 M0EC dialogue
+Everyone here stayed because of their devotion to Palmar. /
+M0ED_000 M0ED dialogue
+It's been a long time since travelers visited this village. Make yourselves at home. /
+M0ED_001 M0ED dialogue
+No, I don't think I've seen anyone like that... /
+M0EE_000 M0EE dialogue
+I'm planning to return to Oran. Care to come? A journey is better with companions, as they say. /
+M0EF_000 M0EF dialogue
+We can't settle down here. We must keep extending the road farther and farther! /
+M0F0_000 M0F0 dialogue
+We struggled desperately to reach this place. / But now that we're here, there are times when I miss home terribly. /
+M0F1_000 M0F1 dialogue
+My husband and I met while building the road. /
+M0F2_000 M0F2 dialogue
+Why not stay at my house tonight? Tell me about your travels, and you won't owe a thing. /
+M0F2_001 M0F2 dialogue
+I see. What a shame. Come back if you change your mind. /
+M0F2_002 M0F2 dialogue
+You're travelers, aren't you? You must be having trouble, since this village has no inn. /
+M0F3_000 M0F3 dialogue
+Please wait! Don't kill her! /
+M0F3_001 M0F3 dialogue
+My name is Elan. I was one of the laborers who helped build the road. /
+M0F3_002 M0F3 dialogue
+Killing indiscriminately just because something is a monster isn't justice. / She's injured. Will you still fight her? /
+M0F3_003 M0F3 dialogue
+I'm glad. Thank you for sparing her. /
+M0F3_004 M0F3 dialogue
+Yes. I did that to test you. /
+M0F3_005 M0F3 dialogue
+Yes. To find out whether you were people who might help us. /
+M0F3_006 M0F3 dialogue
+It was just as you saw. I healed her wounds, and she grew attached to me. She won't cause trouble. /
+M0F3_007 M0F3 dialogue
+No. All the ghosts bound to this land created the village illusion. / Because that village is what they desire most. /
+M0F3_008 M0F3 dialogue
+Probably because the burial mound where we were enshrined collapsed. /
+M0F3_009 M0F3 dialogue
+It's true that repairing the mound would let us rest peacefully again. / But in a few years, it will inevitably crumble once more. /
+M0F3_00A M0F3 dialogue
+I want you to free us all, including Elbart, from our ties to this world. / If you have a priest with you, I believe Turn Undead could do it... / The bard song Requiem would probably work too... /
+M0F3_00B M0F3 dialogue
+We were companions brought together to build the road. / If they learn the road is complete, perhaps they'll accept it. /
+M0F3_00C M0F3 dialogue
+I see. You couldn't persuade them. /
+M0F3_00D M0F3 dialogue
+I'm glad. Now only we remain. Please help us. /
+M0F3_00E M0F3 dialogue
+Please wait. Free Elbart before me. /
+M0F4_000 M0F4 dialogue
+Not yet. I can't fall here... not yet... /
+M0F5_000 M0F5 dialogue
+Oran has cut off its support. But we must keep building the road. /
+M0F6_000 M0F6 dialogue
+How are the wife and child I left in Oran? I wanted to see them one last time... /
+M0F7_000 M0F7 dialogue
+The village... The village has vanished... /
+M0F9_000 M0F9 dialogue
+Welcome, travelers. /
+M0F9_001 M0F9 dialogue
+I am Elbart, one of the freemen who perished here. /
+M0F9_002 M0F9 dialogue
+No, that is not so. It was probably his doing. /
+M0F9_003 M0F9 dialogue
+A ghost who longs to return home. Because of him, I cannot leave this land! / I must continue building the road! Defeat him for me! /
+M0F9_004 M0F9 dialogue
+You'll do it? He is buried in the mound on the hill ahead. Go there at once. /
+M0F9_005 M0F9 dialogue
+I see. You won't accept. Then it cannot be helped. /
+M0F9_006 M0F9 dialogue
+Ah, it's you. Have you defeated them? /
+M0F9_007 M0F9 dialogue
+You! You've betrayed me! /
+M0F9_009 M0F9 dialogue
+Is that true? /
+M0F9_00A M0F9 dialogue
+...Very well. I will trust your words. At last... we can be free. /
+M0F9_00B M0F9 dialogue
+Oh, you're still here. /
+M0F9_00C M0F9 dialogue
+He asked you? You've come to destroy me? /
+M0FA_000 M0FA dialogue
+Elemia is known as the land of artisans. /
+M0FA_001 M0FA dialogue
+That person in the upstairs room has such a vacant expression. It's creepy. Almost inhuman. /
+M0FC_000 M0FC dialogue
+Is it true there's a plague in Zain? At this rate, I'll spend all my money on lodging. /
+M0FC_001 M0FC dialogue
+Was there really an accident in the mine? Why does one bad thing keep following another? /
+M0FE_000 M0FE dialogue
+Who are you!? It's rude to barge in like that! /
+M0FF_000 M0FF dialogue
+Please spare my life! Huh? You're not robbers? /
+M100_000 M100 dialogue
+Do you want something from me? /
+M100_001 M100 dialogue
+Oh dear... Traveling alone is exhausting for a woman. /
+M100_002 M100 dialogue
+Don't just walk into someone else's room. /
+M100_003 M100 dialogue
+You're adventurers? Hmm, that sounds interesting. /
+M100_004 M100 dialogue
+Have you visited a temple? They can heal wounds and even bring the dead back to life. /
+M101_000 M101 dialogue
+What's with you? Don't enter my room without permission. /
+M102_001 M102 dialogue
+Terrible... Something black and slimy attacked everyone... They're all gone... /
+M102_002 M102 dialogue
+!! /
+M103_000 M103 dialogue
+You're adventurers? You've arrived at just the right time. / I'd like to offer you a job. Interested? /
+M103_001 M103 dialogue
+I see. Then it can't be helped. I'll find someone else. /
+M103_002 M103 dialogue
+Thank you. That's a relief. Sorry to rush you, but please go upstairs. We'll talk there. /
+M103_003 M103 dialogue
+Sorry, but please don't go upstairs. /
+M103_004 M103 dialogue
+Keep what I'm about to tell you confidential. The weaponsmiths' and armorers' guild asked me for help. / They haven't received any iron for about a week. / They sent an expedition to investigate, but apparently everyone except Yard here was wiped out. /
+M103_005 M103 dialogue
+We don't know for certain. Yard is deeply shaken and just keeps repeating the same thing. /
+M103_006 M103 dialogue
+He's always like this. That's why I want you to investigate the mine. /
+M103_007 M103 dialogue
+The mine is on a small island off Elemia's coast. I'll arrange a boat, so go to the harbor. /
+M103_008 M103 dialogue
+All the upstairs rooms are occupied. Sorry, but please don't go up. /
+M103_009 M103 dialogue
+Yard? We're full of guests, so I moved him to a room downstairs. /
+M103_00A M103 dialogue
+Hey, upstairs is... /
+M103_00B M103 dialogue
+I see... So the entire expedition was lost after all. Thank you for your efforts. Here is the reward I promised. /
+M103_00C M103 dialogue
+What's happened? Yard just rushed upstairs in a terrible hurry... /
+M103_010 M103 dialogue
+Well, I have just the thing. / Ruins of the ancient kingdom were discovered near town recently. Why not investigate? /
+M104_000 M104 dialogue
+Are you the adventurers Doimar told me about? Come aboard. We're sailing right away. /
+M105_000 M105 dialogue
+We're the expedition sent to investigate this mine. A monster attacked us, and we barely escaped with our lives. /
+M105_001 M105 dialogue
+Who are you, then? /
+M105_002 M105 dialogue
+Wiped out? Who told you that? /
+M105_003 M105 dialogue
+Yard! I knew it. When the monster attacked us here, he ran off alone! /

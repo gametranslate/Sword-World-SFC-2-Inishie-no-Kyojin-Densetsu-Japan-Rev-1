@@ -1,0 +1,5 @@
+id	en_old	en_new	reason
+G019B0E	Wicked Earth	Tainted Earth	Canonical Tainted Earth for inventory and vampire quest. 
+M007_014	Obtained Wicked Earth.[wait]	Obtained Tainted Earth.[wait]	Canonical Tainted Earth for inventory and vampire quest. 
+M007_015	When you took out the Wicked Earth,[n]sunlight struck it, and it crumbled[n]into fine dust.[wait]	When you took out the Tainted Earth, sunlight[n]struck it, and it crumbled into fine dust.[wait]	Canonical Tainted Earth for inventory and vampire quest. 
+M074_01A	[c15][c18]They're not coming back... Looks like we've[n]purified all the tainted soil.[c16]They aren't reviving anymore... We must have[n]cleansed all the tainted soil.[c17]They no longer revive... It appears we have[n]purified all the tainted soil.[c14][wait]	[c15][c18]They're not coming back... Looks like we've[n]purified all the tainted earth.[c16]They aren't reviving anymore... We must have[n]cleansed all the tainted earth.[c17]They no longer revive... It appears we have[n]purified all the tainted earth.[c14][wait]	Canonical Tainted Earth for inventory and vampire quest. 

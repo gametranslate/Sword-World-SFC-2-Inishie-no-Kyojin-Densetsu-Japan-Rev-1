@@ -1,0 +1,570 @@
+M002_002 M002 dialogue
+J 誰もいなくなった銀ギツネ亭は、 殺人事件のこともわすれたように ひっそりとしていた。 /
+E Now deserted, the Silver Fox Inn lay silent, as if the murders had never happened. /
+M002_005 M002 choice
+J 商人について行く ことわる
+E Follow the Merchant Decline
+M002_006 M002 choice
+J 鍛冶ギルドに行く 皮細工ギルドに行く
+E Visit the Smiths' Guild Visit the Leatherworkers' Guild
+M002_007 M002 choice
+J ナルマンの言い分を認める 認めない
+E Accept Nalman's Claim Reject It
+M002_008 M002 choice
+J ギルドの依頼を受ける ことわる
+E Accept the Guild's Request Decline
+M002_009 M002 choice
+J チットを仲間に加える ことわる
+E Recruit Chit Decline
+M002_00A M002 choice
+J このまま夜になるのを待つ やめる
+E Wait Here Until Nightfall Leave It
+M002_00E M002 dialogue
+J と、ルナンドは声をひそめた。 /
+E Lunand lowered his voice. /
+M002_00F M002 choice
+J ルナンドといっしょに行く ことわる
+E Go with Lunand Decline
+M002_010 M002 dialogue
+J ゴーレムは、 動かなくなったようだ。 /
+E The golem seems to have stopped moving. /
+M002_011 M002 choice
+J オーブを取る やめる
+E Take the Orb Leave It
+M002_012 M002 dialogue
+J 竜のキバを3本ひろった。 /
+E Picked up 3 dragon fangs. /
+M002_013 M002 choice
+J このオーブを持って行く やめる
+E Take This Orb Along Leave It
+M002_014 M002 choice
+J 宝珠を台座にはめこむ やめる
+E Place the Orb in the Pedestal Leave It
+M002_015 M002 dialogue
+J 宝珠をはめこむと、 周囲にはふしぎな力が感じられた。 /
+E As the orb settled into place, a strange power filled the area. /
+M003_001 M003 dialogue
+J [c19:00]たちは、 男のケガを手当てしてやった。 /
+E [c19:00]'s party treated the man's wounds. /
+M003_006 M003 dialogue
+J 何か言いかけようとする アーヴェルに向かって、 タルヴァはそっと目くばせした。 /
+E As Arvel was about to speak, Talva gave him a discreet look. /
+M003_007 M003 dialogue
+J 巨人は[c19:00]たちを にらみつけると、 いかくするような声をあげた。 /
+E The giant glared at [c19:00]'s party and let out a threatening roar. /
+M003_008 M003 dialogue
+J 男は、精霊語で何かをさけんだ。 /
+E The man shouted something in the language of spirits. /
+M003_009 M003 dialogue
+J [c19:00]たちは巨人と男を倒した。 /
+E [c19:00]'s party defeated the giant and the man. /
+M003_00A M003 choice
+J ザインを発つ タルヴァに協力を続ける
+E Leave Zain Keep Helping Talva
+M003_00B M003 choice
+J 世間話をする 武器を集めていることについて聞く 立ち去る
+E Make Small Talk Ask About the Weapons Leave
+M003_00C M003 choice
+J シグルドを尾行する やめる
+E Follow Sigurd Leave It
+M003_00D M003 choice
+J 世間話をする 外出先についてたずねる。 立ち去る
+E Make Small Talk Ask Where He Went Leave
+M003_00E M003 choice
+J 男を尾行する やめる
+E Follow the Man Leave It
+M003_00F M003 dialogue
+J [c19:00]たちは 男を詰所にかんきんした後、 冒険者の店にもどった。 /
+E After locking the man in the post, [c19:00]'s party returned to the adventurers' inn. /
+M003_010 M003 choice
+J 世間話をする 詰めよる 指輪を返す 立ち去る
+E Make Small Talk Confront Him Return the Ring Leave
+M003_011 M003 dialogue
+J ラーノスは人数分のグラスに、 ぶどう酒をそそいだ。 /
+E Larnos poured a glass of wine for each of you. /
+M003_012 M003 choice
+J ぶどう酒をのむ やめる
+E Drink the Wine Decline
+M003_013 M003 dialogue
+J ラーノスは、 自分のグラスを口に運んだ。 /
+E Larnos raised his glass to his lips. /
+M003_014 M003 choice
+J ひろった 病の使い手ドベルグが身につけていた
+E We Found It Dvergr the Plague-Bringer Wore It
+M003_015 M003 choice
+J その通りだ そんな事はない
+E That's Right That's Not True
+M003_016 M003 dialogue
+J ラーノスはばたりと倒れた。 /
+E Larnos collapsed. /
+M003_017 M003 dialogue
+J シグルドは[c19:00]たちに 尾行されているとも知らず、 街はずれにある 1けんの家に入って行った。 /
+E Unaware that [c19:00]'s party was following him, Sigurd entered a house on the outskirts of town. /
+M003_018 M003 dialogue
+J ショートソードとハードレザーを 見つけた。 /
+E Found a Short Sword and Hard Leather. /
+M003_019 M003 choice
+J 詰めよる 立ち去る
+E Confront Him Leave
+M003_01D M003 choice
+J 少年に手を貸す やめる
+E Help the Boy Leave It
+M003_01E M003 choice
+J アビィに手を貸す やめる
+E Help Abby Leave It
+M004_000 M004 choice
+J 依頼を受ける ことわる
+E Accept the Request Decline
+M004_001 M004 choice
+J 夕食のさそいを受ける ことわる
+E Accept the Dinner Invitation Decline
+M004_002 M004 dialogue
+J メリー・ベルは、 なみだをかくしながら 台所へとかけ去った。 /
+E Hiding her tears, Merry Bell ran into the kitchen. /
+M004_003 M004 choice
+J メリー・ベルを追いかける 放っておく
+E Follow Merry Bell Leave Her Alone
+M004_004 M004 choice
+J ジョシュアの家に泊る ことわる
+E Stay at Joshua's House Decline
+M004_005 M004 dialogue
+J 台所の方から、 メリー・ベルのひめいが聞こえてきた。 /
+E Merry Bell's scream rang out from the kitchen. /
+M004_006 M004 dialogue
+J [c19:00]はメリー・ベルに、 ヒールストーンを使った。 /
+E [c19:00] used a Heal Stone on Merry Bell. /
+M004_007 M004 dialogue
+J 7種の植物が生えている場所の 地図を受け取った。 /
+E Received a map showing where the 7 plants grow. /
+M004_008 M004 dialogue
+J ガイスたちは、 [c19:00]たちの姿を見ると コソコソと店を出て行った。 /
+E At the sight of [c19:00]'s party, Geiss and his companions slipped out of the shop. /
+M004_009 M004 choice
+J ジョシュアの頼みを聞く ことわる
+E Accept Joshua's Request Decline
+M004_00A M004 dialogue
+J そして、一晩がすぎた。 /
+E And so, the night passed. /
+M004_00B M004 dialogue
+J ジョシュアが、 メリー・ベルに手渡したのは、 7色にかがやく、うすいケープだった。 /
+E Joshua handed Merry Bell a thin cape shimmering in 7 colors. /
+M004_00C M004 dialogue
+J 傷の手当てをなんども ほどこしたにもかかわらず、 メリー・ベルは、 どんどん弱っていった...... /
+E Despite repeated treatment of her wounds, Merry Bell grew weaker and weaker... /
+M004_010 M004 choice
+J となりの村に危険を知らせに行く ほったらかしておく
+E Warn the Neighboring Village Leave It Alone
+M004_011 M004 choice
+J 村人を助ける 村人をみすてる
+E Help the Villagers Abandon Them
+M004_013 M004 choice
+J 休んで行く やめる
+E Rest Here Decline
+M004_014 M004 choice
+J イカダで川を渡る やめる
+E Cross the River by Raft Leave It
+M004_015 M004 choice
+J 洞窟を出て村にもどる やめる
+E Return from the Cave to the Village Stay
+M004_016 M004 choice
+J 村長の頼みを聞く 村をみすてて行く
+E Accept the Elder's Request Abandon the Village
+M004_017 M004 choice
+J 橋のこちらがわにワナをしかける やめる
+E Set a Trap on This Side of the Bridge Leave It
+M004_018 M004 choice
+J 待ちぶせして通路をくずす やめる
+E Ambush Them and Collapse the Passage Leave It
+M004_019 M004 choice
+J 待ちぶせして岩を落とす やめる
+E Ambush Them with Falling Rocks Leave It
+M004_01A M004 choice
+J 向こう岸で待ちぶせする やめる
+E Ambush Them on the Far Bank Leave It
+M004_01B M004 choice
+J このテレポーターをふさぐ やめる
+E Block This Teleporter Leave It
+M004_01C M004 choice
+J 闇の精霊を呼ぶ やめる
+E Summon a Dark Spirit Leave It
+M004_01D M004 choice
+J 部屋を闇にとざす やめる
+E Shroud the Room in Darkness Leave It
+M004_01E M004 choice
+J やっぱりワナをしかける やめる
+E Set the Trap After All Leave It
+M004_01F M004 choice
+J 村の人に会いに行く 村をみすてる
+E Go See the Villagers Abandon the Village
+M004_023 M004 choice
+J 話を聞く ことわる
+E Hear Them Out Decline
+M004_025 M004 choice
+J この品物を買う 買わない
+E Buy This Item Don't Buy
+M004_026 M004 choice
+J シルバーチェイン 4000ガメル ヘビークロスボウ 380ガメル ロングスピア 200ガメル
+E Silver Chain 4000 Gamel Heavy Crossbow 380 Gamel Long Spear 200 Gamel
+M004_027 M004 menu
+J 男1人 2500ガメル
+E One Man 2500 Gamel
+M004_028 M004 choice
+J アルニカの花 100ガメル ラブ・パッション 5000ガメル
+E Arnica Flower 100 Gamel Love Passion 5000 Gamel
+M004_029 M004 choice
+J 金のブローチ 500ガメル アメジストの耳かざり 750ガメル 真じゅのネックレス 1000ガメル
+E Gold Brooch 500 Gamel Amethyst Earrings 750 Gamel Pearl Necklace 1000 Gamel
+M004_02A M004 choice
+J ブタ 100ガメル ニワトリ 50ガメル 馬 4000ガメル
+E Pig 100 Gamel Chicken 50 Gamel Horse 4000 Gamel
+M004_02B M004 choice
+J 絵画「王国の終り」 1500ガメル 彫像「たける竜」 1000ガメル 宝石箱 800ガメル
+E "Kingdom's End" Painting 1500 Gamel "Raging Dragon" Statue 1000 Gamel Jewel Box 800 Gamel
+M004_02C M004 choice
+J 魔よけのルーン 4000ガメル 飛行のブーツ 3500ガメル 安らぎの横笛 2000ガメル えいえんの花束 500ガメル
+E Warding Rune 4000 Gamel Flying Boots 3500 Gamel Flute of Serenity 2000 Gamel Everlasting Bouquet 500 Gamel
+M004_02D M004 choice
+J サカナのくんせい 10ガメル くだもの1カゴ 10ガメル
+E Smoked Fish 10 Gamel 1 Basket of Fruit 10 Gamel
+M004_02E M004 choice
+J ケンカをとめに入る やめておく
+E Break Up the Fight Stay Out of It
+M004_02F M004 dialogue
+J マズルに品物を渡した。 /
+E Handed the goods to Muzzle. /
+M004_030 M004 dialogue
+J ナテイラの店の 1000ガメルの金券をもらった。 /
+E Received a 1000-Gamel voucher for Nateira's Shop. /
+M004_031 M004 choice
+J ユニコーンの角 200000ガメル サテュロスの角笛 1000ガメル
+E Unicorn Horn 200000 Gamel Satyr's Horn 1000 Gamel
+M004_032 M004 choice
+J サテュロスの角笛を買う 買わない
+E Buy the Satyr's Horn Don't Buy
+M004_033 M004 choice
+J サテュロスの角笛を見せる ことわる
+E Show the Satyr's Horn Refuse
+M004_034 M004 choice
+J 男について行く ことわる
+E Follow the Man Decline
+M004_035 M004 choice
+J サテュロスの角笛を渡す ことわる
+E Hand Over the Satyr's Horn Refuse
+M004_036 M004 dialogue
+J [c19:00]たちは、 マズルを信用して金をあずけた。 /
+E [c19:00]'s party trusted Muzzle and left their money with him. /
+M004_037 M004 dialogue
+J マズルに残った金を返して、 あずけてあった金を 返してもらった。 /
+E You returned Muzzle's remaining money and got back the funds you had left with him. /
+M005_000 M005 choice
+J 剣闘士として戦う やめる
+E Fight as Gladiators Decline
+M005_001 M005 choice
+J Aグループに賭ける Bグループに賭ける 賭けをやめる
+E Bet on Group A Bet on Group B Don't Bet
+M005_002 M005 dialogue
+J そう言って、 受付は意味ありげに笑った。 /
+E The receptionist gave you a knowing smile. /
+M005_003 M005 choice
+J ワイロを渡す やめる
+E Offer a Bribe Don't
+M005_004 M005 dialogue
+J XXXガメルを払った。 /
+E Paid XXX Gamel. /
+M005_005 M005 choice
+J カザックがいるブロックに出場する 「地を裂く剣」がいるブロックに出場する
+E Enter Kazack's Bracket Enter Earthcleaver's Bracket
+M005_006 M005 choice
+J 部屋で休む やめる
+E Rest in the Room Leave It
+M005_007 M005 choice
+J 試合を見に行く この場で待つ
+E Go Watch the Match Wait Here
+M005_008 M005 dialogue
+J [c19:00]たちは、 巨人がもどってくるのを 待つことにした。 / 闘技場につめかけた人々の カンセイが、かすかに聞こえてくる。 /
+E [c19:00]'s party decided to wait for the giant's return. / The cheers of the arena crowd could be heard faintly in the distance. /
+M005_009 M005 choice
+J もう少し待つ 待たない
+E Wait a Little Longer Stop Waiting
+M005_00A M005 dialogue
+J 「地を裂く剣」の牢に 侵入しかけていた男は、 あわてて逃げ出そうとした。 /
+E The man trying to enter Earthcleaver's cell hastily attempted to flee. /
+M005_00B M005 dialogue
+J 剣闘士を倒した巨人は、 ゆっくりと闘技場から去って行った。 / そのせなかを、憎々しげに 貴賓席に座った男が にらみつけていた...... /
+E After defeating the gladiator, the giant slowly left the arena. / A man in the guest of honor's seat glared after him with hatred... /
+M005_00C M005 dialogue
+J [c19:00]たちは XXXガメルを得た。 /
+E [c19:00]'s party obtained XXX Gamel. /
+M005_00D M005 choice
+J 賞金をもらう 巨人の自由を要求する
+E Claim the Prize Demand the Giant's Freedom
+M005_00E M005 dialogue
+J [c19:00]たちは 10000ガメルを得た。 /
+E [c19:00]'s party obtained 10000 Gamel. /
+M005_00F M005 choice
+J パーミアと別れる 別れない
+E Part Ways with Parmia Stay Together
+M005_012 M005 dialogue
+J 男は気を失った。 /
+E The man lost consciousness. /
+M005_013 M005 dialogue
+J 男は武器をかまえた。 /
+E The man readied his weapon. /
+M005_014 M005 choice
+J 村長を助けに行く ことわる
+E Go Rescue the Elder Decline
+M005_015 M005 choice
+J ワナをはずす やめておく
+E Disarm the Trap Leave It
+M005_016 M005 choice
+J 老人を連れて行く ほうっておく
+E Take the Old Man Along Leave Him
+M005_01A M005 choice
+J 扉を攻撃する やめておく
+E Attack the Door Leave It
+M005_01B M005 dialogue
+J レイガル・ブレードを 手に入れた。 /
+E Obtained the Regal Blade. /
+M005_01C M005 dialogue
+J 魔剣は[c19:00]たちの 足元に引き寄せられた! /
+E The magic sword was drawn to the feet of [c19:00]'s party! /
+M006_000 M006 dialogue
+J [c19:00]たちが寝ていると、 部屋の扉を誰かがノックした。 /
+E As [c19:00]'s party slept, someone knocked at the door. /
+M006_001 M006 dialogue
+J ジャンは、[c19:00]たちに、 とってきてほしい 薬草のリストを渡した。 /
+E Jean gave [c19:00]'s party a list of the herbs he wanted them to gather. /
+M006_002 M006 dialogue
+J ジャンは、[c19:00]たちに 500ガメルを渡した。 /
+E Jean gave [c19:00]'s party 500 Gamel. /
+M006_003 M006 choice
+J 廃屋へ行く ことわる
+E Go to the Abandoned House Decline
+M006_004 M006 dialogue
+J と言って、 ジャンは[c19:00]たちを 部屋の外へと追い出した。 /
+E With that, Jean ushered [c19:00]'s party out of the room. /
+M006_005 M006 choice
+J 聞き込みをする ジャンを信用する
+E Ask Around Trust Jean
+M006_006 M006 dialogue
+J [c19:00]たちが、部屋に入ると、 すでに彼らの姿は かすみのように消えていた。 /
+E By the time [c19:00]'s party entered the room, the others had already vanished like mist. /
+M006_007 M006 dialogue
+J ......と。 廃屋の方から、 何かはげしくあらそう音がする。 /
+E Suddenly... The sounds of a violent struggle came from the abandoned house. /
+M006_008 M006 dialogue
+J [c19:00]たちは、 風の精霊石を手に入れた。 /
+E [c19:00]'s party obtained a Wind Spirit Stone. /
+M006_009 M006 dialogue
+J レイド郊外の森の中に、 廃屋はひっそりと建っていた。 /
+E The abandoned house stood silently in the woods outside Reid. /
+M006_00A M006 choice
+J 説得を試みる 戦う
+E Try to Persuade Them Fight
+M006_00B M006 dialogue
+J 娘は、その言葉を最後に言切れた。 /
+E With those final words, the young woman breathed her last. /
+M006_00C M006 dialogue
+J ......どこからか、 低いふくみ笑いが聞こえてきた。 /
+E A low, muffled laugh came from somewhere nearby... /
+M006_00D M006 dialogue
+J と、そこで笑い声は消え、 [c19:00]たちの前には、 元暗殺者の死体がふたつ、 むなしく横たわっていた。 /
+E Then the laughter stopped. Before [c19:00]'s party lay the lifeless bodies of two former assassins. /
+M006_00E M006 dialogue
+J イヌサフランを見つけた。 /
+E Found Autumn Crocus. /
+M006_00F M006 dialogue
+J ウマゴヤシを見つけた。 /
+E Found Medick. /
+M006_010 M006 dialogue
+J コウオウソウを見つけた。 /
+E Found Kouou Herb. /
+M006_011 M006 dialogue
+J ベラドンナを見つけた。 /
+E Found Belladonna. /
+M006_012 M006 dialogue
+J その夜、[c19:00]たちは 地図に書かれた 廃屋に行くことにした。 /
+E That night, [c19:00]'s party decided to visit the abandoned house marked on the map. /
+M006_016 M006 choice
+J 料金を払う やめる
+E Pay the Fee Decline
+M006_018 M006 choice
+J デーモン退治を引き受ける ことわる
+E Agree to Defeat the Demon Decline
+M006_019 M006 choice
+J 契約書をもやす やめる
+E Burn the Contract Leave It
+M006_01A M006 dialogue
+J オパールをもらった。 /
+E Received an Opal. /
+M006_01B M006 dialogue
+J [c19:00]たちは ゴドに契約書を渡した。 /
+E [c19:00]'s party handed the contract to Godo. /
+M007_000 M007 choice
+J ゴミを調べてみる やめておく
+E Search the Rubbish Leave It
+M007_001 M007 choice
+J ネコをつかまえる やめておく
+E Catch the Cat Leave It
+M007_002 M007 choice
+J ネコをはなしてやる そのまま連れて行く
+E Release the Cat Take It Along
+M007_003 M007 choice
+J 100ガメル渡す ことわる
+E Hand Over 100 Gamel Refuse
+M007_005 M007 dialogue
+J ザンクから、 親書を取りもどした。 /
+E Recovered the royal letter from Zank. /
+M007_009 M007 choice
+J 身体を休める やめておく
+E Rest Leave It
+M007_00A M007 choice
+J カガミを持って行く やめておく
+E Take the Mirror Leave It
+M007_00E M007 dialogue
+J マンティコアのひとみが 怪しいかがやきを放ち始めた! /
+E The manticore's eyes began to shine with an eerie light! /
+M007_010 M007 dialogue
+J パーミアはふらふらと、 マンティコアの方に歩いて行った。 /
+E Parmia staggered toward the manticore. /
+M007_011 M007 dialogue
+J マンティコアの姿が、 霧のようにうすれていった。 /
+E The manticore's form began to fade like mist. /
+M007_012 M007 dialogue
+J マンティコアの姿は霧となり、 やがて、 かき消すように消えてしまった。 /
+E The manticore dissolved into mist and soon vanished without a trace. /
+M007_013 M007 dialogue
+J 土がいっしゅん、きらめく光に つつまれた。 /
+E For an instant, a sparkling light enveloped the earth. /
+M007_014 M007 dialogue
+J 「よこしまな土」を手に入れた。 /
+E Obtained Tainted Earth. /
+M007_015 M007 dialogue
+J 「よこしまな土」を取り出すと、 それは太陽の光をあびて、 さらさらとくずれていった。 /
+E When you took out the Tainted Earth, sunlight struck it, and it crumbled into fine dust. /
+M008_000 M008 choice
+J 下見を続ける もういい
+E Keep Scouting Finish Scouting
+M008_001 M008 choice
+J 傭兵を使う やめる
+E Use Mercenaries Don't
+M008_002 M008 dialogue
+J [c19:00]たちは バレンへの手紙をしたためると、 受付に手渡した。 /
+E [c19:00]'s party wrote a letter to Balen and handed it to the receptionist. /
+M008_003 M008 dialogue
+J [c19:00]たちは 傭兵ギルドに傭兵をもどし、 所持金にかえた。 /
+E [c19:00]'s party returned the mercenaries to their guild in exchange for money. /
+M008_007 M008 dialogue
+J 「地を裂く剣」は、 持っていた巨大な剣を [c19:00]たちに手渡した。 /
+E Earthcleaver handed his enormous sword to [c19:00]'s party. /
+M008_008 M008 choice
+J 儀式をやめさせてほしいと答える その必要はないと答える
+E Ask Them to Stop the Ritual Say It Isn't Necessary
+M008_009 M008 choice
+J 自分たちだけで戦うと答える 戦う気はないと答える
+E Say You'll Fight Alone Say You Won't Fight
+M008_00A M008 choice
+J ドゥーデントの気持ちは分ると答える そんなことは知らないと答える
+E Say You Understand Dudent Say You Know Nothing of That
+M008_00B M008 dialogue
+J 「優しき巨人」は、上位古代語で 何事かをとなえた。 / すると、 [c19:00]たちの持っていた 「地を裂く剣」の剣がかがやき、 みるみるうちにちぢんでいった。 /
+E The Gentle Giant chanted something in High Ancient. / Earthcleaver's sword, carried by [c19:00]'s party, began to glow and shrank before your eyes. /
+M008_00C M008 dialogue
+J [c19:00]たちは レイガル・ブレードを手に入れた。 /
+E [c19:00]'s party obtained the Regal Blade. /
+M008_010 M008 dialogue
+J バレンは、20人の傭兵を したがえていた。 /
+E Balen had 20 mercenaries with him. /
+M008_011 M008 dialogue
+J バレンは、20人の傭兵を [c19:00]たちに引き渡した。 /
+E Balen placed 20 mercenaries under [c19:00]'s command. /
+M008_012 M008 dialogue
+J 巨人像の口がゆっくりと動き、 [c19:00]たちに話しかけてきた。 /
+E The giant statue's mouth slowly moved as it spoke to [c19:00]'s party. /
+M008_013 M008 dialogue
+J 巨人像は 答えを待つように口を閉ざした。 /
+E The statue closed its mouth, as if awaiting an answer. /
+M008_014 M008 choice
+J 生命をささげる 精神をささげる 瞳をささげる 何も、ささげない
+E Offer Life Offer Spirit Offer Your Eyes Offer Nothing
+M008_015 M008 dialogue
+J どこからともなく、 声が聞こえてくる。 /
+E A voice came from nowhere. /
+M008_016 M008 choice
+J 水の宝珠を取る やめておく
+E Take the Water Orb Leave It
+M008_017 M008 choice
+J 水の宝珠を置く やめておく
+E Put Down the Water Orb Don't
+M008_018 M008 choice
+J まるい物を取る やめておく
+E Take the Round Object Leave It
+M008_019 M008 dialogue
+J [c19:00]たちは 闇の宝珠を手に入れた。 /
+E [c19:00]'s party obtained the Darkness Orb. /
+M008_01A M008 dialogue
+J [c19:00]たちは、 これまでのいきさつを語った。 /
+E [c19:00]'s party explained everything that had happened. /
+M008_01B M008 dialogue
+J バレンは精神集中ののち、 古代語をとなえ始めた。 /
+E After concentrating, Balen began to chant in the ancient tongue. /
+M008_01C M008 dialogue
+J 「墜とされし巨人」の足元には、 しばられた何人もの パルマーの村人たちがいた。 / 「墜とされし巨人」は 何やらとなえながら、 村人をつまみ上げた。 /
+E Several bound villagers from Palmar lay at the Fallen Giant's feet. / Chanting something, the Fallen Giant picked up one of the villagers. /
+M008_01F M008 dialogue
+J 切り倒された大木のように、 「墜とされし巨人」は ゆっくりと倒れた。 /
+E Like a great felled tree, the Fallen Giant slowly toppled. /
+M008_020 M008 dialogue
+J その時、魔剣が まばゆいかがやきを放った! /
+E Then the magic sword shone with a dazzling light! /
+M008_021 M008 dialogue
+J 魔剣を大きくふりかぶり、 巨人の精神体をなぎ払った。 /
+E With a great sweep of the magic sword, you struck down the giant's spirit. /
+M009_000 M009 choice
+J 始源の巨人、 「偉大なるひとつ」の死によって、 すべては生まれた。
+E From the death of the primordial giant, the Great One, all things were born.
+M009_001 M009 choice
+J その肉体は大地に、その息吹は風に、 その血は海に、そしてその悲しみに いきどおる心は炎となって、 世界を造りあげた。
+E Its flesh became the earth, its breath the wind, and its blood the sea. Its heart, burning with grief and rage, became the fire that formed the world.
+M009_002 M009 choice
+J こうして誕生したのが、 我らの世界「フォーセリア」である。
+E Thus was born our world: Forcelia.
+M009_003 M009 choice
+J 始源の巨人の身体からは、 数多くの神々が生まれた。 神々は、生まれたばかりの世界を、
+E From the primordial giant's body, countless gods arose. They divided the newborn world
+M009_004 M009 choice
+J 精霊界、物質界、妖精界の 3つに分かち、 混沌に秩序を与えた。
+E into three realms: Spirit, Material, and Fairy. They brought order to chaos.
+M009_005 M009 choice
+J しかし...... 光と闇、 ふたつの陣営に別れて神々は相争い、
+E But... Divided into Light and Darkness, the gods turned against one another.
+M009_006 M009 choice
+J 完全なる世界を造らんとする試みは ついにまっとうされる事はなかった。 永く、そしてはげしい戦いのすえ、
+E Their dream of a perfect world would never be fulfilled. After a long and bitter war,
+M009_007 M009 choice
+J 多くの神々が肉体を失い、 さらに多くの生き物たちが滅びさった。 その後の暗黒の時代を経て、
+E many gods lost their physical forms, and still more living beings perished. After the dark age that followed,
+M009_008 M009 choice
+J ひとつの王国が誕生した。 「魔法王国」カストゥールである。 あるいは都市を空にうかべ、
+E a kingdom arose: the magical kingdom of Kastul. Its people raised cities into the sky
+M009_009 M009 choice
+J あるいは精霊の力を支配して カストゥールの民は 楽園をきずきあげた。
+E and mastered the powers of spirits. The people of Kastul built a paradise.
+M009_00A M009 choice
+J だが、偉大なる王国も、 終りをむかえる時がきた。 王国を支える魔力が暴走したのである。
+E Yet even that great kingdom had to meet its end. The magic sustaining it ran wild.
+M009_00B M009 choice
+J どれいとして支配されてきた 蛮族たちは、 この機を逃さず起ちあがった。
+E The barbarians who had lived under its rule as slaves seized their chance and rose up.
+M009_00C M009 choice
+J 魔力を失ったカストゥール王国は、 蛮族たちによって、 数年のうちに滅亡した。
+E Stripped of its magic, Kastul fell to the barbarians within a few short years.
+M009_00D M009 choice
+J 魔法王国の最後の都市が破壊された その年をもって、 新王国暦元年とする......。
+E The year its final city was destroyed became Year One of the New Kingdom Calendar...
+M009_00E M009 choice
+J 強大な魔力を持たぬがゆえに、
+E Without great magical power,
+M009_00F M009 choice
+J 彼らは魔法王国の時代には、 いやしい蛮族としてさげすまれていた。 しかし、彼らには「剣」の力があった。
+E they had been despised as lowly barbarians in the age of magic. But they possessed the power of swords.

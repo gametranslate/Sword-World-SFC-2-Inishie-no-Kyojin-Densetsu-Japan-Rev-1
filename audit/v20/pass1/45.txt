@@ -1,0 +1,519 @@
+M1A9_004 M1A9 dialogue
+J ......わかった。 おまえがそう言うのなら、 仕方あるまい。 /
+E ...Very well. If you insist, it cannot be helped. /
+M1A9_005 M1A9 dialogue
+J たわけたことを...... そのようなウソがとおると思うか。 /
+E Nonsense... Do you think we'll believe such a lie? /
+M1AA_000 M1AA dialogue
+J 我が宮殿をおとずれし者たちよ。 我に害なすつもりならば、 すぐに立ち去るがいい。 /
+E You who visit my palace. If you intend me harm, leave at once. /
+M1AA_001 M1AA dialogue
+J 確かに、 それは「地を裂く剣」の剣...... 外の世界から来た者たちよ、 我に何の用だ? /
+E That is indeed Earthcleaver's sword... Outsiders, what do you seek from me? /
+M1AA_002 M1AA dialogue
+J パルマーの村人、か...... おそらく「墜とされし巨人」は、 このドゥーデントが侵略される きっかけとなった「道」を造った、 / パルマーの村人たちが憎いのだろう。 だから、 彼らを生けにえに選んだにちがいない。 / いずれにせよ、「墜とされし巨人」は ドゥーデントを侵略者から 守ろうとしているのだ。 / そのための力を手に入れようとする 儀式を、 我にやめさせよというのか? /
+E The villagers of Palmar... The Fallen Giant must hate them for building the road that brought invasion to Dudent. / That is surely why he chose them as sacrifices. / Whatever the case, the Fallen Giant seeks to protect Dudent from invaders. / You ask me to stop the ritual by which he hopes to obtain that power? /
+M1AA_003 M1AA dialogue
+J 残念だが、こちらにも 事情というものがある。 我と、我にしたがう者たちは、 そなたらに協力することはできん。 / 「墜とされし巨人」と 直接、戦うわけにはいかんのでな。 となれば、そなたらが 「墜とされし巨人」と戦うか? /
+E Regrettably, we have our own circumstances. Neither I nor my followers can aid you. / We cannot fight the Fallen Giant directly. In that case, will you fight him yourselves? /
+M1AA_004 M1AA dialogue
+J そうか...... そなたらも、守らなければならぬ 人々がいるのだろう。 とめはすまい。 / だが、侵略され、 悲しみといたみにたえてきた、 ドゥーデントの民の心は 思いやってくれるか? /
+E I see... You too have people you must protect. I will not stop you. / But will you spare a thought for the people of Dudent, who have endured invasion, grief, and pain? /
+M1AA_005 M1AA dialogue
+J そうか...... そなたらが、 北の街の侵略者どもとは ちがうことを信じているぞ。 / 我がしもべたる 「地を裂く剣」の信頼に答えて、 ひとつだけ手助けさせてもらおう。 /
+E I see... I trust you are different from the invaders of the northern city. / In recognition of the faith my servant Earthcleaver places in you, I shall offer one small aid. /
+M1AA_006 M1AA dialogue
+J その剣は、かつて侵略者たちが 持っていたものだ。 我々、巨人族に対して すさまじい効果をはっきする。 / その剣を持って行くがいい。 /
+E That sword once belonged to the invaders. It is devastatingly effective against our kind. / Take it with you. /
+M1AA_007 M1AA dialogue
+J 我にしてやれるのはここまでだ。 外の世界から来た者たちよ、 そなたらの友が待つ デンデルガの村まで送ろう。 /
+E This is all I can do. Outsiders, I shall send you to Denderga, where your friend awaits. /
+M1AA_008 M1AA dialogue
+J ............ そなたらも、しょせんは 外の世界の者か...... / まあよい。 そなたらのじゃまを するつもりはないゆえ、 さっさと立ち去れ。 /
+E ...So you too are merely people of the outside world... / Very well. I will not hinder you. Leave at once. /
+M1AA_009 M1AA dialogue
+J 誰かの力を当てにしているようでは、 しょせん、 他人を救うことなどできんぞ。 / まあよい。 そなたらのじゃまを するつもりはないゆえ、 さっさと立ち去れ。 /
+E If you depend on the strength of others, you can never hope to save anyone. / Very well. I will not hinder you. Leave at once. /
+M1AA_00A M1AA dialogue
+J 我が、「墜とされし巨人」との 戦いにかいにゅうする 必要はないというのか? / それは、そなたたちが 自分の力で、「墜とされし巨人」と 戦うということか? /
+E You say I need not intervene in the battle against the Fallen Giant? / Does that mean you intend to fight him with your own strength? /
+M1AB_000 M1AB dialogue
+J このドゥーデントは、 ずっと閉ざされた世界として 外の世界との交流を断っていた。 / それが、あんたたちみたいなのが やってくるようになったとは...... ドゥーデントも変わったもんだな。 /
+E Dudent has long remained a closed world, cut off from contact with outsiders. / And now people like you come here... How Dudent has changed. /
+M1AC_000 M1AC dialogue
+J 言っておくが、おれは 外の世界の人間が侵略してきたことを わすれるつもりはないぜ。 /
+E Let me be clear. I won't forget that humans from the outside world invaded us. /
+M1AD_001 M1AD dialogue
+J 間に合ってよかった。 これからいよいよ、 その「墜とされし巨人」とかの 宮殿に向かうのだろう? /
+E I'm glad I arrived in time. You're finally heading for this Fallen Giant's palace, aren't you? /
+M1AD_002 M1AD dialogue
+J ならば、彼らを連れて行くといい。 /
+E Then take them with you. /
+M1AD_003 M1AD dialogue
+J 私も、君たちとは別のルートで 「墜とされし巨人」の宮殿に 向かおうと思っている。 / [c19:00]、 けんとうを祈っているぞ。 /
+E I intend to approach the Fallen Giant's palace by a different route. / Good luck, [c19:00]. /
+M1AD_004 M1AD dialogue
+J おお、[c19:00]たち! どうしたんだ? /
+E Oh, [c19:00] and friends! What happened? /
+M1AD_005 M1AD dialogue
+J そうか......たぶん、 君たちが飛ばされた魔法陣は、 「墜とされし巨人」に したがう者かどうかを / 識別する力があるのだろう。 巨人にしたがう者であれば、 ちゃんと本来の目的地に 転送してくれるにちがいない。 /
+E I see... The magic circle that transported you probably has the ability to recognize the Fallen Giant's followers. / If you serve him, it should send you to the intended destination. /
+M1AD_006 M1AD dialogue
+J いや。手段はあるだろう。 その魔法陣とて、 やはり魔法で動いているのだ。 / 見てみなければわからんが、 たぶん何とかなるはずだ。 [c19:00]、私をこれから その魔法陣まで案内してくれないか? /
+E No, there should be a way. That circle is still powered by magic. / I can't say until I see it, but I should be able to do something. [c19:00], will you guide me there? /
+M1AD_007 M1AD dialogue
+J 君たちとは別のルートを探していたら、 敵の巨人たちに見つかってしまってな。 ......苦しい戦いだった。 それはともかく、案内してくれんか。 /
+E While searching for another route, I was spotted by enemy giants. ...It was a difficult battle. Never mind that. Will you show me the way? /
+M1AD_008 M1AD dialogue
+J 相当、傷ついているな。 ちょうど、奇跡の店の主人から アイテムをあずかっている。 これを使っておこう。 /
+E You're badly wounded. Fortunately, the Miracle Shop's owner entrusted me with an item. Let's use it. /
+M1AD_009 M1AD dialogue
+J ふーむ...... /
+E Hmm... /
+M1AD_00B M1AD dialogue
+J わかったぞ! /
+E I've worked it out! /
+M1AD_00C M1AD dialogue
+J うむ。[c19:00]たち、 私が合図したら、 この魔法陣の上に乗るんだ。 /
+E Yes. [c19:00], everyone, step onto the magic circle when I give the signal. /
+M1AD_00D M1AD dialogue
+J では、行くぞ。 /
+E Here we go. /
+M1AD_00E M1AD dialogue
+J 今だ。 魔法陣に乗るんだ! /
+E Now! Step onto the circle! /
+M1AD_00F M1AD dialogue
+J [c19:00]、 けんとうを祈っているぞ。 /
+E Good luck, [c19:00]. /
+M1AE_000 M1AE dialogue
+J 我があるじの宮殿を おとずれんとする者よ。 あるじに何をささげにきた? 生命か、魂か、それとも瞳か。 /
+E You who seek my lord's palace. What do you bring him? Your life, your soul, or your eye? /
+M1AE_001 M1AE dialogue
+J 何をささげる? /
+E What will you offer? /
+M1AE_002 M1AE dialogue
+J よかろう。 そなたらの生命は 確かに我があるじにとどいた。 /
+E Very well. Your life has been offered to my lord. /
+M1AE_003 M1AE dialogue
+J よかろう。 そなたらの精神は 確かに我があるじにとどいた。 /
+E Very well. Your spirit has been offered to my lord. /
+M1AE_004 M1AE dialogue
+J よかろう。 我があるじのもとをおとずれ、 片方の瞳をささげるがよい。 /
+E Very well. Go before my lord and offer him one of your eyes. /
+M1AE_005 M1AE dialogue
+J 我があるじに害をなす者よ。 滅びの迷宮に落ちるがいい! /
+E You who would harm my lord. Fall into the labyrinth of ruin! /
+M1AF_000 M1AF dialogue
+J 外から来た侵略者め。 死ぬがいい! /
+E Invaders from outside. Die! /
+M1AF_001 M1AF dialogue
+J 間もなく、我があるじ 「墜とされし巨人」が 儀式によって力を取りもどされる。 / 神聖なる宮殿に 上がりこんだ虫けらどもめ、 消え失せろ! /
+E Soon, my lord the Fallen Giant will regain his power through the ritual. / Vermin who have entered this sacred palace, begone! /
+M1AF_002 M1AF dialogue
+J ファリス信者がいないと 神殿に入ることはできません。 お帰りください。 /
+E You may not enter this temple without a follower of Falis. Please leave. /
+M1AF_003 M1AF dialogue
+J ファリスは偉大なり。 /
+E Great is Falis. /
+M1AF_004 M1AF dialogue
+J マイリー信者がいないと 神殿に入ることはできません。 お帰りください。 /
+E You may not enter this temple without a follower of Myrii. Please leave. /
+M1AF_006 M1AF dialogue
+J ラーダ信者がいないと 神殿に入ることはできません。 お帰りください。 /
+E You may not enter this temple without a follower of Rada. Please leave. /
+M1AF_008 M1AF dialogue
+J チャ・ザ信者がいないと 神殿に入ることはできません。 お帰りください。 /
+E You may not enter this temple without a follower of Cha Za. Please leave. /
+M1AF_00A M1AF dialogue
+J マーファは、どなたであろうと 神殿に入ることをこばみません。 / マーファのお恵みがありますように。 /
+E Marfa refuses no one entry to her temple. / May Marfa bless you. /
+M1B0_000 M1B0 dialogue
+J 四大精霊の巨人が守りし 迷宮にようこそ。 /
+E Welcome to the labyrinth guarded by the giants of the four great elements. /
+M1B0_001 M1B0 dialogue
+J 我は自由なる、ふき荒れる風の巨人。 誰にも縛られはせぬ。 あくまでも我の意思で、 あの方にお仕えしているのだ! /
+E I am the free and raging Wind Giant. No one binds me. I serve him entirely of my own will! /
+M1B1_000 M1B1 dialogue
+J 「墜とされし巨人」に さからおうという、 おろか者どもはきさまらか。 /
+E So you are the fools who would defy the Fallen Giant. /
+M1B1_001 M1B1 dialogue
+J おれはすべてをやきつくし、 破壊する炎の巨人。 きさまらごとき、 このおれの敵ではない! /
+E I am the Fire Giant, who burns and destroys all. You are no match for me! /
+M1B2_000 M1B2 dialogue
+J 我は大地の巨人。 万物をはぐくむ 情ぶかき大地の力を司るもの。 /
+E I am the Earth Giant, master of the kindly earth that nurtures all things. /
+M1B2_001 M1B2 dialogue
+J だが、侵入者どもよ。 きさまらにかける情はない! /
+E But for you intruders, I have no mercy! /
+M1B3_000 M1B3 dialogue
+J 私は水の巨人。 たゆたい流れる水の力を司るもの。 そして私の司る力は、 荒れ狂う波の力でもある。 / 侵入者たちよ、かくごするがいい! /
+E I am the Water Giant, master of the gently flowing waters. Yet mine is also the power of raging waves. / Prepare yourselves, intruders! /
+M1B4_000 M1B4 dialogue
+J 我の儀式を さまたげるつもりか。 /
+E You intend to interfere with my ritual? /
+M1B4_001 M1B4 dialogue
+J ......笑わせるな。たかが人間の分際で 何ができるというのだ。 まあいい。 / じゃまが入ったところで、 儀式の効果は変わらぬ。 おまえたちをしまつした後で、 ゆっくり儀式を続けるとしようか。 /
+E ...Don't make me laugh. What can mere humans accomplish? No matter. / An interruption will not change the ritual's effect. Once I dispose of you, I shall continue at my leisure. /
+M1B4_002 M1B4 dialogue
+J おろかな人間よ。 きさまらの無力さ、 身をもって知るがいい! /
+E Foolish humans. Learn your own helplessness firsthand! /
+M1B5_000 M1B5 dialogue
+J ガルルゥゥ /
+E Grrr... /
+M1B6_000 M1B6 dialogue
+J コケーコッコ /
+E Cock-a-doodle-doo! /
+M1B7_000 M1B7 dialogue
+J ウッキーッ /
+E Ook, ook! /
+M1B8_000 M1B8 dialogue
+J おろか者め...... 神に近い力を持つ我を、 滅ぼせると思っているのか! /
+E Fools... Do you think you can destroy one whose power approaches that of a god!? /
+M1B8_001 M1B8 dialogue
+J そんなばかな。 我が、人間ごときに...... /
+E Impossible. Defeated by... mere humans... /
+M1B8_002 M1B8 dialogue
+J ぎゃああ〜! /
+E Gyaaaah! /
+G0139BD DATA_menu_desc menu_desc
+J 筋力値までの武器や防具を装備 できる。 制約はない。
+E Equip arms and armor up to your Strength. No other restrictions.
+G0139E4 DATA_menu_desc menu_desc
+J 鍵開けやワナの解除が得意。 あまり重い武器や防具は装備で きない。
+E Picks locks and disarms traps. Cannot equip heavy arms or armor.
+G013A15 DATA_menu_desc menu_desc
+J 野外活動のための技能。 飛び道具をあつかう。飛び道具 以外の重装備はできない。
+E Outdoor skills and ranged weapons. Heavy gear is limited to ranged weapons.
+G013ABB DATA_menu_desc menu_desc
+J 古代語魔法が使える。呪文を唱 えるにはメイジスタッフを装備 していなければならない。
+E Uses ancient-language magic. Requires an equipped Mage Staff to cast spells.
+G013AF1 DATA_menu_desc menu_desc
+J 精霊魔法が使える。 両手がふさがっていると呪文を 唱えられない。
+E Uses spirit magic. Cannot cast with both hands occupied.
+G013B1A DATA_menu_desc menu_desc
+J 神聖魔法が使える。 制約はない。
+E Uses divine magic. No restrictions.
+G013B90 DATA_menu_desc menu_desc
+J 知識の神。 野蛮な行為をきらい、知的な生 き方を教える。
+E God of knowledge. Rejects barbarity; teaches an intellectual way of life.
+G01EF1A DATA_item_desc item_desc
+J モラルをかなでる
+E Plays Morale.
+G01EF24 DATA_item_desc item_desc
+J ダンスをかなでる
+E Plays Dance.
+U00CEC8 UI_01 menu
+J の ステータスを見ますか?
+E : View status?
+U012724 UI_02 menu
+J を すてますか?
+E : Discard this?
+U0136BD UI_02 menu
+J 人間 エルフ ドワーフ グラスランナー ハーフエルフ/人間育ち ハーフエルフ/エルフ育ち[c00:000202150601000000][c01:00] / [c08:01011708]
+E Human Elf Dwarf Grassrunner Half-elf (human-raised) Half-elf (elf-raised)[c00:000302120601000000][c01:00] / [c08:01011508]
+U014A2B UI_02 menu
+J 冒険[c06:151C000140]に記録できません![c05:00]
+E Cannot save to slot [c06:151C000140]![c05:00]
+U014ABF UI_02 menu
+J 冒険[c06:151C000140]は復帰できません![c05:00]
+E Cannot load slot [c06:151C000140]![c05:00]
+U018292 UI_03 menu
+J は 移動中に使えません!
+E : Cannot use in the field!
+U0182AD UI_03 menu
+J は 戦闘中に使えません!
+E : Cannot use in battle!
+U0182C8 UI_03 menu
+J は 使えないアイテムです!
+E : Cannot use this item!
+U0182E7 UI_03 menu
+J は ここでは使えません!
+E : Cannot use here!
+U01A1DF UI_03 menu
+J は これ以上持てません![c05:00]
+E : Cannot carry any more![c05:00]
+U01A28C UI_03 menu
+J を 見つけました。
+E : Found!
+U01A29E UI_03 menu
+J を 手に入れた。
+E : Obtained!
+U01A2AE UI_03 menu
+J を あきらめました。
+E : Left behind.
+U01C10B UI_03 menu
+J の 精神力がたりません![c05:00]
+E : Not enough MP![c05:00]
+U01D00F UI_03 menu
+J は 矢を持っていません!
+E : No arrows equipped!
+U01E319 UI_03 menu
+J 両手[c0E:0100][c0E:0200]
+E Both Hands
+U01E32B UI_03 menu
+J 右手[c0E:0100][c0E:0200]
+E Right Hand
+U01E33D UI_03 menu
+J 左手[c0E:0100][c0E:0200]
+E Left Hand
+U01E34F UI_03 menu
+J 胴体[c0E:0100][c0E:0200]
+E Body
+U024045 UI_04 menu
+J は レベルアップできません![c05:00]
+E : Cannot level up![c05:00]
+U024AEE UI_04 menu
+J の 値は最高です![c05:00]
+E : Already at maximum![c05:00]
+U024B87 UI_04 menu
+J を [c06:E605000140]に上げますか?
+E : Raise to [c06:E605000140]?
+U024BCF UI_04 menu
+J 知力
+E Intelligence
+U024BD4 UI_04 menu
+J 筋力
+E Strength
+U025253 UI_04 menu
+J 短剣 / 片手剣 / 両手剣 / オノ / ヤリ / 打撃武器 / 弓 / 矢
+E / Dagger / 1H Sword / 2H Sword / Axe / Spear / Blunt / Bow / Arrows
+U0253CA UI_04 menu
+J 短剣
+E Dagger
+U02544C UI_04 menu
+J オノ
+E Axe
+U025476 UI_04 menu
+J ヤリ
+E Spear
+U0254CE UI_04 menu
+J 弓
+E Bow
+U0254F6 UI_04 menu
+J 矢
+E Arrows
+U02551B UI_04 menu
+J タテ
+E Shield
+U0257A0 UI_04 menu
+J 筋力 / 必要筋力
+E Str / Required Str
+U0258DA UI_04 menu
+J を 買いますか?
+E : Buy this?
+U025939 UI_04 menu
+J を 装備しますか?
+E : Equip this?
+U025ADD UI_04 menu
+J を 売りますか?
+E : Sell this?
+U026072 UI_04 menu
+J の 生命力は[c06:A71E000140]点回復した 精神力は完全に回復した
+E : Recovered [c06:A71E000140] HP. MP fully restored.
+U0260A5 UI_04 menu
+J の 生命力は完全に回復した 精神力は完全に回復した
+E : HP fully restored. MP fully restored.
+U0260D6 UI_04 menu
+J の 生命力は回復しなかった 精神力は完全に回復した
+E : No HP recovered. MP fully restored.
+U031F93 UI_06 menu
+J 打撃
+E Power
+U031F98 UI_06 menu
+J 回避
+E Evasion
+U031F9D UI_06 menu
+J 防御
+E Armor
+U031FC6 UI_06 menu
+J 成功
+E Success
+U03B4D2 UI_07 menu
+J 蛮族
+E Barbarian
+U03B4E0 UI_07 menu
+J 悪党
+E Rogue
+U03B4EA UI_07 menu
+J 狩人
+E Hunter
+U04B44A UI_09 menu
+J あと[c06:E605000140]頭、どこかにいるはずです。 ぼくもがんばりますからお願いします。 / [c0E:0001]
+E There should be [c06:E605000140] sheep left. I'll keep trying too. Please help. / [c0E:0001]
+U06CD0F UI_0D battle
+J 待機 / アイテム / 攻撃 / 装備変更 / 魔法 / ステータス
+E Wait / Items / Attack / Equip / Magic / Status
+U06E144 UI_0D battle
+J は 石化していません![c09:010717100001][c05:00]
+E : Not petrified![c09:010715100001][c05:00]
+U06E240 UI_0D battle
+J を 復活させますか?[c09:0109170E0001]
+E : Resurrect?[c09:0109150E0001]
+U06E319 UI_0D battle
+J を 買いますか?[c09:0109170E0001]
+E : Buy this?[c09:0109150E0001]
+U06E42E UI_0D battle
+J に 祝福をもたらし 使命を遂行する力をあたえよ![c09:0109170E0001]
+E : Grant your blessing and the strength to fulfill this mission![c09:0109150E0001]
+U06E4D7 UI_0D battle
+J は、 ファリス信者ではありません[c09:010717100001][c05:00]
+E : Not a follower of Falis.[c09:010715100001][c05:00]
+U06F87C UI_0D battle
+J 点
+E MP
+U06F88B UI_0D battle
+J 個
+E pcs
+U06F89A UI_0D battle
+J 本
+E pcs
+U06F8A9 UI_0D battle
+J 組
+E sets
+U07CBF8 UI_0F battle
+J は
+E :
+U07CC11 UI_0F battle
+J を
+E :
+U07CC2A UI_0F battle
+J に
+E :
+U07CC43 UI_0F battle
+J の
+E 's
+U07EBA1 UI_0F battle
+J を 使った
+E Used.
+U07FDB1 UI_0F battle
+J を 打ち消した
+E : Dispelled.
+U07FDF2 UI_0F battle
+J は 存在しなかった
+E : Not present.
+U03AF84 UI_07 menu
+J 所持金 / 作成 / [c05:02]説明[c05:00]
+E / Money / Create / [c05:02]Help[c05:00]
+D0011E3 DIRECT_00 menu
+J HP [c06:E605000204][c05:00]
+E HP [c06:E605000204][c05:00]
+D0011F0 DIRECT_00 menu
+J MP [c06:E805000204][c05:00]
+E MP [c06:E805000204][c05:00]
+D00F7C3 DIRECT_01 menu
+J :
+E :
+D014281 DIRECT_02 menu
+J 正常
+E Normal
+D014657 DIRECT_02 menu
+J ファイター[c06:E605000103]
+E Fighter [c06:E605000140]
+D014664 DIRECT_02 menu
+J シーフ [c06:E605000103]
+E Thief [c06:E605000140]
+D014671 DIRECT_02 menu
+J レンジャー[c06:E605000103]
+E Ranger [c06:E605000140]
+D01467F DIRECT_02 menu
+J セージ [c06:E605000103]
+E Sage [c06:E605000140]
+D01468D DIRECT_02 menu
+J バード [c06:E605000103]
+E Bard [c06:E605000140]
+D01469C DIRECT_02 menu
+J ソーサラー[c06:E605000103]
+E Sorcerer [c06:E605000140]
+D0146A9 DIRECT_02 menu
+J シャーマン[c06:E605000103]
+E Shaman [c06:E605000140]
+D0146B6 DIRECT_02 menu
+J プリースト[c06:E605000103]
+E Priest [c06:E605000140]
+D019749 DIRECT_03 menu
+J ([c06:E605000140]
+E ([c06:E605000140]
+D019751 DIRECT_03 menu
+J )
+E )
+D01C3AA DIRECT_03 menu
+J は 魔法を知りません!
+E knows no magic!
+D01C3B6 DIRECT_03 menu
+J は 意識がありません!
+E is unconscious!
+D01C3CD DIRECT_03 menu
+J 古代語魔法
+E Sorcery
+D01C3D6 DIRECT_03 menu
+J 精霊魔法
+E Spirit Magic
+D01C3DC DIRECT_03 menu
+J 神聖魔法
+E Divine Magic
+D01C3E2 DIRECT_03 menu
+J 呪歌
+E Bard Songs
+D01E434 DIRECT_03 menu
+J ([c06:E605000140])
+E ([c06:E605000140])
+D01E443 DIRECT_03 menu
+J −[c06:E705000104]
+E -[c06:E705000104]
+D01EBA5 DIRECT_03 menu
+J 装備をつけない
+E Unequip
+D01EC45 DIRECT_03 menu
+J 攻撃力修正 片手 両手 打撃力修正 片手 両手 kri値[c0E:0100] / −− / −− / −− / −− / [c06:E605000104]
+E / [c0E:0180][c0E:0200]Accuracy / 1H / 2H / Power / 1H / 2H / Critical / -- / -- / -- / -- / [c06:E605000123]
+D01ECC0 DIRECT_03 menu
+J 投射可能
+E Throwable
+D01ECE9 DIRECT_03 menu
+J 攻撃力修正 回避力修正 / [c0E:0100][c06:E6050001C0] [c06:E8050001C0]
+E / [c0E:0180][c0E:0200]Accuracy Evasion / [c06:E6050001A3] / [c06:E8050001A3]
+D01ED37 DIRECT_03 menu
+J 回避力修正 防御力修正 dm減少 / [c0E:0100][c06:E6050001C0] [c06:E8050001C0] [c06:EA050001C0]
+E / [c0E:0180][c0E:0200]Evasion Armor Dmg. Reduction / [c06:E6050001A3] / [c06:E8050001A3] / [c06:EA050001A3]
+D0113C7 DIRECT_02 menu
+J THIS GAME PAK IS NOT / DESIGINED FOR YOUR / SUPER FAMICOM / OR / SUPER NES. / T&E SOFT
+E THIS GAME PAK IS NOT / DESIGNED FOR YOUR / SUPER FAMICOM / OR / SUPER NES. / T&E SOFT
+D01E361 DIRECT_03 menu
+J at[c0E:0100][c0E:0200]
+E Accessory
+D02353A DIRECT_04 menu
+J MAP=[c06:0000000103][c05:00]
+E MAP=[c06:0000000103][c05:00]
+D023689 DIRECT_04 menu
+J X =[c06:0000000103] Y =[c06:0200000103][c05:00] / X =[c06:9006000103] Y =[c06:9206000103][c05:00]
+E X=[c06:0000000103] Y=[c06:0200000103][c05:00] / X=[c06:9006000103] Y=[c06:9206000103][c05:00]
+D032055 DIRECT_06 menu
+J −
+E -
+D03AEE0 DIRECT_07 menu
+J A / B / C / D / E / F / G / H / + / + / + / + / + / + / = / = / = / = / = / =[c0E:0180] / 器用度 / 敏捷度 / 知力 / 筋力 / 生命力 / 精神力 /
+E / A / B / C / D / E / F / G / H / Dexterity: A+B / Agility: C+B / Intelligence: C+D / Strength: E+F / Vitality: G+F / Spirit: G+H[c0E:0180] /
+D03B3CF DIRECT_07 menu
+J /+[c06:711E000140] [c06:721E000104]/+[c06:731E000140] [c06:741E000104]/+[c06:751E000140] [c06:761E000104]/+[c06:771E000140] [c06:781E000104]/+[c06:791E000140] [c06:7A1E000104]/+[c06:7B1E000140] / [c06:7C1E000201] [c06:7E1E000201][c0E:0180] / 器用度 敏捷度 知力 筋力 生命力 精神力 / 所持金 経験点 / 保有技能 / よろしいですか? / はい いいえ /
+E / [c06:701E000122]/+[c06:711E000140] / [c06:721E000122]/+[c06:731E000140] / [c06:741E000122]/+[c06:751E000140] / [c06:761E000122]/+[c06:771E000140] / [c06:781E000122]/+[c06:791E000140] / [c06:7A1E000122]/+[c06:7B1E000140] / [c06:7C1E000225] / [c06:7E1E000225][c0E:0180] / Dexterity Agility Intelligence Strength Vitality Spirit / Money XP / Skills / Is this all right? / Yes / No /
+D03B9FF DIRECT_07 menu
+J − −−−−
+E - ----
+D01EE5E DIRECT_03 item_desc
+J ボウで使う矢
+E Arrows for bows.
+D01EE68 DIRECT_03 item_desc
+J クロスボウで使う矢
+E Bolts for crossbows.
+D01EE75 DIRECT_03 item_desc
+J 呪歌が歌える
+E Lets you perform magical songs.
+D019BEB DIRECT_03 menu
+J 個
+E ea.
+D019BF3 DIRECT_03 menu
+J 本
+E ea.
+D019BFB DIRECT_03 menu
+J 組
+E set(s)

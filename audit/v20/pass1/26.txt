@@ -1,0 +1,438 @@
+M06A_013 M06A dialogue
+J 「このプレートを 読んでいるということは、 あれの封印を解いたのだろう。 / あのゴーレムはまだ 道を造れという命令に しばられている。 / おそらく、周囲の人々に 危険をおよぼすことだろう。 その時は、以下の合言葉をもって あれの活動をとめてほしい。 / 『街道は、我ら自由人の手で』 / やはり人間である我々が ゆっくりと、一歩づつ、 道を切り開くべきだったのだ。 / 願わくば、君たちが このプレートを読んでいる時 街道が完成しているように。 自由人パルマー・ローリー」 /
+E "If you are reading this plaque, you have likely broken its seal. / The golem is still bound by my command to build the road. / It will doubtless endanger those nearby. If so, please stop it with this password: / 'Let the road be built by our own free hands!' / We humans should have forged the road ourselves, slowly, one step at a time. / May the road be complete by the time you read this plaque. Palmar Lawrie, a freeman." /
+M06A_014 M06A dialogue
+J 急いで西に向かおう。 この合言葉で ゴーレムをとめなければ...... /
+  variant2: 急いで西に向かおう。 => 急いで西に向かいましょう。
+E Let's hurry west. We have to stop the golem with this password... /
+  variant2: Let's head west quickly. We must use this password to stop the golem... /
+  variant3: Let's => Let us; have to stop => must halt
+M06A_015 M06A dialogue
+J もう、別のゴーレムが 現れることはないわけだ。 より道になってしまったが、 今度こそザインに向かおう。 /
+  variant2: もう、別のゴーレムが 現れることはないわけね。 より道になってしまったけど、 今度こそザインに向かいましょう。 /
+  variant3: もう、別のゴーレムが 現れることはないわけですね。 より道になってしまったが、 今度こそザインに向かいましょう。 /
+  variant4: 現れることはないわけだ。 => 現れることはないわけじゃ。
+E So there won't be any more golems. We've taken a detour, but now let's head for Zain. /
+  variant2: That means no more golems will appear. It was a detour, but let's go to Zain now. /
+  variant3: Then no more golems will appear. We have been delayed, but let us proceed to Zain at last. /
+M06A_016 M06A dialogue
+J とにかく、 合言葉は手に入れた。 早く、ゴーレムの所にもどろう。 /
+  variant2: とにかく、 合言葉は手に入れたわ。 早く、ゴーレムの所にもどりましょう。 /
+  variant3: とにかく、 合言葉は手に入れました。 早く、ゴーレムの所にもどりましょう。 /
+E Anyway, we've got the password. Let's get back to the golem. /
+  variant2: At least we have the password now. Let's hurry back to the golem. /
+  variant3: In any case, we have the password. Let us return to the golem at once. /
+M06A_018 M06A dialogue
+J 人間の力じゃ この壁をこわすなんて無理だぞ。 /
+  variant2: 人間の力じゃ この壁をこわすなんて無理だわ。 /
+  variant3: 人間の力じゃ この壁をこわすなんて無理です。 /
+E There's no way human strength could break this wall. /
+  variant2: No human could break down this wall. /
+  variant3: Breaking this wall is beyond human strength. /
+M06A_01A M06A dialogue
+J これが、その消魔の宝珠だろう。 どうする、 台座にはめこんでみるか? /
+  variant2: これが、その消魔の宝珠でしょう。 どうしましょう、 台座にはめこんでみる? /
+  variant3: これが、その消魔の宝珠でしょう。 どうしましょう、 台座にはめこんでみますか? /
+E This must be the Null-Magic Orb. What do you think? Shall we fit it into the pedestal? /
+  variant2: This looks like the Null-Magic Orb. Should we try placing it in the pedestal? /
+  variant3: do you think? => shall we do?; fit => insert
+M06A_01C M06A dialogue
+J おれたちより先に、 誰かが この遺跡に入ったんだろうか? /
+  variant2: 私たちより先に、 誰かが この遺跡に入ったのかしら? /
+  variant3: 私たちより先に、 誰かが この遺跡に入ったんでしょうか? /
+  variant4: おれたちより先に、 => わしたちより先に、
+E Did someone get into these ruins before us? /
+  variant2: Did => I wonder if; get into => entered; us? => we did.
+  variant3: Could someone have entered these ruins ahead of us? /
+M06B_000 M06B dialogue
+J そうだな。 薬を持っていけばザインに 入れてもらえるかもしれないな。 /
+  variant2: そうね。 薬を持っていけばザインに 入れてもらえるかもしれないわね。 /
+  variant3: そうですね。 薬を持っていけばザインに 入れてもらえるかもしれませんね。 /
+E True. Maybe they'll let us into Zain if we bring medicine. /
+  variant2: True. Maybe they'll => You're right. They might; bring => take
+  variant3: Indeed. Bringing medicine may persuade them to admit us into Zain. /
+M06B_001 M06B dialogue
+J この先に薬草の産地が あるらしいんだ。 そこによって、薬をもらってから、 ザインに行ってみるよ。 /
+  variant2: あるらしいんだ。 => あるらしいの。; ザインに行ってみるよ。 => ザインに行ってみるわ。
+  variant3: あるらしいんだ。 => あるらしいんです。; ザインに行ってみるよ。 => ザインに行ってみます。
+  variant4: あるらしいんだ。 => あるらしいんじゃ。
+E There's apparently a place ahead that grows medicinal herbs. We'll stop there for medicine before going to Zain. /
+  variant2: I hear medicinal herbs are grown up ahead. We'll get some medicine there, then try going to Zain. /
+  variant3: We hear there is a source of medicinal herbs ahead. We will obtain medicine there before proceeding to Zain. /
+M06B_003 M06B dialogue
+J だいじょうぶですか? /
+E Are you all right? /
+M06B_004 M06B dialogue
+J 植物? さっきの奴か? /
+  variant2: 植物? さっきの奴なの? /
+  variant3: 植物? さっきの奴ですか? /
+E A plant? You mean that thing just now? /
+  variant2: A plant? Was that what we just saw? /
+  variant3: A plant? Do you mean the creature we just encountered? /
+M06B_006 M06B dialogue
+J なぜ、そいつが おそってきたりしたんですか? /
+E Why did it attack us? /
+M06B_007 M06B dialogue
+J すぐに、助けに行こう。 /
+  variant2: すぐに、助けに行きましょう。 /
+E Let's go help them right away. /
+  variant2: Let's rescue them at once. /
+  variant3: Let us go to their aid immediately. /
+M06B_009 M06B dialogue
+J 感心してる場合じゃないだろ。 ランドさん、一体、 何が原因でこうなったのか、 わからないんですか? /
+  variant2: 感心してる場合じゃないだろ。 => 感心してる場合じゃないでしょう。
+E This is no time to be impressed. Land, don't you have any idea what caused this? /
+  variant2: This is no => We haven't; be impressed. => admire it.
+  variant3: no => hardly the; to be impressed. => for admiration.
+M06B_00B M06B dialogue
+J それよりも、村がこうなった原因を 教えてくれないか? /
+  variant2: 教えてくれないか? => 教えてくれない?
+  variant3: 教えてくれないか? => 教えてくれませんか?
+E More to the point, can you tell us what happened to the village? /
+  variant2: First, won't you tell us what caused all this? /
+  variant3: More importantly, could you explain what caused this to happen to the village? /
+M06B_00C M06B dialogue
+J まだ助かったわけじゃありませんよ。 / この村が植物におおわれた原因を 元からたたないと、 いつまでたっても、 この村は植物におおわれたままだ。 /
+  variant2: この村は植物におおわれたままだ。 => この村は植物におおわれたままよ。
+  variant3: この村は植物におおわれたままだ。 => この村は植物におおわれたままです。
+  variant4: この村は植物におおわれたままだ。 => この村は植物におおわれたままじゃ。
+E You're not safe yet. / Until we tackle the cause, these plants will never stop covering the village. /
+  variant2: You're not safe yet. / Unless we deal with the cause, the village will remain covered in plants forever. /
+  variant3: You're not safe yet. / Unless we eliminate the source of this growth, the village will remain engulfed by plants indefinitely. /
+M06B_00D M06B dialogue
+J だから、何がどうなってるのか、 真相を話してくれないか? /
+  variant2: 真相を話してくれないか? => 真相を話してくれない?
+  variant3: 真相を話してくれないか? => 真相を話してくれませんか?
+E So tell us what's really going on. /
+  variant2: So please tell us the truth about what's happened. /
+  variant3: Then would you please explain what is truly happening? /
+M06B_00E M06B dialogue
+J ランドさん、 あんたは一体、 何をかくしてるんですか? / いや、あんただけじゃない。 この村の人たちはみんな、 村がこうなった原因を しゃべろうとしない。 / おれたちに知られると、 何かまずいことでもあるんですか? /
+  variant2: あんたは一体、 => あなたは一体、; いや、あんただけじゃない。 => いや、あなただけじゃない。; おれたちに知られると、 => 私たちに知られると、
+  variant3: おれたちに知られると、 => わしたちに知られると、
+E Land, what exactly are you hiding? / No, it's not just you. Nobody in this village will tell us what caused all this. / Is there something you don't want us to know? /
+M06B_00F M06B dialogue
+J ランドさんがどこにさらわれたか、 わからないのか? /
+  variant2: わからないのか? => わからないの?
+  variant3: わからないのか? => わからないのですか?
+E Don't you know where they took Land? /
+  variant2: Do you have any idea where Land was taken? /
+  variant3: Do you not know where Land was taken? /
+M06B_010 M06B dialogue
+J やしき? どうして? /
+E The mansion? Why? /
+M06B_011 M06B dialogue
+J さらわれたっていうのか? /
+  variant2: さらわれたっていうの? /
+  variant3: さらわれたっていうのですか? /
+E You mean someone was kidnapped? /
+  variant2: Are you saying it was a kidnapping? /
+  variant3: Do you mean an abduction? /
+M06B_012 M06B dialogue
+J なんだ、この部屋は? /
+  variant2: なに、この部屋は? /
+  variant3: なんです、この部屋は? /
+  variant4: なんじゃ、この部屋は? /
+E What is this room? /
+  variant2: What sort of room is this? /
+  variant3:  => exactly; room? => chamber?
+M06B_013 M06B dialogue
+J そうみたいだが...... この部屋は、一体? /
+  variant2: そうみたいだけど...... この部屋は、一体? /
+E Looks that way, but... what is this room? /
+  variant2: Looks that way, => So it seems,
+  variant3: It would appear so, but... what exactly is this chamber? /
+M06B_015 M06B dialogue
+J ランドさん! /
+E Land! /
+M06B_016 M06B dialogue
+J そのために村を こんなふうにしたのか! /
+  variant2: そのために村を こんなふうにしたの! /
+E You did all this to the village for that!? /
+M06B_017 M06B dialogue
+J そんなのんきなことを 言ってる場合か! おそってくるぞ! /
+  variant2: そんなのんきなことを 言ってる場合ですか! おそってくるわ! /
+  variant3: そんなのんきなことを 言ってる場合ですか! おそってきますよ! /
+E This is no time for idle chatter! It's attacking! /
+  variant2: How can you be so calm? Here it comes! /
+  variant3: idle chatter! It's => complacency! It is
+M06B_018 M06B dialogue
+J 二度とこんなことが ないようにしてくださいよ。 /
+E Make sure this never happens again. /
+M06B_019 M06B dialogue
+J ......これは、 あのマンドレイクたちから とったものでは? /
+E ...Was this taken from those mandrakes? /
+M06B_01A M06B dialogue
+J そうですか。 それならいただいておきます。 /
+E I see. In that case, we'll take it. /
+M06B_01B M06B dialogue
+J そのために、 薬草をもってきたんだ。 通してくれないか? /
+  variant2: そのために、 薬草をもってきたのよ。 通してくれない? /
+  variant3: そのために、 薬草をもってきたんです。 通してくれませんか? /
+  variant4: 薬草をもってきたんだ。 => 薬草をもってきたんじゃ。
+E That's why we brought medicinal herbs. Will you let us through? /
+  variant2: We brought medicinal herbs for that very reason. Can we pass? /
+  variant3: That's => That is;  => have; Will => Would;  => please
+M06B_01C M06B dialogue
+J そうするしかないか。 /
+  variant2: そうするしかないわね。 /
+  variant3: そうするしかないですね。 /
+E Looks like we have no choice. /
+  variant2: That's our only option, then. /
+  variant3: It seems we have no alternative. /
+M06C_000 M06C dialogue
+J じゃあ、 いつになったら出られるんだ? /
+  variant2: じゃあ、 いつになったら出られるの? /
+  variant3: じゃあ、 いつになったら出られるんです? /
+  variant4: じゃあ、 いつになったら出られるんじゃ? /
+E Then when can we leave? /
+  variant2: When will we be allowed out, then? /
+  variant3: can => will;  => be permitted to
+M06C_001 M06C dialogue
+J (ぎくっ......!) /
+E (Uh-oh...!) /
+M06C_002 M06C dialogue
+J わかったよ。 (まいったな。さすがに、 逃げ出すわけにもいかないぞ) /
+  variant2: わかったわ。 (まいったな。さすがに、 逃げ出すわけにもいかないわ) /
+  variant3: わかったよ。 => わかりましたよ。
+E All right. (Great. We can't exactly run away now.) /
+  variant2: I understand. (Oh dear. We can't just escape, can we?) /
+  variant3: Understood. (This is awkward. Fleeing is hardly an option.) /
+M06C_003 M06C dialogue
+J 知り合いかい、アーヴェル? /
+  variant2: 知り合いなの、アーヴェル? /
+  variant3: 知り合いですか、アーヴェル? /
+E Know him, Arvel? /
+  variant2: Know => Do you know
+  variant3: Is he an acquaintance of yours, Arvel? /
+M06C_004 M06C dialogue
+J あと1ヶ月も? /
+E Another whole month? /
+M06C_005 M06C dialogue
+J ふーん...... その巨人とやらは どこから来たんだろう? /
+  variant2: どこから来たんだろう? => どこから来たんでしょう?
+E Hmm... Where did this giant come from? /
+  variant2: I wonder... Where could that giant have come from? /
+  variant3: did => might; come from? => have originated?
+M06C_006 M06C dialogue
+J その巨人が 悪い病気を持っているとか? /
+E Could the giant be carrying some terrible disease? /
+M06C_007 M06C dialogue
+J うーん。どうせ、1ヶ月ほど 街を出られないんだ。 引き受けてもいいんじゃないか? なあ、みんな。 /
+  variant2: うーん。どうせ、1ヶ月ほど 街を出られないのよ。 引き受けてもいいんじゃない? ねぇ、みんな。 /
+  variant3: うーん。どうせ、1ヶ月ほど 街を出られないんですよ。 引き受けてもいいんじゃないですか? ねぇ、みんな。 /
+  variant4: 街を出られないんだ。 => 街を出られないんじゃ。
+E Well, we can't leave town for a month anyway. We might as well accept. Right, everyone? /
+  variant2: We'll be stuck here for a month regardless. Why don't we accept? What do you all think? /
+  variant3: We cannot leave town for roughly a month in any case. Perhaps we should accept. Would you all agree? /
+M06C_008 M06C dialogue
+J おかしな旅人? /
+E An odd traveler? /
+M06C_009 M06C dialogue
+J その洞窟は、 どこにあるんですか? /
+E Where is that cave? /
+M06C_00A M06C dialogue
+J あっ! そのガンタイは...... あの木こりが言ってた 「うさんくさい旅人」だな。 /
+  variant2: 「うさんくさい旅人」だな。 => 「うさんくさい旅人」ね。
+E Ah! That eyepatch... You're the suspicious traveler the woodcutter mentioned. /
+  variant2: Oh! That eyepatch... You must be the shady traveler the woodcutter told us about. /
+  variant3: You're => You must be;  => described by; woodcutter mentioned. => woodcutter.
+M06C_00B M06C dialogue
+J 心あたりがあるのか? /
+  variant2: 心あたりがあるの? /
+  variant3: 心あたりがあるのですか? /
+E Does that ring a bell? /
+  variant2: Do you have any idea? /
+  variant3: Does anything come to mind? /
+M06C_00C M06C dialogue
+J 待てよ。 まだあの男の身体を 探っていないぞ。 /
+  variant2: 待って。 まだあの男の身体を 探っていないわ。 /
+  variant3: 待ってください。 まだあの男の身体を 探っていません。 /
+E Wait. We haven't searched that man's body yet. /
+  variant2: Hold on. We still haven't searched his body. /
+  variant3: Please wait. We have yet to search the man's body. /
+M06C_00D M06C dialogue
+J そのラーノス伯爵とかいう人が、 街に疫病をはやらせるように 指示したのかな? でも、何のために...... /
+  variant2: 指示したのかな? => 指示したのかしら?
+  variant3: 指示したのかな? => 指示したのでしょうか?
+E Did this Count Larnos order him to spread the plague in town? But why...? /
+  variant2: Did this => Could; order => have told; plague in => epidemic through
+  variant3: Did => Could; order => have instructed
+M06C_00E M06C dialogue
+J うーん...... /
+E Hmm... /
+M06C_00F M06C dialogue
+J いいとも。 途中で放り出すのは イヤだしな。 /
+  variant2: いいわよ。 途中で放り出すのは イヤだしね。 /
+  variant3: いいですよ。 途中で放り出すのは イヤですしね。 /
+E Sure. I wouldn't want to leave this half-finished. /
+  variant2: Of course. I'd hate to abandon it halfway. /
+  variant3: Certainly. I would not wish to leave the matter unresolved. /
+M06C_010 M06C dialogue
+J 伯爵本人がかい? /
+  variant2: 伯爵本人が? /
+E The count himself? /
+M06C_011 M06C dialogue
+J いいや。 巨人なら、おれたちが倒したよ。 /
+  variant2: いいえ。 巨人なら、私たちが倒したわ。 /
+  variant3: いいえ。 巨人なら、私たちが倒しました。 /
+  variant4: いいや。 巨人なら、わしたちが倒したよ。 /
+E No. We defeated the giant. /
+  variant2: No. We => No, we already
+  variant3: defeated => have slain
+M06C_012 M06C dialogue
+J うーん......よく寝た。 /
+E Mmm... I slept well. /
+M06C_013 M06C dialogue
+J あれ? いないぞ。 /
+  variant2: あら? いないわ。 /
+  variant3: あれ? いませんよ。 /
+E Huh? He's gone. /
+  variant2: Oh? He isn't here. /
+  variant3: Oh? He appears to be absent. /
+M06C_014 M06C dialogue
+J 彼はどこにいるのですか? 姿が見えませんが...... /
+E Where is he? I don't see him anywhere... /
+M06C_015 M06C dialogue
+J ああ。 ラーノス伯爵の紋章が入った 指輪を手に入れたからだろう。 /
+  variant2: ええ。 ラーノス伯爵の紋章が入った 指輪を手に入れたからでしょう。 /
+E Yeah. Probably because we found that ring with Count Larnos's crest. /
+  variant2: Yes. It must be because we obtained the ring bearing Count Larnos's crest. /
+  variant3: Indeed. Presumably because we acquired the ring bearing Count Larnos's crest. /
+M06C_016 M06C dialogue
+J アーヴェル。 それを言うなら、 「このおれたち」だろう? /
+  variant2: 「このおれたち」だろう? => 「この私たち」でしょう?
+  variant3: 「このおれたち」だろう? => 「このわしたち」だろう?
+E Arvel. You mean "all of us," don't you? /
+  variant2: Arvel, shouldn't you say "we"? /
+  variant3: Arvel. Surely you mean "all of us"? /
+M06C_017 M06C dialogue
+J でも、しんちょうにいこう。 タルヴァの、にのまいになるのは さけないとな。 /
+  variant2: でも、しんちょうにいきましょう。 タルヴァの、にのまいになるのは さけないとね。 /
+E But let's be careful. We don't want to end up like Talva. /
+  variant2: Let's be cautious, though. We mustn't suffer Talva's fate. /
+  variant3: However, we should proceed carefully. We must avoid repeating Talva's experience. /
+M06C_018 M06C dialogue
+J そのシグルドが 武器を買い集めていたのは 反乱の時にそなえてだろうか? /
+  variant2: 反乱の時にそなえてだろうか? => 反乱の時にそなえてかしら?
+  variant3: 反乱の時にそなえてだろうか? => 反乱の時にそなえてでしょうか?
+E Was Sigurd stockpiling weapons for a rebellion? /
+  variant2: Could Sigurd have been buying those weapons in preparation for a revolt? /
+  variant3:  => this; stockpiling => gathering;  => in preparation
+M06C_019 M06C dialogue
+J はあ...... /
+E Oh... /
+M06C_01A M06C dialogue
+J あなたは最近、 たくさんの武器を 集めているそうですね。 /
+E We hear you've been gathering a great many weapons lately. /
+M06C_01B M06C dialogue
+J ふーん...... そうですか...... /
+E Hmm... I see... /
+M06C_01C M06C dialogue
+J いえ、別に。 /
+E No, nothing in particular. /
+M06C_01D M06C dialogue
+J うーん。 尾けてみるべきだろうか? /
+  variant2: うーん。 尾けてみるべきかしら? /
+  variant3: うーん。 尾けてみるべきでしょうか? /
+E Hmm. Should we follow him? /
+  variant2: I wonder if we ought to follow him. /
+  variant3: Should we => Would it be wise to
+M06C_01E M06C dialogue
+J この前、おれたちが帰ってから どこに行ってたんですか? /
+  variant2: この前、私たちが帰ってから どこに行ってたんですか? /
+  variant3: この前、わしたちが帰ってから どこに行ってたんですか? /
+E Where did you go after we left last time? /
+M06C_01F M06C dialogue
+J 何と書いてあるんだ? /
+  variant2: 何と書いてあるの? /
+  variant3: 何と書いてあるんです? /
+  variant4: 何と書いてあるんじゃ? /
+E What does it say? /
+  variant2: What's written there? /
+  variant3: What is written there? /
+M06C_020 M06C dialogue
+J 王家をくつがえす......だと! シグルドが武器を仕入れていたのは、 やはり反乱のためだったのか。 /
+  variant2: 王家をくつがえす......ですって! シグルドが武器を仕入れていたのは、 やはり反乱のためだったのね。 /
+  variant3: 王家をくつがえす......ですって! シグルドが武器を仕入れていたのは、 やはり反乱のためだったのですね。 /
+  variant4: 王家をくつがえす......だと! => 王家をくつがえす......じゃと!
+E Overthrow the royal family!? So Sigurd was buying weapons for a rebellion after all. /
+  variant2: So => Then;  => really; buying => gathering; rebellion after all. => revolt.
+  variant3: buying => indeed procuring; rebellion after all. => rebellion.
+M06C_021 M06C dialogue
+J いや。 今はまだ、しょうこがたりない。 それに、黒マクがいるようなことを 言っていたしな。 /
+  variant2: いえ。 今はまだ、しょうこがたりないわ。 それに、黒マクがいるようなことを 言っていたしね。 /
+  variant3: いえ。 今はまだ、しょうこがたりません。 それに、黒マクがいるようなことを 言っていたしね。 /
+E No. We still haven't got enough evidence. And he mentioned someone pulling the strings. /
+  variant2: No, we need more evidence first. Besides, he hinted at someone behind all this. /
+  variant3: No. We lack sufficient evidence. He also suggested that someone else was behind it. /
+M06C_022 M06C dialogue
+J どうする? 家に侵入して、調べてみるか? /
+  variant2: どうするの? 家に侵入して、調べてみる? /
+  variant3: どうします? 家に侵入して、調べてみますか? /
+E What now? Shall we break into his house and have a look? /
+  variant2: What shall we do? Should we enter the house and investigate? /
+  variant3: How shall we proceed? Shall we infiltrate the house to investigate? /
+M06C_024 M06C dialogue
+J でも、手がかりはつかめたよ。 /
+  variant2: でも、手がかりはつかめたわ。 /
+  variant3: でも、手がかりはつかめました。 /
+E But at least we found a lead. /
+  variant2: Still, we've found a clue. /
+  variant3: However, we have obtained a lead. /
+M06C_025 M06C dialogue
+J はい...... /
+E Yes... /
+M06C_026 M06C dialogue
+J えっ...... いや、酒は...... /
+  variant2: えっ...... いえ、酒は...... /
+E Oh... No, I don't really drink... /
+M06C_028 M06C dialogue
+J うっ...... ごほっ、ごほっ。 /
+E Urgh... Cough, cough. /
+M06C_029 M06C dialogue
+J いや...... むせただけだ。 ああ、苦しかった。 /
+  variant2: いえ...... むせただけよ。 ああ、苦しかった。 /
+  variant3: いえ...... むせただけです。 ああ、苦しかった。 /
+  variant4: むせただけだ。 => むせただけじゃ。
+E No... It just went down the wrong way. Whew, that was unpleasant. /
+  variant2: No... I just choked on it. Oh, that was awful. /
+  variant3: No... I merely choked. Ah, that was most unpleasant. /
+M06C_02A M06C dialogue
+J ......覚えておきましょう。 /
+E ...I'll remember that. /
+M06C_02B M06C dialogue
+J (毒じゃなかったのか......) /
+  variant2: (毒じゃなかったのね......) /
+E (So it wasn't poison...) /
+  variant2: (Then it wasn't poisoned...) /
+  variant3: it wasn't => there was no
+M06C_02C M06C dialogue
+J それは...... /
+E Well... /
+M06C_02D M06C dialogue
+J ......さあ。 どうしてでしょうね。 /
+E ...Who knows? I wonder why. /
+M06C_02E M06C dialogue
+J いえ。 そういうつもりでは...... /
+E No. That wasn't what I meant... /
+M06C_02F M06C dialogue
+J じゃあ、おれたちは 「ひとときの夢亭」で一泊して タルヴァを待とう。 /
+  variant2: じゃあ、私たちは 「ひとときの夢亭」で一泊して タルヴァを待ちましょう。 /
+  variant3: じゃあ、おれたちは => じゃあ、わしたちは
+E Then let's spend the night at the Fleeting Dream Inn and wait for Talva. /
+  variant2: Shall we stay at the Fleeting Dream Inn tonight and wait for Talva? /
+  variant3: let's spend => let us stay; and => while we
+M06D_000 M06D dialogue
+J 君は......妖精なのか? /
+  variant2: あなたは......妖精なの? /
+  variant3: あなたは......妖精なのですか? /
+  variant4: あんたは......妖精なのか? /
+E Are you... a fairy? /
+  variant2: You... Are you a fairy? /
+  variant3: you... => you perhaps...
+M06D_001 M06D dialogue
+J ジョシュアさん。 ともかく、 あんたをこの村に連れてきたので、 おれたちはこれで失礼しますよ。 /
+  variant2: ジョシュアさん。 ともかく、 あなたをこの村に連れてきたので、 私たちはこれで失礼しますよ。 /
+  variant3: おれたちはこれで失礼しますよ。 => わしたちはこれで失礼しますよ。
+E Joshua, we've brought you to the village, so we'll be taking our leave now. /

@@ -1,0 +1,5 @@
+local race_log=assert(io.open(out..'race_selections.tsv','w'))
+race_log:write('frame\trace\n')
+emu.addMemoryCallback(function()
+ race_log:write(string.format('%d\t%d\n',frame,emu.readWord(0x1E36,emu.memType.snesMemory)));race_log:flush()
+end,emu.callbackType.exec,0x87985B)

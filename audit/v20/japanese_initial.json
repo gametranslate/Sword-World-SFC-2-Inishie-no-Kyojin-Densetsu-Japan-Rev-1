@@ -1,0 +1,686 @@
+[
+  {
+    "id": "G01ADA9",
+    "status": "keep",
+    "jp": "標を動けなくする",
+    "en": "=",
+    "note": "CATALOG_REJECT: Beyond nine-entry bard-name table; accidental pointer.",
+    "record": {
+      "id": "G01ADA9",
+      "scene": "DATA_skill",
+      "speaker": "",
+      "kind": "skill",
+      "jp": "標を動けなくする",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 109993,
+      "end": 110004,
+      "encoding": "glyph",
+      "excluded": true,
+      "exclusion_reason": "Beyond nine-entry bard-name table; accidental pointer."
+    }
+  },
+  {
+    "id": "G01B487",
+    "status": "keep",
+    "jp": "、範囲内の目標に[n]タ゛メーシ゛を与える",
+    "en": "=",
+    "note": "CATALOG_REJECT: Beyond 41-entry sorcery-name table; accidental pointer.",
+    "record": {
+      "id": "G01B487",
+      "scene": "DATA_skill",
+      "speaker": "",
+      "kind": "skill",
+      "jp": "、範囲内の目標に[n]タ゛メーシ゛を与える",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 111751,
+      "end": 111777,
+      "encoding": "glyph",
+      "excluded": true,
+      "exclusion_reason": "Beyond 41-entry sorcery-name table; accidental pointer."
+    }
+  },
+  {
+    "id": "G01B494",
+    "status": "keep",
+    "jp": "[n]タ゛メーシ゛を与える",
+    "en": "=",
+    "note": "CATALOG_REJECT: Beyond 29-entry spirit-name table; accidental pointer.",
+    "record": {
+      "id": "G01B494",
+      "scene": "DATA_skill",
+      "speaker": "",
+      "kind": "skill",
+      "jp": "[n]タ゛メーシ゛を与える",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 111764,
+      "end": 111777,
+      "encoding": "glyph",
+      "excluded": true,
+      "exclusion_reason": "Beyond 29-entry spirit-name table; accidental pointer."
+    }
+  },
+  {
+    "id": "G01BAB1",
+    "status": "keep",
+    "jp": "らハ゜ーティを守る",
+    "en": "=",
+    "note": "CATALOG_REJECT: Beyond 41-entry sorcery-name table; accidental pointer.",
+    "record": {
+      "id": "G01BAB1",
+      "scene": "DATA_skill",
+      "speaker": "",
+      "kind": "skill",
+      "jp": "らハ゜ーティを守る",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 113329,
+      "end": 113340,
+      "encoding": "glyph",
+      "excluded": true,
+      "exclusion_reason": "Beyond 41-entry sorcery-name table; accidental pointer."
+    }
+  },
+  {
+    "id": "G01BC8D",
+    "status": "keep",
+    "jp": "フ゛",
+    "en": "=",
+    "note": "CATALOG_REJECT: Beyond 26-entry divine-name table; accidental pointer.",
+    "record": {
+      "id": "G01BC8D",
+      "scene": "DATA_skill",
+      "speaker": "",
+      "kind": "skill",
+      "jp": "フ゛",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 113805,
+      "end": 113808,
+      "encoding": "glyph",
+      "excluded": true,
+      "exclusion_reason": "Beyond 26-entry divine-name table; accidental pointer."
+    }
+  },
+  {
+    "id": "G01DBDE",
+    "status": "keep",
+    "jp": "[c00:615864510F96C08CC0]ー",
+    "en": "=",
+    "note": "CATALOG_REJECT: Starts one byte before equipment text; correct entry is G01DBDF.",
+    "record": {
+      "id": "G01DBDE",
+      "scene": "DATA_item",
+      "speaker": "",
+      "kind": "item",
+      "jp": "[c00:615864510F96C08CC0]ー",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 121822,
+      "end": 121834,
+      "encoding": "glyph",
+      "excluded": true,
+      "exclusion_reason": "Starts one byte before equipment text; correct entry is G01DBDF."
+    }
+  },
+  {
+    "id": "U019A13",
+    "status": "keep",
+    "jp": "総亅資",
+    "en": "=",
+    "note": "CATALOG_REJECT: SJIS false positive inside glyph record G019A11.",
+    "record": {
+      "id": "U019A13",
+      "scene": "UI_03",
+      "speaker": "",
+      "kind": "menu",
+      "jp": "総亅資",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 104979,
+      "end": 104986,
+      "encoding": "sjis",
+      "nodes": [
+        {
+          "offset": 104979,
+          "kind": "sjis",
+          "text": "総",
+          "bytes": "918d"
+        },
+        {
+          "offset": 104981,
+          "kind": "sjis",
+          "text": "亅",
+          "bytes": "98ab"
+        },
+        {
+          "offset": 104983,
+          "kind": "sjis",
+          "text": "資",
+          "bytes": "8e91"
+        },
+        {
+          "offset": 104985,
+          "kind": "control",
+          "text": "",
+          "bytes": "0f"
+        }
+      ],
+      "excluded": true,
+      "exclusion_reason": "SJIS false positive inside glyph record G019A11."
+    }
+  },
+  {
+    "id": "U01B764",
+    "status": "keep",
+    "jp": "斡埖椏",
+    "en": "=",
+    "note": "CATALOG_REJECT: SJIS false positive inside glyph record G01B75D.",
+    "record": {
+      "id": "U01B764",
+      "scene": "UI_03",
+      "speaker": "",
+      "kind": "menu",
+      "jp": "斡埖椏",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 112484,
+      "end": 112491,
+      "encoding": "sjis",
+      "nodes": [
+        {
+          "offset": 112484,
+          "kind": "sjis",
+          "text": "斡",
+          "bytes": "88b4"
+        },
+        {
+          "offset": 112486,
+          "kind": "sjis",
+          "text": "埖",
+          "bytes": "9ac0"
+        },
+        {
+          "offset": 112488,
+          "kind": "sjis",
+          "text": "椏",
+          "bytes": "9e93"
+        },
+        {
+          "offset": 112490,
+          "kind": "control",
+          "text": "",
+          "bytes": "0f"
+        }
+      ],
+      "excluded": true,
+      "exclusion_reason": "SJIS false positive inside glyph record G01B75D."
+    }
+  },
+  {
+    "id": "U01B7DA",
+    "status": "keep",
+    "jp": "埀紛実",
+    "en": "=",
+    "note": "CATALOG_REJECT: SJIS false positive inside glyph record G01B7D8.",
+    "record": {
+      "id": "U01B7DA",
+      "scene": "UI_03",
+      "speaker": "",
+      "kind": "menu",
+      "jp": "埀紛実",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 112602,
+      "end": 112609,
+      "encoding": "sjis",
+      "nodes": [
+        {
+          "offset": 112602,
+          "kind": "sjis",
+          "text": "埀",
+          "bytes": "9aaf"
+        },
+        {
+          "offset": 112604,
+          "kind": "sjis",
+          "text": "紛",
+          "bytes": "95b4"
+        },
+        {
+          "offset": 112606,
+          "kind": "sjis",
+          "text": "実",
+          "bytes": "8ec0"
+        },
+        {
+          "offset": 112608,
+          "kind": "control",
+          "text": "",
+          "bytes": "0f"
+        }
+      ],
+      "excluded": true,
+      "exclusion_reason": "SJIS false positive inside glyph record G01B7D8."
+    }
+  },
+  {
+    "id": "U01BC67",
+    "status": "keep",
+    "jp": "斡埖椏",
+    "en": "=",
+    "note": "CATALOG_REJECT: SJIS false positive inside glyph record G01BC64.",
+    "record": {
+      "id": "U01BC67",
+      "scene": "UI_03",
+      "speaker": "",
+      "kind": "menu",
+      "jp": "斡埖椏",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 113767,
+      "end": 113774,
+      "encoding": "sjis",
+      "nodes": [
+        {
+          "offset": 113767,
+          "kind": "sjis",
+          "text": "斡",
+          "bytes": "88b4"
+        },
+        {
+          "offset": 113769,
+          "kind": "sjis",
+          "text": "埖",
+          "bytes": "9ac0"
+        },
+        {
+          "offset": 113771,
+          "kind": "sjis",
+          "text": "椏",
+          "bytes": "9e93"
+        },
+        {
+          "offset": 113773,
+          "kind": "control",
+          "text": "",
+          "bytes": "0f"
+        }
+      ],
+      "excluded": true,
+      "exclusion_reason": "SJIS false positive inside glyph record G01BC64."
+    }
+  },
+  {
+    "id": "U01DBFC",
+    "status": "keep",
+    "jp": "埖閉埖",
+    "en": "=",
+    "note": "CATALOG_REJECT: SJIS false positive inside glyph record G01DBF8.",
+    "record": {
+      "id": "U01DBFC",
+      "scene": "UI_03",
+      "speaker": "",
+      "kind": "menu",
+      "jp": "埖閉埖",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 121852,
+      "end": 121859,
+      "encoding": "sjis",
+      "nodes": [
+        {
+          "offset": 121852,
+          "kind": "sjis",
+          "text": "埖",
+          "bytes": "9ac0"
+        },
+        {
+          "offset": 121854,
+          "kind": "sjis",
+          "text": "閉",
+          "bytes": "95c2"
+        },
+        {
+          "offset": 121856,
+          "kind": "sjis",
+          "text": "埖",
+          "bytes": "9ac0"
+        },
+        {
+          "offset": 121858,
+          "kind": "control",
+          "text": "",
+          "bytes": "0f"
+        }
+      ],
+      "excluded": true,
+      "exclusion_reason": "SJIS false positive inside glyph record G01DBF8."
+    }
+  },
+  {
+    "id": "U01DC08",
+    "status": "keep",
+    "jp": "埖閉埖",
+    "en": "=",
+    "note": "CATALOG_REJECT: SJIS false positive inside glyph record G01DC03.",
+    "record": {
+      "id": "U01DC08",
+      "scene": "UI_03",
+      "speaker": "",
+      "kind": "menu",
+      "jp": "埖閉埖",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 121864,
+      "end": 121871,
+      "encoding": "sjis",
+      "nodes": [
+        {
+          "offset": 121864,
+          "kind": "sjis",
+          "text": "埖",
+          "bytes": "9ac0"
+        },
+        {
+          "offset": 121866,
+          "kind": "sjis",
+          "text": "閉",
+          "bytes": "95c2"
+        },
+        {
+          "offset": 121868,
+          "kind": "sjis",
+          "text": "埖",
+          "bytes": "9ac0"
+        },
+        {
+          "offset": 121870,
+          "kind": "control",
+          "text": "",
+          "bytes": "0f"
+        }
+      ],
+      "excluded": true,
+      "exclusion_reason": "SJIS false positive inside glyph record G01DC03."
+    }
+  },
+  {
+    "id": "U01DD48",
+    "status": "keep",
+    "jp": "埖閉埖",
+    "en": "=",
+    "note": "CATALOG_REJECT: SJIS false positive inside glyph record G01DD43.",
+    "record": {
+      "id": "U01DD48",
+      "scene": "UI_03",
+      "speaker": "",
+      "kind": "menu",
+      "jp": "埖閉埖",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 122184,
+      "end": 122191,
+      "encoding": "sjis",
+      "nodes": [
+        {
+          "offset": 122184,
+          "kind": "sjis",
+          "text": "埖",
+          "bytes": "9ac0"
+        },
+        {
+          "offset": 122186,
+          "kind": "sjis",
+          "text": "閉",
+          "bytes": "95c2"
+        },
+        {
+          "offset": 122188,
+          "kind": "sjis",
+          "text": "埖",
+          "bytes": "9ac0"
+        },
+        {
+          "offset": 122190,
+          "kind": "control",
+          "text": "",
+          "bytes": "0f"
+        }
+      ],
+      "excluded": true,
+      "exclusion_reason": "SJIS false positive inside glyph record G01DD43."
+    }
+  },
+  {
+    "id": "U0206B4",
+    "status": "keep",
+    "jp": "姶卍鳴",
+    "en": "=",
+    "note": "CATALOG_REJECT: SJIS false positive inside glyph record G0206B1.",
+    "record": {
+      "id": "U0206B4",
+      "scene": "UI_04",
+      "speaker": "",
+      "kind": "menu",
+      "jp": "姶卍鳴",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 132788,
+      "end": 132795,
+      "encoding": "sjis",
+      "nodes": [
+        {
+          "offset": 132788,
+          "kind": "sjis",
+          "text": "姶",
+          "bytes": "88a6"
+        },
+        {
+          "offset": 132790,
+          "kind": "sjis",
+          "text": "卍",
+          "bytes": "99c2"
+        },
+        {
+          "offset": 132792,
+          "kind": "sjis",
+          "text": "鳴",
+          "bytes": "96c2"
+        },
+        {
+          "offset": 132794,
+          "kind": "control",
+          "text": "",
+          "bytes": "0f"
+        }
+      ],
+      "excluded": true,
+      "exclusion_reason": "SJIS false positive inside glyph record G0206B1."
+    }
+  },
+  {
+    "id": "U0207F1",
+    "status": "keep",
+    "jp": "姶卍鳴",
+    "en": "=",
+    "note": "CATALOG_REJECT: SJIS false positive inside glyph record G0207EE.",
+    "record": {
+      "id": "U0207F1",
+      "scene": "UI_04",
+      "speaker": "",
+      "kind": "menu",
+      "jp": "姶卍鳴",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 133105,
+      "end": 133112,
+      "encoding": "sjis",
+      "nodes": [
+        {
+          "offset": 133105,
+          "kind": "sjis",
+          "text": "姶",
+          "bytes": "88a6"
+        },
+        {
+          "offset": 133107,
+          "kind": "sjis",
+          "text": "卍",
+          "bytes": "99c2"
+        },
+        {
+          "offset": 133109,
+          "kind": "sjis",
+          "text": "鳴",
+          "bytes": "96c2"
+        },
+        {
+          "offset": 133111,
+          "kind": "control",
+          "text": "",
+          "bytes": "0f"
+        }
+      ],
+      "excluded": true,
+      "exclusion_reason": "SJIS false positive inside glyph record G0207EE."
+    }
+  },
+  {
+    "id": "U0208A5",
+    "status": "keep",
+    "jp": "姶卍鳴",
+    "en": "=",
+    "note": "CATALOG_REJECT: SJIS false positive inside glyph record G0208A2.",
+    "record": {
+      "id": "U0208A5",
+      "scene": "UI_04",
+      "speaker": "",
+      "kind": "menu",
+      "jp": "姶卍鳴",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 133285,
+      "end": 133292,
+      "encoding": "sjis",
+      "nodes": [
+        {
+          "offset": 133285,
+          "kind": "sjis",
+          "text": "姶",
+          "bytes": "88a6"
+        },
+        {
+          "offset": 133287,
+          "kind": "sjis",
+          "text": "卍",
+          "bytes": "99c2"
+        },
+        {
+          "offset": 133289,
+          "kind": "sjis",
+          "text": "鳴",
+          "bytes": "96c2"
+        },
+        {
+          "offset": 133291,
+          "kind": "control",
+          "text": "",
+          "bytes": "0f"
+        }
+      ],
+      "excluded": true,
+      "exclusion_reason": "SJIS false positive inside glyph record G0208A2."
+    }
+  },
+  {
+    "id": "U0389E7",
+    "status": "keep",
+    "jp": "庶纈香[c03:8407][c00:010202020203048580]潤[c06:8082EC8981]",
+    "en": "庶纈香[c03:8407][c00:010202020203048580]潤[c06:8082EC8981]",
+    "note": "CATALOG_REJECT: map/event data, not text; source audit ui_symbols.",
+    "record": {
+      "id": "U0389E7",
+      "scene": "UI_07",
+      "speaker": "",
+      "kind": "menu",
+      "jp": "庶纈香[c03:8407][c00:010202020203048580]潤[c06:8082EC8981]",
+      "en": "",
+      "status": "todo",
+      "note": "",
+      "offset": 231911,
+      "end": 231939,
+      "encoding": "sjis",
+      "nodes": [
+        {
+          "offset": 231911,
+          "kind": "sjis",
+          "text": "庶",
+          "bytes": "8f8e"
+        },
+        {
+          "offset": 231913,
+          "kind": "sjis",
+          "text": "纈",
+          "bytes": "e392"
+        },
+        {
+          "offset": 231915,
+          "kind": "sjis",
+          "text": "香",
+          "bytes": "8d81"
+        },
+        {
+          "offset": 231917,
+          "kind": "control",
+          "text": "[c03:8407]",
+          "bytes": "038407"
+        },
+        {
+          "offset": 231920,
+          "kind": "control",
+          "text": "[c00:010202020203048580]",
+          "bytes": "00010202020203048580"
+        },
+        {
+          "offset": 231930,
+          "kind": "sjis",
+          "text": "潤",
+          "bytes": "8f81"
+        },
+        {
+          "offset": 231932,
+          "kind": "control",
+          "text": "[c06:8082EC8981]",
+          "bytes": "068082ec8981"
+        },
+        {
+          "offset": 231938,
+          "kind": "control",
+          "text": "",
+          "bytes": "0c"
+        }
+      ],
+      "excluded": true,
+      "exclusion_reason": "Map/event structure falsely decoded as SJIS; impossible text positioning/window arguments."
+    }
+  }
+]

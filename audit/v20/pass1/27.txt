@@ -1,0 +1,345 @@
+M06D_003 M06D dialogue
+J どうしたんだ? /
+  variant2: どうしたの? /
+  variant3: どうしたんです? /
+  variant4: どうしたんじゃ? /
+E What's wrong? /
+  variant2: What's the matter? /
+  variant3: What has happened? /
+M06D_004 M06D dialogue
+J じゃあ、なぜ彼と別れて、 色彩の妖精界へ帰らないんだ? /
+  variant2: じゃあ、なぜ彼と別れて、 色彩の妖精界へ帰らないの? /
+  variant3: じゃあ、なぜ彼と別れて、 色彩の妖精界へ帰らないんです? /
+  variant4: じゃあ、なぜ彼と別れて、 色彩の妖精界へ帰らないんじゃ? /
+E Then why don't you leave him and return to the fairy realm of color? /
+  variant2: don't you leave => not part with; return => go back
+  variant3: don't => do;  => not
+M06D_005 M06D dialogue
+J そうなのか...... さしでがましいとは思うが、 ジョシュアに、 少し意見してあげよう。 /
+  variant2: そうなの...... さしでがましいとは思うけど、 ジョシュアに、 少し意見してあげるわ。 /
+  variant3: 少し意見してあげよう。 => 少し意見してあげましょう。
+E I see... Maybe it's not my place, but I'll have a word with Joshua. /
+  variant2: Oh, I see... It may be meddling, but I'll try talking some sense into Joshua. /
+  variant3: I understand... It may be presumptuous, but I will offer Joshua some advice. /
+M06D_006 M06D dialogue
+J ジョシュア。 /
+E Joshua. /
+M06D_007 M06D dialogue
+J メリー・ベルのことだ。 彼女は、あんたが生活のために ふでを荒らしていることを、 ひどく悲しんでいる。 /
+  variant2: メリー・ベルのことよ。 彼女は、あなたが生活のために ふでを荒らしていることを、 ひどく悲しんでいるわ。 /
+  variant3: メリー・ベルのことです。 彼女は、あなたが生活のために ふでを荒らしていることを、 ひどく悲しんでいます。 /
+  variant4: メリー・ベルのことだ。 => メリー・ベルのことじゃ。
+E It's about Merry Bell. She's terribly upset that you're compromising your painting just to make a living. /
+  variant2: It's Merry Bell. She's heartbroken that you're sacrificing the quality of your work to earn a living. /
+  variant3: It concerns Merry Bell. She is deeply saddened that you are debasing your art to make a living. /
+M06D_008 M06D dialogue
+J 関係ないって...... /
+E None of our business...? /
+M06D_009 M06D dialogue
+J そんなことは、ない。 あんたくらいの絵がかければ、 誰かきっと理解して...... /
+  variant2: そんなことは、ないわ。 あなたくらいの絵がかければ、 誰かきっと理解して...... /
+  variant3: そんなことは、ありません。 あなたくらいの絵がかければ、 誰かきっと理解して...... /
+E That's not true. With your talent, someone is bound to appreciate... /
+  variant2: That isn't so. Anyone who paints as well as you is sure to find someone who understands... /
+  variant3: That's => That is; talent, => skill, surely; is bound to => will
+M06D_00A M06D dialogue
+J わかった。手伝おう。 /
+  variant2: わかったわ。手伝いましょう。 /
+  variant3: わかった。手伝いましょう。 /
+E All right. We'll help. /
+  variant2: I understand. We'll lend a hand. /
+  variant3: Very well. We shall assist you. /
+M06D_00B M06D dialogue
+J そうだな。 /
+  variant2: そうね。 /
+  variant3: そうですね。 /
+E Yeah, you're right. /
+  variant2: Yes, that's true. /
+  variant3: Indeed. /
+M06D_00C M06D dialogue
+J よし、その遺跡へ行こう。 /
+  variant2: いいわ、その遺跡へ行きましょう。 /
+  variant3: よし、その遺跡へ行きましょう。 /
+E All right, let's head for those ruins. /
+  variant2: Then let's go to the ruins. /
+  variant3: Very well. Let us proceed to the ruins. /
+M06D_00D M06D dialogue
+J 早く家に運ぼう。 /
+  variant2: 早く家に運びましょう。 /
+E Let's hurry and carry her home. /
+  variant2: Let's get her home quickly. /
+  variant3: Let us take her home at once. /
+M06D_00E M06D dialogue
+J じゃあ、 その植物をとりに行こう。 /
+  variant2: じゃあ、 その植物をとりに行きましょう。 /
+E Then let's go get that plant. /
+  variant2: Let's find the plant, then. /
+  variant3: let's go get => let us retrieve
+M06D_00F M06D dialogue
+J とりに行ったら なんとかなるんだろ? じゃあ、とりに行こうぜ。 / ジョシュア。 あんたはここで 絵の準備をしていてくれ。 /
+  variant2: とりに行ったら なんとかなるんでしょう? じゃあ、とりに行きましょう。 / ジョシュア。 あなたはここで 絵の準備をしていて。 /
+  variant3: とりに行ったら なんとかなるんでしょう? じゃあ、とりに行きましょう。 / ジョシュア。 あなたはここで 絵の準備をしていてください。 /
+E Getting it will help, right? Then let's go get it. / Joshua, stay here and get ready to paint. /
+  variant2: If we fetch it, that should help, shouldn't it? Let's go, then. / Joshua, please stay here and prepare your painting. /
+  variant3: Obtaining it should help, should it not? Then let us retrieve it. / Joshua, please remain here and make preparations for your painting. /
+M06D_010 M06D dialogue
+J できたのか! /
+  variant2: できたの! /
+  variant3: できたのですか! /
+E You did it! /
+  variant2: It's finished! /
+  variant3: did => have completed
+M06D_011 M06D dialogue
+J メリー・ベルを 悲しませないようにな。 /
+  variant2: メリー・ベルを 悲しませないようにね。 /
+E Don't make Merry Bell sad again. /
+  variant2: Take care not to upset Merry Bell. /
+  variant3: Please do not cause Merry Bell further sorrow. /
+M06D_012 M06D dialogue
+J 残るは、あとひとつだ。 先を急ごう。 /
+  variant2: 残るは、あとひとつよ。 先を急ぎましょう。 /
+  variant3: 残るは、あとひとつです。 先を急ぎましょう。 /
+  variant4: 残るは、あとひとつじゃ。 先を急ごう。 /
+E Just one more to go. Let's hurry. /
+  variant2: We only need one more. Let's keep moving. /
+  variant3: Only one remains. Let us make haste. /
+M06D_013 M06D dialogue
+J これで、すべてそろったぞ。 早くジョシュアの家に帰ろう。 /
+  variant2: これで、すべてそろったわ。 早くジョシュアの家に帰りましょう。 /
+  variant3: これで、すべてそろいました。 早くジョシュアの家に帰りましょう。 /
+E That's everything. Let's get back to Joshua's house. /
+  variant2: We have everything now. Let's hurry to Joshua's house. /
+  variant3: We now have all we need. Let us return to Joshua's house quickly. /
+M06E_000 M06E dialogue
+J ドゥーデント...... あの、ザインとロマールの南にある 大きな半島だね? / 「巨人たちの国」と 呼ばれているとおり、 たくさんの巨人たちが 住んでいるらしいが...... / そこの巨人たちが ロマールに攻めこんできたのか? /
+  variant2: 大きな半島だね? => 大きな半島ね?; 住んでいるらしいが...... => 住んでいるらしいけど......; ロマールに攻めこんできたのか? => ロマールに攻めこんできたの?
+  variant3: 大きな半島だね? => 大きな半島ですね?; ロマールに攻めこんできたのか? => ロマールに攻めこんできたのですか?
+E Dudent... That big peninsula south of Zain and Romarl, right? / They call it the Land of Giants. I hear there are plenty of giants living there... / Did those giants invade Romarl? /
+  variant2: That big => You mean the large; Romarl, right? => Romarl?; I hear there are plenty of => Apparently many; living => live; Did those => Have the; invade => from there attacked
+  variant3: That big => The large; right? => correct?; I hear there are plenty of giants living there... => It is said to be home to numerous giants...; those => the;  => of Dudent
+M06E_001 M06E dialogue
+J オランを出たところにいた 山賊団といい、 ザインにいた巨人といい、 どうもドゥーデントの巨人たちは / 何かをたくらんでいるような 気がするんだ。 闘技場に行って、あの巨人に それとなく話を聞いてみないか? /
+  variant2: 気がするんだ。 => 気がするの。; それとなく話を聞いてみないか? => それとなく話を聞いてみない?
+  variant3: 気がするんだ。 => 気がするんです。; それとなく話を聞いてみないか? => それとなく話を聞いてみませんか?
+  variant4: 気がするんだ。 => 気がするんじゃ。
+E First the bandits outside Oran, then the giant in Zain... / I've got a feeling Dudent's giants are up to something. Why don't we go to the arena and sound that giant out? /
+  variant2: I've got a feeling Dudent's => I suspect the;  => of Dudent; up to => plotting; Why don't => Shall; go to => visit; sound => discreetly ask; giant out? => giant?
+  variant3: I've got a feeling Dudent's => I suspect the;  => of Dudent; up to => plotting; Why don't => Shall; sound that => question the; out? => discreetly?
+M06E_002 M06E dialogue
+J いや、そうじゃなくて...... 聞きたいことがあるんだ。 / ドゥーデント半島から 連れてきたとかいう 巨人のことなんだが...... /
+  variant2: いえ、そうじゃなくて...... 聞きたいことがあるの。 / ドゥーデント半島から 連れてきたとかいう 巨人のことなんだけど...... /
+  variant3: いや、そうじゃなくて...... 聞きたいことがあるんだ。 => いえ、そうじゃなくて...... 聞きたいことがあるんです。
+  variant4: 聞きたいことがあるんだ。 => 聞きたいことがあるんじゃ。
+E No, that's not it... We have some questions. / It's about the giant brought here from the Dudent Peninsula... /
+  variant2: No, not that... There's something we'd like to ask. / It's about that giant you brought from the Dudent Peninsula... /
+  variant3: No, that is not why we came... We have a question. / It concerns the giant reportedly brought from the Dudent Peninsula... /
+M06E_003 M06E dialogue
+J その巨人と、 少し話をさせて もらえないだろうか? /
+  variant2: もらえないだろうか? => もらえない?
+  variant3: もらえないだろうか? => もらえないですか?
+E Could we have a word with that giant? /
+  variant2: Could you let us talk with the giant for a moment? /
+  variant3: Might we be permitted to speak briefly with the giant? /
+M06E_005 M06E dialogue
+J ......ほら。 これで通してくれ。 /
+  variant2: ......ほら。 これで通して。 /
+  variant3: ......ほら。 これで通してください。 /
+E ...Here. Let us through. /
+  variant2: Let => Please let
+  variant3: ...Here. Please allow us to pass. /
+M06E_006 M06E dialogue
+J さっき、 あんたが言ってたトーナメント、 出場することにしたよ。 /
+  variant2: さっき、 あなたが言ってたトーナメント、 出場することにしたわ。 /
+  variant3: さっき、 あなたが言ってたトーナメント、 出場することにしました。 /
+E We've decided to enter that tournament you mentioned. /
+  variant2: We've chosen to enter the tournament you told us about. /
+  variant3: We have decided to participate in the tournament you mentioned earlier. /
+M06E_007 M06E dialogue
+J カザックっていう剣闘士は? /
+E What about the gladiator named Kazack? /
+M06E_008 M06E dialogue
+J ということは...... あんたはひょっとして、 ドゥーデントから? /
+  variant2: あんたはひょっとして、 => あなたはひょっとして、
+E Then... could you be from Dudent? /
+M06E_00A M06E dialogue
+J 聞きたいことがあるんだ。 おれたちは旅の途中で 巨人たちに何度か 会ったことがあるんだ。 / ザインでは、巨人といっしょにいる 男がいた。その男は、 ザインの貴族と手を組んで、 街に疫病をはやらせていた。 / そして、その男は 「自由人たちの街道」のそんざいを ひどく憎んでいた...... なぜなんだ? /
+  variant2: 聞きたいことがあるの。 私たちは旅の途中で 巨人たちに何度か 会ったことがあるのよ。 / ザインでは、巨人といっしょにいる 男がいた。その男は、 ザインの貴族と手を組んで、 街に疫病をはやらせていたの。 / そして、その男は 「自由人たちの街道」のそんざいを ひどく憎んでいたわ...... なぜなの? /
+  variant3: 聞きたいことがあるんだ。 おれたちは旅の途中で => 聞きたいことがあるんです。 私たちは旅の途中で; 会ったことがあるんだ。 => 会ったことがあるんです。; 街に疫病をはやらせていた。 => 街に疫病をはやらせていました。; なぜなんだ? => なぜなんです?
+  variant4: 聞きたいことがあるんだ。 おれたちは旅の途中で => 聞きたいことがあるんじゃ。 わしたちは旅の途中で; 会ったことがあるんだ。 => 会ったことがあるんじゃ。; なぜなんだ? => なぜなんじゃ?
+E There's something we want to ask. We've met giants several times on our travels. / In Zain, a man was working with a giant. He conspired with a local noble to spread a plague through the town. / And that man hated the very existence of the Freeman's Road... Why? /
+  variant2: There's something we want => We'd like; ask. => ask you something.; met => encountered; several => a few; travels. => journey.; Why? => Why would he?
+  variant3: There's something we want to ask. We've met => We have a question. We have encountered; on => during; Why? => Why was that?
+M06E_00B M06E dialogue
+J あの巨人は 何を言おうとしていたのか...... /
+  variant2: あの巨人は 何を言おうとしていたのかしら...... /
+E What was that giant trying to say...? /
+M06E_00C M06E dialogue
+J 戦いが始まったみたいだ。 あの巨人はもどってくるだろうか...... /
+  variant2: 戦いが始まったみたいだわ。 あの巨人はもどってくるかしら...... /
+  variant3: 戦いが始まったみたいだ。 => 戦いが始まったみたいです。
+  variant4: 戦いが始まったみたいだ。 => 戦いが始まったみたいじゃ。
+E Looks like the fight's started. Will that giant come back...? /
+  variant2: The fight seems to have begun. I wonder if the giant will return... /
+  variant3: The fight appears to have begun. Will the giant return...? /
+M06E_00D M06E dialogue
+J おい、ちょっと。 /
+  variant2: ねぇ、ちょっと。 /
+E Hey, a moment. /
+  variant2: Hey, => Excuse me,
+  variant3: Excuse me. /
+M06E_00E M06E dialogue
+J この巨人には いやしの呪文をかけなくても いいのか? ずいぶんケガをしているようだが... /
+  variant2: この巨人には いやしの呪文をかけなくても いいの? ずいぶんケガをしているようだけど... /
+  variant3: いいのか? => いいのですか?
+E Shouldn't you heal this giant? He looks badly hurt... /
+  variant2: Doesn't this giant need a healing spell? His wounds look terrible... /
+  variant3: Should you not cast a healing spell on this giant? He appears severely injured... /
+M06E_00F M06E dialogue
+J ファラリスだと! /
+  variant2: ファラリスですって! /
+E Falaris!? /
+  variant2:  => You said
+  variant3: Falaris, did you say!? /
+M06E_010 M06E dialogue
+J おーい。 さっきの話の続きを 聞かせてほしいんだが...... /
+  variant2: ねぇー。 さっきの話の続きを 聞かせてほしいんだけど...... /
+  variant3: おーい。 さっきの話の続きを 聞かせてほしいんですが...... /
+E Hey! I'd like to hear the rest of what you were saying... /
+  variant2: Excuse me! Could you tell us the rest of your story...? /
+  variant3: Hey! I'd => Excuse me. We would; saying... => telling us...
+M06E_011 M06E dialogue
+J でも...... 道があるからこそ、 人々は交流することができる...... /
+E But... it's the roads that allow people to meet and exchange things... /
+M06E_012 M06E dialogue
+J 病に苦しんだザインの人々は ドゥーデントが侵略されたことと 何の関係もないだろう。 / しかし...... せめて、あんただけは この闘技場から 助けだしてあげたいと思う。 / あんたたちに対する、 つぐないにはならない かもしれないが...... /
+  variant2: 病に苦しんだザインの人々は ドゥーデントが侵略されたことと 何の関係もないでしょう。 / でも...... せめて、あなただけは この闘技場から 助けだしてあげたいと思うの。 / あなたたちに対する、 つぐないにはならない かもしれないけど...... /
+  variant3: 病に苦しんだザインの人々は ドゥーデントが侵略されたことと 何の関係もないでしょう。 / しかし...... せめて、あなただけは この闘技場から 助けだしてあげたいと思います。 / あなたたちに対する、 つぐないにはならない かもしれないですが...... /
+E The people who suffered in Zain had nothing to do with the invasion of Dudent. / But... at least I'd like to get you out of this arena. / It may not make up for what's been done to your people... /
+  variant2: The people of Zain who fell ill weren't responsible for Dudent's invasion. / But... I would at least like to help you escape this arena. / It may not be enough to atone for what your people have suffered... /
+  variant3:  => of Zain;  => from the plague had no part; Zain had nothing to do with => ;  => I would; I'd => ; get => free; out of => from; make up => atone; what's => what has
+M06E_013 M06E dialogue
+J 確かにな。 でも、方法はあるぞ。 /
+  variant2: 確かにね。 でも、方法はあるわ。 /
+  variant3: 確かにね。 でも、方法はあります。 /
+E True. But there is a way. /
+  variant2: That's true. But we have a way. /
+  variant3: True. But => Indeed. However,
+M06E_014 M06E dialogue
+J さっき、 受付が言っていただろう。 / デュナスという貴族のたんじょう日を 記念して行われるトーナメントに、 剣闘士どれいが優勝すれば、 自由にしてもらえると...... /
+  variant2: 受付が言っていただろう。 => 受付が言っていたでしょう。
+E Remember what the receptionist said? / A slave gladiator who wins the tournament celebrating Lord Dynas's birthday will be granted freedom... /
+  variant2: Remember what => Didn't; said? => mention it?
+  variant3: Remember => Recall; said? => told us.
+M06E_015 M06E dialogue
+J そうさ。 「地を裂く剣」は強そうだ。 ただ......ちょっと 気になることがあるんだ。 / さっきの司祭は、わざと 「地を裂く剣」に いやしの呪文をかけなかった。 /
+  variant2: そうよ。 「地を裂く剣」は強そうよ。 ただ......ちょっと 気になることがあるの。 / さっきの司祭は、わざと 「地を裂く剣」に いやしの呪文をかけなかったわ。 /
+  variant3: そうですよ。 「地を裂く剣」は強そうです。 ただ......ちょっと 気になることがあるんです。 / さっきの司祭は、わざと 「地を裂く剣」に いやしの呪文をかけなかったでしょう。 /
+  variant4: 「地を裂く剣」は強そうだ。 => 「地を裂く剣」は強そうじゃ。; 気になることがあるんだ。 => 気になることがあるんじゃ。
+E Exactly. Earthcleaver looks strong. There's just one thing bothering me... / That priest deliberately refused to heal Earthcleaver. /
+  variant2: Yes. Earthcleaver seems strong enough. But something worries me... / That priest chose not to cast a healing spell on Earthcleaver. /
+  variant3: Precisely. Earthcleaver appears strong. However, one thing concerns me... / The priest deliberately withheld healing magic from Earthcleaver. /
+M06E_016 M06E dialogue
+J うーん......何もしなければ、 「地を裂く剣」は 負けてしまうかもしれない。 / おれたちもトーナメントに 出場したほうが、 確かだろうが...... どうする、アーヴェル? /
+  variant2: うーん......何もしなければ、 「地を裂く剣」は 負けてしまうかもしれないわ。 / 私たちもトーナメントに 出場したほうが、 確かでしょうけど...... どうするの、アーヴェル? /
+  variant3: うーん......何もしなければ、 「地を裂く剣」は 負けてしまうかもしれません。 / 私たちもトーナメントに 出場したほうが、 確かでしょうけど...... どうします、アーヴェル? /
+  variant4: おれたちもトーナメントに => わしたちもトーナメントに
+E Hmm... If we do nothing, Earthcleaver might lose. / Entering the tournament ourselves would be safer, but... what do you say, Arvel? /
+  variant2: If we don't act, Earthcleaver might be defeated. / It might be surer if we entered as well... What do you think, Arvel? /
+  variant3: Hmm... Without intervention, Earthcleaver may lose. / Our own participation would make success more certain, but... what shall we do, Arvel? /
+M06E_017 M06E dialogue
+J そっちこそ、気をつけろよ。 あんたを勝たせまいとしている 何者かがいるようだ。 / そういえば、 今回のトーナメントでは、 武器は使えないのか? /
+  variant2: そっちこそ、気をつけてね。 あなたを勝たせまいとしている 何者かがいるようよ。 / そういえば、 今回のトーナメントでは、 武器は使えないの? /
+  variant3: そっちこそ、気をつけてください。 あなたを勝たせまいとしている 何者かがいるようです。 / そういえば、 今回のトーナメントでは、 武器は使えないのですか? /
+  variant4: 何者かがいるようだ。 => 何者かがいるようじゃ。
+E You'd better watch out yourself. Someone seems determined to stop you winning. / By the way, are weapons banned in this tournament? /
+  variant2: Take care yourself. It seems someone doesn't want you to win. / Come to think of it, can't you use weapons in this tournament? /
+  variant3: Please be careful yourself. Someone appears intent on preventing your victory. / Incidentally, are weapons forbidden in this tournament? /
+M06E_018 M06E dialogue
+J だれだ? どこに行こうとしている! あやしい奴だな。 /
+  variant2: だれ? どこに行こうとしているの! あやしい奴ね。 /
+  variant3: だれだ? => だれじゃ?
+E Who are you? Where are you going? You're acting suspiciously. /
+  variant2: are => do;  => think you're; acting suspiciously. => rather suspicious.
+  variant3: You're acting suspiciously. => You seem most suspicious.
+M06E_019 M06E dialogue
+J 逃がすか! /
+  variant2: 逃がさないわ! /
+E You're not getting away! /
+  variant2: I won't let you escape! /
+  variant3: You shall not escape! /
+M06E_01A M06E dialogue
+J 「地を裂く剣」を 殺すつもりだったのか? 誰に頼まれたんだ? /
+  variant2: 「地を裂く剣」を 殺すつもりだったの? 誰に頼まれたの? /
+  variant3: 誰に頼まれたんだ? => 誰に頼まれたんじゃ?
+E Were you going to kill Earthcleaver? Who hired you? /
+  variant2: You meant to murder Earthcleaver? Who put you up to it? /
+  variant3: going => intending; hired => commissioned
+M06E_01B M06E dialogue
+J 憎いというだけで殺すのか? /
+  variant2: 憎いというだけで殺すの? /
+E You'd kill him just because you hate him? /
+  variant2: Is hatred alone reason enough to kill him? /
+  variant3: Would you kill him merely out of hatred? /
+M06E_01C M06E dialogue
+J まあいい。 とっとと、うせろ! /
+  variant2: まあいいわ。 とっとと、うせなさい! /
+  variant3: まあいい。 とっとと、うせなさい! /
+E Fine. Now get lost! /
+  variant2: Very well. Leave at once! /
+  variant3: Very well. Now be gone! /
+M06E_01D M06E dialogue
+J デュナスが、どんなぼうがいを しかけてこようと、おれたちか 「地を裂く剣」が優勝すれば、 もんくは言えないだろう。 /
+  variant2: デュナスが、どんなぼうがいを しかけてこようと、私たちか 「地を裂く剣」が優勝すれば、 もんくは言えないでしょう。 /
+  variant3: しかけてこようと、おれたちか => しかけてこようと、わしたちか
+E Whatever Dynas throws at us, he can't complain if either we or Earthcleaver win. /
+  variant2: No matter how Dynas interferes, he can't object if we or Earthcleaver take the title. /
+  variant3:  => interference; throws at us, => attempts,; can't complain => can have no objection
+M06E_01E M06E dialogue
+J あの巨人が持っている剣...... すごい切れ味だな。 /
+  variant2: すごい切れ味だな。 => すごい切れ味ね。
+  variant3: すごい切れ味だな。 => すごい切れ味ですね。
+E That giant's sword... What an edge! /
+  variant2: The sword that giant carries... It's incredibly sharp. /
+  variant3: What an edge! => It possesses a remarkable edge.
+M06E_01F M06E dialogue
+J (さっき、巨人をにらみつけていた 男だな......) /
+  variant2: 男だな......) => 男ね......)
+E (That's the man who was glaring at the giant...) /
+  variant2: (That's => (It's; glaring => scowling
+  variant3: (That's => (That is; giant...) => giant earlier...)
+M06E_020 M06E dialogue
+J ふーん......とりあえず、 あの巨人のところにもどろうか。 /
+  variant2: ふーん......とりあえず、 あの巨人のところにもどりましょうか。 /
+E Hmm... Let's head back to the giant for now. /
+  variant2: Well... Shall we return to the giant for now? /
+  variant3: Hmm... For now, let us return to the giant. /
+M06E_021 M06E dialogue
+J おい! 「地を裂く剣」は 武器を持ってないぞ。 /
+  variant2: ねぇ! 「地を裂く剣」は 武器を持ってないわ。 /
+  variant3: ねぇ! 「地を裂く剣」は 武器を持ってませんよ。 /
+E Hey! Earthcleaver hasn't got a weapon! /
+  variant2: Look! Earthcleaver is unarmed! /
+  variant3: Look! Earthcleaver has no weapon! /
+M06E_022 M06E dialogue
+J そうだな。 いっそ、おれたちが 勝手に治してやらないか? /
+  variant2: そうね。 いっそ、私たちが 勝手に治してやらない? /
+  variant3: そうですね。 いっそ、私たちが 勝手に治してやりませんか? /
+  variant4: いっそ、おれたちが => いっそ、わしたちが
+E Right. Why don't we just heal him ourselves? /
+  variant2: Yes. Shall we go ahead and heal him ourselves? /
+  variant3: Indeed. Perhaps we should simply heal him ourselves. /
+M06E_023 M06E dialogue
+J 金なんかいらない。 おれたちは、 ドゥーデントから来た巨人、 「地を裂く剣」の自由を要求する! /
+  variant2: お金なんかいらないわ。 私たちは、 ドゥーデントから来た巨人、 「地を裂く剣」の自由を要求するわ! /
+  variant3: 金なんかいりません。 私たちは、 ドゥーデントから来た巨人、 「地を裂く剣」の自由を要求します! /
+  variant4: おれたちは、 => わしたちは、
+E We don't want money. We demand freedom for Earthcleaver, the giant from Dudent! /
+  variant2: want => need any; demand freedom for => ask that; Dudent! => Dudent, be freed!
+  variant3: don't want money. => require no payment.;  => the; for => of
+M06E_025 M06E dialogue
+J これからどうする、 「地を裂く剣」? /
+  variant2: これからどうするの、 「地を裂く剣」? /
+  variant3: これからどうします、 「地を裂く剣」? /
+E What now, Earthcleaver? /
+  variant2:  => will you do
+  variant3:  => are your plans

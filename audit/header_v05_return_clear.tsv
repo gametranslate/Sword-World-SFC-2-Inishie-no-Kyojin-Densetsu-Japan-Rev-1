@@ -1,0 +1,5 @@
+id	en_old	en_new	reason
+U01167C	[c03:0903]Begin Adventure	[c09:020213042001][c03:0903]Begin Adventure	CREATE-017: clear all four native header rows when restoring the title after a slot prompt; preserve $0120 blank and native frame. ok:tokens
+U011725	[c03:0903]Create Character	[c09:020213042001][c03:0903]Create Character	CREATE-017: clear all four native header rows when restoring the title after a slot prompt; preserve $0120 blank and native frame. ok:tokens
+U0117E0	[c03:0902]Erase Adventure[n]Record	[c09:020213042001][c03:0902]Erase Adventure[n]Record	CREATE-017: clear all four native header rows when restoring the title after a slot prompt; preserve $0120 blank and native frame. ok:tokens
+U011837	[c03:0902]Copy Adventure[n]Record	[c09:020213042001][c03:0902]Copy Adventure[n]Record	CREATE-017: clear all four native header rows when restoring the title after a slot prompt; preserve $0120 blank and native frame. ok:tokens

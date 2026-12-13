@@ -1,0 +1,866 @@
+[
+  {
+    "id": "M00A_009",
+    "voice": 1,
+    "before": "I wonder if someone entered[n]these ruins ahead of us?[wait]",
+    "after": "I wonder if someone entered[n]these ruins ahead of us?[wait]"
+  },
+  {
+    "id": "M00A_009",
+    "voice": 2,
+    "before": "I wonder if someone entered[n]these ruinsbefore we arrived?[wait]",
+    "after": "I wonder if someone entered[n]these ruins before we arrived?[wait]"
+  },
+  {
+    "id": "M00A_009",
+    "voice": 3,
+    "before": "I wonder if someone entered[n]these ruinsbefore we did?[wait]",
+    "after": "I wonder if someone entered[n]these ruins before we did?[wait]"
+  },
+  {
+    "id": "M00A_009",
+    "voice": 4,
+    "before": "I wonder if someone entered[n]these ruins ahead of us?[wait]",
+    "after": "I wonder if someone entered[n]these ruins ahead of us?[wait]"
+  },
+  {
+    "id": "M00A_01F",
+    "voice": 1,
+    "before": "First, let's find work in Oran.[wait]",
+    "after": "First, let's find work in Oran.[wait]"
+  },
+  {
+    "id": "M00A_01F",
+    "voice": 2,
+    "before": "First,we should look for work in Oran.[wait]",
+    "after": "First, we should look for work in Oran.[wait]"
+  },
+  {
+    "id": "M00A_01F",
+    "voice": 3,
+    "before": "First,we should look for work in Oran.[wait]",
+    "after": "First, we should look for work in Oran.[wait]"
+  },
+  {
+    "id": "M00A_01F",
+    "voice": 4,
+    "before": "First, let's find work in Oran.[wait]",
+    "after": "First, let's find work in Oran.[wait]"
+  },
+  {
+    "id": "M00C_008",
+    "voice": 1,
+    "before": "That's a bit steep.[wait]",
+    "after": "That's a bit steep.[wait]"
+  },
+  {
+    "id": "M00C_008",
+    "voice": 2,
+    "before": "That'srather expensive.[wait]",
+    "after": "That's rather expensive.[wait]"
+  },
+  {
+    "id": "M00C_008",
+    "voice": 3,
+    "before": "That'sa little expensive.[wait]",
+    "after": "That's a little expensive.[wait]"
+  },
+  {
+    "id": "M00C_008",
+    "voice": 4,
+    "before": "That's a bit steep.[wait]",
+    "after": "That's a bit steep.[wait]"
+  },
+  {
+    "id": "M00C_00C",
+    "voice": 1,
+    "before": "Let's save her![n]Boatman, get us closer![wait]",
+    "after": "Let's save her![n]Boatman, get us closer![wait]"
+  },
+  {
+    "id": "M00C_00C",
+    "voice": 2,
+    "before": "We must help her![n]Boatman,![wait]",
+    "after": "We must help her![n]Boatman, please take us closer![wait]"
+  },
+  {
+    "id": "M00C_00C",
+    "voice": 3,
+    "before": "We must help her![n]Boatman,please take us closer![wait]",
+    "after": "We must help her![n]Boatman, please take us closer![wait]"
+  },
+  {
+    "id": "M00C_00C",
+    "voice": 4,
+    "before": "Let's save her![n]Boatman, get us closer![wait]",
+    "after": "Let's save her![n]Boatman, get us closer![wait]"
+  },
+  {
+    "id": "M00C_015",
+    "voice": 1,
+    "before": "Well, let's carry on west.[wait]",
+    "after": "Well, let's carry on west.[wait]"
+  },
+  {
+    "id": "M00C_015",
+    "voice": 2,
+    "before": "Well,we should continue our journey west.[wait]",
+    "after": "Well, we should continue our journey west.[wait]"
+  },
+  {
+    "id": "M00C_015",
+    "voice": 3,
+    "before": "Well,we should continue our journey west.[wait]",
+    "after": "Well, we should continue our journey west.[wait]"
+  },
+  {
+    "id": "M00C_015",
+    "voice": 4,
+    "before": "Well, let's carry on west.[wait]",
+    "after": "Well, let's carry on west.[wait]"
+  },
+  {
+    "id": "M00D_000",
+    "voice": 1,
+    "before": "Oh, there's a village in the hills.[n]Those tents...[n]Maybe there's a circus in town?[wait]",
+    "after": "Oh, there's a village in the hills.[n]Those tents...[n]Maybe there's a circus in town?[wait]"
+  },
+  {
+    "id": "M00D_000",
+    "voice": 2,
+    "before": "Look,a village up in the hills.[n]Those tents...[n]Could a circus be visiting?[wait]",
+    "after": "Look, a village up in the hills.[n]Those tents...[n]Could a circus be visiting?[wait]"
+  },
+  {
+    "id": "M00D_000",
+    "voice": 3,
+    "before": "Oh,there is a village in the hills.[n]Those tents...[n]Might a circus be visiting the village?[wait]",
+    "after": "Oh, there is a village in the hills.[n]Those tents...[n]Might a circus be visiting the village?[wait]"
+  },
+  {
+    "id": "M00D_000",
+    "voice": 4,
+    "before": "Oh, there's a village in the hills.[n]Those tents...[n]Maybe there's a circus in town?[wait]",
+    "after": "Oh, there's a village in the hills.[n]Those tents...[n]Maybe there's a circus in town?[wait]"
+  },
+  {
+    "id": "M00D_004",
+    "voice": 1,
+    "before": "The ringmaster wants to see[n]us, doesn't he?[n]Are we leaving anyway, then?[wait]",
+    "after": "The ringmaster wants to see[n]us, doesn't he?[n]Are we leaving anyway, then?[wait]"
+  },
+  {
+    "id": "M00D_004",
+    "voice": 2,
+    "before": "The ringmaster wants to see[n]us,right?[n]Are we leaving anyway?[wait]",
+    "after": "The ringmaster wants to see[n]us, right?[n]Are we leaving anyway?[wait]"
+  },
+  {
+    "id": "M00D_004",
+    "voice": 3,
+    "before": "The ringmaster wants to see[n]us,does he not?[n]Are we leaving anyway, despite that?[wait]",
+    "after": "The ringmaster wants to see[n]us, does he not?[n]Are we leaving anyway, despite that?[wait]"
+  },
+  {
+    "id": "M00D_004",
+    "voice": 4,
+    "before": "The ringmaster wants to see[n]us, doesn't he?[n]Are we leaving anyway, then?[wait]",
+    "after": "The ringmaster wants to see[n]us, doesn't he?[n]Are we leaving anyway, then?[wait]"
+  },
+  {
+    "id": "M00D_00B",
+    "voice": 1,
+    "before": "But I'm worried about Reina too.[wait]",
+    "after": "But I'm worried about Reina too.[wait]"
+  },
+  {
+    "id": "M00D_00B",
+    "voice": 2,
+    "before": "ButI wonder where Reina is.[wait]",
+    "after": "But I wonder where Reina is.[wait]"
+  },
+  {
+    "id": "M00D_00B",
+    "voice": 3,
+    "before": "ButReina's whereabouts concern me as well.[wait]",
+    "after": "But Reina's whereabouts concern me as well.[wait]"
+  },
+  {
+    "id": "M00D_00B",
+    "voice": 4,
+    "before": "But I'm worried about Reina too.[wait]",
+    "after": "But I'm worried about Reina too.[wait]"
+  },
+  {
+    "id": "M00D_00E",
+    "voice": 1,
+    "before": "All right, let's catch them.[wait]",
+    "after": "All right, let's catch them.[wait]"
+  },
+  {
+    "id": "M00D_00E",
+    "voice": 2,
+    "before": "Very well,let's catch the animals.[wait]",
+    "after": "Very well, let's catch the animals.[wait]"
+  },
+  {
+    "id": "M00D_00E",
+    "voice": 3,
+    "before": "All right,let us catch the animals.[wait]",
+    "after": "All right, let us catch the animals.[wait]"
+  },
+  {
+    "id": "M00D_00E",
+    "voice": 4,
+    "before": "All right, let's catch them.[wait]",
+    "after": "All right, let's catch them.[wait]"
+  },
+  {
+    "id": "M00D_012",
+    "voice": 1,
+    "before": "Ah! One dog got away![wait]",
+    "after": "Ah! One dog got away![wait]"
+  },
+  {
+    "id": "M00D_012",
+    "voice": 2,
+    "before": "Ah!A dog escaped![wait]",
+    "after": "Ah! A dog escaped![wait]"
+  },
+  {
+    "id": "M00D_012",
+    "voice": 3,
+    "before": "Ah!One of the dogs has escaped![wait]",
+    "after": "Ah! One of the dogs has escaped![wait]"
+  },
+  {
+    "id": "M00D_012",
+    "voice": 4,
+    "before": "Ah! One dog got away![wait]",
+    "after": "Ah! One dog got away![wait]"
+  },
+  {
+    "id": "M00D_01B",
+    "voice": 1,
+    "before": "Oh, there's a path this way too.[wait]",
+    "after": "Oh, there's a path this way too.[wait]"
+  },
+  {
+    "id": "M00D_01B",
+    "voice": 2,
+    "before": "Look,there's another path here.[wait]",
+    "after": "Look, there's another path here.[wait]"
+  },
+  {
+    "id": "M00D_01B",
+    "voice": 3,
+    "before": "Oh,there appears to be a path here as well.[wait]",
+    "after": "Oh, there appears to be a path here as well.[wait]"
+  },
+  {
+    "id": "M00D_01B",
+    "voice": 4,
+    "before": "Oh, there's a path this way too.[wait]",
+    "after": "Oh, there's a path this way too.[wait]"
+  },
+  {
+    "id": "M00D_020",
+    "voice": 1,
+    "before": "But we could never fit through it.[n]It's far too small.[wait]",
+    "after": "But we could never fit through it.[n]It's far too small.[wait]"
+  },
+  {
+    "id": "M00D_020",
+    "voice": 2,
+    "before": "Butwe could never fit through it.[n]It's much too small.[wait]",
+    "after": "But we could never fit through it.[n]It's much too small.[wait]"
+  },
+  {
+    "id": "M00D_020",
+    "voice": 3,
+    "before": "Butwe could never fit through it.[n]The opening is too small.[wait]",
+    "after": "But we could never fit through it.[n]The opening is too small.[wait]"
+  },
+  {
+    "id": "M00D_020",
+    "voice": 4,
+    "before": "Butwe could never fit through it.[n]It's far too small.[wait]",
+    "after": "But we could never fit through it.[n]It's far too small.[wait]"
+  },
+  {
+    "id": "M00D_029",
+    "voice": 1,
+    "before": "Ow, ow![n]Watch out, there are nails down here![wait]",
+    "after": "Ow, ow![n]Watch out, there are nails down here![wait]"
+  },
+  {
+    "id": "M00D_029",
+    "voice": 2,
+    "before": "Ouch![n]Be careful,there are nails on the floor![wait]",
+    "after": "Ouch![n]Be careful, there are nails on the floor![wait]"
+  },
+  {
+    "id": "M00D_029",
+    "voice": 3,
+    "before": "Ouch![n]Be careful,nails are scattered here![wait]",
+    "after": "Ouch![n]Be careful, nails are scattered here![wait]"
+  },
+  {
+    "id": "M00D_029",
+    "voice": 4,
+    "before": "Ow, ow![n]Watch out, there are nails down here![wait]",
+    "after": "Ow, ow![n]Watch out, there are nails down here![wait]"
+  },
+  {
+    "id": "M00D_02A",
+    "voice": 1,
+    "before": "Ouch![n]I stepped on one too.[wait]",
+    "after": "Ouch![n]I stepped on one too.[wait]"
+  },
+  {
+    "id": "M00D_02A",
+    "voice": 2,
+    "before": "Ouch![n]I stepped on oneas well.[wait]",
+    "after": "Ouch![n]I stepped on one as well.[wait]"
+  },
+  {
+    "id": "M00D_02A",
+    "voice": 3,
+    "before": "Ouch![n]I stepped on onemyself.[wait]",
+    "after": "Ouch![n]I stepped on one myself.[wait]"
+  },
+  {
+    "id": "M00D_02A",
+    "voice": 4,
+    "before": "Ouch![n]I stepped on one too.[wait]",
+    "after": "Ouch![n]I stepped on one too.[wait]"
+  },
+  {
+    "id": "M00D_034",
+    "voice": 1,
+    "before": "Ow, ow![n]My foot went straight through the floor![wait]",
+    "after": "Ow, ow![n]My foot went straight through the floor![wait]"
+  },
+  {
+    "id": "M00D_034",
+    "voice": 2,
+    "before": "Ouch![n]My foot wentright through the floor![wait]",
+    "after": "Ouch![n]My foot went right through the floor![wait]"
+  },
+  {
+    "id": "M00D_034",
+    "voice": 3,
+    "before": "Ouch![n]My foot wentthrough the floorboards![wait]",
+    "after": "Ouch![n]My foot went through the floorboards![wait]"
+  },
+  {
+    "id": "M00D_034",
+    "voice": 4,
+    "before": "Ow, ow![n]My foot went straight through the floor![wait]",
+    "after": "Ow, ow![n]My foot went straight through the floor![wait]"
+  },
+  {
+    "id": "M00D_035",
+    "voice": 1,
+    "before": "Oh, these boards are rotten.[n]Looks like they were covering a hole.[wait]",
+    "after": "Oh, these boards are rotten.[n]Looks like they were covering a hole.[wait]"
+  },
+  {
+    "id": "M00D_035",
+    "voice": 2,
+    "before": "Look,these boards are crumbling.[n]They must have been hiding a hole.[wait]",
+    "after": "Look, these boards are crumbling.[n]They must have been hiding a hole.[wait]"
+  },
+  {
+    "id": "M00D_035",
+    "voice": 3,
+    "before": "Oh,these floorboards are rotten.[n]They appear to have concealed a hole.[wait]",
+    "after": "Oh, these floorboards are rotten.[n]They appear to have concealed a hole.[wait]"
+  },
+  {
+    "id": "M00D_035",
+    "voice": 4,
+    "before": "Oh, these boards are rotten.[n]They were concealing a hole, it seems.[wait]",
+    "after": "Oh, these boards are rotten.[n]They were concealing a hole, it seems.[wait]"
+  },
+  {
+    "id": "M00D_038",
+    "voice": 1,
+    "before": "Someone is certainly playing tricks[n]on us.[n]But I can't see anyone...[wait]",
+    "after": "Someone is certainly playing tricks[n]on us.[n]But I can't see anyone...[wait]"
+  },
+  {
+    "id": "M00D_038",
+    "voice": 2,
+    "before": "Someone is certainlyplaying nasty tricks[n]here.[n]Yet I can't see anyone...[wait]",
+    "after": "Someone is certainly playing nasty tricks[n]here.[n]Yet I can't see anyone...[wait]"
+  },
+  {
+    "id": "M00D_038",
+    "voice": 3,
+    "before": "Someone is certainlyharassing us[n]here.[n]Yet I can't see anyone...[wait]",
+    "after": "Someone is certainly harassing us[n]here.[n]Yet I can't see anyone...[wait]"
+  },
+  {
+    "id": "M00D_038",
+    "voice": 4,
+    "before": "Someone is certainly playing tricks[n]at our expense.[n]But I can't see anyone...[wait]",
+    "after": "Someone is certainly playing tricks[n]at our expense.[n]But I can't see anyone...[wait]"
+  },
+  {
+    "id": "M00D_039",
+    "voice": 1,
+    "before": "Come to think of it, there are mischievous[n]fairies called pixies.[wait][n]They turn invisible at will to scare people.[n]Could one of them be behind this...?[wait]",
+    "after": "Come to think of it, there are mischievous[n]fairies called pixies.[wait][n]They turn invisible at will to scare people.[n]Could one of them be behind this...?[wait]"
+  },
+  {
+    "id": "M00D_039",
+    "voice": 2,
+    "before": "Come to think of it,pixies are fond of playing[n]tricks.[wait][n]They can turn invisible whenever they like and[n]scare people.[n]Coulda pixie be behind this...?[wait]",
+    "after": "Come to think of it, pixies are fond of playing[n]tricks.[wait][n]They can turn invisible whenever they like and[n]scare people.[n]Could a pixie be behind this...?[wait]"
+  },
+  {
+    "id": "M00D_039",
+    "voice": 3,
+    "before": "Come to think of it,there are prank-loving fairies[n]known as pixies.[wait][n]They become invisible at will to startle humans.[n]Coulda pixie be behind this...?[wait]",
+    "after": "Come to think of it, there are prank-loving[n]fairies[n]known as pixies.[wait][n]They become invisible at will to startle humans.[n]Could a pixie be behind this...?[wait]"
+  },
+  {
+    "id": "M00D_039",
+    "voice": 4,
+    "before": "Come to think of it, there are mischievous[n]fairies called pixies.[wait][n]They vanish at will and frighten folk.[n]Could one of them be behind this...?[wait]",
+    "after": "Come to think of it, there are mischievous[n]fairies called pixies.[wait][n]They vanish at will and frighten folk.[n]Could one of them be behind this...?[wait]"
+  },
+  {
+    "id": "M00D_03B",
+    "voice": 1,
+    "before": "Hmm? I sense sprite energy in the wall ahead.[wait]",
+    "after": "Hmm? I sense sprite energy in the wall ahead.[wait]"
+  },
+  {
+    "id": "M00D_03B",
+    "voice": 2,
+    "before": "Hmm?I feel sprite energy from that wall.[wait]",
+    "after": "Hmm? I feel sprite energy from that wall.[wait]"
+  },
+  {
+    "id": "M00D_03B",
+    "voice": 3,
+    "before": "Hmm?I sense the power of sprites in the wall[n]ahead.[wait]",
+    "after": "Hmm? I sense the power of sprites in the wall[n]ahead.[wait]"
+  },
+  {
+    "id": "M00D_03B",
+    "voice": 4,
+    "before": "Hmm? I sense sprite energy in the wall ahead.[wait]",
+    "after": "Hmm? I sense sprite energy in the wall ahead.[wait]"
+  },
+  {
+    "id": "M00D_03E",
+    "voice": 1,
+    "before": "So that pixie used these holes[n]to follow us around, did it.[wait]",
+    "after": "So that pixie used these holes[n]to follow us around, did it.[wait]"
+  },
+  {
+    "id": "M00D_03E",
+    "voice": 2,
+    "before": "So that pixie used these holes[n]to followus around all along.[wait]",
+    "after": "So that pixie used these holes[n]to follow us around all along.[wait]"
+  },
+  {
+    "id": "M00D_03E",
+    "voice": 3,
+    "before": "So that pixie used these holes[n]to followus around, it seems.[wait]",
+    "after": "So that pixie used these holes[n]to follow us around, it seems.[wait]"
+  },
+  {
+    "id": "M00D_03E",
+    "voice": 4,
+    "before": "So that pixie used these holes[n]to followus around, did it.[wait]",
+    "after": "So that pixie used these holes[n]to follow us around, did it.[wait]"
+  },
+  {
+    "id": "M00D_040",
+    "voice": 1,
+    "before": "What's with that attitude?[n]We came to rescue you...[wait]",
+    "after": "What's with that attitude?[n]We came to rescue you...[wait]"
+  },
+  {
+    "id": "M00D_040",
+    "voice": 2,
+    "before": "Why so high and mighty?[n]We came to rescueyou...[wait]",
+    "after": "Why so high and mighty?[n]We came to rescue you...[wait]"
+  },
+  {
+    "id": "M00D_040",
+    "voice": 3,
+    "before": "Why are you speaking so imperiously?[n]We came to rescueyou...[wait]",
+    "after": "Why are you speaking so imperiously?[n]We came to rescue you...[wait]"
+  },
+  {
+    "id": "M00D_040",
+    "voice": 4,
+    "before": "What's with that attitude?[n]We came to rescue you...[wait]",
+    "after": "What's with that attitude?[n]We came to rescue you...[wait]"
+  },
+  {
+    "id": "M00D_041",
+    "voice": 1,
+    "before": "Ha ha! You nearly became the star girl of the[n]Pixie Circus.[wait]",
+    "after": "Ha ha! You nearly became the star girl of the[n]Pixie Circus.[wait]"
+  },
+  {
+    "id": "M00D_041",
+    "voice": 2,
+    "before": "Ha ha!You almost ended up the Pixie Circus's[n]star attraction.[wait]",
+    "after": "Ha ha! You almost ended up the Pixie Circus's[n]star attraction.[wait]"
+  },
+  {
+    "id": "M00D_041",
+    "voice": 3,
+    "before": "Ha ha!You very nearly became the Pixie Circus's[n]leading lady.[wait]",
+    "after": "Ha ha! You very nearly became the Pixie Circus's[n]leading lady.[wait]"
+  },
+  {
+    "id": "M00D_041",
+    "voice": 4,
+    "before": "Ha ha! You nearly became the star girl of the[n]Pixie Circus.[wait]",
+    "after": "Ha ha! You nearly became the star girl of the[n]Pixie Circus.[wait]"
+  },
+  {
+    "id": "M00D_046",
+    "voice": 1,
+    "before": "Hmm? Something about that wall bothers me.[wait]",
+    "after": "Hmm? Something about that wall bothers me.[wait]"
+  },
+  {
+    "id": "M00D_046",
+    "voice": 2,
+    "before": "Hmm?I can't stop wondering about that wall.[wait]",
+    "after": "Hmm? I can't stop wondering about that wall.[wait]"
+  },
+  {
+    "id": "M00D_046",
+    "voice": 3,
+    "before": "Hmm?There is something suspicious about the[n]wall ahead.[wait]",
+    "after": "Hmm? There is something suspicious about the[n]wall ahead.[wait]"
+  },
+  {
+    "id": "M00D_046",
+    "voice": 4,
+    "before": "Hmm? Something about that wall bothers me.[wait]",
+    "after": "Hmm? Something about that wall bothers me.[wait]"
+  },
+  {
+    "id": "M00E_01F",
+    "voice": 1,
+    "before": "Hey, we might never get back here if we leave[n]the forest.[n]Let's solve this before we go.[wait]",
+    "after": "Hey, we might never get back here if we leave[n]the forest.[n]Let's solve this before we go.[wait]"
+  },
+  {
+    "id": "M00E_01F",
+    "voice": 2,
+    "before": "Listen,once we leave the forest, we may never[n]return.[n]We should resolve this matter first.[wait]",
+    "after": "Listen, once we leave the forest, we may never[n]return.[n]We should resolve this matter first.[wait]"
+  },
+  {
+    "id": "M00E_01F",
+    "voice": 3,
+    "before": "Listen,we may be unable to return once we leave[n]the forest.[n]We should resolve this matter first.[wait]",
+    "after": "Listen, we may be unable to return once we[n]leave[n]the forest.[n]We should resolve this matter first.[wait]"
+  },
+  {
+    "id": "M00E_01F",
+    "voice": 4,
+    "before": "Hey, we might never get back here if we leave[n]the forest.[n]Let's solve this before we go.[wait]",
+    "after": "Hey, we might never get back here if we leave[n]the forest.[n]Let's solve this before we go.[wait]"
+  },
+  {
+    "id": "M00F_008",
+    "voice": 1,
+    "before": "We heard that you'd all been killed.[n]That's why we're investigating this mine.[wait]",
+    "after": "We heard that you'd all been killed.[n]That's why we're investigating this mine.[wait]"
+  },
+  {
+    "id": "M00F_008",
+    "voice": 2,
+    "before": "We heard thatyou had all been killed.[n]We came to look into what happened here.[wait]",
+    "after": "We heard that you had all been killed.[n]We came to look into what happened here.[wait]"
+  },
+  {
+    "id": "M00F_008",
+    "voice": 3,
+    "before": "We heard thatyou had all been killed.[n]We have come to investigate the mine.[wait]",
+    "after": "We heard that you had all been killed.[n]We have come to investigate the mine.[wait]"
+  },
+  {
+    "id": "M00F_008",
+    "voice": 4,
+    "before": "We heard that you'd all been killed.[n]So we came to investigate this mine.[wait]",
+    "after": "We heard that you'd all been killed.[n]So we came to investigate this mine.[wait]"
+  },
+  {
+    "id": "M00F_00A",
+    "voice": 1,
+    "before": "We will deal with that monster.[n]You should be safe now.[wait]",
+    "after": "We will deal with that monster.[n]You should be safe now.[wait]"
+  },
+  {
+    "id": "M00F_00A",
+    "voice": 2,
+    "before": "We will deal with that monster.[n]You shouldbe all right now.[wait]",
+    "after": "We will deal with that monster.[n]You should be all right now.[wait]"
+  },
+  {
+    "id": "M00F_00A",
+    "voice": 3,
+    "before": "We will deal with that monster.[n]You shouldbe safe from harm.[wait]",
+    "after": "We will deal with that monster.[n]You should be safe from harm.[wait]"
+  },
+  {
+    "id": "M00F_00A",
+    "voice": 4,
+    "before": "We will deal with that monster.[n]You shouldhave nothing more to fear.[wait]",
+    "after": "We will deal with that monster.[n]You should have nothing more to fear.[wait]"
+  },
+  {
+    "id": "M00F_01E",
+    "voice": 1,
+    "before": "So it really was another Thing![wait]",
+    "after": "So it really was another Thing![wait]"
+  },
+  {
+    "id": "M00F_01E",
+    "voice": 2,
+    "before": "Soit was one of the Things after all![wait]",
+    "after": "So it was one of the Things after all![wait]"
+  },
+  {
+    "id": "M00F_01E",
+    "voice": 3,
+    "before": "So it really was another Thing![wait]",
+    "after": "So it really was another Thing![wait]"
+  },
+  {
+    "id": "M00F_01E",
+    "voice": 4,
+    "before": "So it really was another Thing![wait]",
+    "after": "So it really was another Thing![wait]"
+  },
+  {
+    "id": "M00F_022",
+    "voice": 1,
+    "before": "What about us[n]looks like a bunch of robbers?[wait]",
+    "after": "What about us[n]looks like a bunch of robbers?[wait]"
+  },
+  {
+    "id": "M00F_022",
+    "voice": 2,
+    "before": "What aboutus[n]makes you think we're robbers?[wait]",
+    "after": "What about us[n]makes you think we're robbers?[wait]"
+  },
+  {
+    "id": "M00F_022",
+    "voice": 3,
+    "before": "What aboutus[n]makes us look like robbers?[wait]",
+    "after": "What about us[n]makes us look like robbers?[wait]"
+  },
+  {
+    "id": "M00F_022",
+    "voice": 4,
+    "before": "What aboutus[n]suggests that we are robbers?[wait]",
+    "after": "What about us[n]suggests that we are robbers?[wait]"
+  },
+  {
+    "id": "M010_00C",
+    "voice": 1,
+    "before": "Then is the killer a mage?[wait]",
+    "after": "Then is the killer a mage?[wait]"
+  },
+  {
+    "id": "M010_00C",
+    "voice": 2,
+    "before": "Thencould the killer be a mage?[wait]",
+    "after": "Then could the killer be a mage?[wait]"
+  },
+  {
+    "id": "M010_00C",
+    "voice": 3,
+    "before": "Thenmight the culprit be a magic user?[wait]",
+    "after": "Then might the culprit be a magic user?[wait]"
+  },
+  {
+    "id": "M010_00C",
+    "voice": 4,
+    "before": "Then is the killer a mage?[wait]",
+    "after": "Then is the killer a mage?[wait]"
+  },
+  {
+    "id": "M010_00D",
+    "voice": 1,
+    "before": "Don't look at me![n]I was with you lot all last night,[n]wasn't I?[wait]",
+    "after": "Don't look at me![n]I was with you lot all last night,[n]wasn't I?[wait]"
+  },
+  {
+    "id": "M010_00D",
+    "voice": 2,
+    "before": "Stop looking atme![n]I was withall of you all last night,[n]remember?[wait]",
+    "after": "Stop looking at me![n]I was with all of you all last night,[n]remember?[wait]"
+  },
+  {
+    "id": "M010_00D",
+    "voice": 3,
+    "before": "Please don't look atme![n]I was withall of you all last night,[n]remember?[wait]",
+    "after": "Please don't look at me![n]I was with all of you all last night,[n]remember?[wait]"
+  },
+  {
+    "id": "M010_00D",
+    "voice": 4,
+    "before": "Don't look atme![n]I was with you lot all last night,[n]wasn't I?[wait]",
+    "after": "Don't look at me![n]I was with you lot all last night,[n]wasn't I?[wait]"
+  },
+  {
+    "id": "M010_00E",
+    "voice": 1,
+    "before": "Tack, you can use magic,[n]can't you?[wait]",
+    "after": "Tack, you can use magic,[n]can't you?[wait]"
+  },
+  {
+    "id": "M010_00E",
+    "voice": 2,
+    "before": "Tack,you can use magic,[n]isn't that right?[wait]",
+    "after": "Tack, you can use magic,[n]isn't that right?[wait]"
+  },
+  {
+    "id": "M010_00E",
+    "voice": 3,
+    "before": "Tack,you can use magic,[n]if I recall correctly?[wait]",
+    "after": "Tack, you can use magic,[n]if I recall correctly?[wait]"
+  },
+  {
+    "id": "M010_00E",
+    "voice": 4,
+    "before": "Tack, you can use magic,[n]can't you?[wait]",
+    "after": "Tack, you can use magic,[n]can't you?[wait]"
+  },
+  {
+    "id": "M010_015",
+    "voice": 1,
+    "before": "Huh? This person is clutching a holy symbol.[wait]",
+    "after": "Huh? This person is clutching a holy symbol.[wait]"
+  },
+  {
+    "id": "M010_015",
+    "voice": 2,
+    "before": "Huh?There's a holy symbol clenched in this[n]person's hand.[wait]",
+    "after": "Huh? There's a holy symbol clenched in this[n]person's hand.[wait]"
+  },
+  {
+    "id": "M010_015",
+    "voice": 3,
+    "before": "Huh?This person has a holy symbol clasped in[n]their hand.[wait]",
+    "after": "Huh? This person has a holy symbol clasped in[n]their hand.[wait]"
+  },
+  {
+    "id": "M010_015",
+    "voice": 4,
+    "before": "Huh? This person is clutching a holy symbol.[wait]",
+    "after": "Huh? This person is clutching a holy symbol.[wait]"
+  },
+  {
+    "id": "M010_01F",
+    "voice": 1,
+    "before": "That's Lucas the bard...[n]What's he doing?[wait]",
+    "after": "That's Lucas the bard...[n]What's he doing?[wait]"
+  },
+  {
+    "id": "M010_01F",
+    "voice": 2,
+    "before": "That'sLucas, the bard...[n]What could he be doing?[wait]",
+    "after": "That's Lucas, the bard...[n]What could he be doing?[wait]"
+  },
+  {
+    "id": "M010_01F",
+    "voice": 3,
+    "before": "That'sLucas the bard...[n]I wonder what he is doing?[wait]",
+    "after": "That's Lucas the bard...[n]I wonder what he is doing?[wait]"
+  },
+  {
+    "id": "M010_01F",
+    "voice": 4,
+    "before": "That'sthe bard Lucas...[n]What's he doing?[wait]",
+    "after": "That's the bard Lucas...[n]What's he doing?[wait]"
+  },
+  {
+    "id": "M010_021",
+    "voice": 1,
+    "before": "That's ridiculous![n]We are innocent.[wait]",
+    "after": "That's ridiculous![n]We are innocent.[wait]"
+  },
+  {
+    "id": "M010_021",
+    "voice": 2,
+    "before": "That's ridiculous![n]We areinnocent, you know.[wait]",
+    "after": "That's ridiculous![n]We are innocent, you know.[wait]"
+  },
+  {
+    "id": "M010_021",
+    "voice": 3,
+    "before": "That's ridiculous![n]We areentirely innocent.[wait]",
+    "after": "That's ridiculous![n]We are entirely innocent.[wait]"
+  },
+  {
+    "id": "M010_021",
+    "voice": 4,
+    "before": "That's ridiculous![n]We areblameless.[wait]",
+    "after": "That's ridiculous![n]We are blameless.[wait]"
+  },
+  {
+    "id": "M010_022",
+    "voice": 1,
+    "before": "So you finally believe us?[n]We didn't do it.[wait]",
+    "after": "So you finally believe us?[n]We didn't do it.[wait]"
+  },
+  {
+    "id": "M010_022",
+    "voice": 2,
+    "before": "So you finally believeus?[n]It wasn't us.[wait]",
+    "after": "So you finally believe us?[n]It wasn't us.[wait]"
+  },
+  {
+    "id": "M010_022",
+    "voice": 3,
+    "before": "So you finally believeus?[n]We had nothing to do with it.[wait]",
+    "after": "So you finally believe us?[n]We had nothing to do with it.[wait]"
+  },
+  {
+    "id": "M010_022",
+    "voice": 4,
+    "before": "So you finally believeus?[n]We didn't do it.[wait]",
+    "after": "So you finally believe us?[n]We didn't do it.[wait]"
+  },
+  {
+    "id": "M010_024",
+    "voice": 1,
+    "before": "So that was it...[n]If we'd searched the inn[n]more thoroughly...[wait]",
+    "after": "So that was it...[n]If we'd searched the inn[n]more thoroughly...[wait]"
+  },
+  {
+    "id": "M010_024",
+    "voice": 2,
+    "before": "So that was itIf we'd searched the inn[n]more thoroughly...[wait]",
+    "after": "So that was it...[n]If we'd searched the inn[n]more thoroughly...[wait]"
+  },
+  {
+    "id": "M010_024",
+    "voice": 3,
+    "before": "So that was it...[n]If we'd searched the inn[n]more thoroughly...[wait]",
+    "after": "So that was it...[n]If we'd searched the inn[n]more thoroughly...[wait]"
+  },
+  {
+    "id": "M010_024",
+    "voice": 4,
+    "before": "So that was it...[n]If we had searched the inn[n]more thoroughly...[wait]",
+    "after": "So that was it...[n]If we had searched the inn[n]more thoroughly...[wait]"
+  }
+]

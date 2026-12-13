@@ -1,0 +1,2 @@
+id	en_new	reason
+U021DC4	What will you do?[c05:00][c0A:02201A080212][c0A:03121A080220][c09:021201082001]	v18: c0A operands are destination/size/source; backup x2, move full options to x3, then clear the vacated x2 gutter for every row. Cursor remains x2. ok:tokens

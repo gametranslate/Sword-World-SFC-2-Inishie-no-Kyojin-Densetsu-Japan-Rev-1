@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "output_sha1": "fa665de7469109fcc6345fdd033bab52e91302ee",
+  "tiles": [
+    "13B",
+    "13C",
+    "13D",
+    "13E",
+    "13F",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146"
+  ],
+  "scope": "First field HUD after new registration: SRAM cache pixels match actual VRAM for all occupied HUD tiles. Screenshot inspected."
+}

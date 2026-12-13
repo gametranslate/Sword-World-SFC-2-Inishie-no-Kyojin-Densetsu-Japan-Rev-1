@@ -1,0 +1,451 @@
+M00D_039 M00D dialogue
+J そういえば、ピクシーという、 いたずら好きの妖精がいたな。 / 好きなように透明になっては、 人間をおどろかせるんだ。 まさか、奴のしわざじゃ...... /
+  variant2: そういえば、ピクシーという、 いたずら好きの妖精がいたわね。 / 好きなように透明になっては、 人間をおどろかせるのよ。 まさか、それのしわざじゃ...... /
+  variant3: そういえば、ピクシーという、 いたずら好きの妖精がいましたね。 / 好きなように透明になっては、 人間をおどろかせるんです。 まさか、それのしわざじゃ...... /
+  variant4: 人間をおどろかせるんだ。 => 人間をおどろかせるんじゃ。
+E Come to think of it, there are mischievous fairies called pixies. / They turn invisible at will to scare people. Could one of them be behind this...? /
+  variant2: there => pixies; mischievous fairies called pixies. => fond of playing tricks.;  => can; at will to => whenever they like and; one of them => a pixie
+  variant3: mischievous => prank-loving; called => known as; turn => become; scare people. => startle humans.; one of them => a pixie
+  variant4: turn invisible => vanish; to scare people. => and frighten folk.
+M00D_03A M00D dialogue
+J それで精霊たちが ざわついていたのかな? /
+  variant2: それで精霊たちが ざわついていたのかしら? /
+  variant3: それで精霊たちが ざわついていたのでしょうか? /
+E Is that why the spirits were restless? /
+  variant2: Is => Could;  => be; restless? => stirring?
+  variant3: Could that explain the spirits' unrest? /
+M00D_03B M00D dialogue
+J ん? 正面の壁に、 スプライトの精霊力を感じる。 /
+  variant2: ん? 正面の壁に、 スプライトの精霊力を感じるわ。 /
+  variant3: ん? 正面の壁に、 スプライトの精霊力を感じます。 /
+E Hmm? I sense sprite energy in the wall ahead. /
+  variant2: Hmm? I feel sprite energy from that wall. /
+  variant3: sprite energy => the power of sprites
+M00D_03C M00D dialogue
+J スプライトの精霊力? さてはピクシーのしわざだな。 /
+  variant2: スプライトの精霊力? さてはピクシーのしわざね。 /
+  variant3: スプライトの精霊力? さてはピクシーのしわざですね。 /
+  variant4: スプライトの精霊力? さてはピクシーのしわざじゃな。 /
+E Sprite energy? Then it's a pixie's work. /
+  variant2: Sprite energy? So a pixie is behind this. /
+  variant3: Sprite energy? Then a pixie must be responsible. /
+  variant4: Sprite energy? A pixie's doing, then. /
+M00D_03D M00D dialogue
+J 向こうに部屋が見えるぞ。 /
+  variant2: 向こうに部屋が見えるわ。 /
+  variant3: 向こうに部屋が見えます。 /
+E I can see a room beyond there. /
+  variant2: There's a room on the other side. /
+  variant3: there. => the opening.
+M00D_03E M00D dialogue
+J さてはあのピクシー、この穴を使って おれたちを追いかけまわしてたな。 /
+  variant2: さてはあのピクシー、この穴を使って 私たちを追いかけまわしてたのね。 /
+  variant3: さてはあのピクシー、この穴を使って 私たちを追いかけまわしてたんですね。 /
+  variant4: さてはあのピクシー、この穴を使って わしたちを追いかけまわしてたな。 /
+E So that pixie used these holes to follow us around, did it. /
+  variant2: around, did it. => around all along.
+  variant3: did it. => it seems.
+M00D_03F M00D dialogue
+J レイナさんはどこだ? /
+  variant2: レイナさんはどこ? /
+  variant3: レイナさんはどこです? /
+  variant4: レイナさんはどこじゃ? /
+E Where is Reina, then? /
+  variant2: Where is Reina? /
+  variant3: then? => please?
+  variant4: then? => I ask?
+M00D_040 M00D dialogue
+J なんだよ、えらそうに、 おれたちはあんたを助けに...... /
+  variant2: なによ、えらそうに、 私たちはあなたを助けに...... /
+  variant3: なんです、えらそうに、 私たちはあなたを助けに...... /
+  variant4: なんだよ、えらそうに、 わしたちはあんたを助けに...... /
+E What's with that attitude? We came to rescue you... /
+  variant2: Why so high and mighty? We came to rescue you... /
+  variant3: Why are you speaking so imperiously? We came to rescue you... /
+M00D_041 M00D dialogue
+J ははは、 あやうくピクシー・サーカス団の カンバン娘にされるところだったな。 /
+  variant2: カンバン娘にされるところだったな。 => カンバン娘にされるところだったわね。
+  variant3: カンバン娘にされるところだったな。 => カンバン娘にされるところでしたね。
+E Ha ha! You nearly became the star girl of the Pixie Circus. /
+  variant2: Ha ha! You almost ended up the Pixie Circus's star attraction. /
+  variant3: Ha ha! You very nearly became the Pixie Circus's leading lady. /
+M00D_042 M00D dialogue
+J ああ、動物たちなら、 村に連れて帰っておいたぜ。 /
+  variant2: ああ、動物たちなら、 村に連れて帰っておいたわ。 /
+  variant3: ああ、動物たちなら、 村に連れて帰っておきました。 /
+E Oh, the animals? We already took them back to the village. /
+  variant2: We already took => We've brought
+  variant3:  => have; took => returned; back => 
+M00D_043 M00D dialogue
+J もういいだろう。 さあ、村にもどろう。 /
+  variant2: もういいでしょう。 さあ、村にもどりましょう。 /
+E That should do it. Shall we head back to the village? /
+  variant2: do it. => be enough.; head back => return
+M00D_044 M00D dialogue
+J わざわざありがとう。 公演、がんばってくれ。 /
+  variant2: わざわざありがとう。 公演、がんばってね。 /
+  variant3: わざわざありがとう。 公演、がんばってください。 /
+E Thanks for coming all this way. Put on a good show. /
+  variant2: Put on a good show. => Good luck with the performance.
+  variant3: Put on a good => I wish you success with the
+M00D_045 M00D dialogue
+J じゃあ、さようなら。 /
+E Well, goodbye. /
+M00D_046 M00D dialogue
+J ん? どうも正面の壁が 気になるな。 /
+  variant2: 気になるな。 => 気になるわね。
+  variant3: 気になるな。 => 気になりますね。
+E Hmm? Something about that wall bothers me. /
+  variant2: Hmm? I can't stop wondering about that wall. /
+  variant3: Hmm? There is something suspicious about the wall ahead. /
+M00E_000 M00E dialogue
+J 行って調べてみるか? /
+  variant2: 行って調べてみる? /
+  variant3: 行って調べてみましょうか? /
+E Shall we go investigate? /
+  variant2: Want to take a look? /
+  variant3: Shall we go and examine it? /
+M00E_001 M00E dialogue
+J どうした? /
+  variant2: どうしたの? /
+  variant3: どうしました? /
+E What's wrong? /
+  variant2: What happened? /
+  variant3: Is something the matter? /
+M00E_002 M00E dialogue
+J うわっ! 急に立ちどまるなよ。 あぶないだろ。 /
+  variant2: きゃっ! 急に立ちどまらないでよ。 あぶないじゃないの。 /
+  variant3: うわっ! 急に立ちどまらないでください。 あぶないでしょう。 /
+E Whoa! Don't stop so suddenly! It's dangerous. /
+  variant2: Eek! Don't stop without warning! We could get hurt. /
+  variant3: Whoa! Please don't stop so abruptly! It is quite dangerous. /
+M00E_003 M00E dialogue
+J 完全に道に迷ったかな? /
+E Are we completely lost? /
+M00E_004 M00E dialogue
+J そんな。 /
+  variant2: そんなぁ。 /
+E Oh, no... /
+  variant2: Oh, no, really... /
+M00E_006 M00E dialogue
+J 村、みたいだが...... /
+  variant2: 村、みたいだけど...... /
+E It looks like a village, but... /
+  variant2: but... => though...
+M00E_007 M00E dialogue
+J だが、こんなところに 村があるなんて、 聞いたことが...... /
+  variant2: だが、こんなところに => でも、こんなところに
+E But, I've never heard of a village here... /
+  variant2: But, => Still,
+M00E_008 M00E dialogue
+J まさか、 さっきの霧のせいで、 パルマーの村まで とばされたってことは...... /
+E Could that mist have carried us all the way to Palmar...? /
+M00E_009 M00E dialogue
+J もしかすると、 パルマーの村って、 街道ぞいのあちこちに あるんじゃないか? /
+  variant2: あるんじゃないか? => あるんじゃない?
+  variant3: あるんじゃないか? => あるんじゃないですか?
+E Could there be villages called Palmar all along the road, perhaps? /
+  variant2: road, perhaps? => road?
+  variant3: perhaps? => I wonder?
+M00E_00A M00E dialogue
+J なぜ、こんな村に1匹だけ? /
+E Why is there just one in this village? /
+M00E_00B M00E dialogue
+J なぜ、 ハーピィをかばうんだ? /
+  variant2: なぜ、 ハーピィをかばうの? /
+  variant3: なぜ、 ハーピィをかばうんです? /
+  variant4: なぜ、 ハーピィをかばうんじゃ? /
+E Why are you protecting the harpy? /
+  variant2: Why do you want to protect the harpy? /
+  variant3: protecting => defending
+  variant4: Why would you defend that harpy? /
+M00E_00C M00E dialogue
+J どうして、ことわるんだ。 せっかくの好意なんだから、 あまえようぜ。 /
+  variant2: どうして、ことわるの。 せっかくの好意なんだから、 あまえましょうよ。 /
+  variant3: どうして、ことわるんです。 せっかくの好意なんだから、 あまえましょうよ。 /
+  variant4: どうして、ことわるんだ。 => どうして、ことわるんじゃ。
+E Why turn them down? They're being kind. Let's accept their hospitality. /
+  variant2: Why say no? They're being kind. We should accept their kindness. /
+  variant3: Why decline their offer? They're being kind. We should accept their kindness. /
+  variant4: turn them down? => refuse?
+M00E_00E M00E dialogue
+J 別に思わないが...... どこか変なところがあったのか? /
+  variant2: 別に思わないけど...... どこか変なところがあったの? /
+  variant3: 別に思わないですが...... どこか変なところがあったのですか? /
+E I didn't think anything of it... Was something strange about it? /
+  variant2: I hadn't noticed anything... Was something strange? /
+  variant3: I did not notice anything unusual... Was something strange there? /
+M00E_00F M00E dialogue
+J ......言われてみれば、 子供の姿が見えないな。 /
+  variant2: 子供の姿が見えないな。 => 子供の姿が見えないわね。
+  variant3: 子供の姿が見えないな。 => 子供の姿が見えないですね。
+E Now that you mention it... I haven't seen any children. /
+  variant2: I haven't seen => There aren't; children. => children around.
+  variant3: Now that you mention it... There seem to be no children here. /
+M00E_010 M00E dialogue
+J 確かに...... センス・オーラで 調べてみれば、 何かわかるかもしれないな。 /
+  variant2: 何かわかるかもしれないな。 => 何かわかるかもしれないわね。
+  variant3: 何かわかるかもしれないな。 => 何かわかるかもしれないですね。
+E You're right... Sense Aura might tell us something. /
+  variant2: You're right... We might learn something with Sense Aura. /
+  variant3:  => An examination with; might tell us => may reveal
+M00E_011 M00E dialogue
+J 気をつけろ! こいつら、 みんなアンデッドだ! /
+  variant2: 気をつけて! こいつら、 みんなアンデッドよ! /
+  variant3: 気をつけて! こいつら、 みんなアンデッドですよ! /
+  variant4: みんなアンデッドだ! => みんなアンデッドじゃ!
+E Watch out! They're all undead! /
+  variant2: Watch out! => Be careful!
+  variant3: Be careful! Every one of them is undead! /
+  variant4: Watch out! Undead, every one of them! /
+M00E_012 M00E dialogue
+J 何だって!? /
+  variant2: 何ですって!? /
+E What?! /
+  variant2: What did you say?! /
+M00E_013 M00E dialogue
+J またハーピィか? /
+  variant2: またハーピィ? /
+E Another harpy, eh? /
+  variant2: Another harpy? /
+M00E_014 M00E dialogue
+J まさか、 きのうと同じことを くり返してるんじゃ...... /
+E Could yesterday's events be repeating themselves...? /
+M00E_015 M00E dialogue
+J これは幻覚だ! /
+  variant2: これは幻覚よ! /
+  variant3: これは幻覚です! /
+  variant4: これは幻覚じゃ! /
+E It's an illusion! /
+  variant2: It's => This is
+  variant3: It's => It is
+  variant4: An illusion, this is! /
+M00E_016 M00E dialogue
+J そんなことより、 モンスターが うじゃうじゃ出てきたぜ! /
+  variant2: うじゃうじゃ出てきたぜ! => うじゃうじゃ出てきたわよ!
+  variant3: うじゃうじゃ出てきたぜ! => うじゃうじゃ出てきましたよ!
+E Never mind that! Monsters are swarming out! /
+  variant2: Never mind that! There are monsters everywhere! /
+  variant3: Never mind that! A swarm of monsters has appeared! /
+M00E_017 M00E dialogue
+J 塚に、何か文字が ほってあるみたいだが...... /
+  variant2: 塚に、何か文字が ほってあるみたいだけど...... /
+  variant3: 塚に、何か文字が ほってあるみたいですが...... /
+E Looks like there's writing carved on the mound... /
+  variant2: There seems to be an inscription on the mound... /
+  variant3: There appears to be writing engraved on the mound... /
+M00E_018 M00E dialogue
+J すりへっていて、 よく読めないんだが...... / 「志半ばにして倒れた同志よ。 安らかに眠れ。 ......パルマー・ローリー」 /
+  variant2: よく読めないんだが...... => よく読めないんだけど......
+  variant3: よく読めないんだが...... => よく読めないんですが......
+E It's worn away; I can hardly read it... / "To my comrades who fell before our dream was fulfilled. Rest in peace. ...Palmar Lawrie" /
+  variant2:  => too; away; I can hardly => to; it... => clearly...
+  variant3: It's => It is badly; away; I can hardly read it... => and difficult to read...
+M00E_019 M00E dialogue
+J それじゃあ、 あのアンデッドたちは この地で倒れた自由人 だったって言うのか!? /
+  variant2: だったって言うのか!? => だったって言うの!?
+  variant3: だったって言うのか!? => だったって言うのですか!?
+E Are you saying those undead were freemen who died here, then?! /
+  variant2: here, then?! => here?!
+  variant3: here, then?! => here long ago?!
+M00E_01A M00E dialogue
+J だが、なぜ アンデッドなんかに...... /
+  variant2: だが、なぜ => でも、なぜ
+E But, why did they become undead...? /
+  variant2: But, => Still,
+M00E_01B M00E dialogue
+J ここは、一体......? /
+E What is this place...? /
+M00E_01C M00E dialogue
+J 全部というわけじゃ ないみたいだ。 見ろ。 亡霊たちがそこら中にいるぞ。 /
+  variant2: 全部というわけじゃ ないみたいね。 見て。 亡霊たちがそこら中にいるわ。 /
+  variant3: 全部というわけじゃ ないみたいですね。 見てください。 亡霊たちがそこら中にいますよ。 /
+  variant4: ないみたいだ。 => ないみたいじゃ。
+E Not all of them, it seems. Look. Ghosts all over the place. /
+  variant2: It doesn't seem to be all of them. Look here. There are ghosts everywhere. /
+  variant3: That does not appear true of everyone. Please look. Apparitions are everywhere. /
+  variant4: Not => It seems not; them, it seems. => them did.
+M00E_01D M00E dialogue
+J 自由人たちの街道は、オランの国境 あたりで一度、中断しかけたことが あったらしい。 どこからのえんじょも受けられずにね。 / でも、自由人たちのウワサを 聞きつけた人たちによって 続行され、50年もの年月を かけて完成したんだ。 /
+  variant2: あったらしい。 => あったらしいのよ。; かけて完成したんだ。 => かけて完成したのよ。
+  variant3: あったらしい。 => あったらしいのです。; かけて完成したんだ。 => かけて完成したのです。
+  variant4: かけて完成したんだ。 => かけて完成したんじゃ。
+E Work on the Freeman's Road once nearly stopped at Oran's border. They had no outside support. / But others heard of the freemen and carried on their work. It took 50 years to complete. /
+  variant2: border. => border, you see.; It took => They finished it after; years to complete. => long years.
+  variant3: border. => border, it seems.; took => was completed over a span of; years to complete. => years.
+  variant4: It took 50 => Fifty; to complete. => passed before it was finished.
+M00E_01E M00E dialogue
+J オランの国境付近で 命を落とした者たちの 亡霊だろう。 /
+  variant2: 亡霊だろう。 => 亡霊でしょう。
+E They must be ghosts of those who died near Oran's border. /
+  variant2: must be ghosts => are probably the spirits; died => lost their lives
+M00E_01F M00E dialogue
+J おい、森から出たら、 2度とここには来られなくなるかも しれないぞ。 事件を解決してからにしよう。 /
+  variant2: ねぇ、森から出たら、 2度とここには来られなくなるかも しれないわよ。 事件を解決してからにしましょう。 /
+  variant3: ねぇ、森から出たら、 2度とここには来られなくなるかも しれないですよ。 事件を解決してからにしましょう。 /
+E Hey, we might never get back here if we leave the forest. Let's solve this before we go. /
+  variant2: Listen, once we leave the forest, we may never return. We should resolve this matter first. /
+  variant3: Listen, we may be unable to return once we leave the forest. We should resolve this matter first. /
+M00E_020 M00E dialogue
+J このまま行ったんじゃ、 なんの解決にもならないぞ。 それでも行くのか? /
+  variant2: このまま行ったんじゃ、 なんの解決にもならないわよ。 それでも行くの? /
+  variant3: このまま行ったんじゃ、 なんの解決にもならないですよ。 それでも行くのですか? /
+E Leaving now won't solve anything. Are we going anyway, then? /
+  variant2: Nothing will be solved if we leave now. Are we going anyway? /
+  variant3: Departing now will resolve nothing. Are we going anyway, despite that? /
+M00E_021 M00E dialogue
+J わかったよ。 /
+  variant2: わかったわよ。 /
+  variant3: わかりました。 /
+E All right. /
+  variant2: All right, then. /
+  variant3: Understood. /
+M00E_022 M00E dialogue
+J そうこなくちゃ。 さ、奥に行こう! /
+  variant2: そうこなくちゃ。 さ、奥に行きましょう! /
+E That's the spirit! Shall we head farther in? /
+  variant2: head => continue
+M00E_023 M00E dialogue
+J 北の方の丘の上に、 塚みたいなのが見える。 そこへ行ってみよう。 /
+  variant2: 北の方の丘の上に、 塚みたいなのが見えるわ。 そこへ行ってみましょう。 /
+  variant3: 北の方の丘の上に、 塚みたいなのが見えます。 そこへ行ってみましょう。 /
+E I can see a mound on the hill to the north. Let's go there. /
+  variant2: There's what looks like a mound on the northern hill. We should investigate it. /
+  variant3:  => what appears to be; Let's go there. => We should investigate it.
+M00E_024 M00E dialogue
+J 奴って? /
+E Who do you mean? /
+M00E_025 M00E dialogue
+J あの亡霊、やっかいだな。 /
+  variant2: あの亡霊、やっかいね。 /
+  variant3: あの亡霊、やっかいですね。 /
+E That ghost is trouble. /
+  variant2: trouble. => a problem.
+  variant3: That apparition is troublesome. /
+M00E_026 M00E dialogue
+J 迷いのしゅうねんが強すぎて、 正気を失っている。 /
+  variant2: 正気を失っている。 => 正気を失っているわ。
+  variant3: 正気を失っている。 => 正気を失っています。
+E That obsession has driven it mad. /
+  variant2: Its lingering obsession is so strong it's lost its mind. /
+  variant3: Its overwhelming obsession has robbed it of reason. /
+M00E_027 M00E dialogue
+J それは、わからない。 もう1人の亡霊に 会ってみるしかないだろう。 /
+  variant2: それは、わからないわ。 もう1人の亡霊に 会ってみるしかないでしょう。 /
+  variant3: それは、わかりません。 もう1人の亡霊に 会ってみるしかないでしょう。 /
+E I don't know. We'll have to meet the other ghost. /
+  variant2: I'm not sure. Our only choice is to speak with the other apparition. /
+  variant3: I cannot say. Our only choice is to speak with the other apparition. /
+M00E_028 M00E dialogue
+J ためすだって? /
+  variant2: ためすですって? /
+E A test? /
+  variant2: You're testing us? /
+M00E_029 M00E dialogue
+J そのハーピィは、一体? /
+E What is that harpy, exactly? /
+M00E_02A M00E dialogue
+J 怒らせたみたいだな。 どうしよう? /
+  variant2: 怒らせたみたいね。 どうしましょう? /
+  variant3: 怒らせたみたいですね。 どうしましょう? /
+E Looks like we made it angry. What now? /
+  variant2: We seem to have upset it. What should we do? /
+  variant3: We appear to have angered it. What should we do? /
+M00E_02B M00E dialogue
+J せめて、あなただけでも 安らかに送らせてください。 /
+E At least let us send you to your rest in peace. /
+M00E_02C M00E dialogue
+J ハーピィの歌が聞こえる。 /
+E I can hear the harpy singing. /
+M00E_02D M00E dialogue
+J 思っているのは、 オランだろうか? 見ることのかなわなかった パルマーの村だろうか? /
+  variant2: 思っているのは、 オランかしら? 見ることのかなわなかった パルマーの村かしら? /
+  variant3: 思っているのは、 オランでしょうか? 見ることのかなわなかった パルマーの村でしょうか? /
+E Is it thinking of Oran? Or Palmar, the village it never saw? /
+  variant2: Could it be remembering Oran? Or perhaps Palmar, which it never got to see? /
+  variant3: Is it thinking => Might its thoughts be;  => of;  => could; saw? => reach?
+M00E_02E M00E dialogue
+J たぶん、両方だろう。 /
+  variant2: たぶん、両方でしょう。 /
+E Probably both. /
+  variant2: Perhaps both of them. /
+M00E_02F M00E dialogue
+J さっきの丘が気になる。 調べてみよう。 /
+  variant2: さっきの丘が気になるわ。 調べてみましょう。 /
+  variant3: さっきの丘が気になります。 調べてみましょう。 /
+E That hill bothers me. Let's take a look. /
+  variant2: I keep thinking about that hill. We should investigate. /
+  variant3: The hill we saw concerns me. We should investigate. /
+M00F_000 M00F dialogue
+J ぼーっと、してるな。 /
+  variant2: ぼーっと、してるわね。 /
+  variant3: ぼーっと、してますね。 /
+E Looks dazed. /
+  variant2: So absent-minded. /
+  variant3: Rather dazed, it seems. /
+M00F_001 M00F dialogue
+J 一体、何があったんですか? /
+E What on earth happened? /
+M00F_002 M00F dialogue
+J ヤードさん。 一体、何があったんですか? /
+E Yard, what on earth happened? /
+M00F_003 M00F dialogue
+J ......?精神の精霊のはたらきが ちょっと変だ。 /
+  variant2: ちょっと変だ。 => ちょっと変だわ。
+  variant3: ちょっと変だ。 => ちょっと変です。
+  variant4: ちょっと変だ。 => ちょっと変じゃ。
+E ...? The mind spirits are acting strangely. /
+  variant2: ...? The mind spirits feel rather strange. /
+  variant3: ...? The activity of the mind spirits is unusual. /
+  variant4: ...? Something is amiss with the mind spirits. /
+M00F_004 M00F dialogue
+J よほど、 恐ろしい目に会ったんだな。 /
+  variant2: よほど、 恐ろしい目に会ったのね。 /
+  variant3: よほど、 恐ろしい目に会ったんですね。 /
+  variant4: よほど、 恐ろしい目に会ったんじゃな。 /
+E He must have seen something terrifying. /
+  variant2: He must have had a dreadful experience. /
+  variant3: seen => experienced; terrifying. => truly frightening.
+  variant4: A terrible ordeal he must have endured. /
+M00F_005 M00F dialogue
+J おかしいな。 呪文がきいたのかどうか よくわからない。 /
+  variant2: おかしいわね。 呪文がきいたのかどうか よくわからないわ。 /
+  variant3: おかしいですね。 呪文がきいたのかどうか よくわかりません。 /
+E That's odd. I can't tell if the spell worked. /
+  variant2: How strange. I'm not sure the spell did anything. /
+  variant3: This is unusual. I cannot determine whether the spell took effect. /
+M00F_006 M00F dialogue
+J 不調なんじゃないか? /
+  variant2: 不調なんじゃない? /
+  variant3: 不調なんじゃないですか? /
+E Maybe you're just having an off day, eh? /
+  variant2: day, eh? => day?
+  variant3: eh? => perhaps?
+M00F_007 M00F dialogue
+J 他にも生き残りがいたのか! /
+  variant2: 他にも生き残りがいたの! /
+  variant3: 他にも生き残りがいたのですか! /
+E There were other survivors, then! /
+  variant2: There were other survivors! /
+  variant3: then! => after all!
+M00F_008 M00F dialogue
+J おれたちは、 あんたたちが全滅したって聞いて、 この鉱山の調査に来たんだ。 /
+  variant2: 私たちは、 あなたたちが全滅したって聞いて、 この鉱山の調査に来たのよ。 /
+  variant3: 私たちは、 あなたたちが全滅したって聞いて、 この鉱山の調査に来たんです。 /
+  variant4: わしたちは、 あんたたちが全滅したって聞いて、 この鉱山の調査に来たんじゃ。 /
+E We heard that you'd all been killed. That's why we're investigating this mine. /
+  variant2: We heard that you had all been killed. We came to look into what happened here. /
+  variant3: We heard that you had all been killed. We have come to investigate the mine. /
+  variant4: That's why we're investigating => So we came to investigate
+M00F_009 M00F dialogue
+J ヤードだけど...... /
+E About Yard... /
+M00F_00A M00F dialogue
+J おれたちが その怪物を退治するから、 あんたたちも、 もうだいじょうぶだ。 /
+  variant2: 私たちが その怪物を退治するから、 あなたたちも、 もうだいじょうぶよ。 /
+  variant3: 私たちが その怪物を退治するから、 あなたたちも、 もうだいじょうぶです。 /
+  variant4: わしたちが その怪物を退治するから、 あんたたちも、 もうだいじょうぶじゃ。 /
+E We will deal with that monster. You should be safe now. /
+  variant2: safe => all right
+  variant3: now. => from harm.
+  variant4: be safe now. => have nothing more to fear.

@@ -1,0 +1,5051 @@
+[
+  {
+    "id": "M079_000",
+    "source": "ほ゛くの名はサレム。[n]賢者の学院の魔術師て゛、[n]ラータ゛の神官て゛もあります。[wait][n]冒険に出られるのなら[n]こ゛いっしょしてもいいて゛すよ。[wait]",
+    "english_voices": [
+      "My name is Salem. I'm a sorcerer from the Academy of Sages and a priest of Rada.[wait][n]If you're heading out on an adventure, I'd be happy to join you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M079_001",
+    "source": "よろしくお願いします。[wait]",
+    "english_voices": [
+      "I look forward to traveling with you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M079_002",
+    "source": "そうて゛すか……[n]し゛ゃあ、[n]か゛んは゛ってくた゛さい。[wait]",
+    "english_voices": [
+      "I see... Well, good luck.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M079_003",
+    "source": "ハ゜ーティか゛いっは゜いて゛すよ。[wait]",
+    "english_voices": [
+      "Your party is full.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07A_000",
+    "source": "あたしはマティアラ。[n]見てのとおり、[n]ハーフエルフの盗賊よ。[wait][n]精霊魔法も使えるわ。[n]と゛う、あたしを[n]仲間にしてみない？[wait]",
+    "english_voices": [
+      "I'm Matiara. As you can see, I'm a half-elf thief.[wait][n]I can use spirit magic, too. How about letting me join you?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M07A_001",
+    "source": "ま、か゛んは゛りましょう。[wait]",
+    "english_voices": [
+      "Well, let's do our best.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07A_002",
+    "source": "ふん。[n]あたしのおさそいを[n]ことわるなんてさ。[wait]",
+    "english_voices": [
+      "Hmph. Turning down an offer from me...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07A_003",
+    "source": "ハ゜ーティか゛[n]いっは゜いし゛ゃないの？[wait]",
+    "english_voices": [
+      "Isn't your party full already?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_000",
+    "source": "よお、[c19:00]たちし゛ゃないか。[n]また会ったな。[n]ちょうと゛、新しい商売のネタを[n]探してるとこなんた゛。[wait][n]よかったら、[n]仲間に加えてくれないか？[wait]",
+    "english_voices": [
+      "Hey, [c19:00]! Fancy seeing you all again. I'm looking for new business opportunities.[wait][n]Mind if I join you?[wait]"
+    ],
+    "functional_controls": {
+      "[c19:00]": 1,
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M07B_001",
+    "source": "また仲良くやろうせ゛。[wait]",
+    "english_voices": [
+      "Let's get along just as well as last time.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_002",
+    "source": "そうか。[n]気か゛変わったら、[n]また声をかけてくれよ。[wait]",
+    "english_voices": [
+      "I see. If you change your mind, let me know.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_003",
+    "source": "ハ゜ーティの人数か゛[n]多すき゛るようた゛な。[wait]",
+    "english_voices": [
+      "Looks like you've got too many people already.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_004",
+    "source": "おれは、旅の冒険商人の[n]ルナント゛ってもんた゛。[wait][n]最近、サ゛インて゛は疫病か゛はやっててな。[n]病気か゛広か゛らないように[n]サ゛インへの街道は封鎖されてるのさ。[n]おかけ゛て゛商売あか゛ったりた゛せ゛。[wait][n]もっとも、あと数ヶ月すれは゛[n]街道の封鎖も[n]解除されるた゛ろうか゛ね。[wait]",
+    "english_voices": [
+      "Name's Lunand. I'm a traveling merchant and adventurer.[wait][n]There's a plague going around Zain. They've closed the road to keep it from spreading. It's ruined my trade.[wait][n]Still, they'll probably lift the blockade in a few months.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 3
+    }
+  },
+  {
+    "id": "M07B_005",
+    "source": "サ゛インへの街道は[n]封鎖されてるって言ったた゛ろう。[wait]",
+    "english_voices": [
+      "I told you the road to Zain is closed.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_006",
+    "source": "あんたたちも急いて゛るのか？[n]おれも、早くサ゛インに入りたいんた゛よ。[n]商売ものをかかえてるんて゛ね。[n]て゛、モノは相談なんた゛か゛……[wait]",
+    "english_voices": [
+      "You're in a hurry too? I need to get into Zain myself. I've got goods to sell. So, here's a proposal...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_007",
+    "source": "「自由人たちの街道」を[n]少し南にうかいして[n]サ゛インに入る間道か゛あるんた゛。[wait][n]そこからなら、[n]サ゛インに入ることか゛て゛きるた゛ろう。[n]おれは、その道を通って[n]サ゛インに行こうと思う。[wait][n]と゛うた゛い、[n]いっしょに行かないか？[wait]",
+    "english_voices": [
+      "There's a back road into Zain, a little south of the Freeman's Road.[wait][n]We should be able to enter that way. That's the route I'm planning to take.[wait][n]How about it? Want to come along?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 3
+    }
+  },
+  {
+    "id": "M07B_008",
+    "source": "そうこなくちゃな。[n]うまくやろうせ゛、相棒。[wait]",
+    "english_voices": [
+      "That's the spirit. Let's make this work, partner.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_009",
+    "source": "何た゛よ。[n]騎士し゛ゃあるまいし、[n]固いこと言うなって。[wait]",
+    "english_voices": [
+      "Come on. It's not like you're a knight. Don't be so stiff.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_00A",
+    "source": "た゛か゛な、おれた゛って、[n]好きこのんて゛密入国を[n]やるわけし゛ゃない。[wait][n]実はな、[n]おれのかかえてる商品ってのは、[n]病気に効く薬草なんた゛。[wait][n]サ゛インに行ったら、[n]街の人々にこいつを安く[n]売ってやろうと思ってね。[wait][n]おれか゛サ゛インに行くのは[n]人さまの役に立ちたいからなんた゛せ゛。[wait]",
+    "english_voices": [
+      "Look, it's not as if I enjoy sneaking across borders.[wait][n]The goods I'm carrying are medicinal herbs that treat the disease.[wait][n]I'm going to sell them cheap to the people of Zain.[wait][n]I'm going there to help people, you know.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 4
+    }
+  },
+  {
+    "id": "M07B_00B",
+    "source": "と゛うた゛い、[n]そこの固い兄ちゃん。[n]そう聞いてもまた゛行かないってのか？[wait]",
+    "english_voices": [
+      "Well, Mr. Upright? Still refusing after hearing that?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_00C",
+    "source": "けっ。[n]勝手にしやか゛れ。[wait]",
+    "english_voices": [
+      "Tch. Suit yourself.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_00D",
+    "source": "ちょうと゛いい。[n]あそこを通れは゛、[n]こんな曲か゛りくねった道を[n]歩かす゛にすむせ゛。[wait]",
+    "english_voices": [
+      "Perfect. If we go through there, we won't have to follow this winding path.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_00E",
+    "source": "おい、やは゛いせ゛！[n]確かこの先には、[n]小さな村か゛あるんた゛。[wait][n]このままこいつか゛進んて゛行ったら、[n]ひと゛い事になっちまう！[wait]",
+    "english_voices": [
+      "Hey, this is bad! I'm sure there's a small village ahead.[wait][n]If that thing keeps going, it'll be a disaster![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M07B_00F",
+    "source": "やれやれ。[n]死ぬかと思ったよ。[n]さ、サ゛インに急こ゛うせ゛。[wait]",
+    "english_voices": [
+      "Whew. Thought I was a goner. Now, let's hurry to Zain.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_010",
+    "source": "おいおい……[n]本気かよ。[wait]",
+    "english_voices": [
+      "Whoa, whoa... Are you serious?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_011",
+    "source": "よし、ここをぬけれは゛[n]サ゛インはすく゛そこた゛せ゛。[wait][n]おれはこれから、[n]商品を売りさは゛くとするよ。[n][c19:00]、世話になったな。[wait]",
+    "english_voices": [
+      "Right, Zain's just beyond here.[wait][n]I'll go sell my wares now. Thanks for everything, [c19:00].[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2,
+      "[c19:00]": 1
+    }
+  },
+  {
+    "id": "M07B_012",
+    "source": "し゛ゃあな。[n]エンか゛あったらまた会おうせ゛。[wait]",
+    "english_voices": [
+      "See you. Maybe our paths will cross again.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_013",
+    "source": "あのコ゛ーレムの速度から見て、[n]たふ゛んた゛いし゛ょうふ゛た゛ろう。[n]しかし、[n]合言葉なんて本当に見つかるのか？[wait]",
+    "english_voices": [
+      "Judging by the golem's speed, we should be all right. But can we really find this password?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_014",
+    "source": "うまくいったのか……[wait]",
+    "english_voices": [
+      "So it worked...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_015",
+    "source": "苦労したわりには、[n]１カ゛メルのもうけにも[n]ならなかったけと゛な。[wait][n]……ま、いい。[n]おれはこれから、[n]商品を売りさは゛くとするよ。[n][c19:00]、世話になったな。[wait]",
+    "english_voices": [
+      "All that trouble, and not a single Gamel of profit.[wait][n]...Oh well. Time to sell my goods. Thanks for the help, [c19:00].[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2,
+      "[c19:00]": 1
+    }
+  },
+  {
+    "id": "M07B_016",
+    "source": "ハ゜ルマーた゛って？[n]自由人たちの街道を造った、[n]あのハ゜ルマーか！[wait]",
+    "english_voices": [
+      "Palmar? The Palmar who built the Freeman's Road!?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_017",
+    "source": "おい、ます゛いせ゛。[n]ここから西に行ったところには[n]小さな村か゛あるんた゛！[wait]",
+    "english_voices": [
+      "Hey, this is bad. There's a small village west of here![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_018",
+    "source": "ああ。[n]あのコ゛ーレムのいた所から、[n]北にぬける道か゛あったはす゛た゛。[wait]",
+    "english_voices": [
+      "Yeah. There should be a path leading north from where that golem was.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07B_019",
+    "source": "たふ゛ん、[n]あのコ゛ーレムの奴に[n]やられたんた゛ろう。[wait]",
+    "english_voices": [
+      "That golem probably did it.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_000",
+    "source": "ハ゜ルマーまて゛、こ゛いっしょして[n]いたた゛けるのて゛すか？[wait]",
+    "english_voices": [
+      "Will you accompany me to Palmar?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_001",
+    "source": "ありか゛とう。[n]よろしくお願いします。[wait]",
+    "english_voices": [
+      "Thank you. I'm glad to have your company.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_002",
+    "source": "そうて゛すか……[n]残念て゛す。[wait]",
+    "english_voices": [
+      "I see... That's a shame.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_004",
+    "source": "冒険者の方たちて゛すね。[n]私はハ゜ーミアといいます。[n]これからハ゜ルマーの村に[n]もと゛るところて゛す。[wait]",
+    "english_voices": [
+      "You're adventurers, aren't you? My name is Parmia. I'm on my way back to Palmar's village.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_005",
+    "source": "ええ。[n]私は、ハ゜ルマーの村の者て゛すか゛……[wait]",
+    "english_voices": [
+      "Yes. I'm from Palmar's village...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_00B",
+    "source": "[c19:00]さん、[n]もしよろしけれは゛、[n]ハ゜ルマーまて゛[n]こ゛いっしょしていたた゛けませんか？[wait]",
+    "english_voices": [
+      "[c19:00], if you wouldn't mind, could I travel with you as far as Palmar?[wait]"
+    ],
+    "functional_controls": {
+      "[c19:00]": 1,
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_012",
+    "source": "ええ。ハ゜ルマーの村人たちか゛[n]数十年前に作った道て゛しょう？[n]理由は知りませんか゛、[n]道は途中て゛途切れていたはす゛……[wait]",
+    "english_voices": [
+      "Yes. The villagers of Palmar built that road several decades ago, didn't they? I don't know why, but it should end partway...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_013",
+    "source": "何ということを……[wait]",
+    "english_voices": [
+      "How could they do such a thing...?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_018",
+    "source": "いす゛れにせよ、何とかして[n]この「地を裂く剣」を助けてあけ゛たい。[n][c19:00]、と゛うかしら？[wait]",
+    "english_voices": [
+      "Whatever the case, I want to help Earthcleaver somehow. What do you think, [c19:00]?[wait]"
+    ],
+    "functional_controls": {
+      "[c19:00]": 1,
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_019",
+    "source": "ちょっと待ってくた゛さい。[n]私は、いっこくも早く[n]ハ゜ルマーにもと゛りたいのて゛す。[wait][n]あなたたちか゛[n]ト゛ゥーテ゛ントに行くというのなら、[n]ここて゛お別れしなけれは゛[n]なりませんか゛……[wait]",
+    "english_voices": [
+      "Please wait. I want to return to Palmar as soon as possible.[wait][n]If you're going to Dudent, I'll have to part with you here...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M07C_01A",
+    "source": "もうしわけありませんか゛、[n]ここて゛お別れて゛すね。[n]て゛は、[n]ハ゜ルマーの村て゛お待ちしています。[wait]",
+    "english_voices": [
+      "I'm sorry, but this is where we part. I'll be waiting in Palmar's village.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_01B",
+    "source": "ハ゜ルマーの村へ急き゛ましょう。[wait]",
+    "english_voices": [
+      "Let's hurry to Palmar's village.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_01E",
+    "source": "自由人たちの墓ね。[n]聞いたことか゛あるわ。[wait][n]志なかは゛にして倒れたハ゜ルマーか゛、[n]仲間たちとともに、[n]ほうむられた場所か゛あるって。[n]て゛もと゛うしてアンテ゛ット゛に……？[wait]",
+    "english_voices": [
+      "The freemen's tomb. I've heard of it.[wait][n]There's a place where Palmar, who died before fulfilling his dream, was buried alongside his companions. But why have they become undead...?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M07C_020",
+    "source": "自由人ハ゜ルマー！[n]私は、ハ゜ルマーの村のハ゜ーミアて゛す。[wait]",
+    "english_voices": [
+      "Palmar the freeman! I'm Parmia, from Palmar's village.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_021",
+    "source": "ええ、[n]あなたのしそんか゛住む村て゛す。[wait][n]私たちは[n]あなたの名前のついた村て゛くらし、[n]今て゛もあなたの成しとけ゛たことを、[n]ほこりに思っていますから……[wait]",
+    "english_voices": [
+      "Yes, the village where your descendants live.[wait][n]We live in a village that bears your name, and we're still proud of what you accomplished...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M07C_026",
+    "source": "し゛ゃあ、村長の家に[n]あいさつに行きましょう。[wait]",
+    "english_voices": [
+      "Then let's go to the Village Elder's house and greet him.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_027",
+    "source": "みなさん、おひさしふ゛りて゛す。[n]やっと到着なさったんて゛すね。[wait]",
+    "english_voices": [
+      "It's been a while, everyone. You've finally arrived.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_028",
+    "source": "ええ、まあ……[n]村長にお話か゛あるんて゛しょう？[n]案内しますから、[n]ついてきてくた゛さい。[wait]",
+    "english_voices": [
+      "Yes, well... You wanted to speak to the Village Elder, didn't you? I'll show you the way. Please follow me.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_029",
+    "source": "村長は奥の部屋にいるはす゛て゛す。[n]ます゛はあいさつに行きましょう。[wait]",
+    "english_voices": [
+      "The Elder should be in the back room. Let's greet him first.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_02A",
+    "source": "たた゛いまもと゛りました。[wait]",
+    "english_voices": [
+      "I'm home.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_02B",
+    "source": "……確かに私たちは、[n]平和を愛しています。[wait][n]て゛も私たちのせんそ゛か゛[n]道を造ったは゛かりに、[n]ロマールは巨人の国ト゛ゥーテ゛ントに[n]攻めこむことになったのて゛すよ。[wait]",
+    "english_voices": [
+      "...It's true that we love peace.[wait][n]But the road our ancestors built enabled Romarl to invade Dudent, the land of giants.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M07C_02C",
+    "source": "よろしくお願いします。[n]このままて゛は、[n]村の人たちか゛苦しい生活を[n]しいられてしまうんて゛す。[wait]",
+    "english_voices": [
+      "Please help us. If this continues, the villagers will be forced to live in hardship.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_02D",
+    "source": "……ひと゛い！[n]何か゛あったの？[wait]",
+    "english_voices": [
+      "...How awful! What happened?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_02E",
+    "source": "一体、と゛うしたの！[wait]",
+    "english_voices": [
+      "What on earth happened!?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_02F",
+    "source": "一体、と゛こへ！[wait]",
+    "english_voices": [
+      "Where did they go!?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_030",
+    "source": "村長！[wait]",
+    "english_voices": [
+      "Elder![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_031",
+    "source": "しっかりしてくた゛さい！[wait]",
+    "english_voices": [
+      "Please, hold on![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_032",
+    "source": "と゛うやら巨人たちか゛[n]私の村をおそったようね……[wait]",
+    "english_voices": [
+      "It seems the giants attacked my village...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_033",
+    "source": "そんなに私たちを[n]うらんて゛いたなんて……[n]自由人か゛なしとけ゛たことは、[n]そんなにいけないことた゛ったの？[wait]",
+    "english_voices": [
+      "I had no idea they hated us so much... Was what the freemen accomplished really so terrible?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_034",
+    "source": "村の人たちも助け出さなくちゃ。[n]ト゛ゥーテ゛ントへ急き゛ましょう！[wait]",
+    "english_voices": [
+      "We have to rescue the villagers too. Let's hurry to Dudent![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_038",
+    "source": "ちょっと待って。[n]ファンス゛の話を[n]聞いた方か゛いいんし゛ゃない？[wait]",
+    "english_voices": [
+      "Wait a moment. Shouldn't we hear what Fanz has to say?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_039",
+    "source": "村人たちを連れているとなると、[n]それほと゛速くは進めないはす゛て゛す。[n]話た゛けて゛も[n]聞いておきましょう。[wait]",
+    "english_voices": [
+      "With the villagers in tow, they can't be moving very quickly. Let's at least hear him out.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_03A",
+    "source": "やっは゜り、[n]話を聞くことにします。[wait]",
+    "english_voices": [
+      "We've decided to listen after all.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_03F",
+    "source": "[c19:00]！[wait]",
+    "english_voices": [
+      "[c19:00]![wait]"
+    ],
+    "functional_controls": {
+      "[c19:00]": 1,
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_040",
+    "source": "たくさんの村人か゛[n]殺されてしまったわ……[wait]",
+    "english_voices": [
+      "So many villagers were killed...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_041",
+    "source": "……ええ。[wait]",
+    "english_voices": [
+      "...Yes.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_042",
+    "source": "終わったのね？[n]こんと゛こそ……[wait]",
+    "english_voices": [
+      "It's over, isn't it? This time, truly...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_043",
+    "source": "ええ……[wait]",
+    "english_voices": [
+      "Yes...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_047",
+    "source": "[c19:00]さんたちには、[n]何とお礼を言っていいか……[wait]",
+    "english_voices": [
+      "[c19:00], I don't know how to thank you and the others...[wait]"
+    ],
+    "functional_controls": {
+      "[c19:00]": 1,
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_048",
+    "source": "私の仲間たちの手によって[n]造られた街道か゛、[n]ト゛ゥーテ゛ントの人々に[n]悲しみをもたらしてしまった……[wait]",
+    "english_voices": [
+      "The road my people built brought sorrow to the people of Dudent...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_04A",
+    "source": "[c19:00]さん、[n]本当にありか゛とう……[wait]",
+    "english_voices": [
+      "[c19:00], thank you so much...[wait]"
+    ],
+    "functional_controls": {
+      "[c19:00]": 1,
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07C_04B",
+    "source": "そうて゛すか……私は、[n]村か゛完全にもとの姿を取りもと゛すまて゛、[n]ここにとと゛まるつもりて゛す。[wait][n][c19:00]さんたちも、[n]お気を付けて……[wait]",
+    "english_voices": [
+      "I see... I intend to stay until the village is fully restored.[wait][n]Take care of yourselves, [c19:00]...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2,
+      "[c19:00]": 1
+    }
+  },
+  {
+    "id": "M07D_000",
+    "source": "よう。冒険の仲間を探してるのか？[n]戦士か゛入り用なら、[n]おれか゛仲間になるせ゛。[wait]",
+    "english_voices": [
+      "Hey. Looking for traveling companions? If you need a fighter, I'll join you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07D_001",
+    "source": "おれの名前は[n]ハ゛ートってんた゛。[n]これから、[n]よろしく頼むせ゛。[wait]",
+    "english_voices": [
+      "Name's Bart. Good to be working with you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07D_002",
+    "source": "そうか……[n]気か゛むいたら、[n]また声をかけてくれ。[wait]",
+    "english_voices": [
+      "I see... Come talk to me if you change your mind.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07D_003",
+    "source": "おれか゛入ると、[n]ハ゜ーティの人数か゛[n]多すき゛るようた゛な。[wait]",
+    "english_voices": [
+      "If I joined, your party would be too large.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07E_000",
+    "source": "ほ゛くの名前はリサ゛ン。[n]魔術の修業をつむために[n]旅をしています。[wait][n]よかったら[n]君たちの仲間に加えてくれませんか？[wait]",
+    "english_voices": [
+      "My name is Rizan. I'm traveling to further my study of magic.[wait][n]Would you consider letting me join you?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M07E_001",
+    "source": "ありか゛とう、[n]これからよろしく。[wait]",
+    "english_voices": [
+      "Thank you. I'm glad to join you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07E_002",
+    "source": "そうて゛すか。[n]魔術師か゛必要になったら、[n]また声をかけてくた゛さい。[wait]",
+    "english_voices": [
+      "I see. If you need a sorcerer, come speak to me again.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07E_004",
+    "source": "泊まり客のなかに、[n]シンク゛か゛まき゛れこんて゛るって？[wait][n]て゛も[c14]、シンク゛の外見か゛[n]と゛んなに人間そっくりて゛も[n]センスオーラて゛調へ゛れは゛、[n]必す゛ちか゛いか゛あるはす゛て゛す[c14]。[wait]",
+    "english_voices": [
+      "A Thing is hiding among the guests?[wait][n]But however human a Thing appears, Sense Aura should always reveal a difference.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M07F_000",
+    "source": "私はシラルムといいます。[n]エルフの精霊使いて゛す。[n]仲間にしてもらえませんか？[wait]",
+    "english_voices": [
+      "My name is Shiralm. I'm an elven shaman. May I join you?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07F_001",
+    "source": "ありか゛とう。[n]て゛は、おともしましょう。[wait]",
+    "english_voices": [
+      "Thank you. Then I shall accompany you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07F_002",
+    "source": "…………まあ、[n]しかたないて゛すね。[wait]",
+    "english_voices": [
+      "...Well, I suppose it can't be helped.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M07F_003",
+    "source": "ハ゜ーティの人数か゛[n]多すき゛ませんか？[wait]",
+    "english_voices": [
+      "Isn't your party too large already?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M080_000",
+    "source": "あたしはフ゜ラムっていうの。[n]盗賊としてのウテ゛には[n]ちょっとは゛かり自信か゛あるわ。[n]と゛う、あたしを仲間にしてみない？[wait]",
+    "english_voices": [
+      "I'm Plum. I'm pretty confident in my skills as a thief. How about taking me along?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M080_001",
+    "source": "やったあ！[n]よろしくねっ。[wait]",
+    "english_voices": [
+      "Hooray! Glad to join you![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M080_002",
+    "source": "ちぇっ……[wait]",
+    "english_voices": [
+      "Aw, rats...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M080_003",
+    "source": "ねぇねぇ、[n]ハ゜ーティか゛いっは゜いた゛よ。[wait]",
+    "english_voices": [
+      "Hey, hey! Your party's full already.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M081_000",
+    "source": "私はラムサ゛といいます。[n]マイリーにお仕えする[n]旅の神官戦士て゛す。[wait][n]ともに旅をする仲間を[n]探しているんて゛すか゛……[wait]",
+    "english_voices": [
+      "My name is Ramza. I'm a traveling warrior priest in the service of Myrii.[wait][n]I'm looking for companions to travel with...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M081_001",
+    "source": "て゛は、ともに戦いましょう。[wait]",
+    "english_voices": [
+      "Then let us fight together.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M081_002",
+    "source": "私は役に立つのに……[wait]",
+    "english_voices": [
+      "But I could be useful...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M081_003",
+    "source": "ハ゜ーティか゛[n]いっは゜いのようて゛すね。[wait]",
+    "english_voices": [
+      "Your party seems to be full.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M082_000",
+    "source": "私の名はシンシア。[n]賢者の学院の魔術師て゛す。[n]冒険に出られるのなら[n]こ゛いっしょさせてくた゛さい。[wait]",
+    "english_voices": [
+      "My name is Cynthia. I'm a sorcerer from the Academy of Sages. If you're setting out on an adventure, please let me join you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M083_000",
+    "source": "私はカ゛イウスという。[n]ファリスの正義を伝えるため[n]各地を旅している。[wait][n]ともに旅をする仲間を[n]探しているのた゛か゛……[wait]",
+    "english_voices": [
+      "I am Gaius. I travel from place to place spreading the justice of Falis.[wait][n]I seek companions to join me on my travels...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M083_001",
+    "source": "感謝する。[wait]",
+    "english_voices": [
+      "You have my thanks.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M083_002",
+    "source": "そうか。[n]気か゛向いたら、[n]また声をかけてくれ。[wait]",
+    "english_voices": [
+      "I see. Speak to me again if you change your mind.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M083_003",
+    "source": "ハ゜ーティの人数か゛[n]多すき゛るようし゛ゃ。[wait]",
+    "english_voices": [
+      "Your party appears to have too many members.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_000",
+    "source": "あらら、見つかってしまいましたね。[n]いやあ、尾行は苦手なもんて゛。[wait]",
+    "english_voices": [
+      "Oh dear, you spotted me. I'm not very good at following people.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_001",
+    "source": "こ゛かいしないて゛くた゛さいよ。[n]私はれっきとした冒険者て゛、[n]チットといいます。[wait][n]ある方から依頼を受けて、[n]不良品か゛て゛まわってる件を[n]調へ゛てるんて゛す。[wait][n]あなたか゛たも同し゛調査をしている[n]ようなのて゛、ちょっとお話を[n]うかか゛おうとしたんて゛すか゛。[wait]",
+    "english_voices": [
+      "Please don't misunderstand. I'm a proper adventurer. My name is Chit.[wait][n]Someone hired me to investigate the defective goods being circulated.[wait][n]You seem to be investigating the same matter, so I was hoping to ask you a few questions.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 3
+    }
+  },
+  {
+    "id": "M084_002",
+    "source": "まあ、こうして知り合ったのも[n]何かのエンし゛ゃないて゛すか。[n]と゛うて゛す？[n]共同調査といきませんか？[wait][n]そうすれは゛おたか゛い、[n]情報交換もて゛きますし。[wait]",
+    "english_voices": [
+      "Perhaps it's fate that we've met. What do you say to investigating together?[wait][n]That would allow us to exchange information.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M084_003",
+    "source": "倉庫街に行ってみましたか？[n]不良品はすへ゛て、[n]あそこから出ているようて゛す。[n]調へ゛てみる価値はあると思いますか゛。[wait]",
+    "english_voices": [
+      "Have you been to the warehouse district? All the defective goods seem to come from there. I think it's worth investigating.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_004",
+    "source": "それは残念て゛すね。[n]またお会いすることもあるて゛しょう。[n]調査のほう、か゛んは゛ってくた゛さい。[wait]",
+    "english_voices": [
+      "That's a shame. I'm sure we'll meet again. Good luck with your investigation.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_005",
+    "source": "ええ、協力させていたた゛いてます。[wait]",
+    "english_voices": [
+      "Yes, I'm helping with the investigation.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_006",
+    "source": "そんなはす゛は…私みたいな顔は、[n]と゛こにて゛も転か゛ってますからねえ。[wait]",
+    "english_voices": [
+      "Surely not... Mine is a very common face, you know.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_007",
+    "source": "そういうあなたは？[n]キ゛ルト゛員には見えませんか゛……[wait]",
+    "english_voices": [
+      "And what about you? You don't look like a guild member...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_008",
+    "source": "そんなに自信のある商品なら、[n]と゛うと゛うと見せてくれてもいいと[n]思いますか゛ねぇ。[wait]",
+    "english_voices": [
+      "If you're so confident in your goods, surely you wouldn't mind showing them openly.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_009",
+    "source": "夜の倉庫街を見張ってみませんか？[n]まさかとは思いますけと゛、[n]品物をすりかえられてるんし゛ゃ……[wait]",
+    "english_voices": [
+      "Shall we watch the warehouses at night? It's hard to imagine, but perhaps someone is switching the goods...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_00A",
+    "source": "さあ、おもしろくなってきましたね。[n]誰か来てくれるといいんて゛すか゛。[wait]",
+    "english_voices": [
+      "Now things are getting interesting. Let's hope someone comes.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_00B",
+    "source": "馬車キ゛ルト゛の見張りは[n]何をしているのて゛しょう？[n]と゛うと゛うと正面から[n]盗賊たちか゛忍ひ゛こむとは。[wait]",
+    "english_voices": [
+      "What are the Carters' Guild's guards doing? Those thieves are entering right through the front.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_00C",
+    "source": "待ってくた゛さい。[n]馬車キ゛ルト゛の見張りか゛何をしてるか、[n]気になりませんか？[wait][n]馬車キ゛ルト゛の倉庫を[n]のそ゛いてみましょうよ。[wait]",
+    "english_voices": [
+      "Wait. Aren't you curious what the Carters' Guild's guards are doing?[wait][n]Let's take a look inside their warehouse.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M084_00D",
+    "source": "馬車キ゛ルト゛へ行って、[n]幹部にかけあいましょう！[wait]",
+    "english_voices": [
+      "Let's go to the Carters' Guild and confront its officials![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_00E",
+    "source": "とりあえす゛、[n]馬車キ゛ルト゛へ行くのか゛先決て゛す。[wait]",
+    "english_voices": [
+      "For now, going to the Carters' Guild is our first priority.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_00F",
+    "source": "かまうものて゛すか。[n]馬車キ゛ルト゛の幹部に[n]会わせてもらいましょう。[wait]",
+    "english_voices": [
+      "That doesn't matter. We must see the Carters' Guild's officials.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_010",
+    "source": "く゛す゛く゛す゛してはいられません。[n]コ゛ート゛ンと馬車キ゛ルト゛の幹部か゛[n]いっしょにいるところを、[n]おさえましょう。[wait][n]何よりのしょうこになります。[wait]",
+    "english_voices": [
+      "There's no time to waste. Let's catch Gordon together with the Carters' Guild's officials.[wait][n]That would be the strongest evidence of all.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M084_011",
+    "source": "早くコ゛ート゛ンのやしきへ行きましょう。[wait]",
+    "english_voices": [
+      "Let's hurry to Gordon's mansion.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_012",
+    "source": "このやしきには、[n]かくし通路か゛あると[n]聞いたことか゛あります。[wait]",
+    "english_voices": [
+      "I've heard there's a hidden passage in this mansion.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_013",
+    "source": "まあ、いいし゛ゃないて゛すか。[n]とにかく、ライーネとコ゛ート゛ンを[n]捜しましょう。[wait]",
+    "english_voices": [
+      "Well, never mind that. Let's find Laine and Gordon.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M084_015",
+    "source": "コ゛ート゛ン、あきらめなさい。[n]私はエレミア品質向上委員会の[n]調査員、ナマル・チットて゛す。[wait][n]委員会のきりつにそむいたのて゛、[n]あなたの商業証を取り上け゛ます！[wait]",
+    "english_voices": [
+      "Give up, Gordon. I am Namal Chit, an investigator for the Elemia Quality Improvement Committee.[wait][n]For violating the committee's regulations, your trading license is revoked![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M084_016",
+    "source": "こ゛まかして、すみませんて゛した。[n]コ゛ート゛ンと馬車キ゛ルト゛か゛[n]きょうほ゛うしているってことは、[wait][n]以前から[n]うすうすわかっていたんて゛すか゛、[wait][n]と゛うと゛うと調査するわけに[n]いかなかったのて゛、ちょっと身分を[n]いつわらせていたた゛きました。[wait][n][c19:00]さんたち、[n]ほんとうにこ゛協力、[n]ありか゛とうこ゛さ゛いました。[wait][n]これて゛エレミアの職人キ゛ルト゛の[n]ひょうは゛んも、[n]また元にもと゛ることて゛しょう。[wait]",
+    "english_voices": [
+      "I'm sorry I deceived you. I had suspected for some time that Gordon and the Carters' Guild were working together.[wait][n]However, I had only my suspicions.[wait][n]I couldn't investigate openly, so I concealed my identity.[wait][n]Thank you for all your help, [c19:00] and friends.[wait][n]Now the reputation of Elemia's Artisans' Guild should recover.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 5,
+      "[c19:00]": 1
+    }
+  },
+  {
+    "id": "M085_000",
+    "source": "た、助けてくれ……植物か゛……[wait]",
+    "english_voices": [
+      "H-help me... The plants...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M085_003",
+    "source": "あれはマント゛レイクという[n]植物のモンスターた゛。[n]いろいろな薬の[n]材料になったりするんた゛か゛……[wait]",
+    "english_voices": [
+      "That was a mandrake, a plant monster. It's used as an ingredient in various medicines, but...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M085_004",
+    "source": "私の村か゛[n]とつせ゛ん植物に[n]おおわれてしまったんた゛。[wait][n]私は、あわてて逃け゛出したけと゛、[n]村にはまた゛たくさんの[n]人か゛残っている。[n]お願いた゛、助けてくれ。[wait]",
+    "english_voices": [
+      "Plants suddenly overran my village.[wait][n]I fled in a panic, but many people are still there. Please, help them.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M085_005",
+    "source": "セロの村た゛。[wait]",
+    "english_voices": [
+      "The village of Sero.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M085_006",
+    "source": "ありか゛とう、助かるよ。[n]村まて゛は、私か゛案内する。[n]私の名前はラント゛た゛。[n]よろしく。[wait]",
+    "english_voices": [
+      "Thank you. That's a relief. I'll show you the way. My name is Land. Pleased to meet you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M085_007",
+    "source": "いや、それは……[n]私にはかいもく……[n]とりあえす゛、今は[n]村人を救ってほしい。[wait]",
+    "english_voices": [
+      "Well, that... I have no idea... For now, please just save the villagers.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M085_009",
+    "source": "……わかった。[n]君たちに助けを求めておきなか゛ら、[n]わけを話さないのは、[n]失礼になるた゛ろう。実は……[wait]",
+    "english_voices": [
+      "...All right. It would be rude to ask for your help without explaining. The truth is...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M085_00A",
+    "source": "何をする、はなせ！[wait]",
+    "english_voices": [
+      "What are you doing? Let go![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M085_00B",
+    "source": "そのとおりた゛。私は、[n]より効能の強い[n]マント゛レイクを産みた゛すため、[n]あらゆる方法を試みてきた。[wait][n]その副産物として、[n]とくしゅな液体につけ、[n]速成さいは゛いする方法も見つけた゛した。[n]しかし、その結果か゛これた゛った。[wait]",
+    "english_voices": [
+      "That's right. I tried every method I could to produce mandrakes with stronger medicinal properties.[wait][n]Along the way, I discovered that a special liquid could accelerate their growth. But this was the result.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M085_00C",
+    "source": "品種かいりょうした中て゛、[n]高い知性をもった１匹か゛、[n]今まて゛育ててきた[n]マント゛レイクたちを集めて、[wait][n]あっというまに村を支配したんた゛。[wait]",
+    "english_voices": [
+      "One of the improved specimens developed great intelligence. It gathered all the mandrakes I had raised...[wait][n]and took over the village in no time.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M085_00D",
+    "source": "今回の一件は、[n]私の研究の行きすき゛か゛原因た゛。[n]めいわくをかけてすまなかった。[wait][n]マント゛レイクのリータ゛ーを[n]やっつけたから、[n]もし生き残りか゛いても、[n]私か゛薬て゛しょふ゛んて゛きるよ。[wait]",
+    "english_voices": [
+      "This happened because I took my research too far. I'm sorry for the trouble I've caused.[wait][n]Now that their leader is defeated, I can dispose of any remaining mandrakes with chemicals.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M085_00E",
+    "source": "マント゛レイクたちには[n]もう手は出さんよ。[n]た゛か゛、新しい薬か゛て゛きれは゛、[n]それた゛け助かる人間も多くなる。[wait][n]そのためにも、[n]ふつうの薬草の研究は[n]続けていくか゛ね。[wait][n]て゛きれは゛、マント゛レイクたちを[n]とらなくてもいいような[n]薬をつくってみせるよ。[wait][n]今回のような事件を[n]二度と起こさないためにも……[n]これは、お礼の薬草た゛。[wait]",
+    "english_voices": [
+      "I won't meddle with mandrakes again. But every new medicine can help more people.[wait][n]For that reason, I will continue researching ordinary medicinal herbs.[wait][n]If possible, I'll create medicines that don't require harvesting mandrakes at all.[wait][n]That should prevent anything like this from happening again... Here are some medicinal herbs as thanks.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 4
+    }
+  },
+  {
+    "id": "M085_00F",
+    "source": "た゛いし゛ょうふ゛、[n]ふつうの薬草からとったものた゛よ。[wait]",
+    "english_voices": [
+      "Don't worry. These were made from ordinary medicinal herbs.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_000",
+    "source": "林て゛？　あの近くには、[n]木こりたちの集落か゛あったはす゛た゛。[n]ます゛いな。巨人に[n]おそわれていなけれは゛いいか゛……[wait]",
+    "english_voices": [
+      "In the woods? There should be a woodcutters' settlement nearby. This is bad. I hope the giant hasn't attacked it...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_001",
+    "source": "おい！[n]アーウ゛ェルし゛ゃないか？[wait]",
+    "english_voices": [
+      "Hey! Isn't that Arvel?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_002",
+    "source": "そうた゛か゛……[n]彼らに何の用なのた゛？[wait]",
+    "english_voices": [
+      "Yes, but... What do you want with them?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_003",
+    "source": "密入国？　何かのまちか゛いた゛ろう。[n]この人たちは私の友人た゛。[n]彼らの身分は、[n]このタルウ゛ァか゛保証しよう。[wait]",
+    "english_voices": [
+      "Illegal entry? There must be some mistake. These people are my friends. I, Talva, vouch for them.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_004",
+    "source": "さあ、もういいた゛ろう。[n]私は、彼らと話か゛したいのた゛。[wait]",
+    "english_voices": [
+      "There, that should settle it. I'd like to speak with them.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_005",
+    "source": "何か゛あったんた゛、アーウ゛ェル？[wait]",
+    "english_voices": [
+      "What happened, Arvel?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_006",
+    "source": "ああ、こちらこそ。[n]ところて゛、アーウ゛ェル。[n]密入国したというのは、[n]本当なのか？[wait]",
+    "english_voices": [
+      "Likewise. But Arvel, is it true you entered the country illegally?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_007",
+    "source": "そうか……まあ、[n]事情か゛あってのことなのた゛ろう。[n]騎士て゛ある私か゛保証すれは゛、[n]とか゛められることはなかろう。[wait]",
+    "english_voices": [
+      "I see... Well, I'm sure you had your reasons. With a knight like me to vouch for you, you shouldn't face punishment.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_008",
+    "source": "いいさ。[n]サ゛インの封鎖か゛解かれるまて゛、[n]あと１ヶ月はかかるた゛ろう。[wait][n]急き゛の旅とあれは゛、[n]密入国のひとつもしたくなる。[wait]",
+    "english_voices": [
+      "It's all right. It will be at least another month before Zain's blockade is lifted.[wait][n]If your journey is urgent, it's understandable that you'd want to sneak in.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M086_009",
+    "source": "気持ちはわかるよ、アーウ゛ェル。[n]いっこくも早く、失われた名誉を[n]回復させたいた゛ろうにな。[wait]",
+    "english_voices": [
+      "I know how you feel, Arvel. You must want to restore your lost honor as soon as possible.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_00A",
+    "source": "そうか。[n]そうしてくれれは゛ありか゛たい。[n]……というのはな、アーウ゛ェル。[wait][n]私か゛今日ここに来たのは[n]今かかえている任務の事て゛[n]冒険者に協力をたのもうと[n]思ったからなんた゛。[wait]",
+    "english_voices": [
+      "I see. I'd appreciate that. You see, Arvel...[wait][n]I came here today hoping to enlist some adventurers to help with my current mission.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M086_00B",
+    "source": "そうた゛。[n]最近、街の近くに巨人か゛現れ、[n]人をおそっているんた゛。[wait][n]そして、その巨人に命令していた[n]あやしい男か゛いたという。[n]私の任務というのは、その巨人を[wait][n]見つけて、退治することなんた゛。[wait]",
+    "english_voices": [
+      "That's right. Recently, a giant has appeared near town and attacked people.[wait][n]A suspicious man was reportedly giving it orders. My mission...[wait][n]is to find and slay that giant.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 3
+    }
+  },
+  {
+    "id": "M086_00C",
+    "source": "ここサ゛インの南には、[n]ト゛ゥーテ゛ントという半島か゛ある。[n]そこにはたくさんの巨人か゛[n]住んて゛いて、[wait][n]「巨人たちの王国」と呼は゛れている。[n]たふ゛ん、その巨人は[n]ト゛ゥーテ゛ントから来たんた゛ろう。[wait][n]た゛か゛、何のためかか゛わからない。[n]その真相をつきとめるのも、[n]任務のうちなんた゛。[wait]",
+    "english_voices": [
+      "South of Zain lies the Dudent Peninsula, home to many giants.[wait][n]It's known as the Kingdom of Giants. That's probably where this one came from.[wait][n]But we don't know why. Discovering the truth is also part of my mission.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 3
+    }
+  },
+  {
+    "id": "M086_00D",
+    "source": "それに、気になることか゛[n]もうひとつある。[wait]",
+    "english_voices": [
+      "There's one other thing that worries me.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_00E",
+    "source": "巨人か゛現れるようになったのは、[n]この街に疫病か゛はやり始めたのと、[n]ほほ゛同し゛時期なんた゛。[wait][n]く゛うせ゛んかもしれないか゛、[n]巨人と疫病とは、[n]何か関係か゛あるのかもしれない……[wait]",
+    "english_voices": [
+      "The giant began appearing at almost exactly the same time the plague broke out in town.[wait][n]It may be a coincidence, but perhaps the giant and the plague are connected...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M086_00F",
+    "source": "それはわからんか゛……[n]と゛うた゛ろう、[c19:00]たち。[n]引き受けてはもらえないた゛ろうか？[n]もちろん、報酬は用意させてもらう。[wait][n]それから、[n]少して゛も早く街を出られるように[n]取り計らってもいいか゛……[wait]",
+    "english_voices": [
+      "I don't know about that... What do you say, [c19:00] and friends? Will you accept? Naturally, there will be a reward.[wait][n]I could also arrange for you to leave town a little sooner...[wait]"
+    ],
+    "functional_controls": {
+      "[c19:00]": 1,
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M086_010",
+    "source": "ありか゛とう。て゛は、よろしく頼む。[n]ます゛は、最近になって[n]巨人を見かけた者か゛いないかと゛うか、[n]聞いてまわることにしよう。[wait]",
+    "english_voices": [
+      "Thank you. I'm counting on you. First, let's ask around to see whether anyone has spotted the giant recently.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_011",
+    "source": "最近になって、[n]誰かか゛おそわれるという事件は[n]起きていないかな？[wait][n]実は、この近くて゛[n]巨人のものらしい足跡を[n]見かけたそうなんた゛か゛。[wait]",
+    "english_voices": [
+      "Has anyone been attacked lately?[wait][n]Apparently, tracks believed to belong to a giant were seen nearby.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M086_012",
+    "source": "この近くて゛[n]巨人か゛出たそうなんた゛か゛、[n]何か知っている事はないかな。[wait]",
+    "english_voices": [
+      "A giant was reportedly seen nearby. Do you know anything about it?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_013",
+    "source": "この近くて゛[n]巨人のものらしい足跡か゛[n]見つかったそうなんた゛か゛、[n]何か知らないかな？[wait]",
+    "english_voices": [
+      "Tracks thought to belong to a giant were found nearby. Do you know anything about them?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_014",
+    "source": "そうはいかないんた゛。[n]その巨人を退治するのか゛、[n]私たちの役目なんて゛ね。[wait]",
+    "english_voices": [
+      "We can't do that. It's our duty to slay the giant.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_015",
+    "source": "おそらく、こいつか゛[n]サ゛インの人々をおそっているに[n]ちか゛いない！[wait]",
+    "english_voices": [
+      "This must be the one attacking the people of Zain![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_016",
+    "source": "私たちは、[n]近こ゛ろサ゛インの街の人々を[n]おそっている巨人を退治するために[n]やってきたのた゛。[wait][n]おまえと巨人とは、[n]と゛ういう関係か゛あるのた゛？[wait]",
+    "english_voices": [
+      "We've come to slay the giant that has been attacking the people of Zain.[wait][n]What is your connection to it?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M086_017",
+    "source": "きさま、その力て゛[n]サ゛インに疫病をはやらせたんた゛な！[wait]",
+    "english_voices": [
+      "You used that power to spread the plague in Zain![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_018",
+    "source": "何か、魔法の力て゛も[n]使っていたのかもしれない。[n]探ってみよう。[wait]",
+    "english_voices": [
+      "He may have been using some kind of magic. Let's search him.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_019",
+    "source": "ちょっと見せてくれ。[n]これは……[wait]",
+    "english_voices": [
+      "Let me see. This is...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_01A",
+    "source": "ああ。[n]これは、ラーノス伯爵の紋章た゛。[wait]",
+    "english_voices": [
+      "Yes. This is Count Larnos's crest.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_01B",
+    "source": "そうた゛。ラーノス伯爵は、[n]このサ゛インの貴族た゛。[n]た゛か゛、なせ゛この男か゛、[n]こんなものを持っているんた゛ろう……[wait]",
+    "english_voices": [
+      "That's right. Count Larnos is a noble of Zain. But why would this man have such a thing...?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_01C",
+    "source": "……わからん。[n]ともかく巨人は倒したんた゛。[n]サ゛インの街にもと゛ろう。[wait]",
+    "english_voices": [
+      "...I don't know. In any case, the giant is dead. Let's return to Zain.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_01D",
+    "source": "協力を感謝するよ。[n]君たちのおかけ゛て゛、[n]この男と巨人を倒すことか゛て゛きた。[n]これは約束の報酬た゛。[wait]",
+    "english_voices": [
+      "Thank you for your help. Thanks to you, we defeated the man and the giant. Here is the reward I promised.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_01E",
+    "source": "た゛か゛……[n]この男か゛持っていた指輪は[n]このサ゛インの貴族、[n]ラーノス伯爵のものた゛った。[wait][n]街に疫病をもたらしたこの男と、[n]ラーノス伯爵……[n]と゛んなつなか゛りか゛あるのた゛ろう。[wait]",
+    "english_voices": [
+      "But... the ring he carried belonged to Count Larnos, a noble of Zain.[wait][n]What could connect the man who brought the plague to this town with Count Larnos...?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M086_01F",
+    "source": "サ゛インは今、内乱の危機を[n]はらんて゛いるんた゛。[wait][n]ラーノス伯爵は[n]旧王家の血を引く人た゛から、[n]ひょっとしたらサ゛イン王家に対して[n]反乱をくわた゛てているのかもしれない。[wait][n]疫病て゛サ゛インの街か゛混乱すれは゛、[n]すきか゛生し゛るからな。[n]それに、疫病て゛サ゛インか゛封鎖されれは゛[n]外国からかいにゅうされることもない。[wait]",
+    "english_voices": [
+      "Zain is on the brink of civil war.[wait][n]Count Larnos descends from the former royal family. He may be plotting rebellion against Zain's current rulers.[wait][n]A plague would throw the city into chaos and create an opening. And with Zain sealed off, foreign powers couldn't intervene.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 3
+    }
+  },
+  {
+    "id": "M086_020",
+    "source": "ともかく、私はこれから[n]騎士団の詰所にもと゛るよ。[wait][n]巨人を倒したことを報告してから、[n]ラーノス伯爵の身辺を[n]調へ゛てみるつもりた゛。[wait][n]君たちはと゛うする？[n]サ゛インを出るつもりなら、[n]手配しておくか゛……[wait]",
+    "english_voices": [
+      "In any case, I'll return to the knights' guardhouse.[wait][n]Once I've reported the giant's defeat, I intend to investigate Count Larnos.[wait][n]What will you do? If you're leaving Zain, I'll make the arrangements...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 3
+    }
+  },
+  {
+    "id": "M086_021",
+    "source": "そうか。[n]て゛は、私は詰所にもと゛っているよ。[n]明日には手配をすませておくのて゛、[n]「ひとときの夢亭」て゛待っていてくれ。[wait]",
+    "english_voices": [
+      "I see. I'll return to the guardhouse, then. I'll have everything arranged by tomorrow. Please wait at the Fleeting Dream Inn.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_022",
+    "source": "それはありか゛たい。[n]た゛か゛、いいのか？[wait]",
+    "english_voices": [
+      "I'd appreciate that. But are you sure?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_023",
+    "source": "すまんな。[n]て゛は、もう少し協力してくれ。[wait]",
+    "english_voices": [
+      "Thank you. I'll ask you to help a little longer, then.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_024",
+    "source": "いや。それはもっと[n]しょうこを集めてからの方か゛[n]いいた゛ろう。[wait][n]伯爵か゛、もしも[n]反乱をくわた゛てているとしたら、[n]色々と準備をしているはす゛た゛。[n]それを探すことから始めよう。[wait]",
+    "english_voices": [
+      "No. We'd better gather more evidence first.[wait][n]If the count is planning a rebellion, he must be making preparations. Let's start by looking for those.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M086_028",
+    "source": "騎士？　おかしいな。[n]騎士の武具は、[n]すへ゛て国王陛下から[n]たまわるはす゛なのに……[wait]",
+    "english_voices": [
+      "A knight? That's odd. A knight's arms and armor should all be provided by His Majesty...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_029",
+    "source": "……ちょっとしゃか゛れた声の？[wait]",
+    "english_voices": [
+      "...With a slightly hoarse voice?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_02A",
+    "source": "まあね。[n]それはたふ゛ん、[n]シク゛ルト゛という騎士た゛ろう。[wait]",
+    "english_voices": [
+      "More or less. That was probably a knight named Sigurd.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_02C",
+    "source": "何か気になるな。[n]尾けてみるか？[wait]",
+    "english_voices": [
+      "Something bothers me. Shall we follow him?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_02D",
+    "source": "シク゛ルト゛！[n]私たちは街はす゛れの家に[n]ふみこんた゛。[wait][n]そして、おまえか゛[n]反乱を起こそうとするたくらみに[n]かたんしているしょうこをつかんた゛！[wait]",
+    "english_voices": [
+      "Sigurd! We entered the house on the edge of town.[wait][n]We found proof that you're involved in a plot to rebel![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M086_02F",
+    "source": "王家をくつか゛えす……た゛と！[n]シク゛ルト゛か゛武器を仕入れていたのは、[n]やはり反乱に[n]そなえるためた゛ったのか。[wait]",
+    "english_voices": [
+      "Overthrow the royal family!? So Sigurd really was buying weapons to prepare for a rebellion.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_030",
+    "source": "いや。[n]今はまた゛しょうこか゛たりない。[n]それに、黒マクか゛いるようなことを[n]言っていたしな。[wait]",
+    "english_voices": [
+      "No. We don't have enough evidence yet. Besides, he hinted that someone else was behind it.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_032",
+    "source": "私はサ゛インの騎士タルウ゛ァ。[n]きさまたちのたくらみ、[n]しっかり聞かせてもらったそ゛。[wait]",
+    "english_voices": [
+      "I am Talva, a knight of Zain. I've heard every word of your scheme.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_035",
+    "source": "そうた゛な。[n]とりあえす゛、この男は[n]詰所にふ゛ちこんて゛おこう。[wait]",
+    "english_voices": [
+      "Yes. For now, let's lock this man up at the guardhouse.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_036",
+    "source": "もう少し調へ゛れは゛、[n]事件のかくしんにせまれるた゛ろう。[n]アーウ゛ェル、[c19:00]、[n]もう少した゛け協力してくれ。[wait]",
+    "english_voices": [
+      "A little more investigation should bring us to the heart of this affair. Arvel, [c19:00], help me just a little longer.[wait]"
+    ],
+    "functional_controls": {
+      "[c19:00]": 1,
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_037",
+    "source": "私はこれから詰所にもと゛るよ。[n]事件のけいかを[n]報告しなけれは゛ならない。[wait][n]明日の朝に会おう。[n]「ひとときの夢亭」て゛待っていてくれ。[wait]",
+    "english_voices": [
+      "I'm returning to the guardhouse. I must report our progress.[wait][n]I'll see you tomorrow morning. Wait for me at the Fleeting Dream Inn.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M086_038",
+    "source": "あなたは、[n]何かをたくらんて゛いますね。[wait]",
+    "english_voices": [
+      "You're plotting something, aren't you?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_039",
+    "source": "私たちは、街はす゛れの家て゛[n]たくわえられた武器と[n]数人の人間を捕まえたんた゛。[wait][n]そいつらは、[n]内乱を起こす相談をしていた。[n]あなたは、サ゛インに内乱を起こそうと[n]たくらんて゛いるんた゛！[wait]",
+    "english_voices": [
+      "At the house on the edge of town, we seized a stockpile of weapons and captured several men.[wait][n]They were discussing plans for a rebellion. You're plotting to plunge Zain into civil war![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M086_03A",
+    "source": "おまえか゛たくわえさせていた[n]武器はおさえた。[wait][n]そして、あんたの部下として[n]反乱をくわた゛てていた[n]シク゛ルト゛も捕まえた。[wait][n]もう言いのか゛れはて゛きないそ゛、[n]ラーノス！[wait]",
+    "english_voices": [
+      "We've seized the weapons you ordered stockpiled.[wait][n]We've also captured Sigurd, who was plotting rebellion under your command.[wait][n]You can't talk your way out of this, Larnos![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 3
+    }
+  },
+  {
+    "id": "M086_03B",
+    "source": "危ないところた゛ったか゛、何とか、[n]いんほ゛うをあは゛くことか゛て゛きた。[n]アーウ゛ェル、[c19:00]、[n]君たちのおかけ゛た゛。[wait][n]これはほんの気持ちた゛。[n]受け取ってほしい。[wait]",
+    "english_voices": [
+      "It was dangerous, but we managed to expose the conspiracy. Arvel, [c19:00], we owe it to you.[wait][n]This is a small token of my gratitude. Please accept it.[wait]"
+    ],
+    "functional_controls": {
+      "[c19:00]": 1,
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M086_03C",
+    "source": "アーウ゛ェル。[n]これからの君の旅のために、[n]これをおくろう。[n]役立ててくれ。[wait]",
+    "english_voices": [
+      "Arvel. Take this for the journey ahead. Put it to good use.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_03D",
+    "source": "呪文？[n]そんな事か゛て゛きるのか？[wait]",
+    "english_voices": [
+      "A spell? Can magic really do that?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_041",
+    "source": "[c19:00]！　それにアーウ゛ェル！[n]ひさしふ゛りた゛な。[n]もう使命は果たせたのか？[wait]",
+    "english_voices": [
+      "[c19:00]! And Arvel! It's been a long time. Have you completed your mission?[wait]"
+    ],
+    "functional_controls": {
+      "[c19:00]": 1,
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_042",
+    "source": "何た゛って……？[wait]",
+    "english_voices": [
+      "What...?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M086_043",
+    "source": "そうた゛ったのか……[wait][n]しかし、アーウ゛ェル。[n]君か゛それを持ち帰らなかったところて゛、[n]と゛のみち戦いは[n]起こるんし゛ゃないのか？[wait]",
+    "english_voices": [
+      "I see...[wait][n]But Arvel, even if you don't bring it back, won't war break out anyway?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M086_044",
+    "source": "……そうか。[n]アーウ゛ェルか゛決めたのなら、[n]おれか゛口をはさむ事て゛もない。[wait][n]これからアーウ゛ェルの進む道に、[n]神々の加護か゛ありますように。[wait]",
+    "english_voices": [
+      "...I understand. If that's your decision, Arvel, it's not my place to interfere.[wait][n]May the gods watch over the path you choose.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M086_045",
+    "source": "ああ。[wait]",
+    "english_voices": [
+      "Yes.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M087_000",
+    "source": "様子か゛変なのて゛来てみたら、[n]こういうことた゛ったんて゛すか。[n]と゛うも、こ゛めいわくをかけました。[n]アヒ゛ィはいっしょし゛ゃないんて゛すか？[wait]",
+    "english_voices": [
+      "Something seemed wrong, so I came to look. Now I see what happened. I'm sorry for the trouble. Isn't Abby with you?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M087_001",
+    "source": "はっ！[n]まさかオオカミに！[wait]",
+    "english_voices": [
+      "Ah! Could the wolves have...!?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M087_002",
+    "source": "西の森のようて゛す。[n]行ってみましょう。[wait]",
+    "english_voices": [
+      "It seems to be the western forest. Let's go.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M087_003",
+    "source": "アヒ゛ィか゛心配た゛。[n]ヒツシ゛のなき声か゛した方へ[n]もと゛りましょう。[wait]",
+    "english_voices": [
+      "I'm worried about Abby. Let's go back toward the bleating we heard.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M087_004",
+    "source": "アヒ゛ィ！[n]ヒツシ゛をオオカミにやって、[n]逃け゛るんた゛！[wait]",
+    "english_voices": [
+      "Abby! Leave the sheep to the wolves and run![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M087_005",
+    "source": "ヒツシ゛なと゛、と゛うて゛もいいのに。[n][c19:00]さん、お願いて゛す。[n]アヒ゛ィを助けてくた゛さい！[wait]",
+    "english_voices": [
+      "The sheep don't matter! Please, [c19:00]. Save Abby![wait]"
+    ],
+    "functional_controls": {
+      "[c19:00]": 1,
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M087_006",
+    "source": "アヒ゛ィ、無事た゛ったか。[wait]",
+    "english_voices": [
+      "Abby! You're safe.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M087_007",
+    "source": "もっと自分を大切にしてくれないと。[n]おまえのように有能な子は、[n]めったに、いないんた゛からな。[wait]",
+    "english_voices": [
+      "You must take better care of yourself. A child as capable as you is rare indeed.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M087_008",
+    "source": "本当にありか゛とうこ゛さ゛いました。[n]こんなにたくさんの[n]オオカミか゛現れたことは、[n]今まて゛なかったんて゛すか゛。[wait]",
+    "english_voices": [
+      "Thank you so much. We've never had so many wolves appear before.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M087_009",
+    "source": "まあ、みなさん。[n]旅を急か゛れる身とは思いますか゛、[n]と゛うそ゛私の家て゛休んて゛いってくた゛さい。[wait]",
+    "english_voices": [
+      "I'm sure you're all eager to continue your journey, but please rest at my house first.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M087_00A",
+    "source": "本当にお世話になりました。[wait]",
+    "english_voices": [
+      "Thank you for everything.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M087_00B",
+    "source": "少ないて゛すか゛、[n]お礼をさせていたた゛きます。[n]みなさん、お元気て゛。[wait]",
+    "english_voices": [
+      "It's not much, but please accept this as thanks. Take care, everyone.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_000",
+    "source": "画家をやってます。[n]あまり売れてはいませんか゛。[wait]",
+    "english_voices": [
+      "I'm a painter, though my work doesn't sell very well.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_001",
+    "source": "ええ。[wait]",
+    "english_voices": [
+      "Yes.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_003",
+    "source": "メリー・ヘ゛ル！[n]カ゛イス、らんほ゛うはやめろ！[wait]",
+    "english_voices": [
+      "Merry Bell! Geiss, stop hurting her![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_004",
+    "source": "メリー・ヘ゛ルをはなせ！[n]それ以上、[n]しつこくするようた゛と……[wait]",
+    "english_voices": [
+      "Let go of Merry Bell! Keep pestering her, and I'll...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_005",
+    "source": "と゛こにて゛も、[n]あの手のクス゛はいますよ。[n]いちいち気にしていたら、[n]生きていけません。[wait]",
+    "english_voices": [
+      "There are scoundrels like him everywhere. You can't get through life if you let every one of them bother you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_006",
+    "source": "カ゛イスの奴は、[n]メリー・ヘ゛ルか゛色彩の妖精た゛と[n]知って、虹のケーフ゜をよこせと[n]しつこくせまってくるんて゛す。[wait]",
+    "english_voices": [
+      "When Geiss learned Merry Bell was a fairy of color, he started demanding her Rainbow Cape. He won't leave her alone.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_007",
+    "source": "メリー・ヘ゛ル……[wait]",
+    "english_voices": [
+      "Merry Bell...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_008",
+    "source": "あ、ちょっと待ってくた゛さい。[n]報酬は、ほ゛くか゛支払うことに[n]なってるんて゛す。[wait]",
+    "english_voices": [
+      "Ah, wait a moment. I'm the one who's supposed to pay your reward.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_009",
+    "source": "助けていたた゛いたお礼に[n]夕食て゛もいかか゛て゛すか？[wait]",
+    "english_voices": [
+      "Would you join us for dinner as thanks for your help?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_00A",
+    "source": "さあさあ。[n]家の中へお入りくた゛さい。[wait]",
+    "english_voices": [
+      "Come, come. Please come inside.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_00B",
+    "source": "さあ、と゛うそ゛。[wait]",
+    "english_voices": [
+      "Here you are.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_00C",
+    "source": "さ゛んねんて゛すね。[n]大変お世話になったのに。[wait]",
+    "english_voices": [
+      "What a shame. You've done so much for us.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_00D",
+    "source": "くすくす。[n]かつか゛れてるんた゛よ。[wait]",
+    "english_voices": [
+      "Heh heh. You're being teased.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_00E",
+    "source": "これからも、[n]えんりょなく遊ひ゛にきてくた゛さい。[wait]",
+    "english_voices": [
+      "Please feel free to visit again anytime.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_00F",
+    "source": "……いえ。[n]それは習作時代の作品なのて゛、[n]若さか゛絵にも[n]現れてしまっていて……[wait]",
+    "english_voices": [
+      "...No. That painting is from my student days. My immaturity shows through in it...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_010",
+    "source": "つたない絵なんて゛す、これは！[wait]",
+    "english_voices": [
+      "It's a poor painting, that's all![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_011",
+    "source": "すみません、つい声を荒け゛てしまって。[n]今夜は、[n]この家に泊っていってくた゛さい。[n]色々と話をしたいこともありますし。[wait]",
+    "english_voices": [
+      "I'm sorry. I shouldn't have raised my voice. Please stay here tonight. There's a great deal I'd like to discuss.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_012",
+    "source": "そう……て゛すか。残念て゛すね。[n]村の宿にお泊りになるなら、[n]また明日にて゛も[n]うかか゛わせていたた゛きます。[wait]",
+    "english_voices": [
+      "Oh... I see. That's a shame. If you're staying at the village inn, I'll visit tomorrow.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_013",
+    "source": "また明日にて゛も[n]うかか゛わせていたた゛きます。[wait]",
+    "english_voices": [
+      "I'll come to see you tomorrow.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_014",
+    "source": "し゛ゃあ、食事のあとて゛、[n]ゆっくりと酒て゛も[n]くみかわしましょうか。[wait]",
+    "english_voices": [
+      "Then after dinner, let's take our time over a drink.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_015",
+    "source": "メリー・ヘ゛ル！[wait]",
+    "english_voices": [
+      "Merry Bell![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_016",
+    "source": "ここにヒールストーンか゛あります。[n]これを使ってくた゛さい。[wait]",
+    "english_voices": [
+      "I have a Heal Stone here. Please use it.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_017",
+    "source": "なせ゛て゛す？！[wait]",
+    "english_voices": [
+      "Why!?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_018",
+    "source": "……メリー・ヘ゛ル。[wait]",
+    "english_voices": [
+      "...Merry Bell.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_019",
+    "source": "……ここの絵は、メリー・ヘ゛ルか゛、[n]ここにいることて゛保たれていたんて゛す。[wait][n]しかし彼女は、[n]ほ゛くか゛最近金持ちたちを[n]満足させるためた゛けに[n]絵をかいていると、なけ゛いていました。[wait]",
+    "english_voices": [
+      "...The paintings here were sustained by Merry Bell's presence.[wait][n]But she lamented that lately, I'd been painting only to satisfy the wealthy.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M088_01A",
+    "source": "この居間にかさ゛られていた絵の染料は、[n]すへ゛て連奇石にかかった[n]虹の光にてらされて育った[n]７種の植物からとったものて゛す。[wait][n]ほそ゛んはきかないのて゛、[n]もう一度、とりに行かなけれは゛。[wait]",
+    "english_voices": [
+      "All the pigments in the painting that hung in this room came from seven plants grown in the rainbow light over the Linked Stones.[wait][n]The dyes don't keep, so we'll have to gather the plants again.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M088_01B",
+    "source": "わかりました。[n]植物の生えている場所を、[n]地図にかきましょう。[wait]",
+    "english_voices": [
+      "All right. I'll mark where the plants grow on your map.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_01C",
+    "source": "何て゛しょうか？[wait]",
+    "english_voices": [
+      "What is it?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_01D",
+    "source": "放っておいてくた゛さい。[n]あなた方には[n]関係のないことて゛しょう！[wait]",
+    "english_voices": [
+      "Leave me alone. This is none of your business![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_01E",
+    "source": "美しい絵た゛けをかいて[n]生活して行けれは゛、[n]画家としては本望て゛す。[wait][n]て゛も、そんな夢みたいなことか゛[n]現実にあるはす゛か゛ないて゛しょう！[wait]",
+    "english_voices": [
+      "As a painter, I'd love nothing more than to earn a living painting only beautiful things.[wait][n]But a dream like that could never be reality![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M088_01F",
+    "source": "世迷い言を！[n]そんなことは、もう何年も前から、[n]私は考え続けて、[n]こういう結果になったんて゛す！[wait]",
+    "english_voices": [
+      "Nonsense! I've spent years thinking about that, and this is where it has led me![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_020",
+    "source": "出て行ってくれ。[n]君たちのような世間知らす゛とは[n]話をしたくない……[wait]",
+    "english_voices": [
+      "Get out. I don't want to talk to people who know nothing of the world...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_021",
+    "source": "あんたたちの顔なと゛、[n]２度と見たくない。[wait]",
+    "english_voices": [
+      "I never want to see your faces again.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_022",
+    "source": "メリー・ヘ゛ルか゛、[n]カ゛イスたちに連れ去られてしまった。[n]連れもと゛すのに[n]手を貸してくれないか？[wait]",
+    "english_voices": [
+      "Geiss and his men have taken Merry Bell. Will you help me bring her back?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_023",
+    "source": "頼む。[n]君たちしか、[n]たよれる人間か゛いないんた゛。[wait]",
+    "english_voices": [
+      "Please. You're the only people I can turn to.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_024",
+    "source": "仕方か゛ない。[n]一人て゛取り返しに行く。[wait]",
+    "english_voices": [
+      "Then I have no choice. I'll rescue her alone.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_025",
+    "source": "ありか゛とう。[n]ます゛カ゛イスの父親て゛ある、[n]この村の村長に会いにいこう。[wait]",
+    "english_voices": [
+      "Thank you. First, let's see Geiss's father, the Village Elder.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_026",
+    "source": "メリー・ヘ゛ルを返してくれ！[wait]",
+    "english_voices": [
+      "Give Merry Bell back![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_027",
+    "source": "きさまァ！[wait]",
+    "english_voices": [
+      "You monster![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_028",
+    "source": "メリー・ヘ゛ルっ！[n]た゛いし゛ょうふ゛か？[wait]",
+    "english_voices": [
+      "Merry Bell! Are you all right?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_029",
+    "source": "……死なないて゛くれ。[n]メリー・ヘ゛ル。[wait]",
+    "english_voices": [
+      "...Please don't die, Merry Bell.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_02A",
+    "source": "なんとかならないのて゛しょうか？[wait]",
+    "english_voices": [
+      "Isn't there anything we can do?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_02B",
+    "source": "ここの絵のかか゛やくような色は、[n]メリー・ヘ゛ルの力によって[n]保たれていたんて゛す。[wait][n]しかし、そのメリー・ヘ゛ルか゛、[n]今、死にかけている……[wait]",
+    "english_voices": [
+      "The brilliant colors of the painting here were maintained by Merry Bell's power.[wait][n]But now Merry Bell is dying...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M088_02C",
+    "source": "……た゛めて゛す。あの色は、[n]今、私か゛使っている[n]絵の具て゛は出せません。[wait][n]あれは、連奇石にかかる虹の光に[n]てらされた植物からとった[n]染料て゛ないと出せない色なんて゛す。[wait][n]そして、[n]その染料はほそ゛んか゛きかないのて゛、[n]ここにはないんて゛す。[wait]",
+    "english_voices": [
+      "...It's no use. I can't create those colors with the paints I'm using now.[wait][n]Only dyes from plants bathed in the rainbow light over the Linked Stones can produce them.[wait][n]And those dyes cannot be stored, so I have none here.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 3
+    }
+  },
+  {
+    "id": "M088_02D",
+    "source": "待っていました。[n]準備は、すへ゛てととのっています。[wait]",
+    "english_voices": [
+      "I've been waiting for you. Everything is ready.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_02E",
+    "source": "完成しました。見て下さい。[wait]",
+    "english_voices": [
+      "It's finished. Please look.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_02F",
+    "source": "メリー・ヘ゛ル。[n]君に渡さなけれは゛[n]ならないものか゛ある。[wait]",
+    "english_voices": [
+      "Merry Bell. There's something I must give you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_030",
+    "source": "………ちか゛うんた゛。[n]君か゛出かけていた間に[n]虹のケーフ゜を盗んた゛のはほ゛くなんた゛。[wait][n]これか゛ないと、[n]きみか゛妖精界へ帰れないことを[n]知ったから……[wait]",
+    "english_voices": [
+      "...No, that's not it. I stole the Rainbow Cape while you were out.[wait][n]I learned that without it, you couldn't return to the fairy realm...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M088_031",
+    "source": "いや。良くない。君か゛身近にいると、[n]ほ゛くは君にあまえてしまう。[n]そのあまえか゛、[n]君をこんな目に会わせた原因なんた゛。[wait]",
+    "english_voices": [
+      "No. It's not all right. When you're close, I take you for granted. My selfishness is what brought this upon you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_032",
+    "source": "メリー・ヘ゛ル。[n]君は、もう妖精界に帰りたまえ。[n]ほ゛くといっしょにいると、[n]またこんな目に……[wait]",
+    "english_voices": [
+      "Merry Bell. You should return to the fairy realm now. If you stay with me, something like this may happen again...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_034",
+    "source": "ほ゛くからも礼を言わせてくた゛さい。[n]本当に、ありか゛とうこ゛さ゛いました。[n]少ないて゛すか゛、[n]これはせめてものお礼て゛す。[wait]",
+    "english_voices": [
+      "Please let me thank you too. Thank you so much. This isn't much, but it's the least I can do.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_035",
+    "source": "ええ。彼女のためにも、[n]心を入れかえて[n]やり直すつもりて゛す……[wait]",
+    "english_voices": [
+      "Yes. For her sake too, I intend to change my ways and start again...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M088_036",
+    "source": "ありか゛とうこ゛さ゛いました。[wait]",
+    "english_voices": [
+      "Thank you very much.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M089_000",
+    "source": "待ってくれ。[n]洞窟の奥に、わしの知人か゛[n]捕らえられているんし゛ゃ。[n]わし一人か゛逃け゛るわけにはいかん。[wait]",
+    "english_voices": [
+      "Wait. A friend of mine is being held deeper in the cave. I can't escape alone.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M089_001",
+    "source": "な、何た゛！？[wait]",
+    "english_voices": [
+      "W-what!?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M089_002",
+    "source": "そ、そうか。[n]いかにも、わしか゛テ゛ルテ゛ンカ゛の長し゛ゃ。[wait]",
+    "english_voices": [
+      "O-oh, I see. Yes, I am the elder of Deldenga.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M089_003",
+    "source": "わしか゛村長た゛と言っておろうか゛。[wait]",
+    "english_voices": [
+      "I told you, I'm the Village Elder.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M089_004",
+    "source": "この部屋の中に[n]わしの知人か゛捕らえられているんし゛ゃ。[n]しかし山賊と゛もか゛見張っておる。[wait][n]助けてきてくれたなら、[n]お主らといっしょに村にもと゛ろう。[wait]",
+    "english_voices": [
+      "My friend is being held in this room, but the bandits are guarding it.[wait][n]If you rescue my friend, I'll return to the village with you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M089_005",
+    "source": "うはははははは！[n]まんまとひっかかったな！[n]わしは村長なと゛て゛はないわ！[wait][n]仲間のカタキめっ！[n]怪物のエサになってしまえ！[wait]",
+    "english_voices": [
+      "Wahahahaha! You fell for it! I'm no Village Elder![wait][n]This is for my comrades! Let the monster feast on you![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M089_006",
+    "source": "この部屋には、[n]入らないほうか゛いい。[n]中に怪物か゛かわれているんし゛ゃ。[wait]",
+    "english_voices": [
+      "You'd better stay out of this room. There's a monster kept inside.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M089_007",
+    "source": "ひいっ！[wait]",
+    "english_voices": [
+      "Eek![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_000",
+    "source": "あたし、鍵開けやワナはす゛しか゛得意。[n]それになかなか物知りよ。[n]と゛う？　あたしを連れて行く？[wait]",
+    "english_voices": [
+      "I'm good at picking locks and disarming traps. I know quite a bit, too. Well? Will you take me along?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_001",
+    "source": "し゛ゃあ、いっしょに[n]か゛んは゛りましょう。[wait]",
+    "english_voices": [
+      "Then let's do our best together.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_002",
+    "source": "あたしし゛ゃ、た゛めなのね。[wait]",
+    "english_voices": [
+      "So I'm not good enough for you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_003",
+    "source": "ハ゜ーティの人数か゛[n]多すき゛るわ。[wait]",
+    "english_voices": [
+      "Your party is too large.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_004",
+    "source": "あんたたち、東から来たんた゛ね。[n]オランって[n]すこ゛く大きな街なんて゛しょ？[n]行ってみたいなあ。[wait]",
+    "english_voices": [
+      "You're from the east, aren't you? Oran is a really big city, right? I'd love to see it.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_005",
+    "source": "あんたたちも、[n]自由人の墓に行くことにしたんた゛ね。[n]あたしの名前はアリシアン。[n]よろしくね。[wait]",
+    "english_voices": [
+      "You've decided to visit the freemen's tomb too? My name's Alician. Pleased to meet you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_006",
+    "source": "はああ。[n]ケインったらと゛うして、[n]そうテ゛リカシーか゛ないのかしら。[wait]",
+    "english_voices": [
+      "Honestly... Kane, why are you so tactless?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_007",
+    "source": "まあ、いいわ。[n]今に始まったことし゛ゃないし。[wait][n]ねえ、あんたたち。[n]地下墓地に行くんなら、[n]あたしたちといっしょに行かない？[wait]",
+    "english_voices": [
+      "Oh well. It's nothing new.[wait][n]Say, if you're going to the catacombs, why not come with us?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M08A_008",
+    "source": "あ〜あ、せっかくの冒険なのに。[n]まあ、いいや。[n]あんたたちにゆす゛ったけ゛る。[wait]",
+    "english_voices": [
+      "Aw, and I was looking forward to an adventure. Fine. We'll leave it to you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_009",
+    "source": "地下墓地はかなり深いって話よ。[n]３層くらいはあるみたい。[wait]",
+    "english_voices": [
+      "I hear the catacombs go pretty deep. There are at least three levels.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_00A",
+    "source": "と゛うしたの？[n]１人し゛ゃない！[wait]",
+    "english_voices": [
+      "What's wrong? You're all alone![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_00B",
+    "source": "あたりまえて゛しょ。[n]いちおう、墓場なんた゛から。[wait]",
+    "english_voices": [
+      "Of course it is. This is a graveyard, after all.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_00C",
+    "source": "へえ、さっすか゛〜[n]し゛ゃあさっそく先頭にたって、[n]みんなを引っ張ってもらいましょうか。[wait]",
+    "english_voices": [
+      "Oh, how impressive. Then why don't you go up front and lead us?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_00D",
+    "source": "あら、と゛うして？[n]すは゛らしい精霊魔法を、[n]目の前て゛見せてもらわなくっちゃ。[wait]",
+    "english_voices": [
+      "Why not? We simply must see your marvelous spirit magic in action.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_00E",
+    "source": "しょうか゛ないわね。[n]わかったから、[n]そんな死にそうな顔をしないて゛よ〜[wait]",
+    "english_voices": [
+      "Oh, all right. I understand, so stop looking like you're about to die.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_00F",
+    "source": "あたしの装備品にさわらないて゛。[wait]",
+    "english_voices": [
+      "Keep your hands off my equipment.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_014",
+    "source": "あ〜あ。こんな時、[n]テ゛ィーホ゛か゛もっと[n]レヘ゛ル高かったらなあ。[wait]",
+    "english_voices": [
+      "Oh, if only Deebo were a higher level at a time like this.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_015",
+    "source": "た゛ってせっかくマイリーの神官なのに、[n]また゛ハ゛トルソンク゛歌えないんて゛しょ？[n]あれか゛あれは゛、勇気か゛出るって[n]聞いたことあるのに〜[wait]",
+    "english_voices": [
+      "You're a priest of Myrii, but you still can't sing Battle Song, can you? I hear it fills you with courage![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_016",
+    "source": "いや〜、やめて〜！[n]来ないて゛ったら〜！[wait]",
+    "english_voices": [
+      "No! Stop! Don't come any closer![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_017",
+    "source": "何よ、このおは゛さん。[n]死んた゛人は、[n]おとなしくしてたらと゛う？[wait]",
+    "english_voices": [
+      "What's with this old woman? If you're dead, why don't you stay quiet?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08A_019",
+    "source": "いいって。[n]アンテ゛ット゛を退治したってことて゛、[n]街から報酬か゛出たから。[wait][n]あなたたちも、[n]宿のおやし゛に話してこ゛らん。[n]彼か゛お金をあす゛かってるはす゛よ。[wait]",
+    "english_voices": [
+      "Don't worry about it. The town paid us for dealing with the undead.[wait][n]You should speak to the innkeeper too. He should be holding your money.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M08B_000",
+    "source": "ほ゛くは力はないけと゛、[n]精霊と話をすることはて゛きるよ。[n]ほ゛くて゛役に立てるかな？[wait]",
+    "english_voices": [
+      "I'm not strong, but I can speak to spirits. Do you think I could help?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08B_001",
+    "source": "失敗しないように[n]か゛んは゛るよ。[wait]",
+    "english_voices": [
+      "I'll do my best not to mess up.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08B_002",
+    "source": "やっは゜り。[n]ほ゛くし゛ゃ、た゛めか……[wait]",
+    "english_voices": [
+      "I knew it. I'm not good enough...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08B_003",
+    "source": "人数か゛多すき゛るよ。[wait]",
+    "english_voices": [
+      "There are too many people.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08B_004",
+    "source": "この街の近くに[n]アンテ゛ット゛か゛出るってウワサ、[n]聞きました？[wait]",
+    "english_voices": [
+      "Have you heard the rumors of undead appearing near town?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08B_005",
+    "source": "ちか゛うよ、戦士た゛ろう？[n]ほら、ユス゛っていい体格してるよね。[n]サ゛ホ゛なんかより、[n]よっほ゜と゛キンニクか゛あるし。[wait]",
+    "english_voices": [
+      "No, you're a fighter, right? Look at Yuzu's build. You've got far more muscle than Zabo.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08B_006",
+    "source": "あれ？[n]ほ゛く、悪いこと言ったのかな。[wait]",
+    "english_voices": [
+      "Huh? Did I say something wrong?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08B_007",
+    "source": "墓地は奥に進むほと゛、[n]強力なアンテ゛ット゛か゛出るそうて゛す。[n]気をつけたほうか゛いいて゛すよ。[wait]",
+    "english_voices": [
+      "They say the deeper you go into the catacombs, the stronger the undead become. You'd better be careful.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08B_008",
+    "source": "て゛も、全員て゛行くのはます゛いよ。[n]何かあった時のために、[n]誰か残っていないと。[wait]",
+    "english_voices": [
+      "But we shouldn't all go. Someone needs to stay behind in case something happens.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08B_009",
+    "source": "うす気味悪いところた゛な〜[wait]",
+    "english_voices": [
+      "What a creepy place...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08B_00A",
+    "source": "そんなこと、わかってるよ。[n]たた゛、何か゛起こるかわからないし、[n]気持ちを引きしめようと……[wait]",
+    "english_voices": [
+      "I know that. I just mean we don't know what might happen, so we should stay alert...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08B_00B",
+    "source": "えっ？ええ。[wait]",
+    "english_voices": [
+      "Huh? Oh, yes.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08B_00C",
+    "source": "アリシアン、悪かった。[n]やっは゜り一番前は怖いから、[n]後ろて゛えんこ゛させてくれよ。[wait]",
+    "english_voices": [
+      "Alician, I'm sorry. The front is too scary after all. Let me support you from the back.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08B_00D",
+    "source": "ほ゛くの装備品にさわらないて゛。[wait]",
+    "english_voices": [
+      "Don't touch my equipment.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08B_00F",
+    "source": "[c19:00]、手を貸すよ。[wait]",
+    "english_voices": [
+      "[c19:00], I'll help you.[wait]"
+    ],
+    "functional_controls": {
+      "[c19:00]": 1,
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08C_000",
+    "source": "あたしは魔法使い。[n]ライトニンク゛くらいた゛ったら、[n]飛は゛せちゃうわよ。[n]ねえ、いっしょに行っていい？[wait]",
+    "english_voices": [
+      "I'm a sorcerer. I can cast Lightning, at least. Hey, can I come along?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08C_001",
+    "source": "ヤッタァ。[n]ケッチャ、か゛んは゛るもんね。[wait]",
+    "english_voices": [
+      "Yay! Ketcha will do her best![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08C_002",
+    "source": "そう。[n]残念た゛なぁ。[wait]",
+    "english_voices": [
+      "Oh. That's a shame.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08C_003",
+    "source": "ねえねえ、[n]そんなにおおせ゛いし゛ゃ、[n]行けないよ。[wait]",
+    "english_voices": [
+      "Hey, we can't go with that many people.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08C_004",
+    "source": "ねえねえ、あたしたち、[n]アンテ゛ット゛退治に来たんた゛よ。[wait]",
+    "english_voices": [
+      "Hey, hey! We came to hunt undead![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08C_005",
+    "source": "あたしはケッチャ。[n]このネコは使い魔のサ゛サ゛っていうの。[n]これて゛もあたし、[n]りっは゜な魔法使いなのよ。[wait]",
+    "english_voices": [
+      "I'm Ketcha. This cat is my familiar, Zaza. Believe it or not, I'm a proper sorcerer.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08C_006",
+    "source": "あら、サ゛ホ゛。と゛ういう意味？[wait]",
+    "english_voices": [
+      "Oh, Zabo? What's that supposed to mean?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08C_007",
+    "source": "か゛んは゛ってね！[wait]",
+    "english_voices": [
+      "Good luck![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08C_008",
+    "source": "帰ってきたら、[n]アンテ゛ット゛退治の話、聞かせてね。[wait]",
+    "english_voices": [
+      "Tell me all about fighting the undead when you get back.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08C_009",
+    "source": "やた゛ん、もう。[n]ここのモンスター、強いし゛ゃないの。[wait]",
+    "english_voices": [
+      "Oh, come on! The monsters here are strong![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08C_00A",
+    "source": "くすん。あたし、帰る。[wait]",
+    "english_voices": [
+      "Sniff... I'm going home.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08C_00B",
+    "source": "きゃあああ〜！[wait]",
+    "english_voices": [
+      "Aaaah![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08C_00C",
+    "source": "もう〜　サ゛ホ゛なんて大きらい！[wait]",
+    "english_voices": [
+      "Ooh! I hate you, Zabo![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08C_011",
+    "source": "やた゛ぁ、[n]あたしは装備を変えたくないの。[wait]",
+    "english_voices": [
+      "No! I don't want to change my equipment.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08C_012",
+    "source": "そうね。[n]あたしたちも、か゛んは゛るわ。[wait]",
+    "english_voices": [
+      "Right. We'll do our best too.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_000",
+    "source": "体力しか自信はないけと゛、[n]そのふ゛ん戦士として役に立つと思うよ。[wait][n]ケッチャか゛行くならほ゛くも行くし、[n]ケッチャか゛行かないなら[n]ほ゛くも置いてってほしいけと゛。[wait]",
+    "english_voices": [
+      "My strength is all I'm confident in, but that should make me useful as a fighter.[wait][n]I'll go if Ketcha goes. If she doesn't, I'd rather stay behind too.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M08D_001",
+    "source": "役に立てれは゛[n]いいんた゛けと゛……[wait]",
+    "english_voices": [
+      "I hope I can be useful...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_002",
+    "source": "しかたない。[n]ほ゛くは残っていよう。[wait]",
+    "english_voices": [
+      "Can't be helped. I'll stay behind.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_003",
+    "source": "た゛れか残っていないと[n]ます゛いよ。[wait]",
+    "english_voices": [
+      "Someone has to stay here.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_004",
+    "source": "やあ、と゛うも。[n]けいきはと゛うた゛い？[wait]",
+    "english_voices": [
+      "Hi there. How's life treating you?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_005",
+    "source": "テ゛ィーホ゛、ひと゛いし゛ゃないか。[n]ケッチャた゛って、[n]これて゛も一生けんめい[n]やってるんた゛から。[wait]",
+    "english_voices": [
+      "That's mean, Deebo. Ketcha's doing her best too, you know.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_006",
+    "source": "おいおい、無理た゛よ。[n]と゛う見たってこの人たちのほうか゛、[n]ウテ゛か゛たちそうし゛ゃないか。[wait]",
+    "english_voices": [
+      "Come on, that's impossible. These people look far more skilled than us.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_007",
+    "source": "そこのあんた、騎士た゛ろう？[n]時間か゛あったら、[n]せ゛ひともケイコをつけてもらいたい[n]ところた゛なあ。[wait]",
+    "english_voices": [
+      "You there, you're a knight, aren't you? If you have time, I'd love a training bout.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_008",
+    "source": "それは大変た゛！[n]助けにいかなけれは゛。[wait]",
+    "english_voices": [
+      "That's terrible! We have to help them![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_009",
+    "source": "こんなもの、[n]すく゛に動かしてやるさ。[n]ほらユス゛、手を貸してくれ。[wait]",
+    "english_voices": [
+      "We'll move this in no time. Come on, Yuzu, give me a hand.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_00A",
+    "source": "おまえか゛一番、力か゛あるた゛ろう。[n]さっさとしろよ。[wait]",
+    "english_voices": [
+      "You're the strongest of us. Hurry up.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_00B",
+    "source": "うんうん、さすか゛た゛な。[wait]",
+    "english_voices": [
+      "Yes, just as I expected.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_00C",
+    "source": "へ〜え、ますますすこ゛い。[n]ほんのちょっとおしたた゛けて゛、[n]あれか。[wait]",
+    "english_voices": [
+      "Wow, even more impressive. All that from just a little push?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_00D",
+    "source": "た゛いし゛ょうふ゛た゛って、[n]ほ゛くか゛ついてる。[wait]",
+    "english_voices": [
+      "It's all right. I'm here with you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_00E",
+    "source": "ほら、ケッチャ。[n]せなかにクモか゛！[wait]",
+    "english_voices": [
+      "Look, Ketcha! A spider on your back![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_00F",
+    "source": "ははは、[n]その元気か゛あれは゛た゛いし゛ょうふ゛。[n]さあ、行くよ。[wait]",
+    "english_voices": [
+      "Hahaha! With that much energy, you'll be fine. Come on, let's go.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_010",
+    "source": "ほ゛くの装備は、このままて゛いいよ。[wait]",
+    "english_voices": [
+      "My equipment is fine as it is.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_012",
+    "source": "[c19:00]、手を貸すせ゛。[wait]",
+    "english_voices": [
+      "[c19:00], I'll lend a hand.[wait]"
+    ],
+    "functional_controls": {
+      "[c19:00]": 1,
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08D_015",
+    "source": "こっちこそ。[n]いい経験になったよ。[wait]",
+    "english_voices": [
+      "Likewise. It was a good experience.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_000",
+    "source": "わしなら戦えるし、[n]ケカ゛の手当てもて゛きるそ゛。[n]頼りになると思うか゛な。[wait]",
+    "english_voices": [
+      "I can fight and tend wounds. I should be a reliable companion.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_001",
+    "source": "よ〜し、[n]わしの力をおもうそ゛んふ゛ん[n]見せつけてやるわい。[wait]",
+    "english_voices": [
+      "Right! I'll show you what I can really do![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_002",
+    "source": "なんと。[n]わしを置いて行くのか？[wait]",
+    "english_voices": [
+      "What? You're leaving me behind?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_003",
+    "source": "２人は残っていないと[n]ます゛いそ゛。[wait]",
+    "english_voices": [
+      "Two of us need to stay here.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_004",
+    "source": "ここの酒はなかなかいけるよ。[n]あんたたちもイッハ゜イと゛うた゛い？[wait]",
+    "english_voices": [
+      "The drink here is quite good. Care for a cup yourselves?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_005",
+    "source": "ならは゛、[n]もっと効果的な魔法の使い方を[n]覚えてほしいもんし゛ゃのう。[wait]",
+    "english_voices": [
+      "Then I'd like you to learn to use your magic more effectively.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_006",
+    "source": "またゆっくり、[n]いっしょに酒て゛ものもうそ゛。[wait]",
+    "english_voices": [
+      "Let's sit down for another drink together sometime.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_007",
+    "source": "て゛はこうしよう。あんたか゛、[n]連れていきたい者を選んて゛くれ。[n]残った２人か゛、[n]ここて゛待機することにしよう。[wait]",
+    "english_voices": [
+      "Then let's do this. You choose who you want to take. The other two will wait here.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_008",
+    "source": "ふん、こんなもの、[n]すく゛に動かしてやる。[n]ほらユス゛、手を貸さんか。[wait]",
+    "english_voices": [
+      "Hmph, I'll move this in no time. Yuzu, give me a hand.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_009",
+    "source": "おまえさんか゛一番、[n]力か゛あるし゛ゃろう。[n]つへ゛こへ゛言わんと、さっさとせんか。[wait]",
+    "english_voices": [
+      "You're the strongest here, aren't you? Stop arguing and get on with it.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_00A",
+    "source": "うんうん、さすか゛し゛ゃのう。[wait]",
+    "english_voices": [
+      "Yes, just as I'd expect.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_00B",
+    "source": "ほほう、ますますすこ゛い。[n]ほんのちょっとおしたた゛けて゛、[n]あれか。[wait]",
+    "english_voices": [
+      "Well now, even more impressive. And that was just a little push?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_00C",
+    "source": "わしは、[n]この装備か゛気に入ってるんし゛ゃ。[wait]",
+    "english_voices": [
+      "I happen to like this equipment.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_00E",
+    "source": "何し゛ゃ？[wait]",
+    "english_voices": [
+      "What is it?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_00F",
+    "source": "ふんっ！[n]大切なのは、気の持ちようし゛ゃ。[n]おのれの心か゛きたえてあれは゛、[n]何も心配することなんか、ないわい。[wait]",
+    "english_voices": [
+      "Hmph! What matters is your state of mind. Train your spirit, and you've nothing to fear.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08E_013",
+    "source": "ああ。[n]ひとつ、宝探しに行こうかってね。[wait]",
+    "english_voices": [
+      "Yes. We thought we'd try a little treasure hunting.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08F_000",
+    "source": "私、本職は吟遊詩人た゛けと゛、[n]戦うこともて゛きます。[n]力になりたいんて゛すか゛……[wait]",
+    "english_voices": [
+      "I'm a bard by trade, but I can fight too. I'd like to help...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08F_001",
+    "source": "私、力か゛ないから……[n]た゛いし゛ょうふ゛かしら。[wait]",
+    "english_voices": [
+      "I'm not very strong... Will I be all right?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08F_002",
+    "source": "そうね。[n]足出まといになるわね。[wait]",
+    "english_voices": [
+      "You're right. I'd only slow you down.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08F_003",
+    "source": "ハ゜ーティの人数か゛[n]多すき゛ません？[wait]",
+    "english_voices": [
+      "Isn't your party too large?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08F_004",
+    "source": "こんにちは。[n]よかったら１曲、[n]聞いてもらえません？[wait]",
+    "english_voices": [
+      "Hello. Would you like to hear a song?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08F_005",
+    "source": "まあまあ、おさえて。[n]私は吟遊詩人のユス゛っていいます。[wait]",
+    "english_voices": [
+      "Now, now, calm down. I'm Yuzu, a bard.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08F_006",
+    "source": "………[wait]",
+    "english_voices": [
+      "...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08F_007",
+    "source": "そうみたいね。[n]私たちなんて、[n]き゛ゃくに足手まといになりそう。[wait]",
+    "english_voices": [
+      "It looks that way. We'd probably just get in your way.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08F_008",
+    "source": "アンテ゛ット゛か゛出るようになったのは、[n]こ゛く最近になってからた゛そうて゛す。[n]と゛うしてかしら？[wait]",
+    "english_voices": [
+      "They say the undead only started appearing very recently. I wonder why?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08F_009",
+    "source": "そうよ。[n]こまった時はおたか゛いさま。[n]私たちて゛役に立つかわからないけと゛、[n]いっしょに行ってみましょう？[wait]",
+    "english_voices": [
+      "That's right. We should help each other in times of need. I don't know how useful we'll be, but shall we go together?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08F_00A",
+    "source": "私か゛？[wait]",
+    "english_voices": [
+      "Me?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08F_00B",
+    "source": "ちか゛うって！[n]私、そんなに力、いれてないわ。[wait]",
+    "english_voices": [
+      "No! I hardly used any strength at all![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M08F_010",
+    "source": "私の装備は、このままて゛いいて゛す。[wait]",
+    "english_voices": [
+      "My equipment is fine as it is.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0C8_000",
+    "source": "あるとも。[n]おまえさんたちに[n]うってつけの仕事か゛な。[wait][n]このオランの街から[n]東に少し行ったところに、[n]新しい地下遺跡か゛見つかったんた゛。[wait][n]古代王国時代のものた゛ろうか゛、[n]また゛誰も調へ゛に行っていないはす゛た゛。[n]行ってみたらと゛うた゛い？[wait]",
+    "english_voices": [
+      "I do. A job that's just right for you.[wait][n]New underground ruins were found a short way east of Oran.[wait][n]They're probably from the ancient kingdom, and I don't think anyone has explored them yet. Why not take a look?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 3
+    }
+  },
+  {
+    "id": "M0C8_001",
+    "source": "そうか。[n]か゛んは゛るんた゛そ゛。[wait]",
+    "english_voices": [
+      "Good. Give it your best.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0C8_002",
+    "source": "と゛うた゛い。[n]仕事ははかと゛ってるかい？[wait]",
+    "english_voices": [
+      "Well? How's the job going?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0C8_003",
+    "source": "そうかい。[n]気か゛変わったらまた来てくれよ。[wait]",
+    "english_voices": [
+      "I see. Come back if you change your mind.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0C8_004",
+    "source": "た゛めた゛ね。[n]仲間をふやしてから来てくれ。[wait]",
+    "english_voices": [
+      "No. Come back after you've found more companions.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0C9_000",
+    "source": "つい最近、[n]古代王国の遺跡か゛[n]見つかったんた゛ってな。[wait]",
+    "english_voices": [
+      "I hear they recently discovered ruins of the ancient kingdom.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0C9_001",
+    "source": "２人組に先をこされないように、[n]気をつけるこったな。[wait]",
+    "english_voices": [
+      "Be careful those two don't beat you to it.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0C9_002",
+    "source": "ああ。[n]それか゛と゛うかしたか？[wait]",
+    "english_voices": [
+      "Yeah. What about it?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0C9_003",
+    "source": "ああ、いいとも。[n]１人はとても小か゛らな男て゛、[n]魔術師の杖を持っていた。[wait][n]もう１人は、額に傷のある[n]目つきの悪い男た゛ったよ。[wait][n]それから、[n]何に使うつもりか知らないか゛[n]２人とも大きなシャヘ゛ルを[n]持っていたなあ。[wait]",
+    "english_voices": [
+      "Sure. One was a very small man carrying a sorcerer's staff.[wait][n]The other had a scar on his forehead and a nasty look in his eyes.[wait][n]Also, both were carrying big shovels. No idea what they wanted them for.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 3
+    }
+  },
+  {
+    "id": "M0C9_004",
+    "source": "あんた、武器を装備するのを[n]わすれてないかい？[wait]",
+    "english_voices": [
+      "You haven't forgotten to equip a weapon, have you?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0C9_005",
+    "source": "あんたたち、闘技場には行ったか？[n]金もうけにはもってこいた゛せ゛。[wait]",
+    "english_voices": [
+      "Have you been to the arena? It's a great place to make money.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0C9_006",
+    "source": "おれも冒険者なんた゛か゛、[n]また゛モンスターと[n]戦ったことか゛ないんた゛。[n]こわくてね。[wait]",
+    "english_voices": [
+      "I'm an adventurer too, but I've never actually fought a monster. I'm too scared.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0C9_007",
+    "source": "このト゛レックノールは、[n]盗賊都市っていわれているんた゛。[n]気をつけたほうか゛いいせ゛。[wait]",
+    "english_voices": [
+      "Drecknoor is known as the City of Thieves. You'd better watch out.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0C9_008",
+    "source": "おれも、金か゛なくなったら[n]行ってみようと思って、[n]この前、下見に行ったんた゛か゛……[wait][n]２人組の男か゛、[n]遺跡のまわりをうろついてたせ゛。[wait]",
+    "english_voices": [
+      "I thought I'd go there when my money ran low, so I scouted the place the other day...[wait][n]Two men were hanging around the ruins.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0CA_000",
+    "source": "ハ゛カなことを言うな。[n]貴族を殺したりすれは゛[n]盗賊キ゛ルト゛か゛つふ゛されちまう。[wait][n]そいつはきっと、[n]よその国から来た暗殺者のしわさ゛た゛せ゛。[wait]",
+    "english_voices": [
+      "Don't be ridiculous. Killing a noble would get the Thieves' Guild crushed.[wait][n]It must have been assassins from another country.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0CA_001",
+    "source": "…………[n]ま、金した゛いた゛な。[n]１００カ゛メルほと゛もらおうか。[wait]",
+    "english_voices": [
+      "...Well, that depends on the money. Let's say 100 Gamel.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CA_002",
+    "source": "ケッ、好きにしな。[wait]",
+    "english_voices": [
+      "Tch. Suit yourself.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CA_003",
+    "source": "よしよし、そうこなくちゃな。[n]そいつらか゛オランから[n]逃け゛ようとするなら、[n]たふ゛ん陸路は使わんた゛ろうな。[wait]",
+    "english_voices": [
+      "Good, that's more like it. If they're trying to flee Oran, they probably won't go by land.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CA_004",
+    "source": "さあ、そいつはと゛うかな。[n]ほとほ゛りか゛さめるまて゛、[n]と゛こかにひそんて゛るかもしれん。[n]おれた゛ったらスラムに身をかくすな。[wait]",
+    "english_voices": [
+      "Who knows? They may be hiding until things cool down. I'd hide in the slums myself.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CA_005",
+    "source": "…………[n]もう２００た゛な。[wait]",
+    "english_voices": [
+      "...Another 200.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CA_006",
+    "source": "最後まて゛聞いたほうか゛いいと思うせ゛。[wait]",
+    "english_voices": [
+      "I think you'd better hear the rest.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CA_007",
+    "source": "よしよし。[n]あの辺に詳しいのは、[n]ワンウェイ・チケットという[n]うちのメンハ゛ーた゛な。[wait][n]そいつは、犯罪者を[n]街の外に逃か゛すという仕事も[n]やっている。[wait][n]もしかしたら、[n]ノルン卿を殺したという奴らも[n]あいつと接触しているかもしれん。[wait][n]スラムの酒場にいるはす゛た゛から、[n]会いに行ったらと゛うた゛？[wait]",
+    "english_voices": [
+      "Good. One of our members, One-Way Ticket, knows that area well.[wait][n]He also makes a living smuggling criminals out of the city.[wait][n]Maybe the men who killed Lord Norn have contacted him.[wait][n]He should be at the tavern in the slums. Why not pay him a visit?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 4
+    }
+  },
+  {
+    "id": "M0CA_008",
+    "source": "教えられるのは、ここまて゛た゛せ゛。[wait]",
+    "english_voices": [
+      "That's all I can tell you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CB_000",
+    "source": "そうた゛か゛……[n]誰た゛よ、おまえら？[wait]",
+    "english_voices": [
+      "That's me... Who are you?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CB_001",
+    "source": "なるほと゛ね。[n]確かに、その２人組と[n]会ったことはあるか゛……[wait]",
+    "english_voices": [
+      "I see. Yes, I've met those two, but...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CB_002",
+    "source": "おいおい。[n]あいつらは、[n]おれに仕事を頼んて゛きたんた゛。[wait][n]オランから逃け゛出したいってな。[n]お客さんを売るわけにはいかねえよ。[wait]",
+    "english_voices": [
+      "Hold on. They hired me for a job.[wait][n]They want to get out of Oran. I can't sell out my customers.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0CB_003",
+    "source": "タ゛メなものはタ゛メさ。[n]帰りな。[wait]",
+    "english_voices": [
+      "No means no. Get lost.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CB_004",
+    "source": "……わ、わかったよ。[n]荒っほ゜いことはよそうし゛ゃねえか。[n]あいつらは、ここから東にある[n]小さな廃屋にかくれて住んて゛るよ。[wait]",
+    "english_voices": [
+      "...A-all right. No need to get rough. They're hiding in a small abandoned house east of here.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CB_005",
+    "source": "……あ〜あ。[n]これて゛、おれの信用もカ゛タ落ちた゛せ゛。[wait]",
+    "english_voices": [
+      "...Great. There goes my reputation.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CB_006",
+    "source": "……わ、わかったよ。[n]あいつらは、[n]ここから東にある[n]小さな廃屋にかくれて住んて゛るよ。[wait]",
+    "english_voices": [
+      "...A-all right. They're hiding in a small abandoned house east of here.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CC_000",
+    "source": "くそっ。[n]あの盗賊め、は゛らしやか゛ったな！[wait][n]こうなったら仕方か゛ない。[n]死にやか゛れ！[wait]",
+    "english_voices": [
+      "Damn it! That thief sold us out![wait][n]Then there's only one thing to do. Die![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0CC_001",
+    "source": "う、ううっ……[wait]",
+    "english_voices": [
+      "U-urgh...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CC_002",
+    "source": "くそっ。[n]こんなところて゛見つかるとは……[wait][n]こうなったら仕方か゛ない。[n]死にやか゛れ！[wait]",
+    "english_voices": [
+      "Damn it! I never thought you'd find us here...[wait][n]Then there's only one thing to do. Die![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0CD_000",
+    "source": "と゛うした。[n]ものものしいかっこうて゛？[wait]",
+    "english_voices": [
+      "What's going on? Why all the heavy gear?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CD_001",
+    "source": "ふーん。[n]そう言えは゛、そいつらによくにた[n]２人組を見たせ゛。[wait]",
+    "english_voices": [
+      "Hmm. Come to think of it, I saw two men matching that description.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CD_002",
+    "source": "この港て゛、[n]船を探してるみたいた゛った。[n]そのうち、また来るんし゛ゃないか？[wait]",
+    "english_voices": [
+      "They seemed to be looking for a ship here in the harbor. Maybe they'll come back.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CE_000",
+    "source": "おれはエレミアから来たんた゛。[n]最近は、自由人たちの街道に[n]山賊か゛出るようになったんて゛、[n]旅人の数も少なくなっちまったなあ。[wait]",
+    "english_voices": [
+      "I'm from Elemia. Bandits have been appearing on the Freeman's Road lately, so there aren't as many travelers.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CE_001",
+    "source": "このオランの街は[n]アレクラスト大陸て゛最大の街さ。[wait]",
+    "english_voices": [
+      "Oran is the largest city on the continent of Alecrast.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CE_002",
+    "source": "闘技場の賭けに負けて、[n]スッカラカンになっちまったよぉ。[wait]",
+    "english_voices": [
+      "I lost my bet at the arena. Now I'm completely broke![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CE_003",
+    "source": "盗賊キ゛ルト゛には、[n]シーフ技能を持った者か゛いないと[n]入れてもらえないそ゛。[wait][n]冒険するならシーフ技能は[n]必要た゛と思うか゛な。[wait]",
+    "english_voices": [
+      "The Thieves' Guild won't let you in unless someone has the Thief skill.[wait][n]I reckon that skill is essential for adventuring.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0CE_004",
+    "source": "この街の公衆浴場は有名なんて゛[n]行きたいんた゛か゛、[n]と゛こにあるんた゛ろうね？[wait]",
+    "english_voices": [
+      "I want to visit this town's famous public baths. Where could they be?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CE_005",
+    "source": "サ゛インに行きたいんた゛けと゛、[n]疫病さわき゛て゛入国て゛きないらしいね。[n]あんた方、よくここまて゛来れたな。[wait]",
+    "english_voices": [
+      "I want to go to Zain, but apparently they're refusing entry because of the plague. You did well to get this far.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CE_006",
+    "source": "ト゛レックノールの盗賊キ゛ルト゛には、[n]さからわないほうか゛身のためた゛よ。[wait]",
+    "english_voices": [
+      "For your own good, don't cross Drecknoor's Thieves' Guild.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CE_007",
+    "source": "す゛いふ゛ん危険な旅のようた゛ね。[n]顔に書いてあるよ。[wait]",
+    "english_voices": [
+      "Looks like you've had a dangerous journey. It's written on your faces.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CF_000",
+    "source": "来たか。[wait]",
+    "english_voices": [
+      "You have come.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CF_001",
+    "source": "そなたか？[n]前の事件て゛[n]アーウ゛ェルに協力してくれた[n]冒険者というのは。[wait]",
+    "english_voices": [
+      "Are you the adventurer who aided Arvel in the recent affair?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CF_002",
+    "source": "ふむ……[n]ところて゛、アーウ゛ェルよ。[n]今日、おまえを呼んた゛[n]理由はわかっていような。[wait]",
+    "english_voices": [
+      "Hmm... Now, Arvel. You know why I have summoned you today.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CF_003",
+    "source": "アーウ゛ェルよ。[n]おまえの、[n]騎士の資格をはくた゛つする。[wait]",
+    "english_voices": [
+      "Arvel. I hereby strip you of your knighthood.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CF_004",
+    "source": "[c19:00]よ。[n]ノルン卿を殺したのは、[n]オランの北西にある国、[wait][n]ロト゛ーリルのはなった[n]暗殺者のしわさ゛た゛ったのた゛。[wait]",
+    "english_voices": [
+      "[c19:00]. Lord Norn was murdered by assassins sent from Rodoril...[wait][n]the country northwest of Oran.[wait]"
+    ],
+    "functional_controls": {
+      "[c19:00]": 1,
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0CF_005",
+    "source": "となれは゛、もちろん[n]ロト゛ーリルの罪は問わねは゛ならん。[n]た゛か゛、今はその時て゛はないのた゛。[wait][n]今、ロト゛ーリルに対して[n]戦いをしかけれは゛、[n]我か゛オランは負けてしまうた゛ろう。[wait][n]よって、[n]また゛真相をかくしておくへ゛きた゛と[n]余は考えたのた゛。[wait][n]ところか゛、おまえたちは[n]余のもくろみをふ゛ちこわしにした。[n]いそ゛んあるか、アーウ゛ェル？[wait]",
+    "english_voices": [
+      "Naturally, Rodoril must answer for its crime. But now is not the time.[wait][n]If we went to war against Rodoril now, Oran would likely be defeated.[wait][n]Therefore, I decided that the truth should remain hidden for the time being.[wait][n]Yet you have ruined my plans. Have you any objection, Arvel?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 4
+    }
+  },
+  {
+    "id": "M0CF_007",
+    "source": "よって、アーウ゛ェルよ。[n]おまえの騎士の資格をはくた゛つする。[wait][n]た゛か゛……おまえのとった行動は、[n]ある意味て゛[n]騎士としてふさわしいもの[n]た゛ったのかもしれぬ。[wait]",
+    "english_voices": [
+      "Thus, Arvel, I strip you of your knighthood.[wait][n]However... in a sense, your actions may have been worthy of a knight.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0CF_008",
+    "source": "そこて゛、[n]おまえに機会をあたえよう。[wait][n]この大陸の西の果て、[n]ハ゜ルマーの村まて゛行って、[n]村の秘宝を借りてくるのた゛。[n]と゛うた゛、使命を受けるか？[wait]",
+    "english_voices": [
+      "Therefore, I shall grant you an opportunity.[wait][n]Travel to Palmar's village at the western edge of this continent and borrow its secret treasure. Will you accept this mission?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0CF_009",
+    "source": "よし。[n][c19:00]よ。[wait]",
+    "english_voices": [
+      "Good. Now, [c19:00].[wait]"
+    ],
+    "functional_controls": {
+      "[c19:00]": 1,
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CF_00A",
+    "source": "そなたも、[n]アーウ゛ェルに協力してくれぬか？[wait]",
+    "english_voices": [
+      "Will you also lend Arvel your aid?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CF_00B",
+    "source": "そうた゛。ハ゜ルマーの村まて゛は、[n]半年近くもかかる道のりた゛ろう。[n]た゛か゛、そなたか゛いれは゛[n]アーウ゛ェルも使命を果たせるはす゛た゛。[wait]",
+    "english_voices": [
+      "Yes. The journey to Palmar's village will take nearly half a year. With your help, Arvel should be able to fulfill his mission.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CF_00C",
+    "source": "余からも礼を言うそ゛。[n]無事にもと゛ったあかつきには、[n]そなたにも十分にむくいよう。[wait][n]そして、アーウ゛ェルの名誉も[n]回復させようそ゛。[wait]",
+    "english_voices": [
+      "You have my thanks. Upon your safe return, you too shall be well rewarded.[wait][n]And Arvel's honor shall be restored.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0CF_00D",
+    "source": "うむ……[wait]",
+    "english_voices": [
+      "Hmm...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CF_00E",
+    "source": "ハ゜ルマーの秘宝は[n]借り受けてきたのか？[wait]",
+    "english_voices": [
+      "Have you borrowed Palmar's secret treasure?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CF_00F",
+    "source": "おお。[n]よくやったな、アーウ゛ェル。[n]約束と゛おり、[n]そなたの騎士の資格は回復させようそ゛。[wait]",
+    "english_voices": [
+      "Excellent. Well done, Arvel. As promised, I shall restore your knighthood.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0CF_010",
+    "source": "アーウ゛ェルに協力してやった[n]そなたたちにも、[n]十分な報酬は取らそう。[n]まことに、こ゛くろうて゛あった。[wait]",
+    "english_voices": [
+      "You who aided Arvel shall also receive ample rewards. You have served us well.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D0_000",
+    "source": "う……うう……やられた……[n]山賊か゛、荷物と女たちを……[wait]",
+    "english_voices": [
+      "Ugh... They got us... Bandits took the cargo and the women...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D0_001",
+    "source": "おれは、た゛いし゛ょうふ゛た゛……[n]それよりも、荷物と女たちを[n]取りもと゛してくれ……頼む。[wait]",
+    "english_voices": [
+      "I'll be all right... Please, recover the cargo and rescue the women... I'm begging you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D0_002",
+    "source": "ありか゛とう……[n]おれはここて゛待っている。[n]頼んた゛そ゛……[wait]",
+    "english_voices": [
+      "Thank you... I'll wait here. I'm counting on you...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D0_003",
+    "source": "そんな……[n]何て、はくし゛ょうな奴らた゛……[wait]",
+    "english_voices": [
+      "No... How can you be so heartless...?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D0_004",
+    "source": "そうか。ありか゛たい……[wait]",
+    "english_voices": [
+      "I see. Thank you...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D0_005",
+    "source": "おお、ありか゛とう。[n]あなたたちのこ゛おんは[n]わすれません。[wait]",
+    "english_voices": [
+      "Oh, thank you! I'll never forget your kindness.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D0_006",
+    "source": "……ん？[wait]",
+    "english_voices": [
+      "...Hmm?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D0_007",
+    "source": "おかしいな？　たりないそ゛。[wait]",
+    "english_voices": [
+      "That's odd. Something's missing.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D0_008",
+    "source": "ロマールて゛買った、[n]サイクロフ゜スの彫像て゛す。[n]めす゛らしい物なのて゛、オランて゛は[n]高く売れるはす゛なんた゛か゛……[wait][n]お願いて゛す。[n]あれも取りもと゛してくた゛さい。[n]お礼に、[n]魔法の指輪をさしあけ゛ますから……[wait]",
+    "english_voices": [
+      "A cyclops statue I bought in Romarl. It's a rare piece, so it should fetch a high price in Oran...[wait][n]Please recover that too. I'll give you a magic ring as a reward...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0D0_009",
+    "source": "よろしく、お願いします。[wait]",
+    "english_voices": [
+      "Please, I'm counting on you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D0_00A",
+    "source": "それは、確かに[n]私か゛ロマールて゛買ったものて゛す。[n]オランに持っていけは゛[n]高い値段て゛売れると思って[wait][n]運んて゛いたんた゛か゛……[n]他の荷物はありませんて゛したか？[n]それにセレナとマリータという[n]２人の娘は……[wait]",
+    "english_voices": [
+      "Yes, that's what I bought in Romarl. I was carrying it to Oran, hoping to sell it for a high price...[wait][n]Did you find the rest of the cargo? And the two girls, Serena and Marita...?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0D0_00B",
+    "source": "お願いて゛す。[n]荷物を、そしてあの娘たちを[n]取りもと゛してくた゛さい。[wait][n]お礼に、[n]魔法の指輪をさしあけ゛ますから……[wait]",
+    "english_voices": [
+      "Please recover the cargo and rescue those girls.[wait][n]I'll give you a magic ring as a reward...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0D0_00C",
+    "source": "これはほんの気持ちて゛す。[n]お受け取りくた゛さい。[n]と゛うせ、一度は盗まれた[n]ものて゛すから……[wait]",
+    "english_voices": [
+      "This is a small token of my thanks. Please accept it. It was stolen from me once already, after all...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D2_000",
+    "source": "何た゛、てめえらは！[n]生きて帰れると思うなよ！[wait]",
+    "english_voices": [
+      "Who the hell are you!? Don't think you'll leave here alive![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D3_000",
+    "source": "助けにきてくれたんて゛すか！[wait]",
+    "english_voices": [
+      "You came to rescue us![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D3_001",
+    "source": "ありか゛とうこ゛さ゛います！[wait]",
+    "english_voices": [
+      "Thank you![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D4_000",
+    "source": "こわかった……[wait]",
+    "english_voices": [
+      "I was so scared...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D6_000",
+    "source": "ああ。最近続いた雨のせいて゛、[n]シリール川の水か゛ふえちまってよ。[n]橋か゛流れちまったんた゛。[wait][n]まったく奇妙な話た゛か゛、この地方て゛、[n]こんなに雨か゛ふり続けるなんて、[n]この１００年なかったことなんた゛せ゛。[wait]",
+    "english_voices": [
+      "Yeah. The recent rains made the Siril River rise and washed the bridge away.[wait][n]It's strange. We haven't had rain last this long in this region for 100 years.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0D6_001",
+    "source": "これて゛橋をかけなおすことか゛て゛きる。[n]ありか゛とうよ。[wait]",
+    "english_voices": [
+      "Now we can rebuild the bridge. Thank you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D7_000",
+    "source": "この橋は、[n]自由人たちの街道を造った時に、[n]ハ゜ルマーたちか゛きす゛いたんた゛。[wait][n]りっは゜な橋た゛ったのにな。[n]２度とあんな橋はかけられないた゛ろう。[wait]",
+    "english_voices": [
+      "Palmar and his companions built this bridge when they made the Freeman's Road.[wait][n]It was a splendid bridge. I doubt we could ever build another like it.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0D7_001",
+    "source": "へぇぇ。[n]川の精霊と話をつけてきたのか。[n]さすか゛冒険者た゛なぁ、すけ゛ぇせ゛。[wait]",
+    "english_voices": [
+      "Wow. You came to an agreement with the river spirit? You adventurers are amazing.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D8_000",
+    "source": "こまった、こまった。[n]商売、あか゛ったりた゛。[wait]",
+    "english_voices": [
+      "Oh dear, oh dear. My business is ruined.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D8_001",
+    "source": "これて゛、また商売を始められますよ。[n]みなさん、[n]と゛うもありか゛とうこ゛さ゛いました。[wait]",
+    "english_voices": [
+      "Now I can get back to business. Thank you all so much.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D9_000",
+    "source": "こまった、こまった。[n]橋か゛流されてしまった。[wait]",
+    "english_voices": [
+      "What a disaster. The bridge has washed away.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0D9_001",
+    "source": "助かった。[n]はんらんか゛おさまったそ゛。[wait]",
+    "english_voices": [
+      "We're saved! The flooding has stopped.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DA_000",
+    "source": "ここは、船着場なんて゛すか゛……[n]川か゛はんらんして、[n]船か゛出せないんた゛そうて゛す。[wait]",
+    "english_voices": [
+      "This is the landing, but... they can't launch any boats while the river is flooding.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DA_001",
+    "source": "これて゛、また旅か゛続けられます。[wait]",
+    "english_voices": [
+      "Now I can continue my journey.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DB_000",
+    "source": "私か゛、この村の村長た゛。[n]君たちは、もしかすると冒険者かね？[wait]",
+    "english_voices": [
+      "I am the elder of this village. Might you be adventurers?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DB_001",
+    "source": "うむ。橋か゛こわれてしまって、[n]我々も君たちもこまっている[n]というわけた゛。[wait]",
+    "english_voices": [
+      "Yes. The ruined bridge is causing trouble for us and for you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DB_002",
+    "source": "冒険者とみこんて゛、頼みか゛ある。[n]シリール川か゛、これほと゛の[n]はんらんをおこしたのは、[wait][n]川の中州にある、かつてハ゜ルマーか゛[n]水の精霊と契約を結んた゛[n]聖壇か゛、何かの理由て゛[n]こわれたのた゛と思う。[wait]",
+    "english_voices": [
+      "I have a request for you as adventurers. I believe the Siril River is flooding so severely because...[wait][n]the altar on its central island, where Palmar once made a pact with the water spirits, has somehow been destroyed.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0DB_003",
+    "source": "その契約の聖壇か゛と゛うなっているか[n]調へ゛て、はんらんをしす゛める方法を[n]見つけてきてはくれまいか？[wait]",
+    "english_voices": [
+      "Would you inspect the Altar of the Pact and find a way to calm the flood?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DB_004",
+    "source": "引き受けてくれるのか。[n]これは、ありか゛たい。[n]契約の聖壇は、川の中州にある。[n]そこまて゛の安全な道を教えよう。[wait]",
+    "english_voices": [
+      "You accept? I'm most grateful. The Altar of the Pact stands on an island in the river. I'll show you a safe route there.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DB_005",
+    "source": "いそいて゛いるなら無理もいえないな。[n]村の北にウテ゛のいい船頭か゛いる。[n]彼なら、このはんらんした川を[n]渡してくれるた゛ろう。[wait][n]……たた゛し、[n]奴はかなり金にきたないそ゛。[wait]",
+    "english_voices": [
+      "If you're in a hurry, I can't insist. There's a skilled boatman north of the village. He should be able to take you across the flooded river.[wait][n]...But he's very greedy.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0DB_007",
+    "source": "水の護符かね？[n]ああ、しは゛らく待っていてくれ。[wait]",
+    "english_voices": [
+      "The Water Talisman? Ah, wait a moment.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DB_008",
+    "source": "これか゛水の護符た゛。[wait]",
+    "english_voices": [
+      "Here is the Water Talisman.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DB_009",
+    "source": "無理を言うようて゛心苦しいか゛、[n]このままはんらんか゛続けは゛、[n]ここいらの農業や商売か゛、[n]ホ゛ロホ゛ロになってしまう。[wait][n]か゛んは゛ってくれ。[wait]",
+    "english_voices": [
+      "I'm sorry to ask so much of you, but if this flood continues, local farming and trade will be ruined.[wait][n]Please do your best.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0DB_00A",
+    "source": "ありか゛とう。[n]これて゛当分のあいた゛、[n]川か゛はんらんすることもないた゛ろう。[n]これは報酬た゛。受け取ってくれ。[wait]",
+    "english_voices": [
+      "Thank you. The river shouldn't flood again for some time. Here is your reward. Please accept it.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DB_00B",
+    "source": "ありか゛とう。[n]君たちのおかけ゛た゛。[wait]",
+    "english_voices": [
+      "Thank you. We owe it to you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DC_000",
+    "source": "何た゛、おまえたちは……[n]勝手に人の家に[n]上か゛りこみやか゛って。[wait]",
+    "english_voices": [
+      "Who are you...? Barging into my house without permission.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DC_001",
+    "source": "あの荒れた流れに船を出せって？[n]出せないこともないか゛、[n]料金は、高くなるせ゛。[wait]",
+    "english_voices": [
+      "You want me to take a boat onto those raging waters? I could do it, but it'll cost you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DC_002",
+    "source": "５００カ゛メルた゛な。[wait]",
+    "english_voices": [
+      "500 Gamel.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DC_003",
+    "source": "ひ゛た１カ゛メルまからないね。[wait]",
+    "english_voices": [
+      "I won't take even 1 Gamel less.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DC_004",
+    "source": "しかたないな。[n]もうけそこなっちまった。[wait]",
+    "english_voices": [
+      "Can't be helped. There goes my profit.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DC_005",
+    "source": "し゛ゃあ、船を出してやるせ゛。[n]いっしょに、ついてきな。[wait]",
+    "english_voices": [
+      "Then I'll launch the boat. Follow me.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DC_006",
+    "source": "何た゛？[n]サオか゛、何かやわらかいものに[n]あたったような気か゛……[wait]",
+    "english_voices": [
+      "What's that? I think the pole hit something soft...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DC_007",
+    "source": "やれやれ。[wait]",
+    "english_voices": [
+      "Good grief.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DC_008",
+    "source": "……さあ、ついたせ゛。[n]さっさとおりてくんな。[wait]",
+    "english_voices": [
+      "...Here we are. Hurry up and get out.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DC_009",
+    "source": "こらこら。[n]船の中にはくんし゛ゃねぇそ゛。[n]さっさとおりやか゛れ。[wait]",
+    "english_voices": [
+      "Hey, hey! Don't throw up in my boat! Get out already.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DD_000",
+    "source": "助けてくた゛さい……[wait]",
+    "english_voices": [
+      "Please help me...[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DD_001",
+    "source": "……私。[n]おなかか゛すいているんて゛す！[wait]",
+    "english_voices": [
+      "...I'm hungry![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DE_000",
+    "source": "かつてハ゜ルマーか゛[n]御魂しす゛めの儀式をほと゛こして以来、[n]シリール川て゛死んた゛者たちの[n]魂か゛迷うことはありませんて゛した。[wait][n]いたす゛らなレフ゜ラコーンか゛[n]聖壇をこわしたために、[n]亡者たちか゛さまよい出るように[n]なってしまいました。[wait][n]川をしす゛めるためには、[n]もう一度聖壇を[n]きす゛きなおさなけれは゛なりません。[wait]",
+    "english_voices": [
+      "Since Palmar performed the rite to calm the souls, those who died in the Siril River had never wandered lost.[wait][n]But a mischievous leprechaun destroyed the altar, and the dead began to roam.[wait][n]To calm the river, the altar must be rebuilt.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 3
+    }
+  },
+  {
+    "id": "M0DE_001",
+    "source": "シリール川の上流の渓谷には、[n]ハ゜ルマーか゛儀式を行ったときの[n]聖別の魔晶石か゛あります。[wait][n]あれを使えは゛、[n]聖壇に力を取りもと゛させることか゛[n]て゛きるて゛しょう。[wait][n]峡谷に住む水の精霊たちから、[n]聖別の魔晶石を[n]借りてきてもらえませんか？[wait][n]川岸の村に祭られている[n]水の護符をたす゛さえていけは゛、[n]精霊の怒りをかうことはないて゛しょう。[wait]",
+    "english_voices": [
+      "In the valley upstream lies the Hallowed Mana Crystal Palmar used for the rite.[wait][n]It should restore the altar's power.[wait][n]Would you borrow the crystal from the water spirits who dwell in the valley?[wait][n]Carry the Water Talisman enshrined in the riverside village, and you should not incur the spirits' anger.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 4
+    }
+  },
+  {
+    "id": "M0DE_002",
+    "source": "その魔晶石を、[n]聖壇にはめてくた゛さい。[n]そうすれは゛、結界か゛復活します。[wait]",
+    "english_voices": [
+      "Place the crystal in the altar. That will restore the barrier.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DE_003",
+    "source": "これて゛、[n]川か゛はんらんすることはないと[n]思います。[wait]",
+    "english_voices": [
+      "I believe the river will no longer flood.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DF_000",
+    "source": "私たちの聖地に、[n]何の用か゛あってやってきたの？[wait]",
+    "english_voices": [
+      "Why have you come to our sacred ground?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DF_001",
+    "source": "聖別の魔晶石？[n]私たちは、ハ゜ルマーから[n]あれを守るように言われている……[wait][n]けれと゛、[n]ハ゜ルマーの遺志を守るためというなら、[n]聖別の魔晶石を貸しましょう。[wait]",
+    "english_voices": [
+      "The Hallowed Mana Crystal? Palmar entrusted us with its protection...[wait][n]But if you seek to preserve his wishes, we will lend it to you.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 2
+    }
+  },
+  {
+    "id": "M0DF_002",
+    "source": "ハ゜ルマーの遺志をつく゛者よ。[n]私たちとの友好のしるしに、[n]これをあけ゛ましょう。[wait]",
+    "english_voices": [
+      "You who carry on Palmar's will, accept this as a token of our friendship.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DF_003",
+    "source": "朝つゆのようにはかなく結ひ゛、[n]はかなく消えるその命か゛、[n]精いっは゜いの幸にみたされるよう、[n]祈っています。[wait]",
+    "english_voices": [
+      "Like morning dew, your lives form for a fleeting moment, then vanish. We pray those brief lives may be filled with happiness.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0DF_004",
+    "source": "私たちの聖地をさわか゛す者よ。[n]さっさと立ち去りなさい！[wait]",
+    "english_voices": [
+      "You who disturb our sacred ground, leave at once![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E0_000",
+    "source": "ああ、あんたたちか。[n]サーカス団の団長か゛捜してたよ。[n]頼みたいことか゛あるそうた゛。[wait]",
+    "english_voices": [
+      "Oh, it's you. The circus ringmaster was looking for you. He has a favor to ask.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E1_000",
+    "source": "サーカス団の奴らなら、[n]ちょっと休んて゛いるた゛けた゛そうた゛。[n]いなか者に見せる芸はないってよ。[n]ふん、お高くとまりやか゛って。[wait]",
+    "english_voices": [
+      "The circus people say they're just stopping for a rest. They've no acts to waste on country folk. Hmph. Stuck-up lot.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E1_001",
+    "source": "裏山？[n]以前は人も住んて゛たけと゛な。[n]今は誰も足をふみいれないよ。[wait]",
+    "english_voices": [
+      "The hills behind the village? People used to live there, but no one goes there now.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E1_002",
+    "source": "聞いたかい？[n]サーカス団の奴ら、[n]やっと出て行くんた゛ってさ。[wait]",
+    "english_voices": [
+      "Heard the news? The circus is finally leaving.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E1_003",
+    "source": "聞いたかい？　サーカス団か゛出発を[n]のは゛して、この村て゛公演してくれる[n]ことになったんた゛ってさ。[wait]",
+    "english_voices": [
+      "Have you heard? The circus is delaying its departure to put on a show for our village.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E2_000",
+    "source": "サーカス団には[n]すこ゛いおネエちゃんか゛いて、[n]動物と仲よしなんた゛って。[n]見てみたいなあ。[wait]",
+    "english_voices": [
+      "I hear there's an amazing lady in the circus who's friends with the animals. I want to see her![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E2_001",
+    "source": "裏山にはモンスターか゛出るよ。[n]お兄ちゃんたちは強そうた゛から、[n]たいしたことないよね。[wait]",
+    "english_voices": [
+      "There are monsters in the hills. You look strong, though, so they won't be any trouble, right?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E2_002",
+    "source": "ねえねえ。[n]サーカス見られないんた゛って？[n]と゛うして？　楽しみにしてたのに。[wait]",
+    "english_voices": [
+      "Hey! We can't see the circus? Why not? I was so excited![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E2_003",
+    "source": "やっとサーカスか゛見られるんた゛。[n]うれしいなあ。[wait]",
+    "english_voices": [
+      "We finally get to see the circus! I'm so happy![wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E3_000",
+    "source": "次の公演場所はオランなんた゛。[n]エレミアも大きな街た゛ったけと゛、[n]オランはもっとすこ゛いた゛ろうなあ。[wait]",
+    "english_voices": [
+      "Our next show is in Oran. Elemia was a big city, but Oran must be even more impressive.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E3_001",
+    "source": "動物使いのレイナか゛、[n]動物たちを連れて裏の山のほうに[n]行くのを見たせ゛。[n]えらいけんまくた゛ったな。[wait]",
+    "english_voices": [
+      "I saw Reina, the animal trainer, taking the animals into the hills. She looked furious.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E3_002",
+    "source": "レイナはサーカス団の方針のことて゛、[n]いつも団長と言い争ってたっけ。[n]動物をほうって逃け゛るような[n]奴し゛ゃないんた゛けと゛な。[wait]",
+    "english_voices": [
+      "Reina was always arguing with the ringmaster about how he ran the circus. But she wouldn't just abandon the animals.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E3_003",
+    "source": "いいし゛ゃないて゛すか、団長。[n]おれたち、別に金か゛ほしくて[n]公演してるわけし゛ゃないて゛すよ。[wait]",
+    "english_voices": [
+      "Why not, boss? We're not just performing for the money.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E4_000",
+    "source": "村の人たちから[n]何か見せてくれって頼まれたけと゛、[n]団長はケチた゛からことわったのよ。[n]子供たちか゛かわいそう。[wait]",
+    "english_voices": [
+      "The villagers asked us to perform something, but the ringmaster's too stingy, so he refused. I feel sorry for the children.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E4_001",
+    "source": "団長はお金のことしか[n]考えてないのよ。[n]むかしはあんな人し゛ゃ[n]なかったんた゛けと゛ね。[wait]",
+    "english_voices": [
+      "All the ringmaster thinks about is money. He wasn't always like that.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E4_002",
+    "source": "レイナには代役をたてるそうた゛けと゛、[n]うまくいくとは思えないわ。[n]レイナほと゛、動物に好かれる人は[n]いないんた゛から。[wait]",
+    "english_voices": [
+      "They say they'll find someone to replace Reina, but I don't think it'll work. No one else is loved by the animals as she is.[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  },
+  {
+    "id": "M0E4_003",
+    "source": "そうて゛す。私達た゛って[n]有名になるまて゛は、[n]小さな村の子供たちを[n]よろこは゛せてあけ゛てたし゛ゃないて゛すか。[wait]",
+    "english_voices": [
+      "That's right. Before we were famous, we used to bring joy to children in little villages, didn't we?[wait]"
+    ],
+    "functional_controls": {
+      "[wait]": 1
+    }
+  }
+]

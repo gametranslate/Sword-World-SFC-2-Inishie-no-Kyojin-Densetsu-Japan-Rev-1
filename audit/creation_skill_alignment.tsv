@@ -1,0 +1,2 @@
+id	en_old	en_new	reason
+U03B64B	Raise your skills.[c01:01][c02][c0E:0100]Fighter[n]Thief[n]Ranger[n]Sage[n]Bard[n]Sorcerer[n]Shaman[n]Priest[n][c0E:0180][c03:0418][c05:02]Help[c05:00][c03:0D18][c0E:0100][c06:5E1E000201][c0E:0180][c03:0A07]	Raise your skills.[c01:01][c02][c0E:0100]Fighter[n]Thief[n]Ranger[n]Sage[n]Bard[n]Sorcerer[n]Shaman[n]Priest[n][c0E:0180][c03:0318][c05:02]Help[c05:00][c03:0D18][c0E:0100][c06:5E1E000201][c0E:0180][c03:0A07]	CREATE-002: skill Help follows moved option cursor. ok:tokens

@@ -1,0 +1,8 @@
+id	en_new	reason
+G0198CF	Thief's Wisdom	v18: 盗賊の知恵; Wisdom is the more direct rendering of 知恵.
+U00E781	Here to buy Thief's Wisdom?[wait]	v18: 盗賊の知恵; Wisdom is the more direct rendering of 知恵.
+U00ED06	Here to buy Thief's Wisdom?[wait]	v18: 盗賊の知恵; Wisdom is the more direct rendering of 知恵.
+U06EE0A	Buy Thief's Wisdom?	v18: 盗賊の知恵; Wisdom is the more direct rendering of 知恵.
+U06FA3A	Thief's Wisdom	v18: 盗賊の知恵; Wisdom is the more direct rendering of 知恵.
+U03AF84	[c03:0E13]Money[c03:0F18]Create[c03:1818][c05:02]Help[c05:00]	v18: no-Background Money label shares dice/result slot 8 at row19. ok:tokens
+U06F42B	Talk[c03:0D02]Buy Items[c03:0304]Buy Instrument[c03:0D04]Sell Items[c09:010717120001]	v18: reserve a clear cursor gutter between Buy Instrument and the right column. ok:tokens

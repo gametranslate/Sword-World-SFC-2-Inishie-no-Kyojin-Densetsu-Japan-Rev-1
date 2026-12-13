@@ -1,0 +1,468 @@
+M01B_034 M01B dialogue
+Magic? Let's see... /
+  variant2: Magic? Hmm, perhaps... /
+  variant3: Magic? Let me consider... /
+M01B_035 M01B dialogue
+An item? Did we have anything suitable...? /
+M01B_036 M01B dialogue
+I see! /
+M01B_037 M01B dialogue
+But we can only keep the sword drawn toward us for a little while. /
+  variant2: But we can only draw the sword to us for a short time. /
+  variant3: But we can only maintain the pull on the sword briefly. /
+M01B_038 M01B dialogue
+No problem. If that thing stays still, we can smash it while we have the chance. /
+  variant2: No problem. => It'll be fine.
+  variant3: No problem. => That should suffice.
+M01B_039 M01B dialogue
+We'll have to leave this sword here. /
+  variant2: We'll => We; here. => behind.
+  variant3: We'll have to => We must
+M01B_03A M01B dialogue
+We did it! The giant's mummy is crumbling! /
+  variant2: We did it! The mummy is falling apart! /
+  variant3: crumbling! => collapsing!
+M01B_03B M01B dialogue
+The name Regal is inscribed on this sword's hilt in the ancient language. / He was a mage of the ancient kingdom, and a brilliant enchanter, apparently. /
+  variant2: He => Regal;  => apparently; mage of => gifted enchanter from; kingdom, and a brilliant enchanter, apparently. => kingdom.
+  variant3: He => Regal; and a brilliant enchanter, apparently. => reputed to be an outstanding enchanter.
+M01B_03C M01B dialogue
+Yeah... This sword probably has tremendous power against giants. /
+  variant2: Yes... It should be incredibly powerful against giants. /
+  variant3: Indeed... This sword should prove exceptionally powerful against giants. /
+M01B_03D M01B dialogue
+What kind of magic? /
+  variant2: What sort of power? /
+  variant3: What are its magical properties? /
+M01B_03E M01B dialogue
+Isn't it another Door Imitator? /
+  variant2: Isn't => Could;  => be
+  variant3: Isn't it => Might this be yet
+M01C_000 M01C dialogue
+Who could that be at this hour? /
+  variant2: Who would come so late at night? /
+  variant3: Who might be calling at this late hour? /
+M01C_001 M01C dialogue
+Sure, come in. /
+  variant2: Sure, => Of course,
+  variant3: Sure, => Please, do
+M01C_002 M01C dialogue
+Yeah, that's fine. It sounds as though there's more to this... /
+  variant2: Yeah, that's fine. => Yes, I don't mind.
+  variant3: Yeah, that's fine. => Yes, that is quite all right.
+M01C_003 M01C dialogue
+So, what is it you need? /
+M01C_004 M01C dialogue
+So it seems. We heard about it from the innkeeper... /
+  variant2: So it seems. => That seems to be the case.
+  variant3: seems. => would appear.
+M01C_005 M01C dialogue
+Can't Cure Disease fix it? /
+  variant2: Can't => Wouldn't; fix => cure
+  variant3: Can it not be treated with Cure Disease? /
+M01C_006 M01C dialogue
+...The spiritual forces inside the body must be out of balance. /
+  variant2: ...Perhaps the body's spiritual energies are out of balance. /
+  variant3: ...The balance of spiritual forces within the body is likely disturbed. /
+M01C_007 M01C dialogue
+All right. So what do you want us to do? /
+  variant2: All right. => I understand.
+  variant3: All right. => Understood.
+M01C_008 M01C dialogue
+Got it. /
+  variant2: All right. /
+  variant3: Understood. /
+M01C_009 M01C dialogue
+Autumn Crocus, Medick, Kouou Herb, Belladonna...? /
+M01C_00A M01C dialogue
+What's all that? Medicinal herbs? /
+  variant2: What are those? Herbs for medicine? /
+  variant3: What are those plants? Medicinal herbs? /
+M01C_00B M01C dialogue
+...Something's bothering me about this... /
+  variant2: ...Something doesn't seem quite right... /
+  variant3: ...There is something about this that troubles me... /
+M01C_00D M01C dialogue
+What? A lion? /
+M01C_00E M01C dialogue
+Well, well... /
+  variant2: Hmm... /
+  variant3: Indeed... /
+M01C_00F M01C dialogue
+Hey! That's not what we were told! /
+  variant2: What?! This isn't what we agreed to! /
+  variant3: Hey! That's => Really! This is
+M01C_010 M01C dialogue
+So it was a manticore, not a lion. /
+  variant2: manticore, not => manticore instead of
+  variant3: manticore, not => manticore rather than
+M01C_011 M01C dialogue
+Hey, every one of these is used to make poison. /
+  variant2: Listen, all these plants are poison ingredients. /
+  variant3: These are all ingredients used in making poisons. /
+M01C_012 M01C dialogue
+Will this really stop the attacks? /
+  variant2: Can these really ease the attacks? /
+  variant3: Will these truly alleviate the attacks? /
+M01C_013 M01C dialogue
+Why not ask directly? /
+  variant2: Couldn't we ask them ourselves? /
+  variant3: Perhaps we should ask the person concerned. /
+M01C_014 M01C dialogue
+There's something I want to ask. These plants are dangerous: they contain deadly poisons. / What are you planning to do with them? /
+  variant2: are => do; planning => intend; do with them? => use them for?
+  variant3: are => purpose do; planning to do with => have in mind for
+M01C_015 M01C dialogue
+Hey, shall we ask the people downstairs about those two? /
+  variant2: Let's ask downstairs about the two of them. /
+  variant3: Hey, shall => Should
+M01C_016 M01C dialogue
+Seems there's more to this. /
+  variant2: It looks as though something is being hidden. /
+  variant3: There appears to be more beneath the surface. /
+M01C_018 M01C dialogue
+Let's help them. /
+  variant2: Let's => We should
+  variant3: Let us offer our assistance. /
+M01C_019 M01C dialogue
+You'll regret it. /
+  variant2: You're going to regret this. /
+  variant3: You will come to regret that. /
+M01C_01A M01C dialogue
+Who's Lean? /
+  variant2: Who is this Lean? /
+  variant3: Who might Lean be? /
+M01C_01B M01C dialogue
+What?! That girl? /
+  variant2: What? That young woman? /
+  variant3: What? That girl is Lean? /
+  variant4:  => little
+M01C_01C M01C dialogue
+A deadly assassin, famous throughout the western countries. ...Who'd have thought it was that girl? /
+  variant2: ...Who'd have thought it => ...I never imagined she; that girl? => so young.
+  variant3: ...Who'd => ...I would never; thought it was => expected; girl? => girl.
+  variant4:  => little
+M01C_01D M01C dialogue
+Let's do that. /
+  variant2: Yes, let's. /
+  variant3: Let us do so. /
+M01C_01E M01C dialogue
+I've got a feeling we should leave this alone... /
+  variant2: Something tells me we'd better not... /
+  variant3: I have a feeling it would be wiser to refrain... /
+M01C_01F M01C dialogue
+Hey! Lean, the Shadow Needle! Your pursuers are after you! /
+  variant2: Hey! => Listen!
+  variant3: Hey! => Over here!
+M01C_020 M01C dialogue
+Blast! What was that trap?! /
+  variant2: Blast! => Honestly!
+  variant3: Blast! => ;  => on earth
+M01C_021 M01C dialogue
+Looks designed to stop fellow professionals. Quite elaborate. /
+  variant2: It seems meant to deal with other assassins. Quite elaborate. /
+  variant3: It appears intended as a defense against fellow assassins. Quite elaborate. /
+M01C_022 M01C dialogue
+We'd have got here sooner without those traps. /
+  variant2: We could have arrived sooner if not for the traps. /
+  variant3: We would have arrived earlier had it not been for those traps. /
+M01C_023 M01C dialogue
+Whoa! An assassin who controls spirits! /
+  variant2: Whoa! => What?!
+  variant3: Whoa! => Incredible!
+M01C_024 M01C dialogue
+Where will you go now? /
+M01C_025 M01C dialogue
+We're from Oran. Let's meet again when we get back. /
+  variant2: We're from Oran. I hope we'll see you when we return. /
+  variant3: We're from Oran. Let us meet again upon our return. /
+M01C_026 M01C dialogue
+You're either completely sheltered or a total fool... /
+  variant2: You're either terribly naive or incredibly foolish... /
+  variant3: You are either wholly ignorant of the world or remarkably foolish... /
+M01C_027 M01C dialogue
+Shadow Blade had a Wind Spirit Stone. /
+  variant2: had => was carrying
+  variant3: We found a Wind Spirit Stone on Shadow Blade. /
+M01C_028 M01C dialogue
+I'm tired. Let's head straight back to the inn and sleep. /
+  variant2: head straight => go; sleep. => turn in.
+  variant3: I'm tired. We should return to the inn and retire for the night. /
+M01C_029 M01C dialogue
+That's odd. They were supposed to be waiting here. /
+  variant2: That's odd. => How strange.
+  variant3: That's odd. => That is unusual.
+M01C_02A M01C dialogue
+Anyway, let's hurry to the abandoned house. /
+  variant2: let's hurry => we should get; house. => house quickly.
+  variant3: let's => let us
+M01C_02B M01C dialogue
+What was that just now? /
+  variant2: What on earth was that? /
+  variant3: What exactly just happened? /
+M01C_02C M01C dialogue
+Looks like a trap meant to kill us. /
+  variant2: It seems to be a trap for us. /
+  variant3: It appears to be a trap intended to defeat us. /
+M01C_02D M01C dialogue
+Were we tricked? /
+  variant2: Have we been deceived? /
+  variant3: Could we have been deceived? /
+M01C_02E M01C dialogue
+We'll find out inside. /
+  variant2: Let's go in and find out. /
+  variant3: We will know once we enter. /
+M01C_02F M01C dialogue
+What is it? /
+  variant2: What's going on? /
+  variant3: it? => the matter?
+M01C_030 M01C dialogue
+You two?! /
+  variant2: It's you?! /
+  variant3: The two of you?! /
+M01C_031 M01C dialogue
+No! We're not pursuers from Drecknoor! /
+  variant2: No! We weren't sent after you from Drecknoor! /
+  variant3: We're => We are; pursuers => agents pursuing you
+M01C_032 M01C dialogue
+Who ever heard of a priest being an assassin? /
+  variant2: What sort of priest would be an assassin? /
+  variant3: Where would you find a priest who works as an assassin? /
+M01C_033 M01C dialogue
+Whoa! What is it?! /
+  variant2: Eek! What was that?! /
+  variant3: Ah! What is happening?! /
+M01C_034 M01C dialogue
+What's that thing? /
+  variant2: What is that? /
+  variant3: What might that creature be? /
+M01C_035 M01C dialogue
+Hey... What in the world...? /
+  variant2: Hey... => Listen...
+  variant3: Hey... => Excuse me...
+M01C_036 M01C dialogue
+Who are you?! Show yourself! /
+  variant2: Who are you?! Come out where we can see you! /
+  variant3: Show => Reveal
+M01C_037 M01C dialogue
+Then let's ask the people downstairs about those two. /
+  variant2: Then we should ask downstairs about them. /
+  variant3: let's => let us; downstairs => on the ground floor
+M01D_000 M01D dialogue
+No, we're just passing through. /
+  variant2: No, we're in the middle of a journey. /
+  variant3: No, we're just => No. We are merely travelers
+M01D_001 M01D dialogue
+Undead that powerful? What sort of cemetery is this? /
+  variant2: sort => kind; cemetery is this? => graveyard could it be?
+  variant3: cemetery => burial ground; this? => it?
+M01D_002 M01D dialogue
+What? Palmar's grave is there? /
+  variant2: What? Is Palmar buried there? /
+  variant3: What? Does it contain Palmar's tomb? /
+M01D_003 M01D dialogue
+That's a surprise. Who would have thought Palmar the Freeman was buried here? /
+  variant2: That's a surprise. => How surprising.
+  variant3: That's a surprise. => That is unexpected.
+M01D_004 M01D dialogue
+Why don't we go? Palmar may have something to tell us. /
+  variant2: Why don't => Shall; go? => have a look?
+  variant3: Why don't we go? => Would you like to investigate?
+M01D_005 M01D dialogue
+I agree. We are going to borrow Palmar's secret treasure, after all. / It might be good to pay our respects in person. /
+  variant2: I agree. => Yes, let's.
+  variant3: agree. => concur.
+M01D_006 M01D dialogue
+That's... /
+M01D_007 M01D dialogue
+Palmar the Freeman! You're Palmar, aren't you?! /
+M01D_008 M01D dialogue
+W-what are these things?! /
+  variant2: Wh-what are they?! /
+  variant3: What are these creatures?! /
+M01D_009 M01D dialogue
+Keep your wits about you! They'll possess you! /
+  variant2: Stay strong! They'll possess you! /
+  variant3: your wits about you! => control of yourself!
+M01D_00A M01D dialogue
+Ugh... I can't hold on... /
+  variant2: hold on... => resist...
+  variant3: Ugh... I cannot withstand it... /
+M01D_00B M01D dialogue
+Stop it...! /
+  variant2: Please stop...! /
+  variant3: Stop, I beg you...! /
+M01D_00C M01D dialogue
+Aah... /
+M01D_00D M01D dialogue
+[c19:00]... Hurry... Run... /
+  variant2: [c19:00]... Quickly... Get away... /
+  variant3: Run... => You must flee...
+M01D_00E M01D dialogue
+I can't go on... Call... for help... /
+  variant2: go on... => make it...
+  variant3: can't go on... => cannot continue...
+M01D_00F M01D dialogue
+Let's move it anyway. If we all work together, we should manage. /
+  variant2: Let's move it anyway. => We should try moving it.
+  variant3: Let's => Let us attempt to; it anyway. => it.
+M01D_010 M01D dialogue
+Heave-ho! /
+M01D_011 M01D dialogue
+I told you, no. It's dangerous to go alone. /
+  variant2: It's dangerous to go => You shouldn't move around
+  variant3: It's => It is; go alone. => act on your own.
+M01D_012 M01D dialogue
+So the Specters are down here. /
+  variant2: The Specters are below us, then. /
+  variant3: Descending here will bring us to the Specters. /
+M01D_013 M01D dialogue
+Hold on. I can hear voices. /
+  variant2: Hold on. => Wait a moment.
+  variant3: Hold on. => One moment, please.
+M01D_014 M01D dialogue
+...Something feels off. /
+  variant2: ...The atmosphere feels strange. /
+  variant3: ...There is something unusual about the atmosphere. /
+M01D_015 M01D dialogue
+Leaving aside whether having a road would be good, what's all this about packed lunches and holidays? /
+  variant2: what's all this about packed => what do; holidays? => time off have to do with it?
+  variant3: what's all this about packed lunches => what is the relevance of meals; holidays? => leave?
+M01D_016 M01D dialogue
+Wait! Why have you awakened now, after all this time? /
+  variant2: Wait! => Hold on!
+  variant3: Wait! => Please wait!
+M01D_017 M01D dialogue
+What? Who did it? /
+  variant2: What? By whom? /
+  variant3: Pardon? Who was responsible? /
+M01D_018 M01D dialogue
+Who woke Palmar and the freemen? /
+  variant2: Who awakened Palmar and his companions? /
+  variant3: woke => was responsible for awakening
+M01D_019 M01D dialogue
+They don't seem very reliable, but let's ask them to help. /
+  variant2: let's ask them to help. => perhaps they could help us.
+  variant3: let's ask them to help. => perhaps we should enlist their aid.
+M01D_01A M01D dialogue
+Still going on about the road?! /
+  variant2: You're still fixated on the road?! /
+  variant3: Are you still preoccupied with the road?! /
+M01D_01B M01D dialogue
+I hear you've accepted another job? /
+M01D_01C M01D dialogue
+Oh, right. We must thank you too... /
+  variant2: right. => yes.
+  variant3: Oh, right. => Ah, of course.
+M01D_01D M01D dialogue
+Hope we meet again. /
+  variant2: It would be nice to see you again. /
+  variant3: Hope => I hope;  => shall
+M01D_01E M01D dialogue
+We have to save our friends, quickly... /
+M01D_01F M01D dialogue
+Hey, we forgot our payment! /
+  variant2: Wait, we've forgotten to collect our reward. /
+  variant3: We have forgotten to collect our payment. /
+M01D_021 M01D dialogue
+We have to defeat Gesena... /
+M01E_000 M01E dialogue
+A giant... Did it come from Dudent? /
+  variant2: A giant... I wonder if it came from Dudent. /
+  variant3: Did => Might;  => have
+M01E_001 M01E dialogue
+Well, time for a bath. /
+  variant2: Now, let's have a bath. /
+  variant3: Well, shall we take a bath? /
+M01E_002 M01E dialogue
+At last, I can wash my hair. /
+M01E_007 M01E dialogue
+Why did a demon come out of here? /
+  variant2: How did a demon turn up in a place like this? /
+  variant3: Why would a demon emerge from such a place? /
+M01E_008 M01E dialogue
+What happened? There seemed to be some sort of commotion... /
+  variant2: What happened? => What's the matter?
+  variant3:  => has
+M01E_009 M01E dialogue
+Even if you ask us to do that... /
+M01E_00A M01E dialogue
+Can we leave it alone? Demons could come back through this hole and attack the town. /
+  variant2: Demons could come => They might follow the passage; through this hole => 
+  variant3: come back => travel; hole and => opening to
+M01E_00B M01E dialogue
+Right. Let's at least find out why. /
+  variant2: Yes. We should at least investigate the cause. /
+  variant3: Agreed. We should at least determine the cause. /
+M01E_00C M01E dialogue
+Hey, that's the wrong way. /
+  variant2: Listen, it's not that way. /
+  variant3: Excuse me, that is not the right direction. /
+M01E_00D M01E dialogue
+H-hey! There are dwarves with the demons...! /
+  variant2: L-look! Dwarves and demons are together...! /
+  variant3: Look! Dwarves are in the company of demons...! /
+M01E_00E M01E dialogue
+What's going on here? /
+  variant2: What in the world is happening? /
+  variant3: What exactly is happening here? /
+M01E_00F M01E dialogue
+Why on earth? When did things become like this...? /
+  variant2: Why on earth? => But why?
+  variant3: Why on earth? => How did this happen?
+M01E_010 M01E dialogue
+Didn't you object? /
+  variant2: object? => try to stop it?
+  variant3: Did you not oppose this? /
+M01E_011 M01E dialogue
+Why? Because you stood up to the demons? /
+  variant2: Why? Was it because you opposed the demons? /
+  variant3: Why? Was it for defying the demons? /
+M01E_012 M01E dialogue
+Huh? Your wife Teem really is alive... /
+  variant2: Huh? => Oh?
+  variant3: Huh? => What is this?
+M01E_013 M01E dialogue
+Why have you allied yourself with demons? /
+M01E_014 M01E dialogue
+Even so, to let them order the dwarves around... /
+M01E_015 M01E dialogue
+A debt? What debt? /
+M01E_016 M01E dialogue
+Let us talk to Darim in there. /
+  variant2: We'd like to speak to Darim inside. /
+  variant3: Please allow us to speak with Darim. /
+M01E_017 M01E dialogue
+Come on, we're only going to talk. /
+  variant2: Surely it's all right just to talk. /
+  variant3: There should be no harm in a conversation. /
+M01E_018 M01E dialogue
+You're Darim? /
+  variant2: Are you Darim? /
+  variant3: Might you be Darim? /
+M01E_019 M01E dialogue
+We hear you've said that Chief Godo sold his soul to the demons. /
+  variant2:  => has; the => 
+  variant3: sold => has entered the demons' service at the cost of; soul to the demons. => soul.
+M01E_01A M01E dialogue
+They brought her back to life? /
+M01E_01B M01E dialogue
+Was this where the accident happened? The earth has collapsed here. /
+  variant2: Was => I wonder if; where => was; happened? => site.
+  variant3: Was => Could; where => be; accident happened? => site of the accident?
+M01E_01C M01E dialogue
+Hey, I can see through the rubble. It looks as if the passage continues. /
+  variant2: Hey, I can see through => Oh, there's a gap in
+  variant3: Hey, => ; through => beyond; rubble. => fallen earth.
+M01E_01D M01E dialogue
+Let's clear the rubble. /
+  variant2: We should move the rubble aside. /
+  variant3: Let us remove the fallen earth. /
+M01E_01E M01E dialogue
+Are these underground ruins? /
+  variant2: Could this be an underground ruin? /
+  variant3: Is this an ancient subterranean ruin? /
+M01E_01F M01E dialogue
+There's a magic circle. Something was sealed here, but the seal's broken. /
+  variant2: seal's broken. => seal has come undone.
+  variant3: seal's broken. => seal has been released.

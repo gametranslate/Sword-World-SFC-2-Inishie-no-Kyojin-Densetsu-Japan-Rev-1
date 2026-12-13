@@ -1,0 +1,3 @@
+id	en_old	en_new	reason
+U03B4B2	Background[c03:0E11]	Background[c03:1011]	Align Background description with its heading; skip-Background Money uses native slot 8. ok:tokens
+U03AF84	[c03:0E16]Money[c03:0F18]Create[c03:1818][c05:02]Help[c05:00]	[c03:0E14]Money[c03:0F18]Create[c03:1818][c05:02]Help[c05:00]	Align Background description with its heading; skip-Background Money uses native slot 8. ok:tokens

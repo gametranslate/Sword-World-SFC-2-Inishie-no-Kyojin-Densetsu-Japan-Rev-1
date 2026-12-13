@@ -1,0 +1,541 @@
+U021EDF UI_04 shop
+J ガメルを手に入れた。[c0E:0001] /
+E Gamel obtained.[c0E:0001] /
+U021F26 UI_04 shop
+J ガメルをわたした。 / [c0E:0001]
+E Gamel handed over. / [c0E:0001]
+U0230F2 UI_04 menu
+J マップコントロール シナリオコントロール スプライトルック セリフチェック ミュージックチェンジ
+E Map Control Scenario Control Sprite Viewer Dialogue Test Music Select
+U02322F UI_04 menu
+J マップコントロール[c0E:0100] / MAP=[c06:A407000203] / X =[c06:E605000103] Y =[c06:E805000103] / CHR / X =[c06:9006000103] Y =[c06:9206000103] / BG1 OFF ON / BG2 OFF ON / SUB1 OFF ON / SUB2 OFF ON [c0E:0180][c05:02]説明[c05:00][c0E:0100]
+E Map Control[c0E:0100] / MAP=[c06:A407000203] / X =[c06:E605000103] Y =[c06:E805000103] / CHR / X =[c06:9006000103] Y =[c06:9206000103] / BG1 OFF ON / BG2 OFF ON / SUB1 OFF ON / SUB2 OFF ON [c0E:0180][c05:02]Help[c05:00][c0E:0100]
+U023449 UI_04 menu
+J マ゚ップ座標変更中の説明[c05:00] / 「L」キー 押しながら移動キーで 1画面づつスクロールします / 「SELECT」キー ウィンドウとスプライトの 表示を切り換えます
+E Map Coordinate Controls[c05:00] / L Button Hold L and press a direction to scroll one screen at a time. / SELECT Button Toggle the display of windows and sprites.
+U02378E UI_04 menu
+J シナリオコントロール[c0E:0100] / シナリオナンバー [c06:4E06000104] シナリオフラグ クリアーフラグ
+E Scenario Control[c0E:0100] / Scenario No. [c06:4E06000104] Scenario Flags Completion Flags
+U023830 UI_04 menu
+J シナリオナンバー [c06:0000000104][c05:00]
+E Scenario No. [c06:0000000104][c05:00]
+U0238AF UI_04 menu
+J シナリオフラグ[c05:00]
+E Scenario Flags[c05:00]
+U023950 UI_04 menu
+J クリアーフラグ[c05:00]
+E Completion Flags[c05:00]
+U023AC4 UI_04 menu
+J スプライトルック[c0E:0100] / 0〜255 / 256〜511 / 0 1 2 3 4 5 6 7 / 0 / 1 / 2 / 3 / 4 / 5 / 6 / 7
+E Sprite Viewer[c0E:0100] / 0-255 / 256-511 / 0 1 2 3 4 5 6 7 / 0 / 1 / 2 / 3 / 4 / 5 / 6 / 7
+U023BE3 UI_04 menu
+J セリフチェック[c0E:0100] / セリフナンバー [c06:0000000202] / セリフカウント [c06:0200000202] / セリフインクリメント
+E Dialogue Test[c0E:0100] / Message No. [c06:0000000202] / Message Count [c06:0200000202] / Auto-Increment
+U023C9C UI_04 menu
+J セリフナンバー [c06:0000000202][c05:00]
+E Message No. [c06:0000000202][c05:00]
+U023CFF UI_04 menu
+J セリフカウント [c06:0200000202][c05:00]
+E Message Count [c06:0200000202][c05:00]
+U023E0B UI_04 menu
+J ミュージックチェンジ[c0E:0100] / ミュージックナンバー [c06:961E000103]
+E Music Select[c0E:0100] / Track No. [c06:961E000103]
+U023E8D UI_04 menu
+J ミュージックナンバー [c06:0000000103][c05:00]
+E Track No. [c06:0000000103][c05:00]
+U02400C UI_04 menu
+J 誰がレベルアップしますか?
+E Who will level up?
+U024048 UI_04 menu
+J レベルアップできません![c05:00]
+E Cannot level up![c05:00]
+U024125 UI_04 menu
+J 技能レベルを上げる 能力値を上げる
+E Raise a Skill Raise an Ability
+U024596 UI_04 menu
+J 器用度[c0E:0100][c06:E605000103][c06:EC05000200] [c0E:0180]敏捷度[c0E:0100][c06:E705000103][c06:EC05000200] [c0E:0180]知 力[c0E:0100][c06:E805000103][c06:EC05000200] [c0E:0180]筋 力[c0E:0100][c06:E905000103][c06:EC05000200] [c0E:0180]生命力[c0E:0100][c06:EA05000103][c06:EE05000200] [c0E:0180]精神力[c0E:0100][c06:EB05000103][c06:EE05000200][c0E:0180] / 経験点
+E Dex[c0E:0100][c06:E605000103][c06:EC05000200] [c0E:0180]Agi[c0E:0100][c06:E705000103][c06:EC05000200] [c0E:0180]Int[c0E:0100][c06:E805000103][c06:EC05000200] [c0E:0180]Str[c0E:0100][c06:E905000103][c06:EC05000200] [c0E:0180]Vit[c0E:0100][c06:EA05000103][c06:EE05000200] [c0E:0180]Spr[c0E:0100][c06:EB05000103][c06:EE05000200][c0E:0180] / XP
+U0246F2 UI_04 menu
+J どのレベルを上げますか?[c09:010706060001]
+E Which skill will you raise?[c09:020801102021]
+U0249AC UI_04 menu
+J 技能を レベル[c06:E605000140]に上げますか?
+E skill: Raise to level [c06:E605000140]?
+U0249F6 UI_04 menu
+J ファイター
+E Fighter
+U024A01 UI_04 menu
+J シーフ
+E Thief
+U024A08 UI_04 menu
+J レンジャー
+E Ranger
+U024A15 UI_04 menu
+J セージ
+E Sage
+U024A1E UI_04 menu
+J バード
+E Bard
+U024A29 UI_04 menu
+J ソーサラー
+E Sorcerer
+U024A34 UI_04 menu
+J シャーマン
+E Shaman
+U024A3F UI_04 menu
+J プリースト
+E Priest
+U024A8D UI_04 menu
+J 技能の レベルは最高です![c05:00]
+E skill is at maximum level![c05:00]
+U024AF1 UI_04 menu
+J 値は最高です![c05:00]
+E is at its maximum![c05:00]
+U024B30 UI_04 menu
+J 経験点がたりません![c05:00]
+E Not enough XP![c05:00]
+U024B90 UI_04 menu
+J に上げますか?
+E : raise to this value?
+U024BBF UI_04 menu
+J 器用度
+E Dexterity
+U024BC8 UI_04 menu
+J 敏捷度
+E Agility
+U024BD9 UI_04 menu
+J 生命力
+E Vitality
+U024BE0 UI_04 menu
+J 精神力
+E Spirit
+U024C62 UI_04 menu
+J どの能力値を上げますか?[c09:010706060001]
+E Which ability will you raise?[c09:020801102021]
+U024EC6 UI_04 menu
+J 呪歌を選択してください[c09:010706060001][c09:080701102001][c00:0009070E1002000000][c01:00] / /
+E Choose a song.[c09:010706060001][c09:080701102001][c00:0009070E1002000000][c01:00] / /
+U024FD3 UI_04 menu
+J 信仰神を選択してください[c09:010706060001][c09:080701102001][c00:0009070E1002000000][c01:00] / ファリス マイリー ラーダ チャ・ザ マーファ
+E Choose a deity.[c09:010706060001][c09:080701102001][c00:0009070E1002000000][c01:00] / Falis Myrii Rada Cha Za Marfa
+U0250B2 UI_04 menu
+J 話をする 装備を買う 装備を売る
+E Talk Buy Equipment Sell Equipment
+U025123 UI_04 menu
+J 誰の装備を買いますか?
+E Buy equipment for whom?
+U0251BE UI_04 menu
+J 武器を買う タテを買う ヨロイを買う
+E Buy Weapon Buy Shield Buy Armor
+U02525A UI_04 menu
+J 片手剣 / 両手剣 / オノ / ヤリ / 打撃武器 / 弓 / 矢
+E / 1H Sword / 2H Sword / Axe / Spear / Blunt / Bow / Arrows
+U025336 UI_04 menu
+J 持物がいっぱいです![c05:00]
+E Inventory full![c05:00]
+U025390 UI_04 menu
+J 装備できません![c05:00]
+E Cannot equip this![c05:00]
+U0253F4 UI_04 menu
+J 片手剣
+E 1H Swords
+U025420 UI_04 menu
+J 両手剣
+E 2H Swords
+U0254A0 UI_04 menu
+J 打撃武器
+E Blunt Weapons
+U025542 UI_04 menu
+J ヨロイ
+E Armor
+U0257A7 UI_04 menu
+J 必要筋力
+E Strength Req.
+U0258DD UI_04 menu
+J 買いますか?
+E Buy it?
+U02593C UI_04 menu
+J 装備しますか?
+E Equip it?
+U025A8D UI_04 menu
+J 個の装備があります 何を売りますか?[c00:000020010100004000][c01:00] / [c09:00200F602001]
+E pieces of equipment. Sell which one?[c00:000020010100004000][c01:00] / [c09:00200F602001]
+U025AE0 UI_04 menu
+J 売りますか?
+E Sell it?
+U025B01 UI_04 menu
+J 売る装備がありません![c05:00]
+E No equipment to sell![c05:00]
+U025C76 UI_04 menu
+J 話をする 宿泊する レベルを上げる
+E Talk / Stay the Night / Level Up
+U025D16 UI_04 shop
+J 技能バランスの良いパーティを組むと、 冒険がやりやすくなると思うよ。 /
+E Adventuring is easier with a party whose skills complement each other. /
+U025D64 UI_04 shop
+J 人から聞いた情報は ちゃんと覚えておいたほうがいいぞ。 /
+E Remember what people tell you. That information could be useful. /
+U025DA2 UI_04 shop
+J 泊まりかい。 ひとばん眠ったら 精神的に楽になるよ。 /
+E Staying the night? A good night's sleep will refresh your mind. /
+U025DDB UI_04 shop
+J あれこれと技能レベルを上げずに、 個人の役わりをはっきりさせたほうが いいと思うよ。 /
+E Don't spread everyone's skills too thin. I think it helps to give each person a clear role in the party. /
+U025E3A UI_04 shop
+J 技能レベルが高くなるほど、 次のレベルに上がるには 多くの経験点が必要になるよ。 /
+E The higher a skill gets, the more XP you'll need to reach the next level. /
+U025F9A UI_04 menu
+J 宿泊しますか?
+E Stay the night?
+U025FBB UI_04 menu
+J もう一泊しますか?
+E Stay another night?
+U026075 UI_04 menu
+J 生命力は[c06:A71E000140]点回復した 精神力は完全に回復した
+E Recovered [c06:A71E000140] HP. MP fully restored.
+U0260A8 UI_04 menu
+J 生命力は完全に回復した 精神力は完全に回復した
+E HP fully restored. MP fully restored.
+U0260D9 UI_04 menu
+J 生命力は回復しなかった 精神力は完全に回復した
+E No HP recovered. MP fully restored.
+U0262EE UI_04 menu
+J 所持金がたりません[c05:00]
+E Not enough money.[c05:00]
+U031FA2 UI_06 menu
+J 生命抵抗
+E Physical Resist
+U031FAB UI_06 menu
+J 精神抵抗
+E Mental Resist
+U031FB4 UI_06 menu
+J 魔法発動
+E Spellcasting
+U031FBD UI_06 menu
+J 生死判定
+E Death Check
+U031FCB UI_06 menu
+J 能力値
+E Ability
+U031FD2 UI_06 menu
+J ロール
+E Roll
+U031FF6 UI_06 menu
+J レベル 敏捷度 攻撃回数 攻撃力 打撃点 回避力 防御点 生命点 精神点 生命抵抗 精神抵抗 [c0E:0100] /
+E Level Agility Attacks Accuracy Damage Evasion Armor HP MP Phys. Resist Mental Resist [c0E:0100] /
+U0389E7 UI_07 unused?
+J 庶纈香 / [c00:010202020203048580]潤[c06:8082EC8981]
+E 庶纈香 / [c00:010202020203048580]潤[c06:8082EC8981]
+U03A47C UI_07 menu
+J キキタイ
+E Kikitai
+U03A486 UI_07 menu
+J デバグ
+E Debug
+U03A494 UI_07 menu
+J ディ−ン
+E Dean
+U03A4CF UI_07 menu
+J 名前を入力してください。[c01:01] / ア イ ウ エ オ ワ ヲ ン ヴ ー カ キ ク ケ コ ガ ギ グ ゲ ゴ サ シ ス セ ソ ザ ジ ズ ゼ ゾ タ チ ツ テ ト ダ ヂ ヅ デ ド ナ ニ ヌ ネ ノ バ ビ ブ ベ ボ ハ ヒ フ ヘ ホ パ ピ プ ペ ポ マ ミ ム メ モ ァ ィ ゥ ェ ォ ヤ ユ ヨ ・ . ャ ュ ョ ッ ラ リ ル レ ロ END[c00:011602080203002000][c01:01] / [c01:01] /
+E / Enter a name (5 letters):[c01:01] / / A / B / C / D / E / F / G / H / I / J / K / L / M / N / O / P / Q / R / S / T / U / V / W / X / Y / Z / a / b / c / d / e / f / g / h / i / j / k / l / m / n / o / p / q / r / s / t / u / v / w / x / y / z / 0 / 1 / 2 / 3 / 4 / 5 / 6 / 7 / 8 / 9 / / . / , / - / ! / ? / ' / " / ( / ) / : / ; / + / * / / / = / @ / # / $ / % / & / _ / | / END[c00:011602080203002000][c01:01] / [c01:01] /
+U03A6A1 UI_07 menu
+J ア イ ウ エ オ ワ ヲ ン ヴ− カ キ ク ケ コ ガギグゲゴ サ シ ス セ ソ ザジズゼゾ タ チ ツ テ ト ダヂヅデド ナ ニ ヌ ネ ノ バビブベボ ハ ヒ フ ヘ ホ パピプペポ マ ミ ム メ モ ァ ィ ゥ ェ ォ ヤ ユ ヨ ・ . ャ ュ ョ ッ ラ リ ル レ ロ
+E A B C D E F G H I J K L M N O P Q R S T U V W X Y Z a b c d e f g h i j k l m n o p q r s t u v w x y z 0 1 2 3 4 5 6 7 8 9 . , - ! ? ' " ( ) : ; + * / = @ # $ % & _ |
+U03AA54 UI_07 menu
+J 性別を選択してください。[c01:01] / 男性 女性
+E / Choose a gender.[c01:01] / Male / Female
+U03AA9B UI_07 menu
+J 種族を選択してください。[c01:01] / / [c05:02]説明[c05:00] / /人間育ち /エルフ育ち /
+E / Choose a race.[c01:01] / / [c05:02]Help[c05:00] / / Human-raised / Elf-raised /
+U03AB2A UI_07 menu
+J ハーフエルフ
+E Half-Elf
+U03AB66 UI_07 menu
+J =説明=[c05:00]
+E = Help =[c05:00]
+U03AB80 UI_07 menu
+J 人間: 平均的な能力を持ち、すべての 技能を修得する事ができる。
+E Human: Balanced abilities. Can learn every skill.
+U03ABCC UI_07 menu
+J エルフ: 魔法に長けた種族だが、その反 面、体力的におとる。プリース ト技能は修得できない。
+E Elf: Gifted at magic, but physically weak. Cannot learn Priest skills.
+U03AC37 UI_07 menu
+J ドワーフ: 強じんな肉体と精神力を持つ。 ソーサラーとシャーマン技能は 修得する事ができない。
+E Dwarf: Strong in body and spirit. Cannot learn Sorcerer or Shaman skills.
+U03ACA4 UI_07 menu
+J グラスランナー: すばやく、手先の器用な種族。 魔法を使う技能は修得する事が できない。
+E Grassrunner: Quick and dexterous. Cannot learn spellcasting skills.
+U03AD0B UI_07 menu
+J ハーフエルフ: 人間とエルフの中間的な能力を 持つ。育ちによって修得できる 技能が変わる。
+E Half-Elf: Abilities fall between humans and elves. Available skills depend on upbringing.
+U03AD82 UI_07 menu
+J 能力値を作成します。[c01:01] / オート マニュアル [c05:02]説明[c05:00]
+E / Generate ability scores.[c01:01] / Automatic Manual [c05:02]Help[c05:00]
+U03ADC8 UI_07 menu
+J オート: 能力値や生まれ、所持金などの ロールは自動で行なう。
+E Automatic: Automatically rolls your abilities, background, starting money, and more.
+U03AE10 UI_07 menu
+J マニュアル: キャラクター作成に必要なロー ルは、全てプレイヤーが行う。
+E Manual: You make every roll required to create your character.
+U03AE62 UI_07 menu
+J 能力値の作成 オートモード
+E Ability Scores: Automatic
+U03AE82 UI_07 menu
+J 能力値の作成 マニュアルモード
+E Ability Scores: Manual
+U03AF47 UI_07 menu
+J 器用度 / 敏捷度 / 知力 / 筋力 / 生命力 / 精神力 /
+E Dexterity / Agility / Intelligence / Strength / Vitality / Spirit /
+U03AF7A UI_07 menu
+J 生まれ / 所持金 / 作成 / [c05:02]説明[c05:00]
+E Background / Money / Create / [c05:02]Help[c05:00]
+U03AFB1 UI_07 menu
+J ロール: ダイスの目が?マークの時、A ボタンを押している長さでロー ルのいきおいが変わる。
+E Rolling: When the dice show question marks, the time you hold A determines how hard you roll.
+U03B01E UI_07 menu
+J 副能力値: A〜Hまでの副能力値は、種族 によって特性が異なり、ロール 後、自動的に算出される。
+E Base Scores: A-H vary according to your race. They are calculated automatically after you roll.
+U03B089 UI_07 menu
+J 人間:[c0E:0100] / A:2D / B:2D / C:2D / D:2D / E:2D / F:2D / G:2D / H:2D[c0E:0180]
+E Human:[c0E:0180] / A:2D / B:2D / C:2D / D:2D / E:2D / F:2D / G:2D / H:2D[c0E:0180]
+U03B0F1 UI_07 menu
+J エルフ:[c0E:0100] / A:1D+6 / B:1D+6 / C:1D+6 / D:1D+6 / E:1D / F:1D/2 / G:1D+4 / H:1D+6[c0E:0180]
+E Elf:[c0E:0180] / A:1D+6 / B:1D+6 / C:1D+6 / D:1D+6 / E:1D / F:1D/2 / G:1D+4 / H:1D+6[c0E:0180]
+U03B177 UI_07 menu
+J ドワーフ:[c0E:0100] / A:2D+6 / B:1D/2 / C:1D+4 / D:1D / E:1D+4 / F:1D+6 / G:2D+4 / H:2D+4[c0E:0180]
+E Dwarf:[c0E:0180] / A:2D+6 / B:1D/2 / C:1D+4 / D:1D / E:1D+4 / F:1D+6 / G:2D+4 / H:2D+4[c0E:0180]
+U03B201 UI_07 menu
+J グラスランナー:[c0E:0100] / A:1D+6 / B:2D+4 / C:1D+6 / D:1D / E:1D/2 / F:1D/2 / G:2D+6 / H:2D+4[c0E:0180]
+E Grassrunner:[c0E:0180] / A:1D+6 / B:2D+4 / C:1D+6 / D:1D / E:1D/2 / F:1D/2 / G:2D+6 / H:2D+4[c0E:0180]
+U03B291 UI_07 menu
+J ハーフエルフ:[c0E:0100] / A:1D+4 / B:1D+6 / C:1D+4 / D:1D+6 / E:1D+2 / F:1D+2 / G:1D+4 / H:2D[c0E:0180]
+E Half-Elf:[c0E:0180] / A:1D+4 / B:1D+6 / C:1D+4 / D:1D+6 / E:1D+2 / F:1D+2 / G:1D+4 / H:2D[c0E:0180]
+U03B444 UI_07 menu
+J 器用度 敏捷度 知力 筋力 生命力 精神力 / 所持金 経験点 / 保有技能 / よろしいですか? / はい いいえ /
+E / Dexterity Agility Intelligence Strength Vitality Spirit / Money XP / Skills / Is this all right? / Yes / No /
+U03B4B2 UI_07 menu
+J 生まれ /
+E Background /
+U03B4EF UI_07 menu
+J 一般市民
+E Commoner
+U03B4F8 UI_07 menu
+J 商人/学者
+E Merchant / Scholar
+U03B50D UI_07 menu
+J 呪い師
+E Witch Doctor
+U03B514 UI_07 menu
+J 騎士/貴族
+E Knight / Noble
+U03B594 UI_07 menu
+J な し
+E None
+U03B5A4 UI_07 menu
+J ファイター 1
+E Fighter 1
+U03B5B4 UI_07 menu
+J シーフ 1
+E Thief 1
+U03B5C4 UI_07 menu
+J レンジャー 1
+E Ranger 1
+U03B5D6 UI_07 menu
+J セージ 1
+E Sage 1
+U03B5E8 UI_07 menu
+J バード 1
+E Bard 1
+U03B5FC UI_07 menu
+J ソーサラー 1
+E Sorcerer 1
+U03B60C UI_07 menu
+J シャーマン 1
+E Shaman 1
+U03B61C UI_07 menu
+J プリースト 1
+E Priest 1
+U03B64B UI_07 menu
+J 技能を上げてください。[c01:01] / [c0E:0100]ファイター シーフ レンジャー セージ バード ソーサラー シャーマン プリースト [c0E:0180] / [c05:02]説明[c05:00] / [c0E:0100][c06:5E1E000201][c0E:0180] /
+E / Raise your skills.[c01:01] / [c0E:0180]Fighter Thief Ranger Sage Bard Sorcerer Shaman Priest [c0E:0180] / [c05:02]Help[c05:00] / [c0E:0180][c06:5E1E000225][c0E:0180] /
+U03B72C UI_07 menu
+J ファイター: 筋力値までの武器や防具を装備 できる。 制約はない。
+E Fighter: Can equip weapons and armor up to your Strength score. No restrictions.
+U03B779 UI_07 menu
+J シーフ: 鍵開けやワナの解除が得意。 あまり重い武器や防具は装備で きない。
+E Thief: Skilled at picking locks and disarming traps. Cannot use heavy weapons or armor.
+U03B7D0 UI_07 menu
+J レンジャー: 野外活動のための技能。 飛び道具をあつかう。飛び道具 以外の重装備はできない。
+E Ranger: Skilled at wilderness activities and ranged weapons. Heavy gear is restricted, except ranged weapons.
+U03B83B UI_07 menu
+J セージ: すべての学問に対する総合的な 理解や知識がある。 制約はない。
+E Sage: Broad knowledge and understanding of all fields of study. No restrictions.
+U03B890 UI_07 menu
+J バード: 楽器の演奏や歌唱、見知らぬ土 地の情報力がある。楽器を装備 すれば呪歌が歌える。
+E Bard: Skilled in music, song, and local lore. Equip an instrument to perform magical songs.
+U03B8FB UI_07 menu
+J ソーサラー: 古代語魔法が使える。呪文を唱 えるにはメイジスタッフを装備 していなければならない。
+E Sorcerer: Casts ancient-language magic. Requires an equipped Mage Staff.
+U03B96A UI_07 menu
+J シャーマン: 精霊魔法が使える。 両手がふさがっていると呪文を 唱えられない。
+E Shaman: Casts spirit magic. Cannot cast with both hands occupied.
+U03B9C5 UI_07 menu
+J プリースト: 神聖魔法が使える。 制約はない。
+E Priest: Casts divine magic. No restrictions.
+U03BAB7 UI_07 menu
+J 信仰神を選択してください。[c01:01] / [c0E:0100]ファリス マイリー ラーダ チャ・ザ マーファ [c0E:0180] / [c05:02]説明[c05:00]
+E / Choose a deity.[c01:01] / [c0E:0180]Falis Myrii Rada Cha Za Marfa [c0E:0180] / [c05:02]Help[c05:00]
+U03BB3A UI_07 menu
+J ファリス: 至高神。 秩序と正義を重んじる。 神話時代に暗黒神と戦った。
+E Falis: The supreme god of order and justice. Fought the dark god in the age of myth.
+U03BB8B UI_07 menu
+J マイリー: 戦いの神。正義ある戦いは認め るが、ひきょうな行いやおくび ょうなふるまいを否定する。
+E Myrii: God of war. Honors just battles, but condemns dishonor and cowardice.
+U03BBF8 UI_07 menu
+J ラーダ: 知識の神。 野蛮な行為をきらい、知的な生 き方を教える。
+E Rada: God of knowledge. Abhors barbarity and teaches an enlightened way of life.
+U03BC43 UI_07 menu
+J チャ・ザ: 商売の神。 他人に不幸をもたらすような事 を禁止している。
+E Cha Za: God of commerce. Forbids acts that bring misfortune to others.
+U03BC92 UI_07 menu
+J マーファ: 大地母神。 人が人として自然な状態を理想 とする。
+E Marfa: The earth mother. Wishes people to live in harmony with their nature.
+U03BCEB UI_07 menu
+J 呪歌を選択してください。[c01:01] / / [c05:02]説明[c05:00][c0E:0100] /
+E / Choose a song.[c01:01] / / [c05:02]Help[c05:00][c0E:0180] /
+U03BDA2 UI_07 menu
+J モラル: 勇気をふるいおこさせ、勇敢に 戦えるようになる。
+E Morale: Inspires courage, allowing listeners to fight bravely.
+U03BDE2 UI_07 menu
+J ピース: 戦闘意欲を失わせ、攻撃力をに ぶらせる。
+E Peace: Saps the will to fight, reducing Accuracy.
+U03BE1E UI_07 menu
+J レジスタンス: 肉体と精神を活性化させ、抵抗 力を上げる。
+E Resistance: Invigorates body and mind, raising resistance.
+U03BE62 UI_07 menu
+J ララバイ: 聴く者を眠りに落す。 4ラウンド続ける必要がある。
+E Lullaby: Puts listeners to sleep after 4 rounds of continuous playing.
+U03BEAC UI_07 menu
+J シング: 歌をうたわせ、魔法を使えなく する。
+E Sing: Makes listeners sing, preventing spellcasting.
+U03BEE2 UI_07 menu
+J ダンス: おどりをおどらせ、神聖魔法と コモンルーン以外の魔法を使え なくする。
+E Dance: Makes listeners dance, preventing all magic except divine magic and common runes.
+U03BF3F UI_07 menu
+J レクイエム: アンデッドの敵意を弱める。 4ラウンド続ける必要がある。
+E Requiem: Calms hostile undead after 4 rounds of continuous playing.
+U03BFAC UI_07 menu
+J キャラクター登録[c01:01] / [c06:701E000104]/+[c06:711E000140] [c06:721E000104]/+[c06:731E000140] [c06:741E000104]/+[c06:751E000140] [c06:761E000104]/+[c06:771E000140] [c06:781E000104]/+[c06:791E000140] [c06:7A1E000104]/+[c06:7B1E000140] [c06:7C1E000201] / [c06:5E1E000201][c0E:0180] / 器用度 敏捷度 知力 筋力 生命力 精神力 所持金 / 経験点 / 登録する 作り直す
+E / Register Character[c01:01] / / [c06:701E000122]/+[c06:711E000140] / [c06:721E000122]/+[c06:731E000140] / [c06:741E000122]/+[c06:751E000140] / [c06:761E000122]/+[c06:771E000140] / [c06:781E000122]/+[c06:791E000140] / [c06:7A1E000122]/+[c06:7B1E000140] / [c06:7C1E000225] / [c06:5E1E000225][c0E:0180] / Dexterity Agility Intelligence Strength Vitality Spirit Money / XP / Register Start Over
+U03C085 UI_07 menu
+J 男性
+E Male
+U03C08D UI_07 menu
+J 女性
+E Female
+U03C0FF UI_07 menu
+J ミュージック・モード
+E Music Mode
+U03C63D UI_07 menu
+J 60 ロードランナーも買ってね
+E 60 Buy Lode Runner Too!
+U03C65E UI_07 menu
+J 61 パラルランド
+E 61 Paral Land
+U03C675 UI_07 menu
+J 62 ジャスティーのテーマ
+E 62 Justy's Theme
+U03C692 UI_07 menu
+J 63 リバティーのテーマ
+E 63 Liberty's Theme
+U0438FD UI_08 shop
+J 何もないようだ。 /
+  variant2: 何もないようだわ。 /
+  variant3: 何もないようです。 /
+  variant4: 何もないようじゃ。 /
+E Nothing here. /
+  variant2: here. => here, it seems.
+  variant3: There seems to be nothing here. /
+U0439EA UI_08 menu
+J 誰が調べますか?
+E Who will examine it?
+U043A14 UI_08 menu
+J は調べられません![c05:00]
+E cannot examine it![c05:00]
+U043CE9 UI_08 menu
+J ワナを解除しますか?
+E Disarm the trap?
+U043DA6 UI_08 menu
+J 鍵を開けますか?
+E Unlock it?
+U043E27 UI_08 menu
+J 箱を開けますか?
+E Open the chest?
+U044078 UI_08 shop
+J 鍵がかかっているぞ。 /
+  variant2: 鍵がかかっているわ。 /
+  variant3: 鍵がかかっています。 /
+E It's locked. /
+  variant2: It's locked, all right. /
+  variant3: It's => It appears to be
+U0440A6 UI_08 shop
+J 鍵が開いたぞ。 /
+  variant2: 鍵が開いたわ。 /
+  variant3: 鍵が開きました。 /
+E Got it open. /
+  variant2: There, it's open. /
+  variant3: I've unlocked it. /
+U0440D4 UI_08 shop
+J 気をつけろ! ワナがしかけてあるぞ。 /
+  variant2: 気をつけて! ワナがしかけてあるわ。 /
+  variant3: 気をつけて! ワナがしかけてあります。 /
+E Watch out! It's trapped. /
+  variant2: Be careful! There's a trap here. /
+  variant3: Be careful! A trap has been set here. /
+U04411A UI_08 shop
+J ワナはないと思う。 /
+  variant2: ワナはないと思うわ。 /
+  variant3: ワナはないと思います。 /
+E I don't think it's trapped. /
+  variant2: I don't think there's a trap. /
+  variant3: I believe there is no trap. /
+U044144 UI_08 shop
+J ワナを解除したぞ。 /
+  variant2: ワナを解除したわ。 /
+  variant3: ワナを解除しました。 /
+E Trap disarmed. /
+  variant2: Trap => There, the trap's
+  variant3: I've disarmed the trap. /
+U04416F UI_08 shop
+J しまった! /
+E Damn! /
+U044182 UI_08 shop
+J 箱の中はからっぽだ。 /
+  variant2: 箱の中はからっぽだわ。 /
+  variant3: 箱の中はからっぽです。 /
+  variant4: 箱の中はからっぽじゃ。 /
+E The chest is empty. /
+  variant2: The => Oh, the
+  variant3: is => appears to be
+  variant4: An empty chest, eh. /
+U0441BA UI_08 shop
+J あきらめよう。 /
+  variant2: あきらめましょう。 /
+E Let's give up. /
+  variant2: We should leave it. /
+U0441DF UI_08 shop
+J すまん、 開かなかった。 /
+  variant2: すまんごめん、 開かなかったわ。 /
+  variant3: すまんすみません、 開きませんでした。 /
+E Sorry. I couldn't open it. /
+  variant2: Oh, sorry. I couldn't get it open. /
+  variant3: My apologies. I was unable to open it. /
+U04B3D8 UI_09 shop
+J ありがとうございます。 /
+E Thank you. /
+U04B3F7 UI_09 shop
+J いまのところ[c06:5506000140]頭、 助けていただきました。 /
+E You've rescued [c06:5506000140] so far. /
+U04B42F UI_09 shop
+J 頭は残念でしたが...... /
+E were lost, sadly... /

@@ -1,0 +1,441 @@
+M071_009 M071 dialogue
+J いや、さがっておいたほうがいい。 こいつは手ごわいぞ。 / それにうらみがあるのは おれたちに対してだ。 おれたちで、決着をつける! /
+  variant2: いえ、さがっておいたほうがいいわ。 こいつは手ごわいわ。 / それにうらみがあるのは 私たちに対してよ。 私たちで、決着をつけるわ! /
+  variant3: いや、さがっておいたほうがいい。 こいつは手ごわいですよ。 / それにうらみがあるのは 私たちに対してです。 私たちで、決着をつけます! /
+  variant4: おれたちに対してだ。 おれたちで、決着をつける! => わしたちに対してじゃ。 わしたちで、決着をつける!
+E No, you'd better stand back. This one's tough. / Besides, we're the ones he's after. We'll settle this ourselves! /
+  variant2: No, you should stay back. This is a dangerous opponent. / And it's us he has a grudge against. We'll finish this! /
+  variant3: No, please withdraw. This is a formidable opponent. / Besides, his grievance is with us. We shall settle the matter ourselves! /
+M071_00A M071 dialogue
+J おまえは...... 巨人たちをひきいていたゲセナ! /
+E You're... Gesena, the one who led the giants! /
+M072_000 M072 dialogue
+J 何だって? 一体、どうして...... /
+  variant2: 何だって? => 何ですって?
+E What? How did that happen...? /
+  variant2: What did you say? Why on earth...? /
+  variant3: What? => Pardon?; did => could
+M072_001 M072 dialogue
+J みすみす危険を おかすこともないだろう。 1日くらい ゆっくりしようじゃないか。 /
+  variant2: みすみす危険を おかすこともないでしょう。 1日くらい ゆっくりしようじゃないの。 /
+  variant3: みすみす危険を おかすこともないでしょう。 1日くらい ゆっくりしようじゃないですか。 /
+E No need to walk straight into danger. Let's take a day to relax. /
+  variant2: Why risk danger needlessly? Let's rest for a day. /
+  variant3: There is no need to invite danger. Let us take a day of rest. /
+M072_002 M072 dialogue
+J フロから上がったら、 またこの部屋で会おう。 /
+  variant2: フロから上がったら、 またこの部屋で会いましょう。 /
+E Let's meet back here after our baths. /
+  variant2: We'll meet in this room once we're done bathing. /
+  variant3: Let us meet in this room after bathing. /
+M072_004 M072 dialogue
+J なんだ、こいつらは! なぜ、こんな所に? /
+  variant2: なに、こいつらは! なぜ、こんな所に? /
+  variant3: なんじゃ、こいつらは! なぜ、こんな所に? /
+E What are these things!? Why are they here? /
+  variant2: What are they!? How did they get here? /
+  variant3: things!? => creatures!?
+M072_006 M072 dialogue
+J フロ場にデーモンが出たんだ。 なんとかやっつけたけどな。 /
+  variant2: フロ場にデーモンが出たのよ。 なんとかやっつけたけど。 /
+  variant3: フロ場にデーモンが出たんです。 なんとかやっつけたけど。 /
+  variant4: フロ場にデーモンが出たんじゃ。 なんとかやっつけたけどな。 /
+E Demons appeared in the baths. We managed to beat them, though. /
+  variant2: There were demons in the bathhouse. Somehow we defeated them. /
+  variant3: baths. => bathing area.; beat them, though. => defeat them.
+M072_007 M072 dialogue
+J 浴室の穴は、 早くふさいだほうがいいな。 /
+  variant2: 浴室の穴は、 早くふさいだほうがいいわね。 /
+  variant3: 浴室の穴は、 早くふさいだほうがいいですね。 /
+E You'd better seal that hole in the baths quickly. /
+  variant2: The hole in the bathhouse should be closed right away. /
+  variant3: The hole in the bathing area should be sealed as soon as possible. /
+M072_008 M072 dialogue
+J よし、火をつけるぞ。 ......ん?おかしい。 ちっとも燃えない。 /
+  variant2: いいわ、火をつけるわよ。 ......ん?おかしいわね。 ちっとも燃えないわ。 /
+  variant3: よし、火をつけるぞ。 => よし、火をつけますよ。
+E All right, let's light it... Huh? Strange. It won't burn at all. /
+  variant2: I'll set it alight... Oh? That's odd. It won't catch fire. /
+  variant3: Very well, I shall light it... Hmm? How peculiar. It will not burn. /
+M072_009 M072 dialogue
+J そうだな。おれたちは帰ろう。 でもこれだけは約束してくれ。 デーモンがザーンの街をおそうことは、 ぜったいにないってな。 /
+  variant2: そうね。私たちは帰りましょう。 でもこれだけは約束して。 デーモンがザーンの街をおそうことは、 ぜったいにないって。 /
+  variant3: そうだな。私たちは帰りましょう。 でもこれだけは約束してください。 デーモンがザーンの街をおそうことは、 ぜったいにないって。 /
+  variant4: そうだな。おれたちは帰ろう。 => そうだな。わしたちは帰ろう。
+E All right. We'll leave. But promise us one thing: no demons will ever attack Zarn. /
+  variant2: Very well. We'll go back. But you must promise that the demons will never attack Zarn. /
+  variant3: Very well. We shall return. But please promise that the demons will never attack the town of Zarn. /
+M072_00A M072 dialogue
+J 悪いが、 デーモンを退治することは できなかったよ。 でも、そのかわり...... /
+  variant2: 悪いが、 => 悪いけど、; できなかったよ。 => できなかったわ。
+  variant3: 悪いが、 => 悪い、; できなかったよ。 => できませんでした。
+E Sorry, we couldn't get rid of the demons. But instead... /
+  variant2: I'm sorry, we couldn't defeat the demons. However... /
+  variant3: I am sorry, but we were unable to eliminate the demons. In exchange, however... /
+M072_00B M072 dialogue
+J フロ場にデーモンが出たんだ。 なんとかしないと...... /
+  variant2: フロ場にデーモンが出たのよ。 なんとかしないと...... /
+  variant3: フロ場にデーモンが出たんです。 なんとかしないと...... /
+  variant4: フロ場にデーモンが出たんじゃ。 なんとかしないと...... /
+E Demons appeared in the baths. We've got to do something... /
+  variant2:  => have; baths. We've got to => bathhouse. We must
+  variant3: Demons appeared in the bathing area. Something must be done... /
+M073_000 M073 dialogue
+J 何を盗まれたんだ? /
+  variant2: 何を盗まれたの? /
+  variant3: 何を盗まれたんです? /
+  variant4: 何を盗まれたんじゃ? /
+E What was stolen? /
+  variant2: What did they steal? /
+  variant3: What was taken from you? /
+M073_001 M073 dialogue
+J 何だって! 今のグラスランナーか? 追いかけるぞ。 / そこのグラスランナー、 待てーっ! /
+  variant2: 何ですって! 今のグラスランナー? 追いかけるわよ。 / そこのグラスランナー、 待てーっ! /
+  variant3: 何ですって! 今のグラスランナー? 追いかけますよ。 / そこのグラスランナー、 待てーっ! /
+E What!? That grassrunner? After them! / You there! Grassrunner! Stop! /
+  variant2: That => Was it that; After them! => Let's give chase!
+  variant3: That grassrunner? After => Was it the grassrunner who just passed? Let us pursue
+M073_002 M073 dialogue
+J 何て逃げ足が速いんだ...... /
+  variant2: 何て逃げ足が速いの...... /
+  variant3: 何て逃げ足が速いんです...... /
+  variant4: 何て逃げ足が速いんじゃ...... /
+E What a fast runner... /
+  variant2: How can anyone run so fast...? /
+  variant3: What remarkable speed... /
+M073_004 M073 dialogue
+J みつけたぞ! /
+  variant2: みつけたわよ! /
+  variant3: みつけましたよ! /
+E Found you! /
+  variant2: There you are! /
+  variant3: We have found you! /
+M073_005 M073 dialogue
+J さあ、取った物を返せ! /
+  variant2: さあ、取った物を返して! /
+  variant3: さあ、取った物を返しなさい! /
+E Now give back what you stole! /
+  variant2: Come on, return what you took! /
+  variant3: Now return the stolen property! /
+M073_006 M073 dialogue
+J 何! /
+  variant2: え〜! /
+E What!? /
+  variant2: Whaaat!? /
+  variant3: What did you say!? /
+M073_007 M073 dialogue
+J どうするったって...... /
+  variant2: どうするって...... /
+E What do we do...? /
+  variant2: do => should
+  variant3: As for what to do... /
+M073_008 M073 dialogue
+J 調べてみるか...... /
+  variant2: 調べてみましょうか...... /
+E Let's take a look... /
+  variant2: Shall we investigate...? /
+  variant3: Let us investigate... /
+M073_009 M073 dialogue
+J ムダだろう。 /
+  variant2: ムダでしょう。 /
+E That'd be pointless. /
+  variant2: I doubt that would help. /
+  variant3: That would likely be futile. /
+M073_00A M073 dialogue
+J おい、 ネコが何かくわえているぞ。 /
+  variant2: ねぇ、 ネコが何かくわえているわ。 /
+  variant3: ねぇ、 ネコが何かくわえていますよ。 /
+E Hey, that cat's carrying something in its mouth. /
+  variant2: Look, the cat has something in its mouth. /
+  variant3: Hey, that cat's => Look. The cat is
+M073_00B M073 dialogue
+J ああ、親書かもしれない。 つかまえよう。 /
+  variant2: ええ、親書かもしれない。 つかまえましょう。 /
+E Yeah, it might be the letter. Let's catch it. /
+  variant2: Yeah, => Yes,; might => could; it. => the cat.
+  variant3: Yeah, => Indeed,; might => may; Let's => Let us
+M073_00C M073 dialogue
+J 迷いこんだのかな? /
+  variant2: 迷いこんだのかしら? /
+  variant3: 迷いこんだのでしょうか? /
+E Did it wander in here? /
+  variant2: Perhaps it got lost in here? /
+  variant3: Might it have wandered in? /
+M073_00D M073 dialogue
+J こいつがいれば、 ネズミのむれも怖くないな。 いっしょにつれて行こう。 /
+  variant2: この子がいれば、 ネズミのむれも怖くないわね。 いっしょにつれて行きましょう。 /
+  variant3: こいつがいれば、 ネズミのむれも怖くないですね。 いっしょにつれて行きましょう。 /
+E With this cat along, we won't have to worry about rats. Let's take it with us. /
+  variant2: The rats won't frighten us with this little one here. Let's bring it along. /
+  variant3: With this cat, we need not fear the rats. Let us take it with us. /
+M073_00E M073 dialogue
+J これだけ数が多いと 追いはらうわけにもいかないな。 仕方ない、他をまわろう。 /
+  variant2: これだけ数が多いと 追いはらうわけにもいかないわね。 仕方ないわ、他をまわりましょう。 /
+  variant3: これだけ数が多いと 追いはらうわけにもいかないですね。 仕方ない、他をまわりましょう。 /
+E There are too many to drive off. We'll have to find another way. /
+  variant2: We can't chase away so many. Let's take another route. /
+  variant3: There are too many to disperse. We must find an alternative route. /
+M073_00F M073 dialogue
+J 仕方ない、他をまわろう。 /
+  variant2: 仕方ないわ、他をまわりましょう。 /
+  variant3: 仕方ない、他をまわりましょう。 /
+E No choice. Let's go another way. /
+  variant2: We can't help it. Let's try another route. /
+  variant3: We have no choice. Let us take another route. /
+M073_010 M073 dialogue
+J とにかく! 戦うしかないだろう。 /
+  variant2: とにかく! 戦うしかないでしょう。 /
+E Anyway! We've got to fight. /
+  variant2: Whatever the case, we have to fight! /
+  variant3: In any event, we have no choice but to fight! /
+M073_011 M073 dialogue
+J 仕方ない。 もう一度、 リンプを探して聞いてみよう。 /
+  variant2: 仕方ないわ。 もう一度、 リンプを探して聞いてみましょう。 /
+  variant3: 仕方ない。 もう一度、 リンプを探して聞いてみましょう。 /
+E No choice. Let's find Limp and ask again. /
+  variant2: We'll have to find Limp and ask once more. /
+  variant3: No => We have no; Let's => Let us; ask => inquire
+M073_012 M073 dialogue
+J たぶん、 まだあの酒場にいるだろう。 /
+  variant2: たぶん、 まだあの酒場にいるでしょう。 /
+E Probably still in that tavern. /
+  variant2: Probably => I imagine they're; in => at
+  variant3: They are likely still at the tavern. /
+M073_013 M073 dialogue
+J 仕方ない。 もう一度、あのグラスランナーを 探して聞いてみよう。 /
+  variant2: 仕方ないわ。 もう一度、あのグラスランナーを 探して聞いてみましょう。 /
+  variant3: 探して聞いてみよう。 => 探して聞いてみましょう。
+E No choice. Let's find that grassrunner and ask again. /
+  variant2: We'll have to look for that grassrunner and ask once more. /
+  variant3: No => We have no; Let's => Let us; that => the; ask => inquire
+M073_014 M073 dialogue
+J 盗賊ギルドに行けば、 何か情報がつかめるだろ。 /
+  variant2: 盗賊ギルドに行けば、 何か情報がつかめるでしょう。 /
+E The Thieves' Guild should have some information. /
+  variant2: We should learn something at the Thieves' Guild. /
+  variant3: We may obtain information by visiting the Thieves' Guild. /
+M073_015 M073 dialogue
+J なるほど...... そういうことか! /
+  variant2: そういうことか! => そういうことね!
+  variant3: そういうことか! => そういうことですか!
+E I see... So that's it! /
+  variant2: Oh... Now I understand! /
+  variant3: So that's => That explains
+M073_016 M073 dialogue
+J 誰もいないようだな。 /
+  variant2: 誰もいないようね。 /
+  variant3: 誰もいないようですね。 /
+E Looks like nobody's here. /
+  variant2: There doesn't seem to be anyone here. /
+  variant3: There appears to be no one here. /
+M073_017 M073 dialogue
+J そうか!! すぐ追いかけよう。 /
+  variant2: そうね!! すぐ追いかけましょう。 /
+  variant3: そうか!! すぐ追いかけましょう。 /
+E I see!! Let's go after them now. /
+  variant2: That's it!! Let's follow at once. /
+  variant3: Understood! Let us pursue them immediately. /
+M073_018 M073 dialogue
+J お前が持っている親書を、 返してもらいに来た。 /
+  variant2: 返してもらいに来た。 => 返してもらいに来たの。
+E We've come for the letter you're holding. /
+  variant2: We're here to take back that letter. /
+  variant3: We have come to recover the letter in your possession. /
+M074_000 M074 dialogue
+J あんたは...... この間の故買屋じゃないか。 /
+  variant2: あなたは...... この間の故買屋じゃないの。 /
+  variant3: あなたは...... この間の故買屋じゃないですか。 /
+E You're... that fence we met before. /
+  variant2: You... Aren't you the fence from the other day? /
+  variant3: Are you not... the fence we encountered earlier? /
+M074_001 M074 dialogue
+J ......すまないが、 我々は急いでるんだ。 残念だが、 聞いてやるわけにはいかない。 /
+  variant2: ......悪いけど、 我々は急いでるのよ。 残念だけど、 聞いてあげるわけにはいかないわ。 /
+  variant3: ......すまないが、 我々は急いでるんです。 残念だけど、 聞いてあげるわけにはいきません。 /
+  variant4: 我々は急いでるんだ。 => 我々は急いでるんじゃ。
+E ...Sorry, but we're in a hurry. We can't stop to listen. /
+  variant2: ...I'm sorry, we're in a hurry. We can't stay to hear you out. /
+  variant3: ...I am sorry, but we are in haste. Regrettably, we cannot stop to hear you out. /
+M074_002 M074 dialogue
+J 教えてくれ。そいつらは、 どっちの方角に向かったんだ? /
+  variant2: 教えて。そいつらは、 どっちの方角に向かったの? /
+  variant3: 教えてください。そいつらは、 どっちの方角に向かったんです? /
+  variant4: 教えてくれ。そいつらは、 どっちの方角に向かったんじゃ? /
+E Tell us. Which way did they go? /
+  variant2: Please tell us which direction they went. /
+  variant3: Please tell us. In which direction did they go? /
+M074_003 M074 dialogue
+J おれたちは、 あいつらを追いかけなければ ならないんだ。 /
+  variant2: 私たちは、 あいつらを追いかけなければ ならないの。 /
+  variant3: 私たちは、 あいつらを追いかけなければ ならないんです。 /
+  variant4: わしたちは、 あいつらを追いかけなければ ならないんじゃ。 /
+E We've got to chase them. /
+  variant2: We have to follow them. /
+  variant3: We must pursue them. /
+M074_004 M074 dialogue
+J やっぱり、 話を聞くことにしよう。 /
+  variant2: やっぱり、 話を聞くことにします。 /
+E All right, we'll hear you out after all. /
+  variant2: We've decided to listen after all. /
+  variant3: We have decided to hear your account after all. /
+M074_005 M074 dialogue
+J ......わかった。 /
+  variant2: ......わかったわ。 /
+  variant3: ......わかりました。 /
+E ...All right. /
+  variant2: ...I understand. /
+  variant3: ...Understood. /
+M074_006 M074 dialogue
+J しゅんかん転移か? /
+  variant2: しゅんかん転移? /
+  variant3: しゅんかん転移ですか? /
+E Teleportation? /
+  variant2: You mean teleportation? /
+  variant3: Instantaneous teleportation? /
+M074_007 M074 dialogue
+J 何だって! とめることはできないのか? /
+  variant2: 何ですって! とめることはできないの? /
+  variant3: 何ですって! とめることはできないのですか? /
+E What!? Can't we stop it? /
+  variant2: Can't we => Is there no way to
+  variant3: What!? Can it not be halted? /
+M074_008 M074 dialogue
+J わからない...... /
+  variant2: わからないわ...... /
+  variant3: わかりません...... /
+E No idea... /
+  variant2: I don't know... /
+  variant3: I do not know... /
+M074_009 M074 dialogue
+J 外に出てみよう。 このまま待っていても、 あの故買屋は現れそうにない。 /
+  variant2: 外に出てみましょう。 このまま待っていても、 あの故買屋は現れそうにないわ。 /
+  variant3: 外に出てみましょう。 このまま待っていても、 あの故買屋は現れそうにありません。 /
+E Let's try going out. That fence isn't likely to show up if we just wait here. /
+  variant2: Let's go outside. Waiting here won't make that fence appear. /
+  variant3: Let us try going outside. The fence is unlikely to appear while we remain here. /
+M074_00A M074 dialogue
+J 上にもどれそうか? /
+  variant2: 上にもどれそう? /
+  variant3: 上にもどれそうですか? /
+E Can we get back up? /
+  variant2: Do you think we can return above? /
+  variant3: Does it appear possible to return upward? /
+M074_00B M074 dialogue
+J あの故買屋め...... おれたちを、どうするつもりなんだ? /
+  variant2: あの故買屋め...... 私たちを、どうするつもりなの? /
+  variant3: あの故買屋め...... 私たちを、どうするつもりなんです? /
+  variant4: あの故買屋め...... わしたちを、どうするつもりなんじゃ? /
+E That rotten fence... What's he planning to do with us? /
+  variant2: That fence... What does he intend to do to us? /
+  variant3: That fence... What does he intend for us? /
+M074_00C M074 dialogue
+J ここは、どこなんだ? /
+  variant2: ここは、どこなの? /
+  variant3: ここは、どこなんじゃ? /
+E Where are we? /
+  variant2: Where on earth is this? /
+  variant3:  => exactly
+M074_00D M074 dialogue
+J おれたちは、 盗賊ギルドの一室にいたんだ。 / そうしたら、いつのまにか 部屋そのものが地下におりていって、 ここに着いた...... /
+  variant2: 私たちは、 盗賊ギルドの一室にいたの。 / そうしたら、いつのまにか 部屋そのものが地下におりていって、 ここに着いたの...... /
+  variant3: 私たちは、 盗賊ギルドの一室にいたんです。 / そうしたら、いつのまにか 部屋そのものが地下におりていって、 ここに着いたんです...... /
+  variant4: おれたちは、 盗賊ギルドの一室にいたんだ。 => わしたちは、 盗賊ギルドの一室にいたんじゃ。
+E We were in a room at the Thieves' Guild. / Then the whole room suddenly sank underground and brought us here... /
+  variant2: We had been in one of the Thieves' Guild's rooms. / Then somehow the entire room descended underground, and we ended up here... /
+  variant3: room at => chamber within; Then => Then, before we realized it,; whole => ; suddenly sank => itself descended; brought us => arrived
+M074_00E M074 dialogue
+J パーミアをどうするつもりだ! /
+  variant2: パーミアをどうするつもり! /
+  variant3: パーミアをどうするつもりじゃ! /
+E What are you going to do to Parmia!? /
+M074_010 M074 dialogue
+J どうやって、 この土を浄化するんだ? /
+  variant2: どうやって、 この土を浄化するの? /
+  variant3: どうやって、 この土を浄化するんです? /
+  variant4: どうやって、 この土を浄化するんじゃ? /
+E How do we purify this soil? /
+  variant2: What will cleanse this soil? /
+  variant3: How can this soil be purified? /
+M074_011 M074 dialogue
+J よし、持って行こう。 太陽の光をあびせるんだったな。 /
+  variant2: いいわ、持って行きましょう。 太陽の光をあびせるんだったわね。 /
+  variant3: よし、持って行きましょう。 太陽の光をあびせるんでしたね。 /
+E All right, let's take it. We have to expose it to sunlight, right? /
+  variant2: Let's bring it along. We're to put it in sunlight, aren't we? /
+  variant3: Very well. Let us take it. We must expose it to sunlight, correct? /
+M074_012 M074 dialogue
+J うわっ! /
+  variant2: きゃっ! /
+E Whoa! /
+  variant2: Eek! /
+  variant3: Ah! /
+M074_013 M074 dialogue
+J パーミアをどこにやったんだ! /
+  variant2: パーミアをどこにやったの! /
+  variant3: パーミアをどこにやったんじゃ! /
+E Where did you take Parmia!? /
+  variant2: What have you done with Parmia!? /
+  variant3: did => have; take => taken
+M074_014 M074 dialogue
+J ドゥーデントの? /
+E From Dudent? /
+M074_015 M074 dialogue
+J あのマンティコアは、 なぜパーミアを、ドゥーデントに 引き渡したんだろう? /
+  variant2: 引き渡したんだろう? => 引き渡したんでしょう?
+E Why did that manticore hand Parmia over to Dudent? /
+  variant2: I wonder why the manticore gave Parmia to the people of Dudent. /
+  variant3: did => would; hand => deliver; over => 
+M074_016 M074 dialogue
+J このままでは人数がたりない。 ロマールに仲間になってくれる 冒険者がいるはずだ。 /
+  variant2: このままでは人数がたりないわ。 ロマールに仲間になってくれる 冒険者がいるはずよ。 /
+  variant3: 冒険者がいるはずだ。 => 冒険者がいるはずです。
+  variant4: 冒険者がいるはずだ。 => 冒険者がいるはずじゃ。
+E There aren't enough of us now. We should find adventurers in Romarl willing to join us. /
+  variant2: We're short of people. There should be adventurers in Romarl who'll come with us. /
+  variant3:  => Our numbers are insufficient.; aren't enough of us now. We => ; find => be
+M074_017 M074 dialogue
+J あの故買屋にはめられたんだろうな。 盗賊ギルドに行って、 誰の差し金かたずねてみないか? /
+  variant2: あの故買屋にはめられたんでしょう。 盗賊ギルドに行って、 誰の差し金かたずねてみない? /
+  variant3: あの故買屋にはめられたんでしょう。 盗賊ギルドに行って、 誰の差し金かたずねてみませんか? /
+E That fence must have set us up. Why don't we ask the Thieves' Guild who put him up to it? /
+  variant2: We were probably trapped by that fence. Shall we ask the Thieves' Guild who was behind it? /
+  variant3: The fence presumably deceived us. Shall we visit the Thieves' Guild to discover who ordered it? /
+M074_018 M074 dialogue
+J よくも、おれたちを はめてくれたな! /
+  variant2: よくも、私たちを はめてくれたわね! /
+  variant3: よくも、私たちを はめてくれましたね! /
+  variant4: よくも、わしたちを はめてくれたな! /
+E How dare you set us up! /
+  variant2: You had the nerve to trap us! /
+  variant3: So you were the one who deceived us! /
+M074_01A M074 dialogue
+J もう復活してこない...... すべての「よこしまな土」を 浄化できたみたいだな。 /
+  variant2: 浄化できたみたいだな。 => 浄化できたみたいね。
+  variant3: 浄化できたみたいだな。 => 浄化できたみたいですね。
+E They're not coming back... Looks like we've purified all the tainted earth. /
+  variant2: They aren't reviving anymore... We must have cleansed all the tainted earth. /
+  variant3: They no longer revive... It appears we have purified all the tainted earth. /
+M075_001 M075 dialogue
+J 決まってるだろう。 パーミアを...... そして、パルマーの村人たちを 救い出すんだ。 /
+  variant2: 決まってるだろう。 => 決まってるでしょう。; 救い出すんだ。 => 救い出すの。
+  variant3: 決まってるだろう。 => 決まってるでしょう。; 救い出すんだ。 => 救い出すんです。
+  variant4: 救い出すんだ。 => 救い出すんじゃ。
+E Isn't it obvious? We rescue Parmia... and the people of Palmar's village. /
+  variant2: Of course we're going to save Parmia... and all the villagers of Palmar. /
+  variant3: Isn't it obvious? => Our course is clear.;  => shall
+M075_002 M075 dialogue
+J レイドの街で傭兵をやとおう。 そうすれば、 巨人たちに対抗できるはずだ。 /
+  variant2: レイドの街で傭兵をやといましょう。 そうすれば、 巨人たちに対抗できるはずよ。 /
+  variant3: レイドの街で傭兵をやといましょう。 そうすれば、 巨人たちに対抗できるはずです。 /
+  variant4: 巨人たちに対抗できるはずだ。 => 巨人たちに対抗できるはずじゃ。
+E Let's hire mercenaries in Reid. Then we should be able to fight the giants. /
+  variant2: Let's => We can; Then we => They; be able to fight => help us stand against
+  variant3: Let's => Let us; Then => With their aid,; fight => oppose
+M075_003 M075 dialogue
+J そうだ。 あれ、パーミアはいないのか? /
+  variant2: そうよ。 あれ、パーミアはいないの? /
+  variant3: そうです。 あれ、パーミアはいないのですか? /
+  variant4: そうだ。 => そうじゃ。
+E That's right. Wait, isn't Parmia here? /
+  variant2: Yes. Oh, is Parmia not here? /
+  variant3: That is correct. Is Parmia not present? /

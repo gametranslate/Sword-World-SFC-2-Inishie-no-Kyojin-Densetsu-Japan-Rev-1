@@ -1,0 +1,2 @@
+id	en_old	en_new	reason
+U03AF84	Money[n][c03:1316]Create[c03:1816][c05:02]Help[c05:00]	[c03:130C]Money[n][c03:1316]Create[c03:1816][c05:02]Help[c05:00]	ok:tokens Nonhuman Manual entry skips Background; place Money above its relocated result

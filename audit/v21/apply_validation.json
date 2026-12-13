@@ -1,0 +1,22 @@
+{
+  "changed_ids": [
+    "G019AE5",
+    "G020AA2",
+    "M006_010",
+    "M00A_01E",
+    "M01A_02D",
+    "M01C_009",
+    "M06F_018",
+    "M07C_020",
+    "M176_002",
+    "M176_004",
+    "M17A_001",
+    "M1A1_007"
+  ],
+  "count": 12,
+  "no_unrequested_master_changes": true,
+  "source_columns_unchanged": true,
+  "old_annotations_preserved": true,
+  "baseline_sha256": "69f6f5513cf4a01bdecd9741ae14ece2acec5cbc7bfe1d4dc27838a5655f4efc",
+  "new_sha256": "2fe2361d8bc175ce4da881a9c11604783cab9671a9f25f27ff371575765e0d53"
+}

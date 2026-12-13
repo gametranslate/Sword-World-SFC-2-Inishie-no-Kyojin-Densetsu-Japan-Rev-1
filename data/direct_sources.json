@@ -1,0 +1,716 @@
+[
+  {
+    "id": "D0011E3",
+    "offset": 4579,
+    "end": 4592,
+    "encoding": "glyph",
+    "jp": "ＨＰ　[c06:E605000204][c05:00][n]",
+    "en": "HP [c06:E605000204][c05:00][n]"
+  },
+  {
+    "id": "D0011F0",
+    "offset": 4592,
+    "end": 4606,
+    "encoding": "glyph",
+    "jp": "ＭＰ　[c06:E805000204][c05:00][n][n]",
+    "en": "MP [c06:E805000204][c05:00][n][n]"
+  },
+  {
+    "id": "D00F7C3",
+    "offset": 63427,
+    "end": 63429,
+    "encoding": "glyph",
+    "jp": "：",
+    "en": ":"
+  },
+  {
+    "id": "D013FD9",
+    "offset": 81881,
+    "end": 81886,
+    "encoding": "glyph",
+    "jp": "男性",
+    "en": "Male"
+  },
+  {
+    "id": "D013FDE",
+    "offset": 81886,
+    "end": 81891,
+    "encoding": "glyph",
+    "jp": "女性",
+    "en": "Female"
+  },
+  {
+    "id": "D014281",
+    "offset": 82561,
+    "end": 82566,
+    "encoding": "glyph",
+    "jp": "正常",
+    "en": "Normal"
+  },
+  {
+    "id": "D014657",
+    "offset": 83543,
+    "end": 83556,
+    "encoding": "glyph",
+    "jp": "ファイター[c06:E605000103][n]",
+    "en": "Fighter [c06:E605000103][n]"
+  },
+  {
+    "id": "D014664",
+    "offset": 83556,
+    "end": 83569,
+    "encoding": "glyph",
+    "jp": "シーフ　　[c06:E605000103][n]",
+    "en": "Thief [c06:E605000103][n]"
+  },
+  {
+    "id": "D014671",
+    "offset": 83569,
+    "end": 83583,
+    "encoding": "glyph",
+    "jp": "レンシ゛ャー[c06:E605000103][n]",
+    "en": "Ranger [c06:E605000103][n]"
+  },
+  {
+    "id": "D01467F",
+    "offset": 83583,
+    "end": 83597,
+    "encoding": "glyph",
+    "jp": "セーシ゛　　[c06:E605000103][n]",
+    "en": "Sage [c06:E605000103][n]"
+  },
+  {
+    "id": "D01468D",
+    "offset": 83597,
+    "end": 83612,
+    "encoding": "glyph",
+    "jp": "ハ゛ート゛　　[c06:E605000103][n]",
+    "en": "Bard [c06:E605000103][n]"
+  },
+  {
+    "id": "D01469C",
+    "offset": 83612,
+    "end": 83625,
+    "encoding": "glyph",
+    "jp": "ソーサラー[c06:E605000103][n]",
+    "en": "Sorcerer [c06:E605000103][n]"
+  },
+  {
+    "id": "D0146A9",
+    "offset": 83625,
+    "end": 83638,
+    "encoding": "glyph",
+    "jp": "シャーマン[c06:E605000103][n]",
+    "en": "Shaman [c06:E605000103][n]"
+  },
+  {
+    "id": "D0146B6",
+    "offset": 83638,
+    "end": 83652,
+    "encoding": "glyph",
+    "jp": "フ゜リースト[c06:E605000103][n]",
+    "en": "Priest [c06:E605000103][n]"
+  },
+  {
+    "id": "D019749",
+    "offset": 104265,
+    "end": 104273,
+    "encoding": "glyph",
+    "jp": "（[c06:E605000140]",
+    "en": "([c06:E605000140]"
+  },
+  {
+    "id": "D019751",
+    "offset": 104273,
+    "end": 104275,
+    "encoding": "glyph",
+    "jp": "）",
+    "en": ")"
+  },
+  {
+    "id": "D01A4D4",
+    "offset": 107732,
+    "end": 107740,
+    "encoding": "glyph",
+    "jp": "（[c06:E605000140]",
+    "en": "([c06:E605000140]"
+  },
+  {
+    "id": "D01A4DC",
+    "offset": 107740,
+    "end": 107742,
+    "encoding": "glyph",
+    "jp": "）",
+    "en": ")"
+  },
+  {
+    "id": "D01C3AA",
+    "offset": 115626,
+    "end": 115638,
+    "encoding": "glyph",
+    "jp": "は[n]魔法を知りません！",
+    "en": " knows no magic!"
+  },
+  {
+    "id": "D01C3B6",
+    "offset": 115638,
+    "end": 115653,
+    "encoding": "glyph",
+    "jp": "は[n]意識か゛ありません！",
+    "en": " is unconscious!"
+  },
+  {
+    "id": "D01C3CD",
+    "offset": 115661,
+    "end": 115670,
+    "encoding": "glyph",
+    "jp": "古代語魔法",
+    "en": "Sorcery"
+  },
+  {
+    "id": "D01C3D6",
+    "offset": 115670,
+    "end": 115676,
+    "encoding": "glyph",
+    "jp": "精霊魔法",
+    "en": "Spirit Magic"
+  },
+  {
+    "id": "D01C3DC",
+    "offset": 115676,
+    "end": 115682,
+    "encoding": "glyph",
+    "jp": "神聖魔法",
+    "en": "Divine Magic"
+  },
+  {
+    "id": "D01C3E2",
+    "offset": 115682,
+    "end": 115687,
+    "encoding": "glyph",
+    "jp": "呪歌",
+    "en": "Bard Songs"
+  },
+  {
+    "id": "D01E434",
+    "offset": 123956,
+    "end": 123965,
+    "encoding": "glyph",
+    "jp": "（[c06:E605000140]）",
+    "en": "([c06:E605000140])"
+  },
+  {
+    "id": "D01E443",
+    "offset": 123971,
+    "end": 123979,
+    "encoding": "glyph",
+    "jp": "−[c06:E705000104]",
+    "en": "-[c06:E705000104]"
+  },
+  {
+    "id": "D01EBA5",
+    "offset": 125861,
+    "end": 125871,
+    "encoding": "glyph",
+    "jp": "装備をつけない",
+    "en": "Unequip"
+  },
+  {
+    "id": "D01EC45",
+    "offset": 126021,
+    "end": 126100,
+    "encoding": "glyph",
+    "jp": "攻撃力修正　片手　　両手[n]打撃力修正　片手　　両手[n]ｋｒｉ値[c0E:0100][c03:0E02]−−[c03:0E04]−−[c03:1402]−−[c03:1404]−−[c03:0806][c06:E605000104]",
+    "en": "Accuracy  1H  2H[n]Power     1H  2H[n]Critical[c0E:0100][c03:0E02]--[c03:0E04]--[c03:1402]--[c03:1404]--[c03:0806][c06:E605000104]"
+  },
+  {
+    "id": "D01ECC0",
+    "offset": 126144,
+    "end": 126153,
+    "encoding": "glyph",
+    "jp": "投射可能",
+    "en": "Throwable"
+  },
+  {
+    "id": "D01ECE9",
+    "offset": 126185,
+    "end": 126224,
+    "encoding": "glyph",
+    "jp": "攻撃力修正[n]回避力修正[c03:0A02][c0E:0100][c06:E6050001C0][n][c06:E8050001C0]",
+    "en": "Accuracy[n]Evasion[c03:0A02][c0E:0100][c06:E6050001C0][n][c06:E8050001C0]"
+  },
+  {
+    "id": "D01ED37",
+    "offset": 126263,
+    "end": 126318,
+    "encoding": "glyph",
+    "jp": "回避力修正[n]防御力修正[n]ｄｍ減少[c03:0A02][c0E:0100][c06:E6050001C0][n][c06:E8050001C0][n][c06:EA050001C0]",
+    "en": "Evasion[n]Armor[n]Dmg. Reduction[c03:0A02][c0E:0100][c06:E6050001C0][n][c06:E8050001C0][n][c06:EA050001C0]"
+  },
+  {
+    "id": "D024392",
+    "offset": 148370,
+    "end": 148376,
+    "encoding": "glyph",
+    "jp": "ファイター",
+    "en": "Fighter"
+  },
+  {
+    "id": "D0243A8",
+    "offset": 148392,
+    "end": 148398,
+    "encoding": "glyph",
+    "jp": "シーフ　　",
+    "en": "Thief"
+  },
+  {
+    "id": "D0243BE",
+    "offset": 148414,
+    "end": 148421,
+    "encoding": "glyph",
+    "jp": "レンシ゛ャー",
+    "en": "Ranger"
+  },
+  {
+    "id": "D0243D5",
+    "offset": 148437,
+    "end": 148444,
+    "encoding": "glyph",
+    "jp": "セーシ゛　　",
+    "en": "Sage"
+  },
+  {
+    "id": "D0243EC",
+    "offset": 148460,
+    "end": 148468,
+    "encoding": "glyph",
+    "jp": "ハ゛ート゛　　",
+    "en": "Bard"
+  },
+  {
+    "id": "D024404",
+    "offset": 148484,
+    "end": 148490,
+    "encoding": "glyph",
+    "jp": "ソーサラー",
+    "en": "Sorcerer"
+  },
+  {
+    "id": "D02441A",
+    "offset": 148506,
+    "end": 148512,
+    "encoding": "glyph",
+    "jp": "シャーマン",
+    "en": "Shaman"
+  },
+  {
+    "id": "D02442F",
+    "offset": 148527,
+    "end": 148534,
+    "encoding": "glyph",
+    "jp": "フ゜リースト",
+    "en": "Priest"
+  },
+  {
+    "id": "D0113C7",
+    "offset": 70599,
+    "end": 70761,
+    "encoding": "sjis",
+    "jp": "ＴＨＩＳ　ＧＡＭＥ　ＰＡＫ　ＩＳ　ＮＯＴ[c03:0605]ＤＥＳＩＧＩＮＥＤ　ＦＯＲ　ＹＯＵＲ[c03:0907]ＳＵＰＥＲ　ＦＡＭＩＣＯＭ　[c03:0E08]ＯＲ　[c03:0B09]ＳＵＰＥＲ　ＮＥＳ．[c03:130B]Ｔ＆Ｅ　ＳＯＦＴ",
+    "en": "THIS GAME PAK IS NOT[c03:0605]DESIGNED FOR YOUR[c03:0907]SUPER FAMICOM[c03:0E08]OR[c03:0B09]SUPER NES.[c03:130B]T&E SOFT"
+  },
+  {
+    "id": "D01E361",
+    "offset": 123745,
+    "end": 123757,
+    "encoding": "sjis",
+    "jp": "ａｔ[c0E:0100][c0E:0200]　",
+    "en": "Accessory[c0E:0100][c0E:0200] "
+  },
+  {
+    "id": "D02353A",
+    "offset": 144698,
+    "end": 144715,
+    "encoding": "sjis",
+    "jp": "ＭＡＰ＝[c06:0000000103][c05:00]",
+    "en": "MAP=[c06:0000000103][c05:00]"
+  },
+  {
+    "id": "D023689",
+    "offset": 145033,
+    "end": 145097,
+    "encoding": "sjis",
+    "jp": "Ｘ　＝[c06:0000000103]　　Ｙ　＝[c06:0200000103][c05:00][c03:0507]Ｘ　＝[c06:9006000103]　　Ｙ　＝[c06:9206000103][c05:00]",
+    "en": "X=[c06:0000000103]  Y=[c06:0200000103][c05:00][c03:0507]X=[c06:9006000103]  Y=[c06:9206000103][c05:00]"
+  },
+  {
+    "id": "D032055",
+    "offset": 204885,
+    "end": 204888,
+    "encoding": "sjis",
+    "jp": "−",
+    "en": "-"
+  },
+  {
+    "id": "D03AEE0",
+    "offset": 241376,
+    "end": 241530,
+    "encoding": "sjis",
+    "jp": "Ａ[c03:0906]Ｂ[c03:0409]Ｃ[c03:090C]Ｄ[c03:040F]Ｅ[c03:090F]Ｆ[c03:0412]Ｇ[c03:0915]Ｈ[c03:0607]＋[c03:060A]＋[c03:060D]＋[c03:0610]＋[c03:0613]＋[c03:0616]＋[c03:0B07]＝[c03:0B0A]＝[c03:0B0D]＝[c03:0B10]＝[c03:0B13]＝[c03:0B16]＝[c0E:0180][c03:0C07]器用度[c03:0C0A]敏捷度[c03:0C0D]知力[c03:0C10]筋力[c03:0C13]生命力[c03:0C16]精神力[c03:1307]",
+    "en": "A[c03:0906]B[c03:0409]C[c03:090C]D[c03:040F]E[c03:090F]F[c03:0412]G[c03:0915]H[c03:0607]+[c03:060A]+[c03:060D]+[c03:0610]+[c03:0613]+[c03:0616]+[c03:0B07]=[c03:0B0A]=[c03:0B0D]=[c03:0B10]=[c03:0B13]=[c03:0B16]=[c0E:0180][c03:0C07]Dexterity[c03:0C0A]Agility[c03:0C0D]Intelligence[c03:0C10]Strength[c03:0C13]Vitality[c03:0C16]Spirit[c03:1307]"
+  },
+  {
+    "id": "D03B3CF",
+    "offset": 242639,
+    "end": 242863,
+    "encoding": "sjis",
+    "jp": "／＋[c06:711E000140][n][c06:721E000104]／＋[c06:731E000140][n][c06:741E000104]／＋[c06:751E000140][n][c06:761E000104]／＋[c06:771E000140][n][c06:781E000104]／＋[c06:791E000140][n][c06:7A1E000104]／＋[c06:7B1E000140][c03:0714][c06:7C1E000201][n][c06:7E1E000201][c0E:0180][c03:0207]器用度[n]敏捷度[n]知力[n]筋力[n]生命力[n]精神力[n][c03:0214]所持金[n]経験点[c03:0D07]保有技能[c03:0D14]よろしいて゛すか？[c03:0E16]はい　　いいえ[c03:0E11]",
+    "en": "/+[c06:711E000140][n][c06:721E000104]/+[c06:731E000140][n][c06:741E000104]/+[c06:751E000140][n][c06:761E000104]/+[c06:771E000140][n][c06:781E000104]/+[c06:791E000140][n][c06:7A1E000104]/+[c06:7B1E000140][c03:0714][c06:7C1E000201][n][c06:7E1E000201][c0E:0180][c03:0207]Dexterity[n]Agility[n]Intelligence[n]Strength[n]Vitality[n]Spirit[n][c03:0214]Money[n]Experience[c03:0D07]Skills[c03:0D14]Is this OK?[c03:0E16]Yes    No[c03:0E11]"
+  },
+  {
+    "id": "D03B9FF",
+    "offset": 244223,
+    "end": 244238,
+    "encoding": "sjis",
+    "jp": "−　　−−−−",
+    "en": "-  ----"
+  },
+  {
+    "id": "D01EE5E",
+    "scene": "DIRECT_03",
+    "speaker": "",
+    "kind": "item_desc",
+    "jp": "ホ゛ウて゛使う矢",
+    "offset": 126558,
+    "end": 126568,
+    "nodes": [
+      {
+        "offset": 126558,
+        "kind": "glyph",
+        "text": "ホ",
+        "bytes": "a4"
+      },
+      {
+        "offset": 126559,
+        "kind": "glyph",
+        "text": "゛",
+        "bytes": "c0"
+      },
+      {
+        "offset": 126560,
+        "kind": "glyph",
+        "text": "ウ",
+        "bytes": "89"
+      },
+      {
+        "offset": 126561,
+        "kind": "glyph",
+        "text": "て",
+        "bytes": "62"
+      },
+      {
+        "offset": 126562,
+        "kind": "glyph",
+        "text": "゛",
+        "bytes": "c0"
+      },
+      {
+        "offset": 126563,
+        "kind": "glyph",
+        "text": "使",
+        "bytes": "e8"
+      },
+      {
+        "offset": 126564,
+        "kind": "glyph",
+        "text": "う",
+        "bytes": "52"
+      },
+      {
+        "offset": 126565,
+        "kind": "glyph",
+        "text": "矢",
+        "bytes": "10b8"
+      },
+      {
+        "offset": 126567,
+        "kind": "control",
+        "text": "",
+        "bytes": "0f"
+      }
+    ],
+    "encoding": "glyph",
+    "evidence": "83ED95 equipment description table; runtime user screenshots v17"
+  },
+  {
+    "id": "D01EE68",
+    "scene": "DIRECT_03",
+    "speaker": "",
+    "kind": "item_desc",
+    "jp": "クロスホ゛ウて゛使う矢",
+    "offset": 126568,
+    "end": 126581,
+    "nodes": [
+      {
+        "offset": 126568,
+        "kind": "glyph",
+        "text": "ク",
+        "bytes": "8e"
+      },
+      {
+        "offset": 126569,
+        "kind": "glyph",
+        "text": "ロ",
+        "bytes": "b1"
+      },
+      {
+        "offset": 126570,
+        "kind": "glyph",
+        "text": "ス",
+        "bytes": "93"
+      },
+      {
+        "offset": 126571,
+        "kind": "glyph",
+        "text": "ホ",
+        "bytes": "a4"
+      },
+      {
+        "offset": 126572,
+        "kind": "glyph",
+        "text": "゛",
+        "bytes": "c0"
+      },
+      {
+        "offset": 126573,
+        "kind": "glyph",
+        "text": "ウ",
+        "bytes": "89"
+      },
+      {
+        "offset": 126574,
+        "kind": "glyph",
+        "text": "て",
+        "bytes": "62"
+      },
+      {
+        "offset": 126575,
+        "kind": "glyph",
+        "text": "゛",
+        "bytes": "c0"
+      },
+      {
+        "offset": 126576,
+        "kind": "glyph",
+        "text": "使",
+        "bytes": "e8"
+      },
+      {
+        "offset": 126577,
+        "kind": "glyph",
+        "text": "う",
+        "bytes": "52"
+      },
+      {
+        "offset": 126578,
+        "kind": "glyph",
+        "text": "矢",
+        "bytes": "10b8"
+      },
+      {
+        "offset": 126580,
+        "kind": "control",
+        "text": "",
+        "bytes": "0f"
+      }
+    ],
+    "encoding": "glyph",
+    "evidence": "83ED95 equipment description table; runtime user screenshots v17"
+  },
+  {
+    "id": "D01EE75",
+    "scene": "DIRECT_03",
+    "speaker": "",
+    "kind": "item_desc",
+    "jp": "呪歌か゛歌える",
+    "offset": 126581,
+    "end": 126592,
+    "nodes": [
+      {
+        "offset": 126581,
+        "kind": "glyph",
+        "text": "呪",
+        "bytes": "104e"
+      },
+      {
+        "offset": 126583,
+        "kind": "glyph",
+        "text": "歌",
+        "bytes": "1052"
+      },
+      {
+        "offset": 126585,
+        "kind": "glyph",
+        "text": "か",
+        "bytes": "55"
+      },
+      {
+        "offset": 126586,
+        "kind": "glyph",
+        "text": "゛",
+        "bytes": "c0"
+      },
+      {
+        "offset": 126587,
+        "kind": "glyph",
+        "text": "歌",
+        "bytes": "1052"
+      },
+      {
+        "offset": 126589,
+        "kind": "glyph",
+        "text": "え",
+        "bytes": "53"
+      },
+      {
+        "offset": 126590,
+        "kind": "glyph",
+        "text": "る",
+        "bytes": "78"
+      },
+      {
+        "offset": 126591,
+        "kind": "control",
+        "text": "",
+        "bytes": "0f"
+      }
+    ],
+    "encoding": "glyph",
+    "evidence": "83ED95 equipment description table; runtime user screenshots v17"
+  },
+  {
+    "id": "D019BE7",
+    "scene": "DIRECT_03",
+    "speaker": "",
+    "kind": "menu",
+    "jp": "点",
+    "offset": 105447,
+    "end": 105450,
+    "nodes": [
+      {
+        "offset": 105447,
+        "kind": "glyph",
+        "text": "点",
+        "bytes": "103e"
+      },
+      {
+        "offset": 105449,
+        "kind": "control",
+        "text": "",
+        "bytes": "0f"
+      }
+    ],
+    "encoding": "glyph",
+    "evidence": "83ED95 descriptions or 839B20 quantity-unit table; verified v17 runtime"
+  },
+  {
+    "id": "D019BEB",
+    "scene": "DIRECT_03",
+    "speaker": "",
+    "kind": "menu",
+    "jp": "個",
+    "offset": 105451,
+    "end": 105454,
+    "nodes": [
+      {
+        "offset": 105451,
+        "kind": "glyph",
+        "text": "個",
+        "bytes": "1089"
+      },
+      {
+        "offset": 105453,
+        "kind": "control",
+        "text": "",
+        "bytes": "0f"
+      }
+    ],
+    "encoding": "glyph",
+    "evidence": "83ED95 descriptions or 839B20 quantity-unit table; verified v17 runtime"
+  },
+  {
+    "id": "D019BF3",
+    "scene": "DIRECT_03",
+    "speaker": "",
+    "kind": "menu",
+    "jp": "本",
+    "offset": 105459,
+    "end": 105462,
+    "nodes": [
+      {
+        "offset": 105459,
+        "kind": "glyph",
+        "text": "本",
+        "bytes": "108a"
+      },
+      {
+        "offset": 105461,
+        "kind": "control",
+        "text": "",
+        "bytes": "0f"
+      }
+    ],
+    "encoding": "glyph",
+    "evidence": "83ED95 descriptions or 839B20 quantity-unit table; verified v17 runtime"
+  },
+  {
+    "id": "D019BF7",
+    "scene": "DIRECT_03",
+    "speaker": "",
+    "kind": "menu",
+    "jp": "本",
+    "offset": 105463,
+    "end": 105466,
+    "nodes": [
+      {
+        "offset": 105463,
+        "kind": "glyph",
+        "text": "本",
+        "bytes": "108a"
+      },
+      {
+        "offset": 105465,
+        "kind": "control",
+        "text": "",
+        "bytes": "0f"
+      }
+    ],
+    "encoding": "glyph",
+    "evidence": "83ED95 descriptions or 839B20 quantity-unit table; verified v17 runtime"
+  },
+  {
+    "id": "D019BFB",
+    "scene": "DIRECT_03",
+    "speaker": "",
+    "kind": "menu",
+    "jp": "組",
+    "offset": 105467,
+    "end": 105470,
+    "nodes": [
+      {
+        "offset": 105467,
+        "kind": "glyph",
+        "text": "組",
+        "bytes": "11b3"
+      },
+      {
+        "offset": 105469,
+        "kind": "control",
+        "text": "",
+        "bytes": "0f"
+      }
+    ],
+    "encoding": "glyph",
+    "evidence": "83ED95 descriptions or 839B20 quantity-unit table; verified v17 runtime"
+  }
+]

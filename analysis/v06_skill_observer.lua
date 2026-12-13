@@ -1,0 +1,13 @@
+local redraws=0
+local f=assert(io.open(out..'skill-levels.tsv','w'))
+f:write('frame\tindex\tlevel\txp\n')
+emu.addMemoryCallback(function()
+ local x=emu.getState()['cpu.x'];local level=emu.readWord(0x1E50,emu.memType.snesMemory)
+ redraws=redraws+1;f:write(string.format('%d\t%d\t%d\t%d\n',frame,x//2,level,emu.readWord(0x1E5E,emu.memType.snesMemory)));f:flush()
+end,emu.callbackType.exec,0x879AEC)
+emu.addMemoryCallback(function()
+ local x=emu.getState()['cpu.x'];assert((x%64)==18,'Left arrow not in dedicated column9')
+end,emu.callbackType.exec,0xFE9400)
+emu.addMemoryCallback(function()
+ local x=emu.getState()['cpu.x'];assert((x%64)==24,'Right arrow not in dedicated column12')
+end,emu.callbackType.exec,0xFE9440)

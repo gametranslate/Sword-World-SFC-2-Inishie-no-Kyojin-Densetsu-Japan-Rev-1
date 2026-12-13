@@ -1,0 +1,442 @@
+M00C_017 M00C dialogue
+J どうすればいいのですか? /
+E What should we do? /
+M00C_018 M00C dialogue
+J わかりました。 さっそく、 その渓谷へ向かいましょう。 /
+E Understood. Let's head to the gorge right away. /
+M00C_019 M00C dialogue
+J ありがとう。 /
+E Thank you. /
+M00C_01A M00C dialogue
+J シリール川を渡らないと、 エレミアへは行けないぞ。 /
+  variant2: シリール川を渡らないと、 エレミアへは行けないわ。 /
+  variant3: シリール川を渡らないと、 エレミアへは行けませんよ。 /
+E We can't reach Elemia without crossing the Siril River. /
+  variant2: We have to cross the Siril River to get to Elemia. /
+  variant3: can't => cannot; without crossing => unless we cross
+M00C_01C M00C dialogue
+J センス・オーラをしなくても 精霊の姿が見える...... たぶんここが、聖別の魔晶石のある 特別な場所だからだろう。 / 水の精霊たちよ。 ここにあるという 聖別の魔晶石を貸してもらいたい。 / パルマーがきずいたという 聖壇を元にもどすために...... /
+  variant2: 特別な場所だからだろう。 => 特別な場所だからでしょう。; 聖別の魔晶石を貸してもらいたい。 => 聖別の魔晶石を貸してください。
+E We can see the spirits without casting Sense Aura... It's probably because this is the special place where the Hallowed Mana Crystal lies. / Spirits of water, we ask to borrow the Hallowed Mana Crystal said to be here. / We need it to restore the altar that Palmar built... /
+  variant2: It's probably => Perhaps it is; is the special => sacred; where => holds; Crystal lies. => Crystal.; we ask to borrow => please lend us
+M00C_01D M00C dialogue
+J さあ、 シリール川の精霊のところへ もどろうか。 /
+  variant2: もどろうか。 => もどりましょうか。
+E Shall we go back to the spirit of the Siril River? /
+  variant2: go back => return
+M00C_01E M00C dialogue
+J シリール渓谷にすむ 水の精霊に会うため、 水の護符が必要なんですが。 /
+E We need a Water Talisman to meet the water spirit in Siril Gorge. /
+M00C_01F M00C dialogue
+J このガケなら、しんちょうに 登れば行けそうだ。 /
+  variant2: 登れば行けそうだ。 => 登れば行けそうよ。
+  variant3: 登れば行けそうだ。 => 登れば行けそうです。
+  variant4: 登れば行けそうだ。 => 登れば行けそうじゃ。
+E We can climb this cliff if we're careful. /
+  variant2: This cliff looks climbable if we're careful. /
+  variant3: We should be able to climb this cliff carefully. /
+  variant4: With care, we should be able to scale this cliff. /
+M00C_020 M00C dialogue
+J もっと、 ゆっくり登らないとだめだ。 /
+  variant2: もっと、 ゆっくり登らないとだめよ。 /
+  variant3: もっと、 ゆっくり登らないとだめです。 /
+  variant4: もっと、 ゆっくり登らないとだめじゃ。 /
+E We've got to climb more slowly. /
+  variant2: We need to slow down while climbing. /
+  variant3: We've got => We need
+  variant4: We've got to => We must take the
+M00D_000 M00D dialogue
+J おや、山のほうに村があるぞ。 テントがはってあるところを見ると サーカスでも来てるのかな? /
+  variant2: あら、山のほうに村があるわ。 テントがはってあるところを見ると サーカスでも来てるのかしら? /
+  variant3: おや、山のほうに村がありますよ。 テントがはってあるところを見ると サーカスでも来てるのでしょうか? /
+E Oh, there's a village in the hills. Those tents... Maybe there's a circus in town? /
+  variant2: Look, a village up in the hills. Those tents... Could a circus be visiting? /
+  variant3: there's => there is; Maybe there's => Might; in town? => be visiting the village?
+M00D_001 M00D dialogue
+J よっているひまはないぞ。 おれたちは急いでるんだからな。 /
+  variant2: よっているひまはないわ。 私たちは急いでるのよ。 /
+  variant3: よっているひまはないですよ。 私たちは急いでるんですよ。 /
+  variant4: よっているひまはないぞ。 わしたちは急いでるんだからな。 /
+E No time to stop. We're in a hurry, remember. /
+  variant2: We don't have time to stop. We are in a hurry, you know. /
+  variant3: We have no time for a detour. We are in a hurry, after all. /
+M00D_002 M00D dialogue
+J あと2日でエレミアだ。 そこでゆっくり休もう。 /
+  variant2: あと2日でエレミアよ。 そこでゆっくり休みましょう。 /
+  variant3: あと2日でエレミアですよ。 そこでゆっくり休みましょう。 /
+  variant4: あと2日でエレミアじゃ。 そこでゆっくり休もう。 /
+E Elemia's only 2 days away. We can rest properly there. /
+  variant2: Just 2 more days to Elemia. Let us take a good rest there. /
+  variant3: We are only 2 days from Elemia. Let us take a good rest there. /
+  variant4: Elemia's only 2 => Two; away. => more to Elemia.
+M00D_003 M00D dialogue
+J サーカスが見れなくて 残念だったなあ。 /
+  variant2: 残念だったなあ。 => 残念だったわ。
+  variant3: 残念だったなあ。 => 残念でした。
+E Too bad we missed the circus. /
+  variant2: It's a shame we couldn't see the circus. /
+  variant3: Too bad => It is a pity
+M00D_004 M00D dialogue
+J 団長がおれたちに 用があるそうじゃないか。 それでも出て行くのか? /
+  variant2: 団長が私たちに 用があるそうじゃないの。 それでも出て行くの? /
+  variant3: 団長が私たちに 用があるそうじゃないですか。 それでも出て行くのですか? /
+  variant4: 団長がおれたちに => 団長がわしたちに
+E The ringmaster wants to see us, doesn't he? Are we leaving anyway, then? /
+  variant2: doesn't he? => right?; anyway, then? => anyway?
+  variant3: doesn't he? => does he not?; then? => despite that?
+M00D_005 M00D dialogue
+J 団長から依頼を受けただろう? いそいで裏山に行って 動物たちを連れもどそう。 /
+  variant2: 団長から依頼を受けたでしょう? いそいで裏山に行って 動物たちを連れもどしましょう。 /
+E We took the ringmaster's job, remember. Let's hurry into the hills and bring back the animals. /
+  variant2: took => accepted; job, remember. Let's => request. We should; back => ; animals. => animals back.
+M00D_006 M00D dialogue
+J そうだが。 頼みたいことって何だ? /
+  variant2: そうだけど。 頼みたいことって何なの? /
+  variant3: そうですが。 頼みたいことって何です? /
+  variant4: そうだが。 頼みたいことって何じゃ? /
+E Yeah. What do you need? /
+  variant2: Yes. What would you like us to do? /
+  variant3: Yes, that's right. What is your request? /
+  variant4: do => would; need? => ask of us?
+M00D_007 M00D dialogue
+J レイナって......さっきの娘さんだな。 /
+  variant2: レイナって......さっきの娘さんね。 /
+  variant3: レイナって......さっきの娘さんですね。 /
+  variant4: レイナって......さっきの娘さんじゃな。 /
+E Reina... That's the girl we saw earlier. /
+  variant2: That's => She's; we saw => from
+  variant3: Reina... That would be the young woman from earlier. /
+  variant4: Reina... The young woman from before, eh. /
+M00D_008 M00D dialogue
+J 動物たちしかいないぞ。 /
+  variant2: 動物たちしかいないわ。 /
+  variant3: 動物たちしかいないですよ。 /
+E Only animals here. /
+  variant2: There's nothing here but the animals. /
+  variant3:  => the; here. => are present.
+M00D_009 M00D dialogue
+J かなり、おなかを すかせているようだな。 レイナとかいう娘は どこへ行ったんだ? /
+  variant2: かなり、おなかを すかせているようね。 レイナとかいう娘は どこへ行ったの? /
+  variant3: かなり、おなかを すかせているようですね。 レイナとかいう娘は どこへ行ったんです? /
+  variant4: かなり、おなかを すかせているようじゃな。 レイナとかいう娘は どこへ行ったんじゃ? /
+E They look pretty hungry. Where's that girl Reina gone? /
+  variant2: They look terribly hungry. Where did Reina go? /
+  variant3: They appear very hungry. Where might Reina have gone? /
+  variant4: They seem quite hungry. Where has that Reina girl gone? /
+M00D_00A M00D dialogue
+J 今のうちに、 動物たちだけでも 村に連れて帰ろうか? /
+  variant2: 村に連れて帰ろうか? => 村に連れて帰りましょうか?
+E Shall we take the animals back for now? /
+  variant2: Should we at least return the animals to the village? /
+M00D_00B M00D dialogue
+J でも、レイナの行方も 気になるぞ。 /
+  variant2: 気になるぞ。 => 気になるわ。
+  variant3: 気になるぞ。 => 気になります。
+E But I'm worried about Reina too. /
+  variant2: But I wonder where Reina is. /
+  variant3: But Reina's whereabouts concern me as well. /
+M00D_00C M00D dialogue
+J あたりを捜してみよう。 /
+  variant2: あたりを捜してみましょう。 /
+E Let's search the area. /
+  variant2: We should look around. /
+M00D_00D M00D dialogue
+J レイナは見つからないな。 とりあえず村に帰ろうか? /
+  variant2: レイナは見つからないわね。 とりあえず村に帰りましょうか? /
+  variant3: レイナは見つからないですね。 とりあえず村に帰りましょうか? /
+E No sign of Reina. Shall we go back to the village for now? /
+  variant2: We can't find Reina. Should we return to the village for the moment? /
+  variant3: Reina is nowhere to be found. Should we return to the village for the moment? /
+M00D_00E M00D dialogue
+J よし、動物たちを捕まえるぞ。 /
+  variant2: いいわ、動物たちを捕まえるわ。 /
+  variant3: よし、動物たちを捕まえましょう。 /
+E All right, let's catch them. /
+  variant2: Very well, let's catch the animals. /
+  variant3: All right, let us catch the animals. /
+M00D_00F M00D dialogue
+J わあっ、ひっかかれた! /
+  variant2: きゃあっ、ひっかかれた! /
+E Ow! It scratched me! /
+  variant2: Ow! => Eek!
+M00D_010 M00D dialogue
+J ええい、何をやってる。 早く眠らせろ! /
+  variant2: もぉー、何をやってるの。 早く眠らせて! /
+  variant3: もぉー、何をやってるんです。 早く眠らせて! /
+E Damn it! What are you doing? Put it to sleep, now! /
+  variant2: Oh, come on! What are you doing over there? Please put it to sleep quickly! /
+  variant3: Oh, come on! What are you doing exactly? Please put it to sleep quickly! /
+M00D_011 M00D dialogue
+J おい、おれはエサじゃ ないぞ! /
+  variant2: いやっ、私はエサじゃ ないってば! /
+  variant3: あー、私はエサじゃ ないぞ! /
+  variant4: おい、わしはエサじゃ ないぞ! /
+E Hey! I'm not your food, you know! /
+  variant2: No! I am not your food, I said! /
+  variant3: Hey! I'm => Ah! I am
+M00D_012 M00D dialogue
+J あっ、犬が1匹逃げたぞ。 /
+  variant2: あっ、犬が1匹逃げたわ。 /
+  variant3: あっ、犬が1匹逃げました。 /
+E Ah! One dog got away! /
+  variant2: Ah! A dog escaped! /
+  variant3: Ah! One of the dogs has escaped! /
+M00D_013 M00D dialogue
+J 犬1匹くらい、 かんべんしてもらおう。 /
+  variant2: 犬1匹くらい、 かんべんしてもらいましょう。 /
+E They can forgive us one missing dog. /
+  variant2: We should ask them to forgive one escaped dog. /
+M00D_014 M00D dialogue
+J ふう。 やっと捕まえたぞ。 早く村に帰ろう。 /
+  variant2: ふう。 やっと捕まえたわ。 早く村に帰りましょう。 /
+  variant3: ふう。 やっと捕まえました。 早く村に帰りましょう。 /
+E Whew. Finally caught them. Let's get back to the village. /
+  variant2: Whew. At last, we've caught them. We should return to the village quickly. /
+  variant3: Whew. We finally have them. We should return to the village quickly. /
+M00D_015 M00D dialogue
+J でも、まだレイナが...... /
+E But Reina is still... /
+M00D_016 M00D dialogue
+J レイナの行方が気になる。 それでも旅に出発するのか? /
+  variant2: レイナの行方が気になるわ。 それでも旅に出発するの? /
+  variant3: レイナの行方が気になります。 それでも旅に出発しますか? /
+E I'm worried about Reina. Are we leaving anyway? /
+  variant2: I keep wondering where Reina is. Do we really leave now? /
+  variant3: I am concerned about Reina. Shall we set out despite that? /
+M00D_017 M00D dialogue
+J よし。 もう一度、裏山に行ってみよう。 /
+  variant2: いいわ。 もう一度、裏山に行ってみましょう。 /
+  variant3: よし。 もう一度、裏山に行ってみましょう。 /
+E All right. Let's try the hills again. /
+  variant2: Very well. We should return to the hills once more. /
+  variant3: All right. We should return to the hills once more. /
+M00D_018 M00D dialogue
+J こいつ、 洞穴で逃げ出した犬じゃないか? /
+  variant2: この子、 洞穴で逃げ出した犬じゃない? /
+  variant3: こいつ、 洞穴で逃げ出した犬じゃないですか? /
+E That dog... Isn't it the one that escaped in the cave earlier? /
+  variant2:  => little; cave earlier? => cave?
+  variant3: earlier? => before?
+M00D_019 M00D dialogue
+J 何か言いたそうだったな。 /
+  variant2: 何か言いたそうだったわね。 /
+  variant3: 何か言いたそうでしたね。 /
+E It looked like it wanted to tell us something. /
+  variant2: It seemed to have something to tell us. /
+  variant3: looked like it wanted => appeared to be trying
+M00D_01A M00D dialogue
+J もしかすると、 レイナの居場所を 知ってるのかもしれないぞ。 /
+  variant2: 知ってるのかもしれないぞ。 => 知ってるのかもしれないわ。
+  variant3: 知ってるのかもしれないぞ。 => 知ってるのかもしれませんよ。
+E Maybe it knows where Reina is. /
+  variant2: It might know where to find Reina. /
+  variant3: Perhaps it knows Reina's whereabouts. /
+M00D_01B M00D dialogue
+J おや、 こっちにも道があるようだぞ。 /
+  variant2: あら、 こっちにも道があるようよ。 /
+  variant3: おや、 こっちにも道があるようですよ。 /
+E Oh, there's a path this way too. /
+  variant2: Look, there's another path here. /
+  variant3: Oh, there appears to be a path here as well. /
+M00D_01C M00D dialogue
+J 草がぼうぼうじゃないか。 どうりでわからなかったはずだ。 /
+  variant2: 草がぼうぼうじゃない。 どうりでわからなかったはずだわ。 /
+  variant3: 草がぼうぼうじゃないですか。 どうりでわからなかったはずです。 /
+  variant4: 草がぼうぼうじゃないか。 どうりでわからなかったはずじゃ。 /
+E It's completely overgrown, isn't it? No wonder we missed it. /
+  variant2: It's completely overgrown. No wonder we didn't notice it. /
+  variant3: isn't it? No wonder => wouldn't you say? That explains why; missed => overlooked
+  variant4: missed => failed to spot
+M00D_01D M00D dialogue
+J あの犬の後を 追いかけてみよう! /
+  variant2: あの犬の後を 追いかけてみましょう! /
+E Let's follow that dog! /
+  variant2: We should follow the dog! /
+M00D_01F M00D dialogue
+J なんだ、この穴は? 向こうに通路のようなものが 見えるぞ。 /
+  variant2: なんなの、この穴は? 向こうに通路のようなものが 見えるわ。 /
+  variant3: なんです、この穴は? 向こうに通路のようなものが 見えますよ。 /
+  variant4: なんだ、この穴は? => なんじゃ、この穴は?
+E What's this hole? Looks like a passage on the other side. /
+  variant2: What is this hole? I can see something like a passage beyond it. /
+  variant3: What is this opening? There appears to be a passage on the far side. /
+  variant4: What's => What could; hole? => hole be?
+M00D_020 M00D dialogue
+J でも小さすぎて、 おれたちにはとても通れないな。 /
+  variant2: でも小さすぎて、 私たちにはとても通れないわ。 /
+  variant3: でも小さすぎて、 私たちにはとても通れませんね。 /
+  variant4: でも小さすぎて、 わしたちにはとても通れないな。 /
+E But we could never fit through it. It's far too small. /
+  variant2: far => much
+  variant3: It's far => The opening is
+M00D_021 M00D dialogue
+J どうしたんだ? /
+  variant2: どうしたの? /
+  variant3: どうしました? /
+  variant4: どうしたんじゃ? /
+E What's wrong? /
+  variant2: What happened? /
+  variant3: Is something wrong? /
+  variant4: What is the matter? /
+M00D_022 M00D dialogue
+J よしてくれよ。 気味が悪い。 /
+  variant2: よしてよ。 気味が悪い。 /
+  variant3: よしてくださいよ。 気味が悪い。 /
+E Cut it out. You're giving me the creeps. /
+  variant2: Cut it out. => Stop that.
+  variant3: Cut it out. => Please stop.
+M00D_023 M00D dialogue
+J な、なんだ? 気持ち悪い奴め。 /
+  variant2: な、なんなの? 気持ち悪い人ね。 /
+  variant3: な、なんです? 気持ち悪い人ですね。 /
+  variant4: な、なんだ? => な、なんじゃ?
+E W-what is it? You're creepy. /
+  variant2: W-what's wrong? What a creepy person. /
+  variant3: W-what is the matter? You're rather unsettling. /
+  variant4: W-what's this? You're creepy. /
+M00D_024 M00D dialogue
+J いてっ! 誰だ、つねったのは? /
+  variant2: いたい! 誰、つねったのは? /
+  variant3: いたい! 誰です、つねったのは? /
+  variant4: いてっ! 誰じゃ、つねったのは? /
+E Ow! Who pinched me, huh? /
+  variant2: Ouch! Who pinched me? /
+  variant3: Ow! => Ouch!; huh? => may I ask?
+  variant4: huh? => I ask?
+M00D_025 M00D dialogue
+J そんなこと、するわけないぜ。 /
+  variant2: そんなこと、するわけないわよ。 /
+  variant3: そんなこと、するわけないですよ。 /
+E Why would I do that! /
+  variant2: I'd never do such a thing! /
+  variant3: I would do nothing of the sort! /
+M00D_026 M00D dialogue
+J 変だな。 この場にそぐわない精霊力が はたらいているような気がする。 /
+  variant2: 変だわ。 この場にそぐわない精霊力が はたらいているような気がするの。 /
+  variant3: 変ですね。 この場にそぐわない精霊力が はたらいているような気がします。 /
+E That's strange. I sense a spirit power that doesn't belong here. /
+  variant2: How odd. I feel some spirit power that seems out of place. /
+  variant3: This is unusual. I sense a spirit power unsuited to this place. /
+M00D_027 M00D dialogue
+J 気をつけろ! ゆかに小さなクギが ばらまいてあるぞ! /
+  variant2: 気をつけて! ゆかに小さなクギが ばらまいてあるわ! /
+  variant3: 気をつけて! ゆかに小さなクギが ばらまいてあります! /
+E Watch out! There are little nails scattered on the floor! /
+  variant2: Be careful! Someone's scattered little nails on the floor! /
+  variant3: Be careful! Small nails have been scattered over the floor! /
+M00D_028 M00D dialogue
+J あぶないなあ。 誰だ、こんなことするのは? /
+  variant2: あぶないわね。 誰、こんなことするのは? /
+  variant3: あぶないなあ。 誰です、こんなことするのは? /
+  variant4: あぶないなあ。 誰じゃ、こんなことするのは? /
+E That's dangerous, you know! Who would do this, huh? /
+  variant2: you know! => honestly!; this, huh? => this?
+  variant3: huh? => I wonder?
+  variant4: huh? => I ask?
+M00D_029 M00D dialogue
+J いてて! 気をつけろ、クギが落ちているぞ。 /
+  variant2: いたい! 気をつけて、クギが落ちているわ。 /
+  variant3: いたい! 気をつけて、クギが落ちています。 /
+E Ow, ow! Watch out, there are nails down here! /
+  variant2: Ouch! Be careful, there are nails on the floor! /
+  variant3: Ouch! Be careful, nails are scattered here! /
+M00D_02A M00D dialogue
+J いたい! おれもふんじまった。 /
+  variant2: いたい! 私もふんじゃった。 /
+  variant3: いたい! 私もふんでしまった。 /
+  variant4: いたい! わしもふんじまった。 /
+E Ouch! I stepped on one too. /
+  variant2: too. => as well.
+  variant3: too. => myself.
+M00D_02B M00D dialogue
+J えらくクギが 落ちているじゃないか。 誰かがばらまいたのかな? /
+  variant2: 落ちているじゃないか。 => 落ちているじゃないの。
+  variant3: 落ちているじゃないか。 => 落ちているじゃないですか。
+E There are nails everywhere, aren't there. Did someone scatter them here? /
+  variant2: aren't there. => really.
+  variant3: aren't there. => it seems.
+M00D_02C M00D dialogue
+J イタズラにしては悪質だな。 /
+  variant2: イタズラにしては悪質だわ。 /
+  variant3: イタズラにしては悪質ですね。 /
+  variant4: イタズラにしては悪質じゃな。 /
+E That's a nasty prank. /
+  variant2: What a malicious prank. /
+  variant3: That is a particularly malicious prank. /
+  variant4: A cruel sort of prank. /
+M00D_02D M00D dialogue
+J いてっ! 何かに引っかかったぞ! /
+  variant2: いたい! 何かに引っかかったわ! /
+  variant3: いたい! 何かに引っかかりました! /
+E Ow! I caught my foot on something! /
+  variant2: Ow! I => Ouch! My foot; my foot => 
+  variant3: Ouch! I've tripped over something! /
+M00D_02E M00D dialogue
+J ロープが張ってあったんだよ。 子供だましのイタズラだな。 /
+  variant2: ロープが張ってあったのよ。 子供だましのイタズラだわ。 /
+  variant3: ロープが張ってあったんですよ。 子供だましのイタズラですね。 /
+E Someone strung a rope across here. What a childish prank. /
+  variant2: There was a rope stretched across here. Such a childish trick. /
+  variant3: A rope had been strung across the path. It is a rather childish prank. /
+M00D_031 M00D dialogue
+J 気をつけろ! そこのゆか板、ボロボロだぞ。 /
+  variant2: 気をつけて! そこのゆか板、ボロボロよ。 /
+  variant3: 気をつけて! そこのゆか板、ボロボロですよ。 /
+E Watch out! Those floorboards are rotten! /
+  variant2: Be careful! The boards there are falling apart! /
+  variant3: Be careful! Those floorboards are badly deteriorated! /
+M00D_032 M00D dialogue
+J おや、このゆか板は 置いてあるだけじゃないか。 /
+  variant2: あら、このゆか板は 置いてあるだけじゃない。 /
+  variant3: おや、このゆか板は 置いてあるだけじゃないですか。 /
+E Oh, these floorboards aren't even fixed in place, are they. /
+  variant2: Oh, => Look,; place, are they. => place.
+  variant3: are they. => it seems.
+M00D_033 M00D dialogue
+J 下の穴をかくすためだろう。 落とし穴のつもりだな。 /
+  variant2: 下の穴をかくすためでしょう。 落とし穴のつもりね。 /
+  variant3: 下の穴をかくすためでしょう。 落とし穴のつもりですね。 /
+  variant4: 落とし穴のつもりだな。 => 落とし穴のつもりじゃな。
+E They must be hiding a hole. A pitfall trap. /
+  variant2: They probably conceal a hole below. It's meant to be a pitfall. /
+  variant3: They probably conceal a hole below. It appears to be a pitfall trap. /
+  variant4: pitfall trap. => pitfall, eh.
+M00D_034 M00D dialogue
+J いてて! ゆかに足をつっこんじまった。 /
+  variant2: いたい! ゆかに足をつっこんじゃった。 /
+  variant3: いたい! ゆかに足をつっこんでしまった。 /
+E Ow, ow! My foot went straight through the floor! /
+  variant2: Ow, ow! => Ouch!; straight => right
+  variant3: Ouch! My foot went through the floorboards! /
+M00D_035 M00D dialogue
+J おや、このゆか板ボロボロだぞ。 どうやら下の穴を かくしてあったようだな。 /
+  variant2: あら、このゆか板ボロボロだわ。 どうやら下の穴を かくしてあったようね。 /
+  variant3: おや、このゆか板ボロボロですよ。 どうやら下の穴を かくしてあったようですね。 /
+  variant4: かくしてあったようだな。 => かくしてあったようじゃな。
+E Oh, these boards are rotten. Looks like they were covering a hole. /
+  variant2: Look, these boards are crumbling. They must have been hiding a hole. /
+  variant3: Oh, these floorboards are rotten. They appear to have concealed a hole. /
+  variant4: Oh, these boards are rotten. They were concealing a hole, it seems. /
+M00D_036 M00D dialogue
+J ちくしょう、 落とし穴のつもりか? /
+  variant2: もーっ、 落とし穴のつもり? /
+  variant3: もーっ、 落とし穴のつもりですか? /
+E Damn it! Was that supposed to be a pitfall, then? /
+  variant2: Honestly! Was that supposed to be a pitfall? /
+  variant3: Honestly! Was that supposed to be a pitfall trap? /
+M00D_037 M00D dialogue
+J おかしいな。 誰かこの家にいるような 気がするんだが。 /
+  variant2: おかしいわね。 誰かこの家にいるような 気がするんだけど。 /
+  variant3: おかしいですね。 誰かこの家にいるような 気がするんですが。 /
+E Strange. I feel like someone's in this house. /
+  variant2: How strange. I have a feeling someone is here. /
+  variant3: This is odd. I have the impression someone is in this house. /
+M00D_038 M00D dialogue
+J 確かに誰か、 おれたちにいやがらせしてるよな。 姿は見当たらないが...... /
+  variant2: 確かに誰か、 私たちにいやがらせしてるわね。 姿は見当たらないけど...... /
+  variant3: 確かに誰か、 私たちにいやがらせしていますね。 姿は見当たらないけど...... /
+  variant4: おれたちにいやがらせしてるよな。 => わしたちにいやがらせしてるよな。
+E Someone is certainly playing tricks on us. But I can't see anyone... /
+  variant2:  => nasty; on us. But => here. Yet
+  variant3: playing tricks on us. But => harassing us here. Yet
+  variant4: on us. => at our expense.

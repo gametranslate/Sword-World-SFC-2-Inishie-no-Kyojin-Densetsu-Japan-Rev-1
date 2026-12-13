@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "output_sha1": "fa665de7469109fcc6345fdd033bab52e91302ee",
+  "money_wram_07A1_07A3": {
+    "qa_shop_fixed": 3800,
+    "qa_shop_no": 3800,
+    "qa_shop_yes": 3770
+  },
+  "scope": "One Dagger(1), price 30 G: No returns to list without payment; Yes opens Equip this?, declining equip returns to shop with 30 G deducted. Screenshots inspected. No other transaction/error paths proven."
+}

@@ -1,0 +1,450 @@
+M023_01E M023 dialogue
+J こんな足場の悪いところで おそわれたら、 うまくさけることが できないだろうな...... /
+  variant2: できないだろうな...... => できないでしょうね......
+E With footing this bad, we'd have a hard time dodging an attack... /
+  variant2: we'd have a hard time dodging => we couldn't easily evade
+  variant3: With footing this bad, evading an attack would be difficult... /
+M023_01F M023 dialogue
+J よしてくれ。 ふきつなことを言うのは...... /
+  variant2: よしてくれ。 => よしてよ。
+  variant3: よしてくれ。 => よしてください。
+E Don't say things like that. /
+  variant2: Please, don't tempt fate. /
+  variant3: Please refrain from such ominous remarks. /
+M023_020 M023 dialogue
+J このさけび声は......!! /
+E That scream...!! /
+M023_021 M023 dialogue
+J 宮殿に入る前に まだやるべきことが あるようだな...... /
+  variant2: あるようだな...... => あるようね......
+  variant3: あるようだな...... => あるようですね......
+  variant4: あるようだな...... => あるようじゃな......
+E Looks like we've still got something to do before entering the palace... /
+  variant2: There seems to be something left to do before we enter... /
+  variant3: It appears we have unfinished business before entering the palace... /
+M023_022 M023 dialogue
+J 何者だ! 姿を現せ! /
+  variant2: 何者なの! 姿を現して! /
+  variant3: 何者じゃ! 姿を現せ! /
+E Who are you?! Show yourself! /
+  variant2: Who are you?! Come out! /
+  variant3: Show => Reveal
+M023_023 M023 dialogue
+J これが 「巨人殺しの魔剣」だったのか! 古代王国の付与魔術師、 レイガルがきたえたという...... /
+  variant2: 「巨人殺しの魔剣」だったのか! => 「巨人殺しの魔剣」だったの!
+  variant3: 「巨人殺しの魔剣」だったのか! => 「巨人殺しの魔剣」だったのですか!
+E So this was the Giant-Slaying Sword! Forged by Regal, enchanter of the ancient kingdom... /
+  variant2: So this was => This is; Sword! => Sword after all!
+  variant3: was => is indeed
+M023_024 M023 dialogue
+J あんたは......「地を裂く剣」! 無事だったのか。 /
+  variant2: あなたは......「地を裂く剣」! 無事だったのね。 /
+  variant3: あなたは......「地を裂く剣」! 無事だったのですか。 /
+E You're... Earthcleaver! You're safe! /
+  variant2: You're safe! => You made it safely!
+  variant3: You're safe! => You are unharmed!
+M023_025 M023 dialogue
+J この強風では、とても進めない。 何か風に飛ばされない重い物で、 風をさえぎりながら進もう。 / だが、前におすことしかできないから、 進路をうまく考えないと、 進むことができなくなるぞ。 / 進路をまちがえた時は、 一度、洞窟にもどってから やりなおそう。 /
+  variant2: この強風では、とても進めないわ。 何か風に飛ばされない重い物で、 風をさえぎりながら進みましょう。 / でも、前におすことしかできないから、 進路をうまく考えないと、 進むことができなくなるわ。 / 進路をまちがえた時は、 一度、洞窟にもどってから やりなおしましょう。 /
+  variant3: この強風では、とても進めません。 何か風に飛ばされない重い物で、 風をさえぎりながら進みましょう。 / でも、前におすことしかできないから、 進路をうまく考えないと、 進むことができなくなりますよ。 / 進路をまちがえた時は、 一度、洞窟にもどってから やりなおしましょう。 /
+E We can't advance in this wind. We'll need something heavy enough to resist it, and push it ahead as a windbreak. / But we can only push it forward. Plan the route carefully, or we'll get stuck. / If we choose the wrong route, we can return to the cave and start again. /
+  variant2: we => it; push it => be pushed
+  variant3: push => move it by pushing
+M023_026 M023 dialogue
+J [c19:00]! 一体、何を考えてるんだ。 今度は、ちゃんと答えろよ! /
+  variant2: [c19:00]! 一体、何を考えてるのよ。 今度は、ちゃんと答えてよ! /
+  variant3: [c19:00]! 一体、何を考えてるんです。 今度は、ちゃんと答えてくださいよ! /
+  variant4: 一体、何を考えてるんだ。 => 一体、何を考えてるんじゃ。
+E [c19:00]! What are you thinking?! Give a proper answer this time! /
+  variant2: thinking?! Give a proper answer => doing?! Answer properly
+  variant3: thinking?! Give => thinking? Please give
+M024_000 M024 dialogue
+J ............ /
+E ............ /
+M024_001 M024 dialogue
+J はい。そうです。 /
+E Yes, that's right. /
+M024_002 M024 dialogue
+J ぐっ...... く、苦しい...... /
+E Ugh... I... can't breathe... /
+M024_003 M024 dialogue
+J 生命力が、 吸い取られていくようだ......! /
+  variant2: 生命力が、 吸い取られていくようだわ......! /
+  variant3: 生命力が、 吸い取られていくようです......! /
+  variant4: 生命力が、 吸い取られていくようじゃ......! /
+E It feels like my life force is being drained...! /
+  variant2: My life seems to be draining away...! /
+  variant3: I feel as though my vitality is being drained...! /
+M024_004 M024 dialogue
+J 精神力が、 吸い取られていくようだ......! /
+  variant2: 精神力が、 吸い取られていくようだわ......! /
+  variant3: 精神力が、 吸い取られていくようです......! /
+  variant4: 精神力が、 吸い取られていくようじゃ......! /
+E It feels like my mental energy is being drained...! /
+  variant2: My spiritual energy is draining away...! /
+  variant3: It feels like => I feel as though; mental => spiritual
+M024_005 M024 dialogue
+J 魔法陣だ! /
+  variant2: 魔法陣よ! /
+  variant3: 魔法陣です! /
+  variant4: 魔法陣じゃ! /
+E A magic circle! /
+  variant2: A => It's a
+  variant3: A => This is a
+M024_006 M024 dialogue
+J 魔力が感じられるぞ。 ここに入れば、 「墜とされし巨人」のもとに 行けるだろう。 /
+  variant2: 魔力が感じられるわ。 ここに入れば、 「墜とされし巨人」のもとに 行けるでしょう。 /
+  variant3: 魔力が感じられます。 ここに入れば、 「墜とされし巨人」のもとに 行けるでしょう。 /
+E I can feel magic. Stepping inside should take us to the Fallen Giant. /
+  variant2: Stepping inside => If we enter, we; take us to => reach
+  variant3: Stepping inside => Entering; take => transport
+M024_007 M024 dialogue
+J うわっ...... 何だか様子がおかしいぞ! /
+  variant2: きゃっ...... 何だか様子がおかしいわ! /
+  variant3: うわっ...... 何だか様子がおかしい! /
+E Whoa... Something's wrong! /
+  variant2: Aah... Something feels strange! /
+  variant3: Ah... Something is amiss! /
+M024_008 M024 dialogue
+J [c19:00]、見ろ。 全員、 片方の目にガンタイをしているぞ。 /
+  variant2: [c19:00]、見て。 全員、 片方の目にガンタイをしているわ。 /
+  variant3: [c19:00]、見てください。 全員、 片方の目にガンタイをしています。 /
+E [c19:00], look. They're all wearing an eyepatch over one eye. /
+  variant2: look. => look at them.
+  variant3:  => please
+M024_009 M024 dialogue
+J 何だと...... /
+  variant2: 何ですって...... /
+  variant3: 何だって...... /
+E What did you say... /
+  variant2: What... /
+  variant3: Pardon... /
+M024_00A M024 dialogue
+J おれたちは、この迷宮から 出られるのだろうか? /
+  variant2: 私たちは、この迷宮から 出られるのかしら? /
+  variant3: 私たちは、この迷宮から 出られるのでしょうか? /
+  variant4: わしたちは、この迷宮から 出られるのだろうか? /
+E Will we ever get out of this labyrinth? /
+  variant2: I wonder if we'll escape this labyrinth. /
+  variant3: ever get out of => be able to leave
+M024_00B M024 dialogue
+J 壁画だ。 巨人の絵がかかれているぞ。 /
+  variant2: 壁画よ。 巨人の絵がかかれているわ。 /
+  variant3: 壁画です。 巨人の絵がかかれています。 /
+  variant4: 壁画だ。 => 壁画じゃ。
+E A mural. It shows a giant. /
+  variant2: There's a giant painted on this mural. /
+  variant3: This is a mural depicting a giant. /
+M024_00C M024 dialogue
+J 壁画があるぞ。2人の巨人と、 ふん火する山をえがいたものだ。 / 1人の巨人が大地をゆさぶり、 もう1人の巨人が 山を燃えさせている。 /
+  variant2: 壁画があるわ。2人の巨人と、 ふん火する山をえがいたものよ。 / 1人の巨人が大地をゆさぶり、 もう1人の巨人が 山を燃えさせているわ。 /
+  variant3: 壁画があります。2人の巨人と、 ふん火する山をえがいたものです。 / 1人の巨人が大地をゆさぶり、 もう1人の巨人が 山を燃えさせています。 /
+  variant4: ふん火する山をえがいたものだ。 => ふん火する山をえがいたものじゃ。
+E There's a mural showing two giants and an erupting mountain. / One giant shakes the earth, while the other sets the mountain ablaze. /
+  variant2: giant shakes => is making; earth, while => ground tremble, and; sets => makes; ablaze. => burn.
+  variant3: shakes => causes; earth, while => earth to shake;; sets => ignites; mountain ablaze. => mountain.
+M024_00D M024 dialogue
+J おまえも、 「墜とされし巨人」の子分なのか? /
+  variant2: おまえも、 「墜とされし巨人」の子分なの? /
+E Are you one of the Fallen Giant's lackeys too? /
+  variant2: Do you also serve the Fallen Giant? /
+  variant3: Are you also a follower of the Fallen Giant? /
+M024_00E M024 dialogue
+J 宝珠だ。 強力な魔力を感じるぞ。 /
+  variant2: 宝珠よ。 強力な魔力を感じるわ。 /
+  variant3: 宝珠です。 強力な魔力を感じます。 /
+  variant4: 宝珠だ。 => 宝珠じゃ。
+E An orb. It's got powerful magic. /
+  variant2: It's an orb. I can feel strong magic. /
+  variant3: This orb possesses considerable magical power. /
+M024_00F M024 dialogue
+J 風の精霊力も感じるぞ。 /
+  variant2: 風の精霊力も感じるわ。 /
+  variant3: 風の精霊力も感じます。 /
+E I can feel wind spirit energy too. /
+  variant2: There's wind spirit power as well. /
+  variant3: I also sense the spiritual power of wind. /
+M024_010 M024 dialogue
+J おまえは? /
+E Who are you? /
+M024_011 M024 dialogue
+J 炎の精霊力も感じるぞ。 /
+  variant2: 炎の精霊力も感じるわ。 /
+  variant3: 炎の精霊力も感じます。 /
+E I can feel fire spirit energy too. /
+  variant2: There's fire spirit power as well. /
+  variant3: I also sense the spiritual power of fire. /
+M024_012 M024 dialogue
+J ......わりと、 おとなしそうな巨人だな。 /
+  variant2: ......わりと、 おとなしそうな巨人ね。 /
+  variant3: ......わりと、 おとなしそうな巨人ですね。 /
+E ...This giant seems fairly quiet. /
+  variant2: ...It looks like a rather gentle giant. /
+  variant3: ...This giant appears comparatively docile. /
+M024_013 M024 dialogue
+J 大地の精霊力も感じるぞ。 /
+  variant2: 大地の精霊力も感じるわ。 /
+  variant3: 大地の精霊力も感じます。 /
+E I can feel earth spirit energy too. /
+  variant2: There's earth spirit power as well. /
+  variant3: I also sense the spiritual power of earth. /
+M024_014 M024 dialogue
+J 水の精霊力も感じるぞ。 /
+  variant2: 水の精霊力も感じるわ。 /
+  variant3: 水の精霊力も感じます。 /
+E I can feel water spirit energy too. /
+  variant2: There's water spirit power as well. /
+  variant3: I also sense the spiritual power of water. /
+M024_015 M024 dialogue
+J 氷の精霊だ! おそってくる気配は ないようだけど...... /
+  variant2: 氷の精霊だ! => 氷の精霊よ!
+  variant3: 氷の精霊だ! => 氷の精霊です!
+  variant4: 氷の精霊だ! => 氷の精霊じゃ!
+E An ice spirit! It doesn't seem inclined to attack, though... /
+  variant2: An => It's an
+  variant3: An => This is an
+M024_016 M024 dialogue
+J 扉のプレートに、 「我を消滅させよ」と書いてある。 /
+  variant2: 扉のプレートに、 「我を消滅させよ」と書いてあるわ。 /
+  variant3: 扉のプレートに、 「我を消滅させよ」と書いてあります。 /
+E The plaque on the door says: "Make me cease to exist." /
+  variant2: The plaque => It says; door says: => door's plaque:
+  variant3:  => door's; on the door says: => reads:
+M024_017 M024 dialogue
+J 氷の精霊が消えていった...... /
+E The ice spirit vanished... /
+M024_018 M024 dialogue
+J うわっ! 何という、つめたさだ。 /
+  variant2: うわっ! 何という、つめたさなの。 /
+  variant3: うわっ! 何という、つめたさじゃ。 /
+E Whoa! It's freezing! /
+  variant2: Whoa! How terribly cold! /
+  variant3: Whoa! What incredible cold! /
+M024_019 M024 dialogue
+J 何かの役に立つかもしれない。 持っていこう。 /
+  variant2: 持っていこう。 => 持っていきましょう。
+E It might be useful. Let's take it. /
+  variant2: Let's take it. => We should bring it along.
+  variant3: Let's => Let us; it. => it with us.
+M024_01A M024 dialogue
+J この台座には、 何かを置くような くぼみがあるぞ。 /
+  variant2: くぼみがあるぞ。 => くぼみがあるわ。
+  variant3: くぼみがあるぞ。 => くぼみがあります。
+E There's a hollow in this pedestal for something to fit into. /
+  variant2: This pedestal has a hollow where something could be placed. /
+  variant3: The pedestal contains a recess intended to hold something. /
+M024_01B M024 dialogue
+J 風がとまった。 /
+  variant2: 風がとまったわ。 /
+E The wind stopped. /
+  variant2: The wind has died down. /
+  variant3: The wind has ceased. /
+M024_01C M024 dialogue
+J いや...... この宝珠に 風が吸いこまれたような感じだ。 /
+  variant2: いえ...... この宝珠に 風が吸いこまれたような感じよ。 /
+  variant3: いえ...... この宝珠に 風が吸いこまれたような感じです。 /
+  variant4: いや...... この宝珠に 風が吸いこまれたような感じじゃ。 /
+E No... It feels like the orb sucked the wind inside. /
+  variant2: No... The orb seems to have drawn the wind into itself. /
+  variant3: No... It seems the wind was absorbed by this orb. /
+M024_01D M024 dialogue
+J これを取ったら、 また風がふき始めるのかな。 /
+  variant2: これを取ったら、 また風がふき始めるのかしら。 /
+  variant3: これを取ったら、 また風がふき始めるのでしょうか。 /
+E Will the wind start again if we take this? /
+  variant2: I wonder if removing it will bring the wind back. /
+  variant3: Would removing this cause the wind to resume? /
+M024_01E M024 dialogue
+J だとしても、どうってことは ないだろう。 やっぱり、この宝珠は 持って行くことにしよう。 /
+  variant2: だとしても、どうってことは ないでしょう。 やっぱり、この宝珠は 持って行くことにしましょう。 /
+E Even if it does, it shouldn't matter. Let's take the orb anyway. /
+  variant2: Let's take => We should bring; anyway. => with us.
+  variant3: Let's => Let us; the => this; anyway. => nonetheless.
+M024_01F M024 dialogue
+J 扉のプレートに、 「我を造るものは?」と 書いてある。 /
+  variant2: 書いてある。 => 書いてあるわ。
+  variant3: 書いてある。 => 書いてあります。
+E The plaque on the door says: "What creates me?" /
+  variant2: It says on the door's plaque: "What creates me?" /
+  variant3:  => door's; on the door says: => reads:
+M024_020 M024 dialogue
+J ふん火がおさまったぞ! /
+  variant2: ふん火がおさまったわ! /
+  variant3: ふん火がおさまりました! /
+E The eruption stopped! /
+  variant2: The volcano has calmed down! /
+  variant3: stopped! => has subsided!
+M024_021 M024 dialogue
+J 炎が消えたぞ! /
+  variant2: 炎が消えたわ! /
+  variant3: 炎が消えました! /
+E The flames went out! /
+  variant2: The fire has gone out! /
+  variant3: The flames have been extinguished! /
+M024_022 M024 dialogue
+J いや...... この宝珠に 炎が吸いこまれたような感じだ。 /
+  variant2: いえ...... この宝珠に 炎が吸いこまれたような感じよ。 /
+  variant3: いえ...... この宝珠に 炎が吸いこまれたような感じです。 /
+  variant4: いや...... この宝珠に 炎が吸いこまれたような感じじゃ。 /
+E No... It feels like the orb sucked the flames inside. /
+  variant2: No... The orb seems to have drawn the fire into itself. /
+  variant3: No... It seems the flames were absorbed by this orb. /
+M024_023 M024 dialogue
+J これを取ったら、 また炎が燃え始めるのかな。 /
+  variant2: これを取ったら、 また炎が燃え始めるのかしら。 /
+  variant3: これを取ったら、 また炎が燃え始めるのでしょうか。 /
+E Will the flames start again if we take this? /
+  variant2: I wonder if removing it will rekindle the fire. /
+  variant3: Would removing this cause the flames to return? /
+M024_025 M024 dialogue
+J 氷の橋ができたぞ! /
+  variant2: 氷の橋ができたわ! /
+  variant3: 氷の橋ができました! /
+E An ice bridge formed! /
+  variant2: There's a bridge of ice now! /
+  variant3: A bridge of ice has formed! /
+M024_026 M024 dialogue
+J 何だ、この部屋は? /
+  variant2: 何、この部屋は? /
+  variant3: 何です、この部屋は? /
+  variant4: 何じゃ、この部屋は? /
+E What is this room? /
+  variant2: What sort of room is this? /
+  variant3:  => the purpose of
+M024_027 M024 dialogue
+J 西側は壁じゃなくて、 滝になっているぞ。 どういうことだ? /
+  variant2: 西側は壁じゃなくて、 滝になっているわ。 どういうこと? /
+  variant3: 西側は壁じゃなくて、 滝になっています。 どういうことです? /
+  variant4: どういうことだ? => どういうことじゃ?
+E The western side is a waterfall, not a wall. What's going on? /
+  variant2: What's going on? => What does that mean?
+  variant3: What's going on? => How can that be?
+M024_028 M024 dialogue
+J 確か、「墜とされし巨人」は この迷宮が、現実の世界ににせた 箱庭だと言っていた......この世界は、 4つの門によって囲まれているんだ。 / 北は氷の門、南は炎の門、 東は風の門、そして...... 西は水の門。 / 水の門だけは閉ざされることなく、 開かれたままになっているという...... /
+  variant2: 4つの門によって囲まれているんだ。 => 4つの門によって囲まれているの。
+  variant3: 4つの門によって囲まれているんだ。 => 4つの門によって囲まれているんです。
+  variant4: 4つの門によって囲まれているんだ。 => 4つの門によって囲まれているんじゃ。
+E The Fallen Giant said this labyrinth was a miniature imitation of the real world... This world is surrounded by four gates. / The ice gate to the north, the fire gate to the south, the wind gate to the east, and... the water gate to the west. / They say only the water gate has never been closed. /
+  variant2: They say only => Only; has never been closed. => remains open, they say.
+  variant3: They say => It is said that; has never been closed. => remains unsealed.
+M024_029 M024 dialogue
+J ということは、 ここから外に出られるのか? /
+  variant2: ということは、 ここから外に出られるの? /
+  variant3: ということは、 ここから外に出られるのですか? /
+E Then can we get out through here? /
+  variant2: Then could this be a way out? /
+  variant3: Then could we escape through this opening? /
+M024_02A M024 dialogue
+J わからない。 でも、これだけはげしい滝では とうてい無理だろう。 /
+  variant2: わからないわ。 でも、これだけはげしい滝では とうてい無理でしょう。 /
+  variant3: わかりません。 でも、これだけはげしい滝では とうてい無理でしょう。 /
+E I don't know. But with a waterfall this powerful, it seems impossible. /
+  variant2: I don't know. => I'm not sure.
+  variant3: don't know. => cannot say.
+M024_02B M024 dialogue
+J 滝のいきおいが ゆるやかになったぞ! /
+  variant2: 滝のいきおいが ゆるやかになったわ! /
+  variant3: 滝のいきおいが ゆるやかになった! /
+E The waterfall's slowing down! /
+  variant2: The water is flowing more gently! /
+  variant3: The waterfall has weakened! /
+M024_02C M024 dialogue
+J 水の中でもいきができるように ウンディーネに 頼んでおこう。 /
+  variant2: 頼んでおこう。 => 頼んでおきましょう。
+E Let's ask Undine to let us breathe underwater. /
+  variant2: Let's => We should;  => for the power; let us => 
+  variant3: Let's => Let us; let => grant;  => the ability to
+M024_02D M024 dialogue
+J この宝珠を取ったら、 また滝のいきおいが はげしくなるんじゃないか? /
+  variant2: はげしくなるんじゃないか? => はげしくなるんじゃない?
+  variant3: はげしくなるんじゃないか? => はげしくなるんじゃないですか?
+E Won't taking the orb make the waterfall stronger again? /
+  variant2: If we remove this orb, won't the current become stronger? /
+  variant3: Would removing this orb not restore the waterfall's force? /
+M024_02E M024 dialogue
+J やっぱり、滝のいきおいが はげしくなったぞ。 /
+  variant2: はげしくなったぞ。 => はげしくなったわ。
+  variant3: はげしくなったぞ。 => はげしくなりました。
+E Just as we thought, the waterfall's strong again. /
+  variant2: The waterfall grew stronger after all. /
+  variant3: As expected, the waterfall has regained its force. /
+M024_02F M024 dialogue
+J あいたっ! /
+E Ouch! /
+M024_031 M024 dialogue
+J 何か、台のようなものがあったんだ。 ん? 何か、まるい物が置かれているぞ。 取ってみようか? /
+  variant2: 何か、台のようなものがあったの。 ん? 何か、まるい物が置かれているわ。 取ってみましょうか? /
+  variant3: 何か、台のようなものがあったんです。 ん? 何か、まるい物が置かれています。 取ってみましょうか? /
+  variant4: 何か、台のようなものがあったんだ。 => 何か、台のようなものがあったんじゃ。
+E There was something like a stand here. Hmm? Something round is resting on it. Shall we take it? /
+  variant2: Shall => Should; take it? => try picking it up?
+  variant3: take => retrieve
+M024_032 M024 dialogue
+J これは...... 真っ黒な宝珠だ。 /
+  variant2: これは...... 真っ黒な宝珠よ。 /
+  variant3: これは...... 真っ黒な宝珠です。 /
+  variant4: これは...... 真っ黒な宝珠じゃ。 /
+E This is... a pitch-black orb. /
+  variant2: This is... an orb, completely black. /
+  variant3: pitch-black => jet-black
+M024_033 M024 dialogue
+J 深いミゾだ。 これは渡れそうにないぞ。 /
+  variant2: 深いミゾだわ。 これは渡れそうにないわ。 /
+  variant3: 深いミゾです。 これは渡れそうにありません。 /
+  variant4: 深いミゾだ。 => 深いミゾじゃ。
+E A deep chasm. We won't get across this. /
+  variant2: A deep chasm. I don't think we can cross. /
+  variant3: A deep chasm. It does not appear possible to cross. /
+M024_034 M024 dialogue
+J ん? ミゾの底には、 台座のようなものがあるぞ。 宝珠を投げ入れれば いいんじゃないか? /
+  variant2: ん? ミゾの底には、 台座のようなものがあるわ。 宝珠を投げ入れれば いいんじゃない? /
+  variant3: ん? ミゾの底には、 台座のようなものがあます。 宝珠を投げ入れれば いいんじゃないですか? /
+E Hmm? There's something like a pedestal at the bottom. Why not throw an orb down? /
+  variant2: Why not throw => Couldn't we drop; down? => into it?
+  variant3: Why not throw => Should we cast; down? => into the recess?
+M024_035 M024 dialogue
+J そんな事したら、 ひろいに行けないじゃないか。 /
+  variant2: そんな事したら、 ひろいに行けないじゃない。 /
+  variant3: そんな事したら、 ひろいに行けないじゃありませんか。 /
+E Do that and we can't get it back! /
+  variant2: But then we won't be able to retrieve it! /
+  variant3: That would leave us unable to recover it. /
+M024_036 M024 dialogue
+J その宝珠は ちがうんじゃないか? /
+  variant2: その宝珠は ちがうんじゃない? /
+  variant3: その宝珠は ちがうんじゃないですか? /
+E Isn't that the wrong orb? /
+  variant2: I don't think that's the right orb. /
+  variant3: Could that be the incorrect orb? /
+M024_037 M024 dialogue
+J よし。 これで向こうに行けるぞ。 /
+  variant2: いいわ。 これで向こうに行けるわ。 /
+  variant3: よし。 これで向こうに行けますよ。 /
+E All right. Now we can get across. /
+  variant2: Good. We can reach the other side now. /
+  variant3: Excellent. We may now cross to the other side. /
+M024_038 M024 dialogue
+J ヒュドラだ! しかも、ふつうの奴よりも かなり大きいぞ。 /
+  variant2: ヒュドラよ! しかも、ふつうの奴よりも かなり大きいわ。 /
+  variant3: ヒュドラです! しかも、ふつうの奴よりも かなり大きいですよ。 /
+  variant4: ヒュドラだ! => ヒュドラじゃ!
+E A hydra! And a lot bigger than normal! /
+  variant2: A hydra! It's much larger than an ordinary one! /
+  variant3: A hydra! It is considerably larger than the usual specimen! /
+M024_039 M024 dialogue
+J 嵐がおさまったぞ! /
+  variant2: 嵐がおさまったわ! /
+  variant3: 嵐がおさまりました! /
+E The storm stopped! /
+  variant2: The storm has died down! /
+  variant3: The storm has subsided! /
+M024_03A M024 dialogue
+J だとしたら、おれたちが 「墜とされし巨人」のもとに行くのは 無理ですよ。 / だって、おれたちは 「墜とされし巨人」に したがう気なんかないんだから。 /
+  variant2: だとしたら、おれたちが => だとしたら、私たちが; だって、おれたちは => だって、私たちは
+  variant3: だとしたら、おれたちが => だとしたら、わしたちが; だって、おれたちは => だって、わしたちは
+E In that case, we can't reach the Fallen Giant. / After all, we have no intention of obeying him. /
+  variant2: can't => won't be able to
+  variant3: can't => will be unable to
+M024_03B M024 dialogue
+J だいじょうぶなんですか? /
+E Is that really all right? /

@@ -1,0 +1,30 @@
+{
+  "claude": {
+    "path": "AUDIT_WS_SwordWorld2_v20_session01.zip",
+    "sha256": "146825420d3d5590b7863c2a9e753d69c4d5a9febe23f6907b8bd78ddab75923",
+    "source_matches_v20": true,
+    "declared_chunks": {
+      "claude": 63
+    },
+    "result_hashes_valid": true,
+    "actions": {
+      "REVIEW": 5,
+      "CHANGE": 8,
+      "KEEP": 2
+    },
+    "coverage_evidence": "Declared by external auditor; independent recheck limited to findings"
+  },
+  "gemini": {
+    "path": "AUDIT_WS_SwordWorld2_v20_session01.zip",
+    "sha256": "894bf3ce185e26e14278c230a9ae73c2f803ddc55347574f0134b9a634c62a01",
+    "source_matches_v20": true,
+    "declared_chunks": {
+      "gemini": 63
+    },
+    "result_hashes_valid": true,
+    "actions": {
+      "KEEP": 6
+    },
+    "coverage_evidence": "NOT_ACCEPTED: bundled run_sw2_audit.py generates all results and done markers from plan metadata and fixed HOT reasons, without reading JP/EN"
+  }
+}

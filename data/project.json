@@ -1,0 +1,124 @@
+{
+  "project_id": "swordworld-sfc2-en",
+  "game": "Sword World SFC 2: Legend of the Ancient Giant",
+  "platform": "SNES",
+  "revision": "Japan Rev 1",
+  "clean_rom": "rom/Sword World SFC 2 - Inishie no Kyojin Densetsu (Japan) (Rev 1).sfc",
+  "clean_rom_crc32": "CB148365",
+  "build_rom": "build/SwordWorld2-English.sfc",
+  "patch": "build/",
+  "adapter_dir": "adapter",
+  "batch_size": 500,
+  "control_token_regex": "\\[[^\\]\\[]*\\]|<[^<>]*>|\\{[^{}]*\\}",
+  "line_break": "[n]",
+  "page_break": "[p]",
+  "free_token_regex": "",
+  "dedupe": true,
+  "dedupe_by_speaker": true,
+  "font_widths": "data/font_widths.json",
+  "default_px": 6,
+  "token_widths": {
+    "[pad1]": 1,
+    "[c19:00]": 40,
+    "[c19:01]": 112,
+    "[gED]": 8,
+    "[gEE]": 8,
+    "[gEF]": 8,
+    "[icon:physical]": 10,
+    "[icon:mental]": 10
+  },
+  "limits": {
+    "default": {
+      "max_line": 0,
+      "max_lines": 0,
+      "auto_wrap": false,
+      "pages": false
+    },
+    "dialogue": {
+      "max_line": 216,
+      "max_lines": 0,
+      "auto_wrap": true,
+      "pages": false
+    },
+    "item": {
+      "max_line": 112,
+      "max_lines": 0,
+      "auto_wrap": false,
+      "pages": false
+    },
+    "menu": {
+      "max_line": 0,
+      "max_lines": 0,
+      "auto_wrap": false,
+      "pages": false
+    },
+    "skill": {
+      "max_line": 112,
+      "max_lines": 0,
+      "auto_wrap": false,
+      "pages": false
+    },
+    "name": {
+      "max_line": 112,
+      "max_lines": 0,
+      "auto_wrap": false,
+      "pages": false
+    },
+    "status": {
+      "max_line": 112,
+      "max_lines": 0,
+      "auto_wrap": false,
+      "pages": false
+    },
+    "item_desc": {
+      "max_line": 128,
+      "max_lines": 4,
+      "auto_wrap": true,
+      "pages": false
+    },
+    "skill_desc": {
+      "max_line": 128,
+      "max_lines": 4,
+      "auto_wrap": true,
+      "pages": false
+    },
+    "menu_desc": {
+      "max_line": 128,
+      "max_lines": 4,
+      "auto_wrap": true,
+      "pages": false
+    },
+    "location": {
+      "max_line": 160,
+      "max_lines": 1,
+      "auto_wrap": false,
+      "pages": false
+    },
+    "shop": {
+      "max_line": 216,
+      "max_lines": 0,
+      "auto_wrap": true,
+      "pages": false
+    },
+    "choice": {
+      "max_line": 216,
+      "max_lines": 0,
+      "auto_wrap": false,
+      "pages": false
+    }
+  },
+  "_help": {
+    "clean_rom": "File hoặc thư mục chứa ROM/disc Nhật sạch (không đưa vào zip, chỉ ghi hash).",
+    "build_rom": "File hoặc thư mục chứa ROM đã dịch mới nhất.",
+    "patch": "File hoặc thư mục chứa patch IPS/BPS/xdelta/PPF (được đưa vào zip bàn giao).",
+    "control_token_regex": "Regex nhận mọi mã điều khiển trong cột jp/en của master. Adapter xuất mã điều khiển ra dạng chữ, ví dụ [n] [p] [wait] [name:1] [color:2].",
+    "line_break / page_break": "Đúng chuỗi xuống dòng / sang trang trong master. Hai mã này được phép khác số lượng giữa JP và EN.",
+    "free_token_regex": "Mã được phép thêm/bớt khi dịch (ví dụ [wait..]). Mã khác phải giữ đủ số lượng như JP.",
+    "dedupe": "true: câu trùng JP (cùng speaker nếu dedupe_by_speaker) chỉ dịch 1 lần, các dòng khác tự điền.",
+    "font_widths": "Tuỳ chọn: JSON {ký tự: độ rộng px}. Có file này thì giới hạn tính theo px, không có thì theo số ký tự.",
+    "token_widths": "Độ rộng tính cho mã chèn, ví dụ {\"[name:1]\": 8} = tên nhân vật dài nhất.",
+    "limits": "Giới hạn theo cột kind của master. max_line = rộng tối đa 1 dòng, max_lines = số dòng mỗi trang, auto_wrap = cho lean.py wrap tự xuống dòng, pages = được tự sang trang. 0 = tắt."
+  },
+  "clean_rom_sha1": "a90412a32828fdf02968bf7b1f2efd57453ef031",
+  "layout_adapter": "adapter/layout.py"
+}

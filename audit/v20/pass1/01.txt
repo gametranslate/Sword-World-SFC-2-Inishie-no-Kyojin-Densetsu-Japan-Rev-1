@@ -1,0 +1,891 @@
+G01309E DATA_menu_desc menu_desc
+J 「!」のマークで表示される。
+E Shown by the "!" icon.
+G0130B0 DATA_menu_desc menu_desc
+J 「×」のマークで表示される。
+E Shown by the "X" icon.
+G0130C2 DATA_menu_desc menu_desc
+J 「爆発」のマークで 表示される。
+E Shown by the explosion icon.
+G0130D8 DATA_menu_desc menu_desc
+J 「?」のマークで表示される。
+E Shown by the "?" icon.
+G0130EA DATA_menu_desc menu_desc
+J 「毒のビン」のマークで 表示される。
+E Shown by the poison bottle icon.
+G013102 DATA_menu_desc menu_desc
+J ツノのはえた「悪魔」の マークで表示される。
+E Shown by the horned demon icon.
+G01311D DATA_menu_desc menu_desc
+J 「ドクロ」のマークで 表示される。
+E Shown by the skull icon.
+G01315D DATA_menu_desc menu_desc
+J テーブルトークRPG風に プレイヤーキャラクターの 戦闘をサイコロをふって 判定する。戦闘時間は長め。
+E Resolve actions with dice, as in tabletop RPGs. Battles take longer.
+G01319B DATA_menu_desc menu_desc
+J 戦闘の結果を文字で表示する。 戦闘時間はふつう。
+E Battle results appear as text. Battles take a moderate time.
+G0131C0 DATA_menu_desc menu_desc
+J 戦闘の結果をバトルアイコンと 数値によって表示する。 戦闘時間は短め。
+E Battle results appear as icons and numbers. Battles are quicker.
+G0131F1 DATA_menu_desc menu_desc
+J アクションバトル時に 表示される、 各バトルアイコンの説明。
+E Explains each icon shown in Action Battle mode.
+G01340B DATA_menu_desc menu_desc
+J この値が大きいほど、攻撃が命 中しやすい。
+E Higher Accuracy makes attacks more likely to hit.
+G013429 DATA_menu_desc menu_desc
+J この値が大きいほど、敵に大き なダメージをあたえられる。
+E Higher Power lets you deal more damage to enemies.
+G01344C DATA_menu_desc menu_desc
+J この値が小さいほど、クリティ カルヒットが出やすくなる。
+E A lower value makes critical hits more likely.
+G01346E DATA_menu_desc menu_desc
+J 打撃力によるダメージ値に追加 されるダメージ。
+E Extra damage added to the damage determined by Power.
+G01348F DATA_menu_desc menu_desc
+J この値が大きいほど、敵の攻撃 をかわしやすくなる。
+E Higher Evasion makes enemy attacks easier to dodge.
+G0134AF DATA_menu_desc menu_desc
+J この値が大きいほど、敵による 攻撃のダメージが少なくなる。
+E Higher Armor reduces damage from enemy attacks.
+G0134D7 DATA_menu_desc menu_desc
+J この値の分だけ、受けたダメー ジが小さくなる。
+E Damage taken is reduced by this amount.
+G0134F7 DATA_menu_desc menu_desc
+J 冒険をクリアするごとに得られ る。技能アップに必要。
+E Earned by completing adventures. Needed to raise skills.
+G013519 DATA_menu_desc menu_desc
+J 手先の器用さをあらわす。 ワナの解除や武器の命中率に影 響する。
+E Dexterity measures deftness. Affects disarming traps and weapon accuracy.
+G013546 DATA_menu_desc menu_desc
+J 体のすばやさをあらわす。 戦闘時の行動順に影響する。
+E Agility measures quickness. Affects action order in battle.
+G01356A DATA_menu_desc menu_desc
+J 頭の良さをあらわす。 魔法の強さやワナの発見などに 影響する。
+E Intelligence affects magic power, finding traps, and similar tasks.
+G013591 DATA_menu_desc menu_desc
+J 武器や防具の重さや、武器を使 用した時のあたえるダメージに 影響する。
+E Strength affects the weight of gear you can use and damage dealt with weapons.
+G0135C2 DATA_menu_desc menu_desc
+J どれだけ肉体的なダメージにた えられるかをあらわす。
+E Vitality measures how much physical damage you can endure.
+G0135E4 DATA_menu_desc menu_desc
+J 魔法を使用すると消費する。 魔法に対する抵抗力に 影響する。
+E Spirit is spent to cast spells. Also affects resistance to magic.
+G01360B DATA_menu_desc menu_desc
+J 毒などに対する抵抗力。 この値が大きいほど影響をうけ にくい。
+E [icon:physical] Physical Resist Resists poison and similar effects. Higher is better.
+G013635 DATA_menu_desc menu_desc
+J 魔法に対する抵抗力。 この値が大きいほど魔法にかか りにくい。
+E [icon:mental] Mental Resist Higher values make magic less likely to affect you.
+G013755 DATA_menu_desc menu_desc
+J 平均的な能力を持ち、すべての 技能を修得する事ができる。
+E Balanced abilities. Can learn every skill.
+G01377E DATA_menu_desc menu_desc
+J 魔法に長けた種族だが、その反 面、体力的におとる。プリース ト技能は修得できない。
+E Gifted at magic, but physically weak. Cannot learn Priest skills.
+G0137B6 DATA_menu_desc menu_desc
+J 強じんな肉体と精神力を持つ。 ソーサラーとシャーマン技能は 修得する事ができない。
+E Strong in body and spirit. Cannot learn Sorcerer or Shaman skills.
+G0137EC DATA_menu_desc menu_desc
+J すばやく、手先の器用な種族。 魔法を使う技能は修得する事が できない。
+E Quick and dexterous. Cannot learn spellcasting skills.
+G01381C DATA_menu_desc menu_desc
+J 人間とエルフの中間的な能力を 持つ。育ちによって修得できる 技能が変る。
+E Abilities fall between humans and elves. Available skills depend on upbringing.
+G013A51 DATA_menu_desc menu_desc
+J すべての学問に対する総合的な 理解や知識がある。 制約はない。
+E Broad knowledge of all fields of study. No restrictions.
+G013A7E DATA_menu_desc menu_desc
+J 楽器の演奏や歌唱、見知らぬ土 地の情報力がある。楽器を装備 すれば呪歌が歌える。
+E Music, song, and local lore. Equip an instrument to sing magical songs.
+G013B2F DATA_menu_desc menu_desc
+J 至高神。 秩序と正義を重んじる。 神話時代に暗黒神と戦った。
+E Supreme god of order and justice. Fought the dark god in the age of myth.
+G013B5B DATA_menu_desc menu_desc
+J 戦いの神。正義ある戦いは認め るが、ひきょうな行いやおくび ょうなふるまいを否定する。
+E God of war. Honors just battles; condemns dishonor and cowardice.
+G013BB5 DATA_menu_desc menu_desc
+J 商売の神。 他人に不幸をもたらすような事 をきんししている。
+E God of commerce. Forbids acts that bring misfortune to others.
+G013BD9 DATA_menu_desc menu_desc
+J 大地母神。 人が人として自然な状態を理想 とする。
+E The earth mother. Wishes people to live in harmony with their nature.
+G013FEF DATA_menu menu
+J 人間
+E Human
+G013FF2 DATA_menu menu
+J エルフ
+E Elf
+G013FF6 DATA_menu menu
+J ドワーフ
+E Dwarf
+G013FFC DATA_menu menu
+J グラスランナー
+E Grassrunner
+G014005 DATA_menu menu
+J ハーフエルフ/人間
+E Half-Elf (Human)
+G01400F DATA_menu menu
+J ハーフエルフ/エルフ
+E Half-Elf (Elf)
+G0142A8 DATA_status status
+J 死亡
+E Dead
+G0142AE DATA_status status
+J 行動不能
+E Cannot Act
+G0142B7 DATA_status status
+J 移動不能
+E Cannot Move
+G0142C1 DATA_status status
+J 石化
+E Petrified
+G0142C7 DATA_status status
+J 昏倒
+E Unconscious
+G0142CD DATA_status status
+J 眠
+E Asleep
+G0142D1 DATA_status status
+J マヒ
+E Paralyzed
+G0142D5 DATA_status status
+J 毒
+E Poisoned
+G0142D9 DATA_status status
+J 混乱
+E Confused
+G0142DF DATA_status status
+J 恐怖
+E Afraid
+G0142E5 DATA_status status
+J 転倒
+E Prone
+G0142EB DATA_status status
+J 魔法不能
+E Cannot Cast
+G0142F3 DATA_status status
+J 視力停止
+E Blind
+G0142FC DATA_status status
+J 聴力停止
+E Deaf
+G014305 DATA_status status
+J 凶暴
+E Berserk
+G01430B DATA_status status
+J 病気
+E Diseased
+G014311 DATA_status status
+J 呪い
+E Cursed
+G0146CE DATA_menu menu
+J ファリス
+E Falis
+G0146D5 DATA_menu menu
+J マイリー
+E Myrii
+G0146DC DATA_menu menu
+J ラーダ
+E Rada
+G0146E4 DATA_menu menu
+J チャ・ザ
+E Cha Za
+G0146EC DATA_menu menu
+J マーファ
+E Marfa
+G01988B DATA_item item
+J 魔晶石
+E Mana Crystal
+G019890 DATA_item item
+J 戦士の薬
+E Warrior's Potion
+G019898 DATA_item item
+J 毒けし薬
+E Antidote
+G01989F DATA_item item
+J 気つけ薬
+E Smelling Salts
+G0198A6 DATA_item item
+J ヒールストーン
+E Heal Stone
+G0198AE DATA_item item
+J ヒールロッド
+E Heal Rod
+G0198B6 DATA_item item
+J 魔法の糸玉
+E Magic Thread
+G0198BE DATA_item item
+J つばさの像
+E Winged Statuette
+G0198C6 DATA_item item
+J 魔導師の心
+E Mage's Heart
+G0198CF DATA_item item
+J 盗賊の知恵
+E Thief's Wisdom
+G0198D8 DATA_item item
+J マイリーの守り
+E Myrii's Blessing
+G0198E1 DATA_item item
+J マーファの守り
+E Marfa's Blessing
+G0198EA DATA_item item
+J ラーダの教え
+E Rada's Teachings
+G0198F3 DATA_item item
+J チャ・ザの教え
+E Cha Za's Teachings
+G0198FD DATA_item item
+J 聖水
+E Holy Water
+G019901 DATA_item item
+J クラウドエッグ
+E Cloud Egg
+G01990B DATA_item item
+J ひきよせの指輪
+E Ring of Recall
+G019915 DATA_item item
+J 風の精霊石
+E Wind Spirit Stone
+G01991E DATA_item item
+J 炎の精霊石
+E Fire Spirit Stone
+G019927 DATA_item item
+J 水の精霊石
+E Water Spirit Stone
+G01992F DATA_item item
+J 氷の精霊石
+E Ice Spirit Stone
+G019938 DATA_item item
+J 風の宝珠
+E Wind Orb
+G019940 DATA_item item
+J 水の宝珠
+E Water Orb
+G019947 DATA_item item
+J 炎の宝珠
+E Fire Orb
+G01994F DATA_item item
+J 氷の宝珠
+E Ice Orb
+G019957 DATA_item item
+J 大地の宝珠
+E Earth Orb
+G019960 DATA_item item
+J 闇の宝珠
+E Darkness Orb
+G019968 DATA_item item
+J 傭兵×10人
+E 10 Mercenaries
+G019971 DATA_item item
+J 宝石
+E Gem
+G019976 DATA_item item
+J ドレス
+E Dress
+G01997B DATA_item item
+J ネックレス
+E Necklace
+G019981 DATA_item item
+J ブレスレット
+E Bracelet
+G019989 DATA_item item
+J ティアラ
+E Tiara
+G01998E DATA_item item
+J オパール
+E Opal
+G019994 DATA_item item
+J ランドの薬
+E Land's Medicine
+G01999C DATA_item item
+J 勇者の証
+E Hero's Emblem
+G0199A3 DATA_item item
+J 馬車の荷物
+E Wagon Cargo
+G0199AC DATA_item item
+J サイクロプスの像
+E Cyclops Statuette
+G0199B7 DATA_item item
+J 鍵束
+E Key Ring
+G0199BC DATA_item item
+J 水の護符
+E Water Talisman
+G0199C3 DATA_item item
+J 聖別の魔晶石
+E Hallowed Mana Crystal
+G0199CD DATA_item item
+J 消魔の宝珠
+E Null-Magic Orb
+G0199D6 DATA_item item
+J 指輪
+E Ring
+G0199DB DATA_item item
+J 手紙
+E Letter
+G0199DF DATA_item item
+J アカカズラ
+E Red Vine
+G0199E6 DATA_item item
+J ダイダイソウ
+E Orange Herb
+G0199EF DATA_item item
+J キイロスイセン
+E Yellow Narcissus
+G0199F7 DATA_item item
+J ミドリサフラン
+E Green Saffron
+G019A00 DATA_item item
+J アオギリソウ
+E Blue Paulownia Herb
+G019A08 DATA_item item
+J チャザ・アオイ
+E Cha Za Mallow
+G019A11 DATA_item item
+J ムラサキツユクサ
+E Purple Dayflower
+G019A1A DATA_item item
+J 絵の具の原料
+E Paint Ingredients
+G019A25 DATA_item item
+J 結婚指輪
+E Wedding Ring
+G019A2E DATA_item item
+J 真珠のネックレス
+E Pearl Necklace
+G019A39 DATA_item item
+J 永遠の花束
+E Everlasting Bouquet
+G019A43 DATA_item item
+J ロングスピア
+E Long Spear
+G019A4C DATA_item item
+J 宝石箱
+E Jewel Box
+G019A53 DATA_item item
+J 安らぎの横笛
+E Flute of Serenity
+G019A5E DATA_item item
+J さかなのくんせい
+E Smoked Fish
+G019A67 DATA_item item
+J ヘビークロスボウ
+E Heavy Crossbow
+G019A72 DATA_item item
+J アルニカの花
+E Arnica Flower
+G019A7A DATA_item item
+J 金のブローチ
+E Gold Brooch
+G019A83 DATA_item item
+J ニワトリ
+E Chicken
+G019A88 DATA_item item
+J 馬
+E Horse
+G019A8B DATA_item item
+J 絵画
+E Painting
+G019A90 DATA_item item
+J 魔除のルーン
+E Warding Rune
+G019A98 DATA_item item
+J シルバーチェイン
+E Silver Chain
+G019AA2 DATA_item item
+J ラブ・パッション
+E Love Passion
+G019AAD DATA_item item
+J アメジストの耳かざり
+E Amethyst Earrings
+G019ABB DATA_item item
+J ブタ
+E Pig
+G019ABF DATA_item item
+J どう像
+E Bronze Statue
+G019AC5 DATA_item item
+J 飛行のブーツ
+E Flying Boots
+G019ACE DATA_item item
+J 果物
+E Fruit
+G019AD2 DATA_item item
+J 金券
+E Voucher
+G019AD7 DATA_item item
+J イヌサフラン
+E Autumn Crocus
+G019ADE DATA_item item
+J ウマゴヤシ
+E Medick
+G019AE5 DATA_item item
+J コウオウソウ
+E Kouou Herb
+G019AEC DATA_item item
+J ベラドンナ
+E Belladonna
+G019AF4 DATA_item item
+J 地図
+E Map
+G019AF9 DATA_item item
+J 荷物箱の鍵
+E Cargo Box Key
+G019B02 DATA_item item
+J 契約書
+E Contract
+G019B09 DATA_item item
+J カガミ
+E Mirror
+G019B0E DATA_item item
+J よこしまな土
+E Tainted Earth
+G019B16 DATA_item item
+J 巨人の剣
+E Giant's Sword
+G019B1D DATA_item item
+J ネコ
+E Cat
+G019EDC DATA_item_desc item_desc
+J 精神力をたくわえた石
+E A stone that stores MP.
+G019EE9 DATA_item_desc item_desc
+J 回避力がへるかわりに 攻撃力がふえる
+E Raises Accuracy at the cost of Evasion.
+G019F02 DATA_item_desc item_desc
+J 毒を中和する
+E Neutralizes poison.
+G019F0C DATA_item_desc item_desc
+J 正気をとりもどさせる
+E Restores sanity.
+G019F1A DATA_item_desc item_desc
+J けがをなおす
+E Heals wounds.
+G019F22 DATA_item_desc item_desc
+J キュアーウーンズの 呪文が使える
+E Lets you cast Cure Wounds.
+G019F37 DATA_item_desc item_desc
+J ダンジョンなどから 脱出できる
+E Lets you escape from dungeons and similar places.
+G019F4C DATA_item_desc item_desc
+J 精神力が+1される
+E Spirit +1.
+G019F58 DATA_item_desc item_desc
+J 敏捷度が+1される
+E Agility +1.
+G019F66 DATA_item_desc item_desc
+J 筋力が+1される
+E Strength +1.
+G019F71 DATA_item_desc item_desc
+J 生命力が+1される
+E Vitality +1.
+G019F7E DATA_item_desc item_desc
+J 知力が+1される
+E Intelligence +1.
+G019F88 DATA_item_desc item_desc
+J 器用度が+1される
+E Dexterity +1.
+G019F96 DATA_item_desc item_desc
+J アンデッドに 影響をあたえる
+E Affects the undead.
+G019FA9 DATA_item_desc item_desc
+J 魔法のケムリが封じてある
+E Contains magical smoke.
+G019FB9 DATA_item_desc item_desc
+J 自分の所有物を 手元に移動させる
+E Brings an item you own to your hand.
+G019FD1 DATA_item_desc item_desc
+J 持っていると 風の精霊力がはたらく
+E Provides wind spirit power while carried.
+G019FE7 DATA_item_desc item_desc
+J 持っていると 炎の精霊力がはたらく
+E Provides fire spirit power while carried.
+G019FFD DATA_item_desc item_desc
+J 持っていると 水の精霊力がはたらく
+E Provides water spirit power while carried.
+G01A012 DATA_item_desc item_desc
+J 持っていると 氷の精霊力がはたらく
+E Provides ice spirit power while carried.
+G01A028 DATA_item_desc item_desc
+J 竜巻で、範囲内の目標に ダメージを与える
+E A tornado damages targets within an area.
+G01A049 DATA_item_desc item_desc
+J 炎の嵐で、範囲内の目標に ダメージを与える
+E A firestorm damages targets within an area.
+G01A06A DATA_item_desc item_desc
+J 氷の嵐で、範囲内の目標に ダメージを与える
+E An ice storm damages targets within an area.
+G01A08C DATA_item_desc item_desc
+J 光の精霊をぶつけて ダメージを与える
+E Strikes with a light spirit to deal damage.
+G01A0A5 DATA_item_desc item_desc
+J 戦力となる
+E Provides fighting strength.
+G01A0AC DATA_item_desc item_desc
+J 高く売れる
+E Sells for a high price.
+G01A5EF DATA_skill skill
+J モラル
+E Morale
+G01A5F3 DATA_skill skill
+J ピース
+E Peace
+G01A5F8 DATA_skill skill
+J レジスタンス
+E Resistance
+G01A600 DATA_skill skill
+J ララバイ
+E Lullaby
+G01A606 DATA_skill skill
+J シング
+E Sing
+G01A60B DATA_skill skill
+J ダンス
+E Dance
+G01A610 DATA_skill skill
+J レクイエム
+E Requiem
+G01A616 DATA_skill skill
+J たたかいのつのぶえ
+E War Horn
+G01A621 DATA_skill skill
+J サティロスのつのぶえ
+E Satyr's Horn
+G01A63F DATA_skill_desc skill_desc
+J 勇気をふるいおこし 勇敢に戦えるようになる
+E Inspires courage, allowing listeners to fight bravely.
+G01A65A DATA_skill_desc skill_desc
+J 戦闘意欲を失わせ 攻撃力をにぶらせる
+E Saps the will to fight, reducing Accuracy.
+G01A675 DATA_skill_desc skill_desc
+J 肉体と精神を活性化し 抵抗力を上げる
+E Invigorates body and mind to raise resistance.
+G01A691 DATA_skill_desc skill_desc
+J 聞く者を眠りに落す 4ラウンド続けると効果が出る
+E Puts listeners to sleep. Takes effect after 4 rounds of continuous playing.
+G01A6B1 DATA_skill_desc skill_desc
+J 歌をうたいだし 魔法が使えなくなる
+E Makes listeners sing, preventing spellcasting.
+G01A6C6 DATA_skill_desc skill_desc
+J 神聖魔法とコモンルーン以外の 魔法が使えなくなる
+E Prevents all magic except divine magic and common runes.
+G01A6E3 DATA_skill_desc skill_desc
+J アンデッドの敵意を弱める 4ラウンド続けると効果が出る
+E Calms hostile undead. Takes effect after 4 rounds of continuous playing.
+G01A9DD DATA_skill skill
+J アンロック
+E Unlock
+G01A9E3 DATA_skill skill
+J エネルギーボルト
+E Energy Bolt
+G01A9EE DATA_skill skill
+J エンチャントウェポン
+E Enchant Weapon
+G01A9FA DATA_skill skill
+J カウンターマジック
+E Counter Magic
+G01AA05 DATA_skill skill
+J プロテクション
+E Protection
+G01AA0E DATA_skill skill
+J スリープクラウド
+E Sleep Cloud
+G01AA19 DATA_skill skill
+J ディスペルマジック
+E Dispel Magic
+G01AA26 DATA_skill skill
+J センスマジック
+E Sense Magic
+G01AA2F DATA_skill skill
+J ファイアウェポン
+E Fire Weapon
+G01AA39 DATA_skill skill
+J フィジカルエンチャント
+E Physical Enchant
+G01AA46 DATA_skill skill
+J シャープネス
+E Sharpness
+G01AA4E DATA_skill skill
+J ダルネス
+E Dullness
+G01AA54 DATA_skill skill
+J ストレンクス
+E Strength
+G01AA5B DATA_skill skill
+J ウィークネス
+E Weakness
+G01AA62 DATA_skill skill
+J クィックネス
+E Quickness
+G01AA69 DATA_skill skill
+J スロウネス
+E Slowness
+G01AA6F DATA_skill skill
+J ライトニング
+E Lightning
+G01AA77 DATA_skill skill
+J コンシールセルフ
+E Conceal Self
+G01AA80 DATA_skill skill
+J センスオーラ
+E Sense Aura
+G01AA87 DATA_skill skill
+J ファイアボール
+E Fireball
+G01AA90 DATA_skill skill
+J パラライズ
+E Paralyze
+G01AA98 DATA_skill skill
+J ブリザード
+E Blizzard
+G01AAA1 DATA_skill skill
+J サプレスエレメンタル
+E Suppress Elemental
+G01AAAD DATA_skill skill
+J アポート
+E Apport
+G01AAB3 DATA_skill skill
+J アシッドクラウド
+E Acid Cloud
+G01AABE DATA_skill skill
+J スロー
+E Slow
+G01AAC2 DATA_skill skill
+J ヘイスト
+E Haste
+G01AAC7 DATA_skill skill
+J ルーンロープ
+E Rune Rope
+G01AACF DATA_skill skill
+J フルポテンシャル
+E Full Potential
+G01AAD9 DATA_skill skill
+J ブレードネット
+E Blade Net
+G01AAE3 DATA_skill skill
+J スタンクラウド
+E Stun Cloud
+G01AAEC DATA_skill skill
+J フォースフィールド
+E Force Field
+G01AAF7 DATA_skill skill
+J ライトニングバインド
+E Lightning Bind
+G01AB05 DATA_skill skill
+J ディスインテグレート
+E Disintegrate
+G01AB12 DATA_skill skill
+J ペトリフィケーション
+E Petrification
+G01AB1E DATA_skill skill
+J ルーンシールド
+E Rune Shield
+G01AB27 DATA_skill skill
+J デスクラウド
+E Death Cloud
+G01AB30 DATA_skill skill
+J メテオストライク
+E Meteor Strike
+G01AB39 DATA_skill skill
+J じゅふのルーン
+E Enchantment Rune
+G01AB42 DATA_skill skill
+J まよけのルーン
+E Warding Rune
+G01AB4A DATA_skill skill
+J ぼうぎょのルーン
+E Defense Rune
+G01ABE9 DATA_skill_desc skill_desc
+J 鍵を開ける
+E Opens locks.
+G01ABF1 DATA_skill_desc skill_desc
+J エネルギーの矢を飛ばす
+E Fires a bolt of energy.
+G01AC01 DATA_skill_desc skill_desc
+J 武器の打撃力を+5する
+E Weapon Power +5.
+G01AC11 DATA_skill_desc skill_desc
+J 魔法に対する抵抗力をふやす
+E Increases resistance to magic.
+G01AC22 DATA_skill_desc skill_desc
+J 魔法の防御マクをはる
+E Creates a magical barrier.
+G01AC2F DATA_skill_desc skill_desc
+J 眠りの雲を作りだす
+E Creates a cloud of sleep.
+G01AC3D DATA_skill_desc skill_desc
+J 魔法を消しさる
+E Dispels magic.
+G01AC46 DATA_skill_desc skill_desc
+J 魔力を持った品物を見つける
+E Detects magical items.
+G01AC56 DATA_skill_desc skill_desc
+J 武器を魔法の炎でつつみ 打撃力を+10する
+E Wreathes a weapon in magical fire. Power +10.
+G01AC72 DATA_skill_desc skill_desc
+J 能力値を変化させる
+E Changes ability scores.
+G01AC80 DATA_skill_desc skill_desc
+J 器用度を上げる
+E Raises Dexterity.
+G01AC8C DATA_skill_desc skill_desc
+J 器用度を下げる
+E Lowers Dexterity.
+G01AC98 DATA_skill_desc skill_desc
+J 筋力を上げる
+E Raises Strength.
+G01ACA1 DATA_skill_desc skill_desc
+J 筋力を下げる
+E Lowers Strength.
+G01ACAA DATA_skill_desc skill_desc
+J 敏捷度を上げる
+E Raises Agility.
+G01ACB6 DATA_skill_desc skill_desc
+J 敏捷度を下げる
+E Lowers Agility.
+G01ACC2 DATA_skill_desc skill_desc
+J 電撃を飛ばす
+E Fires a lightning bolt.
+G01ACCD DATA_skill_desc skill_desc
+J 自分の姿を消す
+E Makes you invisible.
+G01ACD9 DATA_skill_desc skill_desc
+J その場にはたらいている 精霊力を調べる
+E Reveals the spirit powers active in the area.
+G01ACF1 DATA_skill_desc skill_desc
+J 爆発を起こして ダメージを与える
+E Causes an explosion that deals damage.
+G01AD08 DATA_skill_desc skill_desc
+J 敵をマヒさせる
+E Paralyzes enemies.
+G01AD11 DATA_skill_desc skill_desc
+J 氷の嵐を起こす
+E Creates an ice storm.
+G01AD1C DATA_skill_desc skill_desc
+J その場にはたらいている 精霊力のひとつを打ち消す
+E Cancels one spirit power active in the area.
+G01AD51 DATA_skill_desc skill_desc
+J 範囲内の空気を強い酸に変え ダメージを与える
+E Turns the air in an area into strong acid, dealing damage.
+G01AD73 DATA_skill_desc skill_desc
+J 目標の敏捷度を半分にする
+E Halves the target's Agility.
+G01AD88 DATA_skill_desc skill_desc
+J 目標の敏捷度を2倍にする
+E Doubles the target's Agility.
+G01AD9C DATA_skill_desc skill_desc
+J 見えないロープで 目標を動けなくする
+E An invisible rope immobilizes the target.
+G01ADA9 DATA_skill unused?
+J 標を動けなくする
+E 標を動けなくする
+G01ADB4 DATA_skill_desc skill_desc
+J 筋力、器用度、敏捷度を それぞれ+6する
+E Strength, Dexterity, and Agility +6 each.
+G01ADD1 DATA_skill_desc skill_desc
+J 魔法のアミで動きを封じ、 行動しようとすると、 ダメージを与える
+E A magic net restrains the target, dealing damage if it tries to act.
+G01ADFA DATA_skill_desc skill_desc
+J マヒの雲を作り出す
+E Creates a paralyzing cloud.
+G01AE06 DATA_skill_desc skill_desc
+J 見えない壁で 物理的な攻撃をさける
+E An invisible wall wards off physical attacks.
+G01AE1E DATA_skill_desc skill_desc
+J 電撃のアミで、 毎ラウンド ダメージを与える
+E A net of lightning deals damage every round.
+G01AE3D DATA_skill_desc skill_desc
+J 目標を分解し、消滅させる
+E Disintegrates the target.
+G01AE50 DATA_skill_desc skill_desc
+J 目標を石化させる
+E Petrifies the target.
+G01AE5D DATA_skill_desc skill_desc
+J 魔法をさえぎる壁を作る
+E Creates a wall that blocks magic.
+G01AE6C DATA_skill_desc skill_desc
+J 空気を変化させ、 範囲内の生き物を即死させる
+E Alters the air, instantly killing living things in the area.
+G01AE8D DATA_skill_desc skill_desc
+J 石を落下させ、 大爆発を起こす
+E Drops a rock, causing a massive explosion.
+G01B17C DATA_skill skill
+J スネア
+E Snare
+G01B180 DATA_skill skill
+J デストラクション
+E Destruction
+G01B18A DATA_skill skill
+J ファイアボルト
+E Fire Bolt
+G01B193 DATA_skill skill
+J ウィルオーウィスプ
+E Will-o'-Wisp
+G01B19E DATA_skill skill
+J ウォータースクリーン
+E Water Screen
+G01B1A9 DATA_skill skill
+J コンフュージョン
+E Confusion
+G01B1B3 DATA_skill skill
+J シェイド
+E Shade
+G01B1B9 DATA_skill skill
+J ファナティシズム
+E Fanaticism
+G01B1C3 DATA_skill skill
+J ホールド
+E Hold
+G01B1C9 DATA_skill skill
+J インビジビリティ
+E Invisibility
+G01B1D5 DATA_skill skill
+J バインディング
+E Binding
+G01B1E0 DATA_skill skill
+J ヒーリング
+E Healing
+G01B1E7 DATA_skill skill
+J ミュート
+E Mute
+G01B1EC DATA_skill skill
+J ストーンブラスト
+E Stone Blast
+G01B1F6 DATA_skill skill
+J スリープ
+E Sleep
+G01B1FC DATA_skill skill
+J フィア
+E Fear
+G01B200 DATA_skill skill
+J レストアヘルス
+E Restore Health
+G01B208 DATA_skill skill
+J バルキリージャベリン
+E Valkyrie Javelin
+G01B216 DATA_skill skill
+J ミサイルプロテクション
+E Missile Protection
+G01B223 DATA_skill skill
+J シュートアロー
+E Shoot Arrow
+G01B22B DATA_skill skill
+J コントロールサウンド
+E Control Sound
+G01B237 DATA_skill skill
+J ウインドストーム
+E Windstorm
+G01B241 DATA_skill skill
+J バルキリーブレッシング
+E Valkyrie Blessing
+G01B250 DATA_skill skill
+J アイスストーム
+E Ice Storm
+G01B258 DATA_skill skill
+J ファイアストーム
+E Firestorm

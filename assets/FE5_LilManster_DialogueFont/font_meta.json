@@ -1,0 +1,48 @@
+{
+ "name": "Fire Emblem: Thracia 776 - Lil' Manster v1.08 dialogue font",
+ "format_version": 1,
+ "description": "Variable-width 16x16-cell, 4-colour (2bpp) English dialogue font extracted from the Lil' Manster v1.08 patched ROM of Fire Emblem: Thracia 776 (SNES, internal name FIREEMBLEM5ROM). Pixel-verified against an in-game screenshot.",
+ "source": {
+  "rom_file": "Thracia 776 - Lil' Manster (v1.08).sfc",
+  "rom_size": 6291456,
+  "mapping": "LoROM (FastROM), no copier header",
+  "font_bitmap_offset": "0x340000",
+  "font_bitmap_snes_address": "$E8:8000",
+  "width_table_offset": "0x0A9A50",
+  "width_table_snes_address": "$95:9A50",
+  "font_pointer_ram": "$7E:45AF (24-bit), set at $95:8072",
+  "width_pointer_ram": "$7E:45B2 (24-bit), set at $95:8080",
+  "glyph_draw_routine": "$95:8652 (address calc) .. $95:8749 (OR into VWF buffer $7E:45EE)",
+  "advance_routine": "$95:874A .. $95:87B7 (pen x += width[idx] in $17FC/$17FE)",
+  "rom_storage_layout": "Sheet of 8 glyphs per row (16 SNES 2bpp tiles wide). Glyph index i: base + (i>>3)*0x200 + (i&7)*0x20; tiles TL=+0x000, TR=+0x010, BL=+0x100, BR=+0x110.",
+  "glyph_index_formula": "idx = byte - 0x10 + page*240   (page 0 is the English font; page set by control codes 0x09..0x0E = page 0..5)",
+  "pages_1_to_5": "Leftover original Japanese glyphs (fullwidth T-Z, heart, kanji). Not part of the English font and not exported here."
+ },
+ "cell": {"width": 16, "height": 16, "note": "Every glyph is a 16x16 cell, drawn left-aligned at the pen x position. Only the left 8-13 px are normally used."},
+ "metrics": {
+  "line_height": 16,
+  "cap_top_row": 3,
+  "x_height_top_row": 6,
+  "baseline_row": 11,
+  "shadow_bottom_row": 12,
+  "descender_bottom_row": 15,
+  "accent_top_row": 0,
+  "cap_height": 9,
+  "x_height": 6,
+  "advance_rule": "advance = width table byte (normally ink width incl. the 1px right shadow, so letters touch shadow-to-stroke with 0px extra gap)",
+  "space_advance": 4,
+  "kerning": "none (a kerning hook exists at $95:87B8 but it is bypassed by a BRA; result is always the table width)"
+ },
+ "palette": {
+  "0": {"role": "transparent / background", "rgb": null},
+  "1": {"role": "edge / anti-alias grey", "rgb": [82, 82, 82], "snes_bgr555": "0x2951"},
+  "2": {"role": "main stroke (white)", "rgb": [255, 255, 247], "snes_bgr555": "0x7BFF"},
+  "3": {"role": "drop shadow (right + below)", "rgb": [33, 33, 33], "snes_bgr555": "0x1084"}
+ },
+ "pixel_encoding_in_this_file": "Each glyph has 'rows': 16 strings x 16 chars, each char is the palette index 0-3 of that pixel (row 0 = top, char 0 = left).",
+ "encoding": {
+  "summary": "1 byte per character. 0x20-0x7E = ASCII. 0x80-0xFF = accented/special (see glyph list). 0x00-0x0F = control codes. 0x00 is a prefix: 0x00 XX = extended control XX.",
+  "control_codes_seen_in_script": {"0x02": "new line", "0x04/0x05/0x06/0x07": "box / speaker switches", "0x08": "wait for button / end of box", "0x00 0x3A nn 0x00": "portrait/face command with parameter nn", "0x09..0x0E": "select glyph page 0..5"},
+  "script_sample": "{04}Just as holy blades shine from their{02}bearer's righteous deeds, no cursed blade{02}will ever be more wicked than its wielder.{08}"
+ }
+}

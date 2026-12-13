@@ -1,0 +1,2 @@
+id	en_old	en_new	reason
+U03AF7A	Background[n][c03:130A]Money[n][c03:1316]Create[c03:1816][c05:02]Help[c05:00]	Background[n][c03:130C]Money[n][c03:1316]Create[c03:1816][c05:02]Help[c05:00]	ok:tokens Leave a full FE row between background roll and Money heading

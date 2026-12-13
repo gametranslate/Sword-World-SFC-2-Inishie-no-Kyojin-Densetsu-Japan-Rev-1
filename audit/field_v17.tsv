@@ -1,0 +1,6 @@
+id	en_new	reason
+D01EE5E	Arrows for bows.	field-v17: verified equipment description pointer.
+D01EE68	Bolts for crossbows.	field-v17: verified equipment description pointer.
+D01EE75	Lets you perform[n]magical songs.	field-v17: verified equipment description pointer.
+U025253	[c03:0302]Dagger[c03:0902]1H Sword[c03:0F02]2H Sword[c03:0304]Axe[c03:0904]Spear[c03:0F04]Blunt[c03:0306]Bow[c03:0906]Arrows	field-v17: Category columns x3/9/15, separate cursor gutter. ok:tokens
+U02525A	[c03:0902]1H Sword[c03:0F02]2H Sword[c03:0304]Axe[c03:0904]Spear[c03:0F04]Blunt[c03:0306]Bow[c03:0906]Arrows	field-v17: Mid-record alias matches category columns. ok:tokens

@@ -1,0 +1,24 @@
+{
+  "confirmed_pending": [
+    {"id":"G01319B","pass":2,"issue":"Battles take a moderate time is stiff English.","proposed":"Battle results appear as text. Battles take a moderate amount of time."},
+    {"id":"G01DE34","pass":2,"issue":"Ring of Magic Ward is unnatural noun construction.","proposed":"Magic Ward Ring","crosscheck":"glossary and all occurrences"},
+    {"id":"G01DE52","pass":2,"issue":"Ring of Fire Ward is unnatural noun construction.","proposed":"Fire Ward Ring","crosscheck":"glossary and all occurrences"},
+    {"id":"U0126D4","pass":2,"issue":"equipment item(s) is clumsy compared with existing sell prompt.","replace":["equipment item(s).","pieces of equipment."]},
+    {"id":"U06E342","pass":4,"issue":"Stray closing quotation mark unlike other temple goods; inspect caller before removal.","proposed":"Myrii's Blessing"},
+    {"id":"M009_001","pass":1,"issue":"Relative clause suggests fire alone formed the world; source lists four elements as its constituents.","proposed":"Its flesh became the earth, its breath the wind, its blood the sea, and its grieving, angry heart became fire. Thus the world took shape."},
+    {"id":"M009_014","pass":4,"issue":"New Kingdom Era inconsistent with Calendar in M009_00D.","replace":["New Kingdom Era","New Kingdom Calendar"]},
+    {"id":"M00A_00A","pass":3,"issue":"Oh my? is an unnatural surprise interjection.","replace":["Oh my?","Oh?"]},
+    {"id":"M00D_013","pass":1,"issue":"Formal variant asks forgiveness for dog itself instead of for losing the dog.","crosscheck":"rewrite voice branches to preserve forgive US for one missing dog"},
+    {"id":"M00D_016","pass":2,"issue":"Do we really leave now? awkward present-simple question in immediate decision.","replace":["Do we really leave now?","Are we really leaving now?"]},
+    {"id":"M00D_024","pass":3,"issue":"Pain reaction Who pinched me, may I ask/I ask? overformal and mechanical; preserve polite and elderly voices with shorter natural questions."},
+    {"id":"M00D_028","pass":3,"issue":"Who would do this, I ask? mechanical old voice; improve without inventing meaning."},
+    {"id":"M005_00A","pass":2,"issue":"trying...hastily attempted to flee is clumsy.","proposed":"The man trying to enter Earthcleaver's cell panicked and tried to flee.[wait]"}
+  ],
+  "context_checks": [
+    {"ids":["U00D238","U00D25B"],"issue":"Money sharing appears to concatenate From party funds NUM Gamel NAME received this amount. Inspect ordering before rephrasing."},
+    {"ids":["U06E421","U06E431"],"issue":"Prayer currently O Lord, NAME: grant your blessing... may incorrectly address the target as the god. Inspect caller; suggested O Lord, grant NAME your blessing and the strength to fulfill this sacred duty!"},
+    {"ids":["G01ADA9","G01B487","G01B494","G01BAB1","G01BC8D","G01DBDE","U019A13","U01B764","U01B7DA","U01DBFC","U0206B4","U0389E7"],"issue":"Japanese remnants in keep/excluded fragments or nontext decoder false positives. Classify using records and overlapping parent; do not claim on-screen Japanese without evidence."},
+    {"ids":["M00C_00A","M00C_00F","M00D_02B","M00D_032"],"issue":"Question tags end with a period. Read full variants, correct only interrogative strings; scan corpus for same pattern in pass2."},
+    {"ids":["M00A_019"],"issue":"Lord Norn yourselves/after all/by any chance forced voice distinctions; simplify accusation in all four voices while preserving question."}
+  ]
+}

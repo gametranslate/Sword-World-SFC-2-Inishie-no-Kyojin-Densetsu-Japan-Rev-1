@@ -1,0 +1,398 @@
+M11E_001 M11E dialogue
+Well, that's... I don't really understand either... /
+M11F_000 M11F dialogue
+I thought I was going to die. Thank you for saving me. /
+M11F_001 M11F dialogue
+But that's... /
+M11F_002 M11F dialogue
+You're leaving already? I was hoping to offer you some hospitality. /
+M120_000 M120 dialogue
+Thank you, mister! /
+M120_001 M120 dialogue
+Come save us again, mister. /
+M121_000 M121 dialogue
+You're adventurers? Then help me! I'll pay whatever you want if you save me! /
+M121_001 M121 dialogue
+I suppose I did say something about a reward. Here you are. /
+M121_002 M121 dialogue
+That's adventurers for you. Impressive work. /
+M122_000 M122 dialogue
+This village is finished! Help me! /
+M122_001 M122 dialogue
+Who said this village was finished? /
+M123_000 M123 dialogue
+Is that Land? Your strange experiments did this to the village! What are you going to do about it!? /
+M123_002 M123 dialogue
+Is it really over? Make sure this never happens again. /
+M124_000 M124 dialogue
+Stop that. We're at fault too, for relying entirely on Land. /
+M124_001 M124 dialogue
+Well... That's... /
+M124_002 M124 dialogue
+It's our fault. /
+M124_003 M124 dialogue
+You should ask Land about that... /
+M124_004 M124 dialogue
+Probably Land's mansion... /
+M124_005 M124 dialogue
+He was researching mandrakes. So... /
+M124_006 M124 dialogue
+P-probably. /
+M124_007 M124 dialogue
+Use our back door. You should be able to reach Land's house that way. /
+M124_008 M124 dialogue
+From now on, we'll gather medicinal herbs and make our remedies through honest work. /
+M125_000 M125 dialogue
+OUR KIND HAVE SUFFERED TERRIBLY AT HUMAN HANDS. / WORSE, YOU USE THESE THINGS TO BRING US INTO THE WORLD ONLY TO DIE. NOW IT IS OUR TURN TO REPAY YOU! /
+M125_001 M125 dialogue
+TO MAKE HUMANS KNOW THE AGONY OF WATCHING THEIR OWN KIND DIE HELPLESSLY BEFORE THEIR EYES! /
+M126_000 M126 dialogue
+Don't you know there's a plague in Zain? This road is closed. Turn back. Go on. /
+M126_001 M126 dialogue
+No, absolutely not. We can't let you through on our own authority. Turn back quietly. /
+M127_000 M127 dialogue
+Hey. You may not leave town. Zain is sealed off because of the plague. /
+M127_001 M127 dialogue
+Who knows? All that matters is that you can't leave now. / The temple priests are treating the sick with Cure Disease, but they can't keep up. /
+M127_002 M127 dialogue
+We received a report that someone recently entered illegally from the direction of Elemia. /
+M127_003 M127 dialogue
+Their descriptions match yours. I'm sure it's nothing, but we'd like to ask you some questions. /
+M127_004 M127 dialogue
+We'll talk at the guardhouse. Follow me. /
+M127_005 M127 dialogue
+Come along. /
+M127_006 M127 dialogue
+Sir Talva. Are these acquaintances of yours? /
+M127_007 M127 dialogue
+They are suspected of entering the country illegally. /
+M127_009 M127 dialogue
+Understood. ...We'll take our leave. /
+M128_000 M128 dialogue
+Well, probably because civil war could break out at any time. / The weapons dealer was delighted that business was booming. /
+M128_001 M128 dialogue
+No. He hasn't come. /
+M128_005 M128 dialogue
+Ah, I have just the job for you. /
+M128_006 M128 dialogue
+No. I just need you to escort a traveler recovering from an illness to Sia, a village near Lake Ea. /
+M128_007 M128 dialogue
+I see. Can't be helped. I'll ask someone else. /
+M128_008 M128 dialogue
+You'll accept? Then wait here a moment. /
+M128_009 M128 dialogue
+This young man. /
+M128_00A M128 dialogue
+If you don't leave soon, you won't reach Sia by nightfall. /
+M128_00B M128 dialogue
+Come on, off you go. /
+M129_000 M129 dialogue
+The road is closed, so it looks like we're stuck in town for a while. / I'll settle in and look for an adventure. /
+M129_001 M129 dialogue
+A giant...? Come to think of it, I saw enormous footprints in the woods near town. /
+M129_002 M129 dialogue
+More questions about the giant? /
+M129_003 M129 dialogue
+Really? That's impressive! What do you need this time? /
+M129_004 M129 dialogue
+Hmm... Sorry, I don't know anything. /
+M129_005 M129 dialogue
+Apparently the roads are open again. I can finally leave Zain. /
+M12A_000 M12A dialogue
+Hello. You're adventurers, aren't you? I have some rare goods from Oran's Miracle Shop... /
+M12A_004 M12A dialogue
+Now, adventurers, the real challenge begins here. Make sure you're ready. / I'll return to the village tavern. Come find me there if you need anything. /
+M12B_000 M12B dialogue
+Oh? We don't often see visitors here. Are you from Zain? /
+M12B_001 M12B dialogue
+Who knows? I don't. /
+M12C_000 M12C dialogue
+I hear the plague is causing terrible trouble in town. People in our settlement have started falling ill too. / It must be because we put up that strange traveler the other day. /
+M12C_001 M12C dialogue
+Yes. A shady fellow with an eyepatch. He tried to hide it, but he had a slight accent. /
+M12C_002 M12C dialogue
+No, that's not what I mean. / When he left, he cast some strange spell on my wife! /
+M12C_003 M12C dialogue
+Sorry, I don't know anything. /
+M12D_000 M12D dialogue
+Hmm, now that you mention it... When I passed a nearby cave, I heard a roaring sound deep inside, like wind. / Maybe it was a giant snoring... /
+M12D_001 M12D dialogue
+Yes. About half a day's journey west of here. But if there's a giant, you'd better stay away. /
+M12E_001 M12E dialogue
+You know who I am? /
+M12E_002 M12E dialogue
+Fools. As if I'd tell you. Prepare yourselves! Leprechauns, dance wildly within their bodies! /
+M12E_003 M12E dialogue
+Hahaha. And what if I did? /
+M12F_001 M12F dialogue
+Talva's friends? /
+M12F_002 M12F dialogue
+Talva... was murdered! /
+M130_000 M130 dialogue
+Talva was found collapsed in an alley. His whole body had been slashed to pieces...! /
+M131_000 M131 dialogue
+Talva said he'd found troubling information when he defeated the giant. / Perhaps he was killed to keep him quiet. /
+M132_000 M132 dialogue
+Weapons have been selling well lately. Many buyers don't look like adventurers. / One fellow who came recently was clearly a knight. /
+M132_001 M132 dialogue
+He bought a great deal. A young man with black hair, gray eyes, and a scar on his forehead. /
+M132_002 M132 dialogue
+Yes, that's right. Do you know him? /
+M133_003 M133 dialogue
+I used to do odd jobs at the knights' guardhouse. I remember their faces well. /
+M134_000 M134 dialogue
+What can I do for you? /
+M134_001 M134 dialogue
+Zain is a fine country. Farming and livestock thrive, and the people live well. /
+M134_002 M134 dialogue
+By the way, where are you from? /
+M134_003 M134 dialogue
+Oh... A carefree life. How nice. /
+M134_004 M134 dialogue
+It's true I'm collecting weapons. As a knight, I must protect this country. /
+M134_005 M134 dialogue
+What's the matter? You seem to have something to say... /
+M134_006 M134 dialogue
+Wherever I please. It's none of your business. /
+M134_007 M134 dialogue
+Damn it. Then I'll have to silence you! /
+M134_008 M134 dialogue
+You'll follow that knight Talva to the grave! /
+M134_009 M134 dialogue
+Damn... /
+M135_000 M135 dialogue
+Who are you!? Burglars!? /
+M135_001 M135 dialogue
+Oh no! Damn it, get them! /
+M135_003 M135 dialogue
+I don't know anything. It's true! /
+M135_004 M135 dialogue
+Eeeek... /
+M136_000 M136 dialogue
+Are you adventurers? /
+M136_001 M136 dialogue
+How enviable. As a noble, I cannot live so freely. /
+M136_002 M136 dialogue
+What an interesting thing to say. Have you considered what might happen when you tell me such things? /
+M136_003 M136 dialogue
+Wait a moment. I recently acquired some rare wine. Let me offer you a drink. /
+M136_004 M136 dialogue
+No need to be shy. Heh heh... /
+M136_005 M136 dialogue
+Here it is. A precious wine, quite difficult to obtain. /
+M136_006 M136 dialogue
+Go on, drink. /
+M136_007 M136 dialogue
+Oh... You drink with gusto. /
+M136_008 M136 dialogue
+Quite a flavor, isn't it? Heh heh... You have considerable nerve. / But there are matters in this world best left alone. /
+M136_009 M136 dialogue
+What's wrong? Won't you drink? /
+M136_00A M136 dialogue
+I don't know what you're wary of... but you are cautious. /
+M136_00B M136 dialogue
+Oh...? That is indeed my crest... How did you come by it? /
+M136_00C M136 dialogue
+I see... Well, thank you for bringing it back. You have my gratitude. /
+M136_00D M136 dialogue
+Oh? Why would such a man have my ring? /
+M136_00E M136 dialogue
+Are you suggesting I spread the plague in Zain? /
+M136_00F M136 dialogue
+Don't be absurd. What would I gain by doing that? /
+M136_010 M136 dialogue
+Hmm. Very well, then... /
+M136_011 M136 dialogue
+How rude. Spare me your accusations. /
+M136_012 M136 dialogue
+Ridiculous... Are you suggesting those men you captured have anything to do with me? /
+M136_013 M136 dialogue
+Ridiculous... Are you suggesting those men you captured have anything to do with me? / And... Talva? Hmph. I know no knight by that name. /
+M136_014 M136 dialogue
+Nonsense. Keep your dreams for when you're asleep. /
+M136_015 M136 dialogue
+Grr... So it ends here. Then I have no choice. I cannot let you leave alive! /
+M136_016 M136 dialogue
+Curse it... The plan was to throw Zain into chaos with the plague and rise up while it was vulnerable... /
+M136_018 M136 dialogue
+Hmm? You already returned the ring... /
+M137_000 M137 dialogue
+"Well? Have you gathered the weapons?" / "Of course, Sir Sigurd." / "I'm counting on you. We must continue preparing for the coming uprising." / "Understood. Once we've overthrown Zain's royal family, I hope you'll remember my service..." / "I know. I'll put in a word with our patron. Now, I should return. / I must procure weapons on my side as well." /
+M137_007 M137 dialogue
+...Heh. I hoped to watch you fools slaughter one another... No matter. / ...We shall send you to your graves ourselves... /
+M137_008 M137 dialogue
+...Thanks. That man was a former assassin from Drecknoor. / We were hunting him for leaving the organization... But he ended up destroying himself. /
+M137_009 M137 dialogue
+...You'd do well to learn that some things are better left unknown... /
+M137_00D M137 dialogue
+"...I keep telling you, there's no point in building a road!" / "What are you saying? The road makes travel safer!" / "Exchanges between people along the road help culture flourish. Isn't that right, Palmar?" / "Tch. Fine words. Roads only lead to conflict." / "Hey! What about lunch on May 7, 328 of the New Kingdom Calendar? We never got our meals. What happened to them?" / "Come to think of it, I never got some of my days off. Palmar, what are you going to do about that?" /
+M137_011 M137 dialogue
+Fools who would defy me... /
+M137_012 M137 dialogue
+I am the Fallen Giant. Any who step upon that magic circle without serving me are transported into this labyrinth. /
+M137_013 M137 dialogue
+A labyrinth I once built in an attempt to create a world... / Perish within these halls, guarded by the giants of the four great elements... /
+M138_000 M138 dialogue
+Huff, huff... You there. It's dangerous around here... Hah... You'd better be careful. /
+M138_001 M138 dialogue
+Huff... Wolves appeared in the pasture, and the sheep scattered... /
+M138_002 M138 dialogue
+We've never had wolves here before... Hah, hah... /
+M138_003 M138 dialogue
+W-wait! /
+M138_004 M138 dialogue
+But if I don't catch the sheep, my master Dicton will be in trouble... And I feel sorry for the sheep too. /
+M138_005 M138 dialogue
+That's right. I couldn't possibly afford a reward. /
+M138_006 M138 dialogue
+Well, I have to hurry. /
+M138_007 M138 dialogue
+Please call me Abby. / I'm glad you're helping, but please don't hurt the sheep. /
+M138_008 M138 dialogue
+Thank you. You've rescued ?? sheep so far. / Sadly, ?? were lost... There should still be ?? out there. I'll keep trying too, so please help. /
+M138_009 M138 dialogue
+I'll explain how to catch them. The sheep will probably be in small groups. / If wolves surround them, defeat all the wolves. Once the sheep are free, I'll lead them away. / There should be 20 sheep in all. Please rescue as many as you can unharmed. /
+M138_00A M138 dialogue
+Thank you. I'll take these sheep back. / You must be tired too. Will you keep helping? /
+M138_00B M138 dialogue
+All the sheep were killed? Those poor things... / You must be tired too. Will you keep helping? /
+M138_00D M138 dialogue
+You've been a great help. I'll manage the rest myself. I'm sorry I can't reward you. /
+M138_00E M138 dialogue
+No! I can't let that happen to this little one. /
+M138_00F M138 dialogue
+...I'm sorry, Dicton. /
+M138_010 M138 dialogue
+Dicton... /
+M139_000 M139 dialogue
+Baa, baaaa! /
+M13A_000 M13A dialogue
+Did you kill our kin? /
+M13A_001 M13A dialogue
+...A ravenous giant appeared in the forest, and then a strange disease spread. Before we knew it, all our food was gone. / Hunger left our kin no choice... How dare you kill them! /
+M13B_000 M13B dialogue
+Come on, Merry Bell. Lend me that Rainbow Cape of yours. /
+M13B_001 M13B dialogue
+I said I'd pay! Hand it over! Where are you hiding it? /
+M13B_002 M13B dialogue
+Tch! The nuisance is back. Bringing a bunch of losers along and acting so proud. /
+M13B_003 M13B dialogue
+Fine by me. Want a fight? Boys, flatten him! /
+M13B_004 M13B dialogue
+Y-you scratched my face! I'll get my father to make sure you can't live in this village anymore! / Y-you'll pay for this! /
+M13B_005 M13B dialogue
+You won't escape! /
+M13B_006 M13B dialogue
+...And that's why we're going to attack Joshua's house. / Selling the Rainbow Cape will make us a fortune. /
+M13B_007 M13B dialogue
+You're late, coward! /
+M13C_000 M13C dialogue
+No. /
+M13C_001 M13C dialogue
+Joshua! /
+M13C_002 M13C dialogue
+Thank you for saving me. /
+M13C_003 M13C dialogue
+Yes. I'm Merry Bell. I was bringing the power of the spirits of color into this world. /
+M13C_004 M13C dialogue
+Yes. The spirits' power works through everything in this material world. / Though no shaman seems able to call upon the spirits of color. /
+M13C_005 M13C dialogue
+But that's impossible. I don't have the Rainbow Cape anymore. /
+M13C_006 M13C dialogue
+Not long after I came to this world, it was stolen while I was out... /
+M13C_008 M13C dialogue
+What!? Really? /
+M13C_009 M13C dialogue
+This time, I'll make you a truly delicious meal. /
+M13C_00A M13C dialogue
+Vivid colors... Colors so vivid they shine... /
+M13C_00B M13C dialogue
+It saddens me that Joshua paints just to earn a living. / His paintings no longer have their old, brilliant colors. That makes me sad... Sometimes it hurts to stay with him. /
+M13C_00C M13C dialogue
+I can't go back. /
+M13C_00D M13C dialogue
+Without the Rainbow Cape, I can't return to the fairy realm... /
+M13C_00F M13C dialogue
+...I'm sorry... All this, for me... /
+M13C_010 M13C dialogue
+...Joshua. /
+M13C_011 M13C dialogue
+...Gray. I don't want... a gray room... /
+M13C_012 M13C dialogue
+Ah, I can hear the colors singing with joy... Strength is pouring into my body. /
+M13C_013 M13C dialogue
+Huh? /
+M13C_014 M13C dialogue
+This is... the Rainbow Cape! Did you recover it for me? /
+M13C_015 M13C dialogue
+Joshua. None of that matters anymore. /
+M13C_016 M13C dialogue
+No. As long as you keep painting beautiful pictures, I'll stay by your side. / I'm a fairy of color. Nothing makes me happier than being surrounded by beautiful paintings. / Joshua, I don't need that cape anymore. /
+M13C_017 M13C dialogue
+Thank you, [c19:00]... for saving my life. /
+M13D_000 M13D dialogue
+Right, boss! Let's go, boys. /
+M13D_001 M13D dialogue
+Y-you'll pay for this! /
+M13D_002 M13D dialogue
+...Yes, boss. /
+M13E_000 M13E dialogue
+Don't be absurd. I resent being falsely accused merely because some mysterious fairy has gone missing. /
+M13E_001 M13E dialogue
+Get out! I'm not responsible for protecting people who aren't part of this village's community! /
+M13F_000 M13F dialogue
+Geiss and his men have a hideout in the ancient kingdom ruins in the forest west of the village. / I think Merry Bell is probably there. /
+M140_000 M140 dialogue
+A band of giants attacked without warning. They said, "We will take revenge on the humans." /
+M140_001 M140 dialogue
+This is terrible. There's another village over there. They're probably going to attack it too. Get there first and warn them. /
+M141_000 M141 dialogue
+You're adventurers, aren't you? /
+M141_001 M141 dialogue
+The Village Elder asked me to watch the giants' movements. / As they headed north, I heard the woman leading them say, "First, we must obtain great power to block the humans' road." / I'm worried the giants may return to this village... /
+M141_002 M141 dialogue
+Adventurers, do you think the giants will come back here? / ...What? You've already defeated them? Thank you! Now I can sleep peacefully. /
+M141_003 M141 dialogue
+Thank you. Now I can sleep peacefully. /
+M142_000 M142 dialogue
+We proceed to our next destination. /
+M142_001 M142 dialogue
+You! You've done terrible things to my dear ogres. /
+M142_002 M142 dialogue
+We lived peacefully in the land of giants. / Then the humans built their road, and our way of life came under threat. / When our lives are threatened, fighting to defend ourselves is only natural. /
+M142_003 M142 dialogue
+Grrr... I shall not perish... Though my body is lost, my soul will never be destroyed. /
+M143_000 M143 dialogue
+That was me. /
+M143_001 M143 dialogue
+Yes. As long as you hinder my giants, I cannot fade away. Even in this form... /
+M143_002 M143 dialogue
+You saw it yourselves. Even those who built the road cannot be certain whether it was right. / Humans are like that... Acting without considering the consequences. /
+M143_003 M143 dialogue
+No! I cannot let Palmar and the freemen rest in peace. / They must see what they've done, and how many giants suffered because of them... / They will witness it and feel that same pain. I won't let you interfere! /
+M143_004 M143 dialogue
+This isn't over. Giants will surely... stand in your way. I won't let you... have your way... /
+M144_000 M144 dialogue
+A band of giants is coming to attack? A little village like ours wouldn't stand a chance. /
+M144_001 M144 dialogue
+In that case, there should be a large cave north of the village. / Everyone could shelter there. But monsters roam inside. / Please, could you clear out the monsters before the giants arrive? /
+M144_002 M144 dialogue
+You're our only hope. Please help us. /
+M144_004 M144 dialogue
+At this rate, the village will be wiped out. Please defeat the monsters in the northern cave. /
+M144_005 M144 dialogue
+You've defeated the monsters? Thank you. / Fortunately, however, there's no longer any need to evacuate. /
+M144_006 M144 dialogue
+The man watching the giants' movements just returned. / He says they went north rather than toward our village. Of course, we'll still pay your reward. /
+M144_007 M144 dialogue
+Well, the only place nearby I can think of is the cave we sent you to. /
+M144_008 M144 dialogue
+I'm relieved we didn't have to flee the village. /
+M144_009 M144 dialogue
+Terrible news! According to this man, the giants intend to block the road! / ...What? You've already defeated them? To overcome so many giants... / You adventurers are remarkable people. /
+M144_00A M144 dialogue
+You adventurers are remarkable people. /
+M145_000 M145 dialogue
+Hello. /
+M145_001 M145 dialogue
+You must be tired. Please rest here if you like. /

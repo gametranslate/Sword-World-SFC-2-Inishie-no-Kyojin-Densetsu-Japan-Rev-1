@@ -1,0 +1,370 @@
+M06E_026 M06E dialogue
+J ちょっと待ってくれ。 旅を続ける前に、ドゥーデントに 立ちよってみないか? /
+  variant2: ちょっと待って。 旅を続ける前に、ドゥーデントに 立ちよってみない? /
+  variant3: ちょっと待ってださい。 旅を続ける前に、ドゥーデントに 立ちよってみませんか? /
+E Hold on. Before we continue our journey, how about a visit to Dudent? /
+  variant2: Wait a moment. Shall we stop at Dudent before continuing our journey? /
+  variant3: Please wait. Might we visit Dudent before resuming our journey? /
+M06E_027 M06E dialogue
+J おれたちは、ドゥーデントについて 知らなさすぎると思う。 これから先、彼らはまだまだ ぼうがいをしてくるかもしれない。 /
+  variant2: 私たちは、ドゥーデントについて 知らなさすぎると思うの。 これから先、彼らはまだまだ ぼうがいをしてくるかもしれないわ。 /
+  variant3: 私たちは、ドゥーデントについて 知らなさすぎると思います。 これから先、彼らはまだまだ ぼうがいをしてくるかもしれません。 /
+  variant4: おれたちは、ドゥーデントについて => わしたちは、ドゥーデントについて
+E I think we know far too little about Dudent. They might keep getting in our way. /
+  variant2: We don't know enough about Dudent. They could still try to hinder us. /
+  variant3: I believe we know too little about Dudent. They may continue to obstruct our journey. /
+M06E_028 M06E dialogue
+J そうなった時、 彼らについて知っていれば、 たいしょの方法はあると思うんだ。 そうじゃないか? /
+  variant2: そうなった時、 彼らについて知っていれば、 たいしょの方法はあると思うの。 そうじゃない? /
+  variant3: そうなった時、 彼らについて知っていれば、 たいしょの方法はあると思うんです。 そうじゃないですか? /
+  variant4: たいしょの方法はあると思うんだ。 => たいしょの方法はあると思うんじゃ。
+E If that happens, knowing more about them could help us deal with it. Don't you think? /
+  variant2: If they do, understanding them might give us a way to respond. Wouldn't it? /
+  variant3: Should that occur, greater knowledge of them may offer a solution. Would you not agree? /
+M06E_029 M06E dialogue
+J 「地を裂く剣」を 救ってやれなかったな...... /
+  variant2: 「地を裂く剣」を 救ってやれなかったわね...... /
+  variant3: 「地を裂く剣」を 救ってやれなかったですね...... /
+E We couldn't save Earthcleaver... /
+  variant2: couldn't => failed to
+  variant3: couldn't => were unable to
+M06E_02A M06E dialogue
+J (何だよ、こいつ......) /
+  variant2: (何よ、こいつ......) /
+E (What's with this guy...?) /
+M06F_000 M06F dialogue
+J おい、やめるんだ! /
+  variant2: やめるのよ! /
+  variant3: おい、やめるんじゃ! /
+E Hey! Stop that! /
+  variant2: Stop it! /
+  variant3: Stop this at once! /
+M06F_001 M06F dialogue
+J これはひどい傷だ。 とりあえず手当てをしてから、 近くの村まで運んでやろう。 / そのかっこうからみて、 あんたはドゥーデントの人だね? /
+  variant2: これはひどい傷だわ。 とりあえず手当てをしてから、 近くの村まで運んであげましょう。 / そのかっこうからみて、 あなたはドゥーデントの人ね? /
+  variant3: 近くの村まで運んでやろう。 => 近くの村まで運んであげましょう。; あんたはドゥーデントの人だね? => あなたはドゥーデントの人ですね?
+  variant4: これはひどい傷だ。 => これはひどい傷じゃ。
+E That's a nasty wound. Let's treat it, then carry you to the nearest village. / From your clothes, I'd say you're from Dudent, right? /
+  variant2: You're badly wounded. Let's give you first aid and take you to a nearby village. / Judging by your clothing, you're from Dudent, aren't you? /
+  variant3: Those are severe wounds. Let us treat them before taking you to a nearby village. / Your clothing suggests you are from Dudent. Is that correct? /
+M06F_002 M06F dialogue
+J ここに置いて行くわけにも いかない。 ドゥーデントに行くしかないだろう。 /
+  variant2: ここに置いて行くわけにも いかないわ。 ドゥーデントに行くしかないでしょう。 /
+  variant3: ここに置いて行くわけにも いかない。 ドゥーデントに行くしかないでしょう。 /
+E We can't leave you here. We'll have to go to Dudent. /
+  variant2: leave => abandon; go to => visit
+  variant3: can't => cannot; We'll => We;  => no choice but
+M06F_003 M06F dialogue
+J おれたちは、 戦いに来たわけじゃない。 この人が追いはぎにおそわれてたんで、 助けただけだ。 / ひどいケガをしてるんで、 ここまで運んできたんだ。 /
+  variant2: 私たちは、 戦いに来たわけじゃないわ。 この人が追いはぎにおそわれてたんで、 助けただけよ。 / ひどいケガをしてるんで、 ここまで運んできたのよ。 /
+  variant3: おれたちは、 => 私たちは、; 助けただけだ。 => 助けただけです。; ここまで運んできたんだ。 => ここまで運んできたんです。
+  variant4: おれたちは、 => わしたちは、; 助けただけだ。 => 助けただけじゃ。; ここまで運んできたんだ。 => ここまで運んできたんじゃ。
+E We didn't come to fight. We just saved this person from robbers. / The wounds were bad, so we brought them here. /
+  variant2: We're not here to fight. We only helped someone who was being attacked by robbers. / The injuries were serious, so we carried them here. /
+  variant3: didn't => have not; just saved => merely rescued;  => highway; wounds => injuries; bad, => severe,; them => the victim
+M06F_004 M06F dialogue
+J ドゥーデントの奴らって、 礼儀も知らないのか? / 謝礼をくれとは言わないが、 感謝するそぶりくらい、 見せたっていいだろうに。 /
+  variant2: ドゥーデントの人って、 礼儀も知らないの? / 謝礼をくれとは言わないけど、 感謝するそぶりくらい、 見せたっていいでしょうに。 /
+  variant3: 礼儀も知らないのか? => 礼儀も知らないのですか?; 見せたっていいだろうに。 => 見せたっていいでしょうに。
+E Don't people in Dudent have any manners? / I'm not asking for a reward, but they could at least show some gratitude. /
+  variant2: Do the people of Dudent know nothing of courtesy? / I don't expect payment, but a little gratitude wouldn't hurt. /
+  variant3: Do the people of Dudent have no sense of courtesy? / I ask for no reward, but some sign of gratitude would be appropriate. /
+M06F_005 M06F dialogue
+J そうだな...... /
+  variant2: そうね...... /
+  variant3: そうですね...... /
+E I suppose so... /
+  variant2: Yes, you're right... /
+  variant3: Indeed... /
+M06F_006 M06F dialogue
+J ああ、そうだよ。 /
+  variant2: ええ、そうよ。 /
+  variant3: ええ、そうですよ。 /
+E Yeah, that's right. /
+  variant2: Yeah, => Yes,
+  variant3: Yes, that is correct. /
+M06F_007 M06F dialogue
+J そいつらが、どの辺を ねぐらにしているか わかるかな? /
+  variant2: わかるかな? => わかる?
+  variant3: わかるかな? => わかりますか?
+E Any idea where they're holed up? /
+  variant2: Do you know where they've made their hideout? /
+  variant3: Do you know the whereabouts of their hideout? /
+M06F_008 M06F dialogue
+J ただ? /
+E But what? /
+M06F_009 M06F dialogue
+J 歌? /
+E A song? /
+M06F_00A M06F dialogue
+J どうしてそんな歌詞なんかを 知りたがるんだろう? /
+  variant2: 知りたがるんだろう? => 知りたがるんでしょう?
+E Why would they want to know some song's lyrics? /
+  variant2: I wonder why they care about those lyrics. /
+  variant3: Why would they be interested in those lyrics? /
+M06F_00B M06F dialogue
+J 村長を取り返しにきたんだ! /
+  variant2: 村長を取り返しにきたのよ! /
+  variant3: 村長を取り返しにきたんじゃ! /
+E We're here to rescue the Village Elder! /
+  variant2: We've come to bring the Village Elder back! /
+  variant3: We're here => We have come
+M06F_00C M06F dialogue
+J よし、話しかけてみよう。 /
+  variant2: いいわ、話しかけてみましょう。 /
+  variant3: よし、話しかけてみましょう。 /
+E All right, let's talk. /
+  variant2: Then let's try speaking. /
+  variant3: Very well. Let us try talking. /
+M06F_00D M06F dialogue
+J それにしても、あいつら どうしてあなたを さらったりしたんです? /
+E Still, why did they kidnap you? /
+M06F_00E M06F dialogue
+J ......なるほど。 でも、そう言うふうに説明されると、 じょうちょも何も あったもんじゃないな。 /
+  variant2: ......なるほどね。 でも、そう言うふうに説明されると、 じょうちょも何も あったもんじゃないわね。 /
+  variant3: あったもんじゃないな。 => あったもんじゃないですね。
+E ...I see. Explaining it like that takes all the poetry out of it, though. /
+  variant2: ...I see. But that explanation rather spoils the romance. /
+  variant3: ...I understand. However, that explanation leaves little room for poetic feeling. /
+M06F_00F M06F dialogue
+J だけど、 どうしてあの山賊どもは そんな歌詞の内容なんかを 知りたがったんだろう? /
+  variant2: 知りたがったんだろう? => 知りたがったんでしょう?
+E But why did those bandits want to know what the lyrics meant? /
+  variant2: Still, why were those bandits so interested in the lyrics? /
+  variant3: But why did those bandits wish to learn the contents of those lyrics? /
+M06F_010 M06F dialogue
+J 3つの村で、 歌詞を聞いてみようか? でも、教えてくれるかどうか...... /
+  variant2: 歌詞を聞いてみようか? => 歌詞を聞いてみましょうか?
+E Shall we ask about the lyrics in all three villages? Though they might not tell us... /
+  variant2: Shall => Why don't; about => for; all => the
+  variant3: ask => inquire; all => the
+M06F_011 M06F dialogue
+J 教えてもらえるのか。 だったら、行ってみようかな。 /
+  variant2: 教えてもらえるのか。 => 教えてもらえるのですか。
+E They'll tell us? Then maybe we should go. /
+  variant2: They'll share them with us? Then let's consider going. /
+  variant3: They will tell us? In that case, perhaps we should go. /
+M06F_012 M06F dialogue
+J あいつらなら、 おれたちがやっつけましたよ。 /
+  variant2: あいつらなら、 私たちがやっつけましたよ。 /
+  variant3: あいつらなら、 わしたちがやっつけましたよ。 /
+E We defeated them. /
+M06F_013 M06F dialogue
+J そうです。 /
+E That's right. /
+M06F_014 M06F dialogue
+J この村の村長に 代々伝わっている 歌詞の内容について知りたいのです。 /
+E We'd like to know the words of the song passed down through generations of this village's elders. /
+M06F_015 M06F dialogue
+J かつての戦いで得た いまわしき数々の力...... って何ですか? /
+E What are these "dreadful powers gained in battles long ago"? /
+M06F_016 M06F dialogue
+J なるほど。 それが「血の色の滝の向こう」 にあるっていうことか...... / 村長さん、このあたりに そのような滝があるんですか? /
+E I see. And they're "beyond the blood-red waterfall"... / Elder, is there a waterfall like that nearby? /
+M06F_017 M06F dialogue
+J ちょっと待ってください! おれたちは、あなたに危害を 加えるつもりはありません。 / 「地を裂く剣」さんの知り合いの者で、 [c19:00]といいます。 あなたに 聞きたいことがあって来たんです! /
+  variant2: おれたちは、あなたに危害を => 私たちは、あなたに危害を
+  variant3: おれたちは、あなたに危害を => わしたちは、あなたに危害を
+E Please wait! We mean you no harm. / My name is [c19:00]. We know Earthcleaver, and we've come to ask you something! /
+M06F_018 M06F dialogue
+J 日のしずむ峡谷、か...... このあたりに、 それらしい峡谷はありますか? /
+E A valley where the sun sets... Is there a valley like that near here? /
+M06F_019 M06F dialogue
+J あなたも、 外の世界から来たんですか? /
+E Did you come from the outside world too? /
+M06F_01A M06F dialogue
+J おれたちは、オランから来たんです。 あなたはどちらから? /
+  variant2: 私たちは、オランから来たんです。 あなたはどちらから? /
+  variant3: わしたちは、オランから来たんです。 あなたはどちらから? /
+E We came from Oran. Where are you from? /
+M070_000 M070 dialogue
+J このまま進むぞ。 /
+  variant2: このまま進むわよ。 /
+  variant3: このまま進みますよ。 /
+E Let's keep going. /
+  variant2: We'll go straight on. /
+  variant3: Let us continue onward. /
+M070_001 M070 dialogue
+J ......いや、ちょっと待った。 ひょっとしてこれが歌にあった 「血のようにあかき滝」 じゃないか? /
+  variant2: ......いえ、ちょっと待って。 ひょっとしてこれが歌にあった 「血のようにあかき滝」 じゃない? /
+  variant3: ......いえ、ちょっと待って。 ひょっとしてこれが歌にあった 「血のようにあかき滝」 じゃないですか? /
+E ...No, hold on. Could this be the "waterfall as red as blood" from the song? /
+  variant2: ...No, hold on. => ...Wait a moment.
+  variant3: hold on. => please wait.
+M070_002 M070 dialogue
+J はなれた所から、 火の付いたたいまつでも投げて、 もやしてしまおう。 /
+  variant2: もやしてしまおう。 => もやしてしまいましょう。
+E Let's stand back and throw a lit torch at it. That should burn it away. /
+  variant2: We can throw a burning torch from a safe distance and burn it down. /
+  variant3: Let us burn it by throwing a lit torch from a distance. /
+M070_003 M070 dialogue
+J 見ろ! やっぱり、入口があったぞ! /
+  variant2: 見て! やっぱり、入口があったわ! /
+  variant3: 見て! やっぱり、入口がありました! /
+E Look! There was an entrance after all! /
+  variant2: Look! There really is a way in! /
+  variant3: Look! There was indeed an entrance! /
+M070_006 M070 dialogue
+J しっ しまった! クモのスで身動きが......! /
+E Oh no! The web... I can't move! /
+M070_007 M070 dialogue
+J 危なかった...... /
+E That was close... /
+M070_008 M070 dialogue
+J よし、外れた! さて、部屋から出るか。 /
+  variant2: よし、外れたわ! さて、部屋から出ましょうか。 /
+  variant3: よし、外れた! さて、部屋から出ましょうか。 /
+E Good, we're free! Let's get out of this room. /
+  variant2: There, it's off! Shall we leave the room? /
+  variant3: Good, it is off. Now let us leave this room. /
+M070_009 M070 dialogue
+J みんな、気をつけろ! /
+  variant2: みんな、気をつけて! /
+E Watch out, everyone! /
+  variant2: Everyone, be careful! /
+  variant3: Please be careful, everyone! /
+M070_00A M070 dialogue
+J 落ち着いている場合じゃない。 来るぞ! /
+  variant2: 落ち着いている場合じゃないわ。 来るわよ! /
+  variant3: 来るぞ! => 来ますよ!
+E This is no time to relax. Here it comes! /
+  variant2: Don't stand there! It's coming! /
+  variant3: We cannot afford to relax. It is approaching! /
+M070_00B M070 dialogue
+J ちがう、これは魔剣じゃない。 ほら、所々にサビがある。 ニセモノだよ。 /
+  variant2: ちがう、これは魔剣じゃないわ。 ほら、所々にサビがあるでしょ。 ニセモノよ。 /
+  variant3: ちがう、これは魔剣じゃない。 ほら、所々にサビがあるでしょ。 ニセモノです。 /
+E No, this isn't a magic sword. Look at the rust. It's a fake. /
+  variant2: No, this isn't magical. See the patches of rust? It's a fake. /
+  variant3: No, this is not a magic sword. Notice the rust. It is an imitation. /
+M070_00C M070 dialogue
+J 相手はゾンビか? 楽勝だな! /
+  variant2: 楽勝だな! => 楽勝ね!
+  variant3: 楽勝だな! => 楽勝ですね!
+E Zombies? This'll be easy! /
+  variant2: Just zombies? What an easy fight! /
+  variant3: Zombies? This should be a simple victory! /
+M070_00D M070 dialogue
+J 早く部屋をそうさくして、 ここを出よう。 /
+  variant2: ここを出よう。 => ここを出ましょう。
+E Let's search the room quickly and get out. /
+  variant2: Let's hurry and search the room, then leave. /
+  variant3: Let's => Let us; get out. => depart.
+M070_00E M070 dialogue
+J あれだ! あれが「巨人殺しの魔剣」に ちがいない。 /
+  variant2: あれだわ! あれが「巨人殺しの魔剣」に ちがいないわ。 /
+  variant3: あれだ! => あれです!
+  variant4: あれだ! => あれじゃ!
+E That's it! That must be the Giant-Slaying Sword. /
+  variant2: That's it! That => There it is! It
+  variant3: That's => That is; That => It
+M070_00F M070 dialogue
+J だめだ、勝てそうにない! /
+  variant2: だめだわ、勝てそうにない! /
+  variant3: だめじゃ、勝てそうにない! /
+E No good! We can't win this! /
+  variant2: It's hopeless! We can't beat it! /
+  variant3: It is no use. Victory seems impossible! /
+M070_010 M070 dialogue
+J あの部屋に入って剣をぬけば、 あの巨人のミイラは 目覚めておそいかかってくる。 / でも、 とてもあいつには勝てそうにない。 一体、どうすれば...... /
+  variant2: 目覚めておそいかかってくる。 => 目覚めておそいかかってくるわ。; とてもあいつには勝てそうにない。 => とてもあいつには勝てそうにないわ。
+  variant3: 目覚めておそいかかってくる。 => 目覚めておそいかかってきます。
+E If we enter that room and draw the sword, the giant mummy wakes up and attacks. / But we don't stand a chance against it. What can we do...? /
+  variant2: If => When; enter => go into; draw => pull out; giant => giant's; wakes up => awakens
+  variant3: If we enter => Entering; draw => drawing; sword, => sword awakens; mummy wakes up and attacks. => mummy, which then attacks us.
+M070_011 M070 dialogue
+J そうだ! こうすれば、 部屋の中で剣をぬいた者はいない。 あの巨人のミイラは、 動き出さないんじゃないか? /
+  variant2: そうだわ! こうすれば、 部屋の中で剣をぬいた者はいないわ。 あの巨人のミイラは、 動き出さないんじゃない? /
+  variant3: そうだ! こうすれば、 部屋の中で剣をぬいた者はいません。 あの巨人のミイラは、 動き出さないんじゃないですか? /
+  variant4: そうだ! => そうじゃ!
+E That's it! This way, no one draws a sword inside the room. Maybe the giant mummy won't wake up! /
+  variant2: Of course! If nobody draws a sword in the room, perhaps the giant mummy won't move! /
+  variant3: That's => That is; a => the; Maybe => Perhaps; won't wake up! => will remain inactive.
+M070_012 M070 dialogue
+J ちょっと、ひきょうだけどな。 まあ仕方ないか。 じゃあ部屋に入ろうか。 /
+  variant2: ちょっと、ひきょうだけど。 まあ仕方ないわね。 じゃあ部屋に入りましょうか。 /
+  variant3: ちょっと、ひきょうだけど。 まあ仕方ないですね。 じゃあ部屋に入りましょうか。 /
+E A bit sneaky, but it can't be helped. Let's go in. /
+  variant2: It's a little underhanded, but we have no choice. Shall we enter? /
+  variant3: It is somewhat underhanded, but unavoidable. Shall we enter the room? /
+M070_013 M070 dialogue
+J これで魔剣がひきぬけるぞ。 もう、 元の場所にもどっているはずだ。 /
+  variant2: これで魔剣がひきぬけるわ。 もう、 元の場所にもどっているはずだわ。 /
+  variant3: これで魔剣がひきぬけます。 もう、 元の場所にもどっているはずです。 /
+  variant4: 元の場所にもどっているはずだ。 => 元の場所にもどっているはずじゃ。
+E Now we can pull out the magic sword. It should be back in its place by now. /
+  variant2: We can draw the magic sword now. It should already be back where it was. /
+  variant3: We can now draw the magic sword. It should have returned to its original position. /
+M070_014 M070 dialogue
+J ふーん...... きっとこの剣を持たせて、 古代王国の人々は ドゥーデントに攻めこんだんだろうな。 /
+  variant2: ドゥーデントに攻めこんだんだろうな。 => ドゥーデントに攻めこんだのね。
+  variant3: ドゥーデントに攻めこんだんだろうな。 => ドゥーデントに攻めこんだんですね。
+E Hmm... The people of the ancient kingdom must have carried this sword when they invaded Dudent. /
+  variant2: I see... They must have armed their forces with this sword when the ancient kingdom invaded Dudent. /
+  variant3: must have carried => presumably equipped their forces with; when they invaded => for the invasion of
+M071_000 M071 dialogue
+J やめろ! おれに乗り移るんじゃない! /
+  variant2: やめて! 私に乗り移るんじゃない! /
+  variant3: やめろ! 私に乗り移るんじゃない! /
+  variant4: やめろ! わしに乗り移るんじゃない! /
+E Stop it! Don't you possess me! /
+  variant2: Stop! Stay out of my body! /
+  variant3: Stop! Do not possess me! /
+M071_001 M071 dialogue
+J 地下墓地の奥で、 仲間がみんなスペクターに、 乗り移られてしまったんだ。 /
+  variant2: 乗り移られてしまったんだ。 => 乗り移られてしまったのよ。
+  variant3: 乗り移られてしまったんだ。 => 乗り移られてしまったんです。
+  variant4: 乗り移られてしまったんだ。 => 乗り移られてしまったんじゃ。
+E Specters possessed all my friends deep in the catacombs. /
+  variant2: All my companions were possessed by specters in the depths of the catacombs. /
+  variant3: All my companions have been possessed by specters deep within the catacombs. /
+M071_002 M071 dialogue
+J おや? さっきはこんな石、 なかったのに...... /
+  variant2: おや? => あら?
+E Huh? This rock wasn't here before... /
+  variant2: Oh? There wasn't a rock here earlier... /
+  variant3: Huh? => How strange.; wasn't => was not
+M071_003 M071 dialogue
+J だめだ、びくともしない。 ほかの道にまわろう。 /
+  variant2: だめだわ、びくともしない。 ほかの道にまわりましょう。 /
+  variant3: ほかの道にまわろう。 => ほかの道にまわりましょう。
+  variant4: だめじゃ、びくともしない。 ほかの道にまわろう。 /
+E No good. It won't budge. Let's try another route. /
+  variant2: It won't move at all. Let's find another way. /
+  variant3: It is immovable. Let us take another route. /
+M071_004 M071 dialogue
+J おれの仲間たちは とりつかれてしまったから、 あんたたちも気をつけてくれ。 /
+  variant2: 私の仲間たちは とりつかれてしまったから、 あなたたちも気をつけて。 /
+  variant3: 私の仲間たちは とりつかれてしまったから、 あなたたちも気をつけてください。 /
+  variant4: おれの仲間たちは => わしの仲間たちは
+E My friends were possessed. You'd better be careful too. /
+  variant2: My companions were possessed, so please be careful. /
+  variant3: My companions have been possessed. Please exercise caution yourselves. /
+M071_005 M071 dialogue
+J さっきのスペクターたちかな? 行ってみよう。 /
+  variant2: 行ってみよう。 => 行ってみましょう。
+E Could it be those specters? Let's have a look. /
+  variant2: Perhaps it's the specters from earlier. Let's go see. /
+  variant3: Could those be the specters from before? Let us investigate. /
+M071_006 M071 dialogue
+J いや、街道は完成した。 あんたが願っていたとおり、 この大陸の西の果てまでね。 /
+  variant2: いえ、街道は完成したわ。 あなたが願っていたとおり、 この大陸の西の果てまでね。 /
+  variant3: いえ、街道は完成しました。 あなたが願っていたとおり、 この大陸の西の果てまでね。 /
+E No, the road's finished. All the way to the continent's western edge, just as you hoped. /
+  variant2: No, the road was completed. It reaches the western end of the continent, just as you wished. /
+  variant3: No. The road has been completed, all the way to the continent's western edge, as you desired. /
+M071_007 M071 dialogue
+J あんたのおかげさ。 西で東の品物を買えるし、 東で西の歌を聞くこともできる。 / 旅の途中で怪物に出会うことも、 街道さえ歩いていれば ほとんどない。 /
+  variant2: あなたのおかげよ。 西で東の品物を買えるし、 東で西の歌を聞くこともできるわ。 / 旅の途中で怪物に出会うことも、 街道さえ歩いていれば ほとんどないわ。 /
+  variant3: あなたのおかげです。 西で東の品物を買えるし、 東で西の歌を聞くこともできます。 / 旅の途中で怪物に出会うことも、 街道さえ歩いていれば ほとんどありません。 /
+E It's thanks to you. People in the west can buy eastern goods, and those in the east can hear western songs. / And as long as travelers stay on the road, they hardly ever meet monsters. /
+  variant2: We owe that to you. Eastern goods can be bought in the west, and western songs heard in the east. / Travelers almost never encounter monsters if they keep to the road. /
+  variant3: It is thanks to you. Eastern goods are sold in the west, and western songs can be heard in the east. / Furthermore, travelers encounter monsters only rarely if they remain on the road. /
+M071_008 M071 dialogue
+J おれたちは街道を、 「自由人たちの街道」と 呼んでいる。 / あんたの思いを、 そのまま名前にしたんだ。 /
+  variant2: 私たちは街道を、 「自由人たちの街道」と 呼んでいるわ。 / あなたの思いを、 そのまま名前にしたのよ。 /
+  variant3: 私たちは街道を、 「自由人たちの街道」と 呼んでいます。 / あなたの思いを、 そのまま名前にしたんです。 /
+  variant4: おれたちは街道を、 => わしたちは街道を、; そのまま名前にしたんだ。 => そのまま名前にしたんじゃ。
+E We call it the Freeman's Road. / We gave it a name that carries your dream. /
+  variant2: We know it as the Freeman's Road. / Its name reflects your wish. /
+  variant3: We call the road the Freeman's Road. / We named it to embody your hopes. /

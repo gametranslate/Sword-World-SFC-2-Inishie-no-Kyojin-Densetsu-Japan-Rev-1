@@ -1,0 +1,3 @@
+id	en_old	en_new	reason
+U01167C	[c09:020213032001][c03:0903]Begin Adventure	[c09:020213032001][c03:0303]Begin Adventure	FIELD-001: explicit text/cursor columns and Begin header; ok:tokens
+U015C29	Items       Status[n]Magic       System[n]Equipment   Options	[c03:0302]Items[c03:0C02]Status[c03:0304]Magic[c03:0C04]System[c03:0306]Equipment[c03:0C06]Options	FIELD-001: explicit text/cursor columns and Begin header; ok:tokens

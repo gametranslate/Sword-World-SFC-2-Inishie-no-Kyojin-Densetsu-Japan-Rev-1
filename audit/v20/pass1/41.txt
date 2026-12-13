@@ -1,0 +1,321 @@
+M15A_000 M15A dialogue
+J どうも。 冒険者のみなさんだね。 /
+E Hello. You're adventurers, aren't you? /
+M15A_001 M15A dialogue
+J そいつはちょうどいい。 さっきひさしぶりに 入荷したばかりだが、 買って行くかい? / 「ユニコーンの角」はどうだい? 20万ガメルだ。 /
+E Perfect timing. We just got one in for the first time in ages. Want to buy it? / How about a Unicorn Horn? 200,000 Gamel. /
+M15A_002 M15A dialogue
+J なんだ、 金券は1000ガメルしかないのか。 うちは高いものしか置いてないんだよ。 1000ガメルなら...... せいぜい、こんなところか。 / 「サテュロスの角笛」だ。 これなら1000ガメルで買える。 /
+E What? Your voucher's only worth 1,000 Gamel? We only stock expensive goods. For 1,000 Gamel... this is about all I can offer. / A Satyr's Horn. You can buy it for 1,000 Gamel. /
+M15A_003 M15A dialogue
+J これを戦いの時にふくと、 敵を混乱させることができる。 / 敵はおどり出したり、 よっぱらったようにフラフラしたり、 逃げ出したりするはずだ。 /
+E Blow it in battle to confuse your enemies. / They'll dance, stagger as though drunk, or flee. /
+M15A_004 M15A dialogue
+J でも1000ガメルで 買えるものなんか、 これしかないぞ。 あきらめて、これにしてくれ。 /
+E But this is the only thing you can buy for 1,000 Gamel. You'll have to settle for it. /
+M15A_005 M15A dialogue
+J 次は高いのを買えるくらい、 金をためてから来てくれよ。 /
+E Next time, save enough money to buy something expensive before you come. /
+M15A_006 M15A dialogue
+J どうしたんです? /
+E What's the matter? /
+M15A_007 M15A dialogue
+J えっ? はあ...... 聞いたことはないですな。 気にすることはありませんよ。 /
+E What? Well... I've never heard of that. Don't worry about it. /
+M15A_008 M15A dialogue
+J ああ、あれか。 あんたたちが行った後で売れたんだ。 /
+E Oh, that? It sold after you left. /
+M15A_009 M15A dialogue
+J はあ? そんなはずは...... とにかく、うちの店は関係ないね。 商売のじゃまだ、行った行った。 /
+E What? Impossible... Anyway, my shop has nothing to do with it. You're bad for business. Out, out. /
+M15A_00A M15A dialogue
+J そのとおり。 このわしが頼んだのだ。 /
+E That's right. I hired them. /
+M15A_00B M15A dialogue
+J 女と冒険者だぞ、 と言って後を追わせたら、 こいつら、 あんたたちとまちがえたようだな。 / まったく頭が悪いんでこまるよ。 さあ、ユニコーンの角は 返していただこうか。 / 事実を知ったからには、 生きて帰すわけにもいかないがね。 /
+E I told them to follow a woman and some adventurers. Apparently, the fools mistook you for them. / Their stupidity is a real burden. Now, give back the Unicorn Horn. / Of course, now that you know the truth, I can't let you leave alive. /
+M15A_00C M15A dialogue
+J ああ、わしのキリフダが...... /
+E Ah, my trump card... /
+M15A_00D M15A dialogue
+J うちは金券じゃないと、 買物できないんだよ。 /
+E You can only shop here with vouchers. /
+M15B_000 M15B dialogue
+J すみません。 ここがナテイラさんのお店ですか? /
+E Excuse me. Is this Nateira's shop? /
+M15B_002 M15B dialogue
+J みんなでお金をためて、 やっと買ったユニコーンの角なのよ! 返して、お願いだから返してったら! /
+E We all saved up to buy that Unicorn Horn! Give it back! Please, give it back! /
+M15B_003 M15B dialogue
+J 本当にありがとうございました。 あたし、遠くの村のプリーストで、 マーファにお仕えしている者です。 / あたしの村では病気が多く、 ずっとこまってたんです。 みんなでこつこつお金をためて、 やっとユニコーンの角が買えました。 / 寝たきりだった村の人も、 これで元気にしてあげられます。 /
+E Thank you so much. I'm a priestess of Marfa from a distant village. / Illness has long plagued our village. Everyone saved little by little until we could finally afford the Unicorn Horn. / Now we can help even our bedridden villagers recover. /
+M15B_004 M15B dialogue
+J 大金を持って歩くのが不安だったので、 やとったんですけど...... 気の毒なことをしました。 /
+E I was afraid to carry so much money, so I hired them... I feel terrible about what happened. /
+M15B_005 M15B dialogue
+J あなたがたにも ごめいわくをかけました。 何もお礼はできませんが、 いつかきっと、おん返しします。 /
+E I've caused you trouble as well. I have nothing to offer now, but someday I'll repay your kindness. /
+M15B_006 M15B dialogue
+J はい。 本当にありがとうございました。 /
+E Yes. Thank you so much. /
+M15C_000 M15C dialogue
+J あんたらだな? さっきナテイラの店で買物をしたのは。 悪いが、聞いてもらいてぇことがある。 ちょいとそこまで来てもらえねぇか? /
+E You're the ones who just bought something at Nateira's shop, right? Sorry, but we need a word. Come with us, will you? /
+M15C_001 M15C dialogue
+J 動くな! このナイフには、毒がぬりつけてある。 こいつを殺されたくなかったら、 おとなしくいっしょに来な。 /
+E Don't move! This knife is poisoned. If you don't want this one dead, come along quietly. /
+M15C_002 M15C dialogue
+J あれだけの品物を買ったにしては、 不用心がすぎたようだな。 さあ、品物を渡してもらおうか。 /
+E Careless of you, after buying something so valuable. Now hand it over. /
+M15C_003 M15C dialogue
+J ありがとよ......ん? こりゃ何だ? ちがうだろうが。 ちゃんと、さっき買ったのを出せよ! /
+E Thanks... Huh? What's this? This isn't it. Give us what you just bought! /
+M15C_004 M15C dialogue
+J ナメるんじゃねえ! /
+E Don't take us for fools! /
+M15C_005 M15C dialogue
+J ならば、力づくでうばうまでさ! /
+E Then we'll take it by force! /
+M15C_006 M15C dialogue
+J ええい、しつこいぞ。 どけどけ! /
+E Enough! You're persistent. Move! /
+M15C_007 M15C dialogue
+J 何だ、きさまらは? ええい、やっちまえ! /
+E Who are you!? Get them! /
+M15D_000 M15D dialogue
+J 剣闘士として戦うのかい? /
+E Here to fight as gladiators? /
+M15D_001 M15D dialogue
+J そうかい。ま、がんばってくれよ。 この闘技場では、自由さんかする 剣闘士たちは、何回連続して戦うかで 報酬が決まるんだ。 / 試合に勝つたびに、 まだ続けるか、賞金を受け取るかを、 決めることができるように なっているわけさ。 / ただし、負けちまったら賞金は無しに なるから、あまり無理はしないほうが いいと思うよ。 /
+E I see. Good luck. Here, volunteer gladiators are paid according to how many consecutive bouts they fight. / After each victory, you can choose whether to continue or collect your prize. / But if you lose, you get nothing. I'd advise against pushing your luck. /
+M15D_002 M15D dialogue
+J 何か用かい? 試合を見に来たんなら 勝手に奥に入ってくれ。 /
+E Need something? If you're here to watch, go on inside. /
+M15D_003 M15D dialogue
+J ああ。そいつなら、 この闘技場で戦わせることに なってるよ。 それがどうかしたのか? /
+E Yes. That giant will be fighting in this arena. What about it? /
+M15D_004 M15D dialogue
+J あーん? あんた、常識あるのか? 部外者に、そんな事をゆるすわけには いかないんだよ。 /
+E Huh? Have you no common sense? We can't allow outsiders to do that. /
+M15D_005 M15D dialogue
+J ......ま、ものは相談だな。 ここを支援している貴族の1人に、 デュナスっていう人がいるんだがな。 / その人の50さいの たんじょう日を記念して、 もうすぐトーナメントが開かれるんだ。 / その出場者をそろえるために、 冒険者を集めなきゃならなくてな。 / どうだい、あんたら。 それに出場するってんなら、 あんたらは部外者じゃなくなるが...... /
+E ...Well, perhaps we can make a deal. One of the nobles who sponsors us is called Dynas. / We're holding a tournament soon to celebrate his fiftieth birthday. / We need adventurers to fill the roster. / How about it? Enter the tournament, and you won't be outsiders anymore... /
+M15D_006 M15D dialogue
+J 悪い話じゃないぜ。 優勝した奴には、 なんと10000ガメルもの 賞金がもらえるんだ。 / 剣闘士どれいなら、 身がらを解放してもらえるんだが。 しかし、トーナメントに出場するのが イヤなら......方法はひとつしかないな。 /
+E It's not a bad offer. The winner gets a prize of 10,000 Gamel! / A slave gladiator would be set free instead. But if you don't want to enter... there's only one other way. /
+M15D_007 M15D dialogue
+J おれの口からは言えないが...... わかるだろう? /
+E I can't say it outright, but... You understand, don't you? /
+M15D_008 M15D dialogue
+J そうこなくっちゃな。 奥にいる奴には話を通しておくよ。 /
+E That's more like it. I'll let the people inside know. /
+M15D_009 M15D dialogue
+J おお、そうか! それはそれは。 じゃあ、さっそく説明といこうか。 今回のトーナメントには、 2つのブロックがあるんだ。 / ひとつは、剣闘士と冒険者が 出場するブロック。 そして、もうひとつは 主にモンスター同士が戦うブロックだ。 /
+E Oh, excellent! Let me explain. This tournament has two divisions. / One is for gladiators and adventurers. In the other, monsters mostly fight one another. /
+M15D_00A M15D dialogue
+J 巨人はモンスターあつかいだ。 だからモンスターのブロックだな。 /
+E Giants count as monsters. So he'll be in the monster division. /
+M15D_00B M15D dialogue
+J カザックか。 剣闘士と冒険者の、 モンスターぬきのブロックだ。 / 見たところ、あんたたちは 冒険者だから、 カザックと同じブロックだな。 / トーナメントに出場するからには、 あんたらもこの闘技場の剣闘士だ。 ひかえ室が1部屋あいてるから、 そこを使ってくれていい。 / 一晩眠れば、次の日から トーナメントが始まる。 それ以後は、1日おきに 試合があるからな。 /
+E Kazack? He's in the gladiator and adventurer division, with no monsters. / You look like adventurers, so you'll be in the same division as Kazack. / Once you enter, you're gladiators of this arena too. There's an empty waiting room you can use. / Spend the night, and the tournament starts the next day. After that, matches are held every other day. /
+M15D_00C M15D dialogue
+J あんたらもこの闘技場の剣闘士だ。 ひかえ室が1部屋あいてるから、 そこを使ってくれていい。 / 一晩眠れば、次の日から トーナメントが始まる。 それ以後は、1日おきに 試合があるからな。 /
+E You're gladiators of this arena too. There's an empty waiting room you can use. / Spend the night, and the tournament starts the next day. After that, matches are held every other day. /
+M15D_00D M15D dialogue
+J 今日は試合がある日だ。 試合場へ行ってくれ。 /
+E There's a match today. Head to the arena floor. /
+M15D_00E M15D dialogue
+J 試合は1日おきだ。 ゆっくり休んでくれ。 /
+E Matches are held every other day. Get some rest. /
+M15D_00F M15D dialogue
+J 試合場は右側の扉だ。 /
+E The door on the right leads to the arena floor. /
+M15E_000 M15E dialogue
+J あんたら、東方から来た人だね? 言葉のなまりでわかるよ。 /
+E You're from the east, aren't you? I can tell by your accent. /
+M15F_000 M15F dialogue
+J 今、行進してるのは 我がロマールのほこる 「はげたかの傭兵隊」さ。 / 南にある、 ドゥーデントとかいう街を やっつけてきたんだ。 /
+E Those marching soldiers are Romarl's proud Vulture Mercenaries. / They've just defeated some town to the south called Dudent. /
+M15F_001 M15F dialogue
+J いや。 そうじゃないだろう。 詳しいことはよく知らないが...... /
+E No. I don't think so. I don't know the details, though... /
+M160_000 M160 dialogue
+J このロマールの街から 南にのびている道があるんだ。 知ってるかい? /
+E There's a road running south from Romarl. Do you know it? /
+M160_001 M160 dialogue
+J とぎれていたその道を、 最近になって再び南へと のばし始めたのさ。 / そうしたら、ひとつの街に ぶち当たったんだそうだ。 ロマールの傭兵隊は、 その街に攻めこんだのさ。 /
+E It used to end partway, but recently they began extending it south again. / Apparently, they came upon a town. Romarl's mercenaries invaded it. /
+M161_000 M161 dialogue
+J 巨人たちの国と呼ばれているとおり、 その街では、なんと人間と巨人が いっしょに住んでたんだとさ! 信じられないだろう? /
+E They call it the land of giants, and apparently humans and giants lived together in that town! Hard to believe, isn't it? /
+M162_000 M162 dialogue
+J おっ、見ろよ。 ちょうどその巨人とやらが 連れられて行くところだぜ! いい事を教えてやるよ。 / ロマールでは、 戦いで捕まえたほりょたちを よく闘技場で戦わせるんだ。 / あの巨人が戦うことになったら さぞかし見ものだろうぜ。 /
+E Oh, look! They're taking that giant away right now. Let me tell you something. / In Romarl, we often make prisoners captured in battle fight in the arena. / If that giant fights, it'll be quite a spectacle. /
+M163_000 M163 dialogue
+J 関係者以外、ここに入ってはいかん。 /
+E Authorized personnel only. /
+M163_001 M163 dialogue
+J よし。 次の出番が来るまで そこにおとなしくしていろ。 /
+E Good. Stay there quietly until your next turn. /
+M164_000 M164 dialogue
+J 新入りかい? せいぜい死なないように がんばることね。 /
+E New arrivals? Try your best not to die. /
+M164_001 M164 dialogue
+J そいつには さからわないほうがいいよ。 /
+E You'd better not cross him. /
+M164_002 M164 dialogue
+J なんせ、そいつは 今度のトーナメントの主催者、 デュナス卿おかかえの 剣闘士なんだから。 /
+E He's the personal gladiator of Lord Dynas, who's sponsoring this tournament. /
+M165_000 M165 dialogue
+J かつて、剣匠ルーファスという いだいな剣闘士がいたんだ。 不敗のチャンピオンだったんだが、 / 自由の身となって 闘技場を去って行った...... あ〜あ。 おれも早く自由になりたいよ。 /
+E There was once a great gladiator called Rufus the Swordmaster. He was an undefeated champion... / Then he won his freedom and left the arena. Ah... I wish I could be free soon too. /
+M165_001 M165 dialogue
+J いいや。 おれはレイドの衛兵だったんだ。 /
+E No. I was a guard in Reid. /
+M166_000 M166 dialogue
+J 何だ、おまえたちは? このおれに気やすく話しかけるな。 /
+E Who are you? Don't speak to me so casually. /
+M166_001 M166 dialogue
+J そういうこった。 /
+E That's how it is. /
+M167_000 M167 dialogue
+J ............ また、戦わねばならぬのか。 /
+E ...Must I fight again? /
+M167_001 M167 dialogue
+J そうだ。攻めこんできた ロマールとの戦いに敗れ、 このような所で 戦わされるはめになった...... /
+E Yes. We lost to Romarl's invasion, and now I'm forced to fight in a place like this... /
+M167_002 M167 dialogue
+J ドベルグに会ったのか? あいつは...... /
+E You met Dvergr? He... /
+M167_004 M167 dialogue
+J う...... /
+E Ugh... /
+M167_005 M167 dialogue
+J ......すまんな。おかげで助かった。 我が国の民以外にも このような人間がいたとは...... おれの名は「地を裂く剣」という。 / ロマールの奴らは、我々巨人の ほとんどが街をはなれていたすきに 攻めこんできたのだ...... 多くの民が殺された...... /
+E ...Thank you. You saved me. I never knew there were humans like you outside our country. My name is Earthcleaver. / Romarl invaded while most of us giants were away from the town... Many of our people were killed... /
+M168_000 M168 dialogue
+J 我がドゥーデントを 略奪するためだろう。 実際に、多くの人々や食糧、 そして宝物がうばい去られてしまった。 /
+E They must have wanted to plunder Dudent. They took many people, much food, and our treasures. /
+M168_001 M168 dialogue
+J そうだ。 数年前、ロマールとドゥーデントとを 結ぶ道ができた時、 我々はよろこんだものだ。 / だが、新たな交流を期待する 民たちの思いは、 無残にふみにじられた...... /
+E Yes. A few years ago, when the road linking Romarl and Dudent was completed, we rejoiced. / Our people hoped for new friendships, but those hopes were brutally crushed... /
+M168_002 M168 dialogue
+J ドベルグは、数少ない生き残りだった。 あいつは、 1人の巨人を連れて戦場をはなれ、 ザインに向かったのだ。 / 我々の楽園に 侵入者を招くきっかけとなった 「道」を断つために。 / ザインの貴族とやらと組んで 街に疫病をもたらしたのも そのためだろう。 / 街が閉ざされれば、 道は用をなさないからな。 /
+E Dvergr was one of the few survivors. He left the battlefield with a giant and went to Zain. / He meant to sever the road that had brought invaders into our paradise. / That must be why he joined forces with a noble of Zain and spread the plague. / If the city is sealed off, the road serves no purpose. /
+M168_003 M168 dialogue
+J おたがいが交わることなく、 閉ざされたままでいれば 大きな争いなど起こらない。 / おまえには、 侵略された我が民の苦しみが わからんのか? /
+E If we remain apart, with no contact between us, there will be no great conflicts. / Can you not understand the suffering of my invaded people? /
+M168_005 M168 dialogue
+J ......頼む。 /
+E ...Please help us. /
+M168_006 M168 dialogue
+J 無理はしないでくれ。 おれは、自分の力だけでも 自由になるつもりだからな。 /
+E Don't overreach yourselves. I intend to earn my freedom even if I must do it alone. /
+M168_007 M168 dialogue
+J そうらしいな。 おれがドゥーデントにいた時から 使っていた剣があったんだが...... /
+E So it seems. I had a sword I'd used ever since I lived in Dudent, but... /
+M168_008 M168 dialogue
+J ......ありがとう。 /
+E ...Thank you. /
+M168_009 M168 dialogue
+J おれは、今からすぐに ドゥーデントにもどるつもりだ。 侵略された故郷がどうなっているか、 心配だからな。......では、さらばだ。 /
+E I'll return to Dudent at once. I'm worried about what has become of my homeland since the invasion. ...Farewell. /
+M168_00D M168 dialogue
+J 「炎の色のカミ」よ、待ってくれ。 彼らはおれの友だ。 ......ひさしいな、[c19:00]。 /
+E Wait, Flame-Haired. These people are my friends. ...It's been a long time, [c19:00]. /
+M168_00E M168 dialogue
+J その様子だと、 かなり重大な話らしいな。 よし、村に来てくれ。 そこで話を聞こう。 /
+E From the look of you, it must be serious. Come to the village. I'll hear you there. /
+M168_00F M168 dialogue
+J 「炎の色のカミ」よ。 彼らはおれの友だ。 「地を裂く剣」の名において、 彼らをデンデルガの村に招待する。 /
+E Flame-Haired. They are my friends. In the name of Earthcleaver, I invite them to the village of Denderga. /
+M168_010 M168 dialogue
+J [c19:00]。 話があるんじゃなかったのか? /
+E [c19:00]. Didn't you have something to tell me? /
+M168_011 M168 dialogue
+J [c19:00]。 どうしてドゥーデントに やってきたんだ? /
+E [c19:00]. Why have you come to Dudent? /
+M168_012 M168 dialogue
+J 「墜とされし巨人」が? 確かに、あの方は 外の世界の者を憎んでいたが...... /
+E The Fallen Giant? He certainly hated those of the outside world, but... /
+M168_013 M168 dialogue
+J 生けにえの儀式だと...... まさか、あの方は 「全き巨人の伝説」を 信じているのか? /
+E A sacrificial ritual... Could he believe in the legend of the Perfect Giant? /
+M168_014 M168 dialogue
+J 我々巨人たちに仕える 人間が信じている伝説だ。 サイクロプスが失われた もうひとつの目を取りもどす時、 / 彼は「全き巨人」、つまり このドゥーデントの神となるという... そのためには、生けにえの儀式が 必要だそうだ。 /
+E It's a legend believed by the humans who serve us giants. When a cyclops recovers its lost second eye... / it becomes the Perfect Giant, the god of Dudent. They say a sacrificial ritual is required. /
+M168_015 M168 dialogue
+J さあ......よくわからん。 /
+E Well... I don't really know. /
+M168_016 M168 dialogue
+J そうだ。おれたち上位種の巨人は、 この世界を造った 「始源の巨人」が分裂し、 退化したものだと言われている。 / その中でも、「墜とされし巨人」は 神に近いほどの力を持っているのだ。 あの方が失われた力を取りもどし、 神になるという伝説...... / ウソであるとは言いきれん。 /
+E Yes. We higher giants are said to be diminished fragments of the Primordial Giant who created this world. / Among us, the Fallen Giant possesses power close to that of a god. The legend says he will regain his lost power and become a god... / I cannot say for certain that it is false. /
+M168_017 M168 dialogue
+J それはわかるが、[c19:00]よ。 君たちはあくまで、 外の世界から来た人間だ。 本来ならば、 / このドゥーデントに入れるわけには いかないところなのだ。 たとえ、このおれの口ぞえが あったとしても...... /
+E I understand, [c19:00]. But you are humans from the outside world. Ordinarily... / you would not be permitted to enter Dudent, even with my support... /
+M168_018 M168 dialogue
+J それはわかる。[c19:00]よ、 我があるじ、 「優しき巨人」の宮殿に行くといい。 / あのお方のゆるしが得られれば、 君たちは客人として招かれるだろう。 /
+E I understand. [c19:00], you should visit the palace of my lord, the Gentle Giant. / If he grants permission, you will be welcomed as guests. /
+M168_019 M168 dialogue
+J 「墜とされし巨人」と 同じほどの力を持つ、 ドゥーデントのあるじだ。 /
+E He is a lord of Dudent whose power equals the Fallen Giant's. /
+M168_01A M168 dialogue
+J この村から 南に半日ばかり行ったところの 山の頂上にある。 /
+E His palace stands on a mountaintop about half a day's journey south of this village. /
+M168_01B M168 dialogue
+J それはだいじょうぶだ。 生けにえの儀式を行うのは、 月が完全にかけた夜でなくては ならないからな。 /
+E You needn't worry about that. The sacrifice can only be performed on the night of the new moon. /
+M168_01C M168 dialogue
+J 行ってくれるか。 では、これを持って行ってくれ。 / このおれ、「地を裂く剣」が [c19:00]を 信頼しているというあかしだ。 /
+E You'll go? Then take this. / It is proof that I, Earthcleaver, place my trust in [c19:00]. /
+M168_01D M168 dialogue
+J その剣を見せれば、 「優しき巨人」は[c19:00]たちを 客人としてむかえてくれるだろう。 /
+E Show him that sword, and the Gentle Giant should welcome you and your companions as guests, [c19:00]. /
+M168_01E M168 dialogue
+J 頼んだぞ。 /
+E I'm counting on you. /
+M168_01F M168 dialogue
+J なんとかな...... あのトーナメントの後、 見張りの目を盗んで 闘技場から逃げ出したんだ。 / ドゥーデントに たどりつくまでは苦労したが、 今では傷も回復して元気になったよ。 /
+E Somehow... After the tournament, I slipped past the guards and escaped the arena. / Reaching Dudent was difficult, but my wounds have healed. I'm well now. /
+M168_020 M168 dialogue
+J 気にするな。[c19:00]たちも がんばってくれたんだから...... /
+E Don't worry. You and your friends did your best too, [c19:00]... /
+M168_022 M168 dialogue
+J 「優しき巨人」は何と言っていた? /
+E What did the Gentle Giant say? /
+M168_023 M168 dialogue
+J そうか...... では、おれも[c19:00]たちに 協力してやることはできないな。 /
+E I see... Then I cannot help you and your friends either, [c19:00]. /
+M168_024 M168 dialogue
+J ああ。 古代王国の時代に、 ドゥーデントを侵略してきた奴らが 持っていたものだ。 / 「墜とされし巨人」と 戦うようなことになれば きっと役立つことだろう。 / 持って行ってくれ。 [c19:00]、我が友よ。 / 村の近くの山をこえれば、 「墜とされし巨人」に したがう者たちの神殿がある。 / そこに、 「墜とされし巨人」の宮殿へと 続く道があるはずだ。 /
+E Yes. Invaders brought it when they attacked Dudent in the age of the ancient kingdom. / If you must fight the Fallen Giant, it will surely help. / Take it, [c19:00], my friend. / Beyond the mountains near the village is a temple belonging to the Fallen Giant's followers. / There should be a path from there to his palace. /
+M168_025 M168 dialogue
+J 相手は、 神に近いほどの力を持っている。 気をつけることだ。 /
+E Your opponent has power close to that of a god. Be careful. /
+M168_026 M168 dialogue
+J 道をふみはずしたとはいえ、 同じ一族の者を滅ぼそうというのは ふくざつな気分だがな。 /
+E Though he has strayed, seeking the destruction of one of our own leaves me with troubled feelings. /
+M168_02A M168 dialogue
+J 「墜とされし巨人」は倒されたのか? /
+E Has the Fallen Giant been defeated? /
+M168_02B M168 dialogue
+J わがあるじ、 「優しき巨人」の決定とはいえ...... 「墜とされし巨人」も、 偉大な方ではあった。 /
+E Though it was my lord the Gentle Giant's decision... the Fallen Giant was also a great being. /
+M168_02C M168 dialogue
+J 別に、君たちを せめているわけではない。 あの方はあやまちを犯された。 / 確かに、 おれたちの故郷は侵略された。 / だが、人間たちに復讐したところで、 失われたものはもどっては来ない。 /
+E I'm not blaming you. He made a grave mistake. / Yes, our homeland was invaded. / But revenge against humans cannot restore what we lost. /
+M168_02D M168 dialogue
+J おれたちは、 これからさらに南に下って、 村を立て直すつもりだ。 / 外の世界に対しては、 やはり道を閉ざしておくべき...... それが「優しき巨人」の決定だ。 /
+E We intend to move farther south and rebuild our village. / The road to the outside world must remain closed... That is the Gentle Giant's decision. /
+M168_02E M168 dialogue
+J 我々、巨人たちは ドゥーデント半島の南はしを 最後の聖域として守ってゆく。 / 今度こそ、外の世界の者を 入れるわけにはいかん...... /
+E We giants will guard the southern tip of the Dudent Peninsula as our last sanctuary. / This time, we cannot admit anyone from the outside world... /
+M168_02F M168 dialogue
+J さらばだ、わが友[c19:00]。 もう、二度と会うことは ないだろう...... /
+E Farewell, my friend [c19:00]. We will probably never meet again... /
+M169_000 M169 dialogue
+J 何ですかな? /
+E What is it? /
+M169_001 M169 dialogue
+J 部外者に言われる すじあいはありませんな。 こちらにはこちらの 事情がありましてね。 /
+E Outsiders have no right to interfere. We have our own circumstances to consider. /

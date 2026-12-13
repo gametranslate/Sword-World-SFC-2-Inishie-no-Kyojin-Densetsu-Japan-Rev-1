@@ -1,0 +1,436 @@
+M01E_020 M01E dialogue
+Could it be... Did Chief Godo release the demons sealed here? /
+  variant2: Did Chief => Could; release => have freed; here? => in this place?
+  variant3: Did => Might; release => have released;  => that were
+M01E_021 M01E dialogue
+It's written in Low Ancient. This is a contract! Godo's signature is on it. / "In exchange for restoring Teem to life, I promise to obey the demons' commands." / Darim was telling the truth. /
+  variant2: Darim => So Darim's story; telling the truth. => true.
+  variant3: Darim => Darim's account; telling the truth. => accurate.
+M01E_022 M01E dialogue
+Let's burn that contract. Without it, he shouldn't have to obey the demons. /
+  variant2: Let's => We should; that => the
+  variant3: Let's burn that contract. => Let us destroy this contract by fire.
+M01E_023 M01E dialogue
+Come to think of it, I've heard a pact with demons can't be broken unless the person who made it has a change of heart. / Unless Godo wants out, the pact stays. /
+  variant2: Unless => It won't break unless; out, the pact stays. => it to.
+  variant3: Unless Godo wants out, the pact stays. => The contract cannot be broken without Godo's willing cooperation.
+M01E_024 M01E dialogue
+Then let's show Godo the contract and bring him to his senses! /
+  variant2: We'll confront Godo with this contract and make him see reason! /
+  variant3: We must confront Godo with the contract and persuade him to see reason! /
+M01E_025 M01E dialogue
+This is your pact with the demons, isn't it? You made it to bring your wife back to life. /
+  variant2: made => agreed to; to bring => so they would revive; wife back to life. => wife.
+  variant3: made it => entered this pact; bring => restore; back => ; life. => life, correct?
+M01E_026 M01E dialogue
+You'll obey demons even if your people suffer? Burn this contract! /
+  variant2: Burn => You must burn
+  variant3: Burn => Destroy; contract! => contract at once!
+M01E_027 M01E dialogue
+We understand how you feel, but your wife died. You have to accept that... /
+  variant2:  => has already
+  variant3: died. => did lose her life.
+M01E_028 M01E dialogue
+B-but... /
+M01E_029 M01E dialogue
+No good. He doesn't want to change. We can't waste more time. /
+  variant2: It's no use. He has no intention of changing his mind. /
+  variant3: This is futile. He has no desire to change. We cannot persist forever. /
+M01E_02A M01E dialogue
+Oh, well. All that work for nothing. Let's go back to town. /
+  variant2: Oh, well. What a wasted effort. Let's return to town. /
+  variant3: Oh, well. Our efforts were in vain. Let us return to town. /
+M01E_02B M01E dialogue
+No... /
+  variant2: Well, no... /
+  variant3: No, that is... /
+M01E_02C M01E dialogue
+We made it quite clear they mustn't attack humans. /
+M01E_02D M01E dialogue
+Let's see Godo again. This time, we have to make him see reason. /
+  variant2: Let's see Godo again. => We should go back to Godo.
+  variant3: Let's see => Let us return to; again. => once more.
+M01E_02E M01E dialogue
+When we returned through the cave, people had gone missing in town. The demons took them, didn't they? /
+  variant2: The => Could the; took them, didn't they? => have carried them off?
+  variant3: The demons took them, didn't they? => Were they not abducted by the demons?
+M01E_02F M01E dialogue
+But the fact is... /
+M01E_030 M01E dialogue
+Blast! Godo trusts those demons completely. /
+  variant2: Honestly! Godo believes everything the demons say. /
+  variant3: Confound it! Godo has placed complete trust in the demons. /
+M01E_031 M01E dialogue
+What can we possibly do...? /
+M01E_032 M01E dialogue
+That's Teem! Where's she going? /
+  variant2: That's Teem! I wonder where she's going. /
+  variant3: That's Teem! Where could she be headed? /
+M01E_033 M01E dialogue
+Wh-what is this?! /
+M01E_034 M01E dialogue
+No... She's drinking... human blood... /
+  variant2: No... => How awful...
+  variant3: No... => This is dreadful...
+M01E_035 M01E dialogue
+I thought there was something wrong with her aura. She's completely undead! /
+  variant2: completely => become
+  variant3: She's completely => She is entirely
+M01E_036 M01E dialogue
+The demons didn't bring her back to life. They only made her undead. / They kept her memories, so he never suspected. /
+  variant2: They kept => Because; memories, so => memories remained,; never suspected. => didn't doubt her.
+  variant3: They kept => By preserving; so he never suspected. => they prevented him from suspecting the truth.
+M01E_037 M01E dialogue
+But a monster is still a monster. To drink human blood... /
+  variant2:  => she's; is still a monster. => all the same.
+  variant3: is still => remains
+M01E_038 M01E dialogue
+What are you talking about? Teem is already dead. Not a trace of life remains in her. /
+  variant2: talking about? => saying?
+  variant3: are => do; talking about? => mean?
+M01E_039 M01E dialogue
+Do you see now? The demons were using you. /
+  variant2: Do you see now? => You understand now, don't you?
+  variant3: see => understand
+M01E_03A M01E dialogue
+It's all right now. It's over. /
+  variant2: It's all right. That's in the past. /
+  variant3: It is all right. What is done is done. /
+M01E_03B M01E dialogue
+One day, you'll be able to remember your wife fondly. /
+  variant2: Someday your memories of her will bring you comfort. /
+  variant3: In time, your memories of your wife will become a source of comfort. /
+M01E_03C M01E dialogue
+Well, we'd better head back. /
+  variant2: Then we should be on our way. /
+  variant3: We shall take our leave, then. /
+M01E_03D M01E dialogue
+Yeah. They won't be coming out again. /
+  variant2: Yes, I doubt we'll see any more. /
+  variant3: Yes. They should not emerge again. /
+M01E_03E M01E dialogue
+A hidden room here... Let's have a look. /
+  variant2: Let's have a look. => We should go and see.
+  variant3: Let's have a look. => Let us investigate.
+M01E_03F M01E dialogue
+Weren't we going to have a bath? /
+  variant2: Aren't we taking a bath? /
+  variant3: Were we not going to bathe? /
+M01F_000 M01F dialogue
+Arvel, did anyone take anything? / This is Drecknoor, the city of thieves. You'd better be careful. /
+  variant2: did anyone take => are you missing
+  variant3: did anyone take anything? => has anything been stolen from you?
+M01F_001 M01F dialogue
+No good. We can't catch up. /
+  variant2: It's no use. They're too fast. /
+  variant3: It is futile. We cannot catch them. /
+M01F_002 M01F dialogue
+What a name... /
+M01F_003 M01F dialogue
+Fine! If you won't give it back willingly...! /
+  variant2: So you won't return it quietly...! /
+  variant3: If you refuse to return it of your own accord...! /
+M01F_004 M01F dialogue
+I didn't do it! /
+  variant2: It wasn't me! /
+  variant3: I did no such thing! /
+M01F_005 M01F dialogue
+You threw it away? /
+M01F_006 M01F dialogue
+Which sewer? /
+  variant2: Where in the sewers? /
+  variant3: Which sewer do you mean? /
+M01F_007 M01F dialogue
+What do we do? /
+  variant2: do => should
+  variant3: How should we proceed? /
+M01F_008 M01F dialogue
+"Sorry" isn't good enough! /
+M01F_009 M01F dialogue
+Well, let's go look for it... /
+  variant2: Well, shall we start searching... /
+  variant3: Well, let us begin our search... /
+M01F_00A M01F dialogue
+It's filthy... /
+  variant2: How disgusting... /
+  variant3: This is most unsanitary... /
+M01F_00B M01F dialogue
+Come on! This is Arvel's fault for letting the letter get stolen! /
+  variant2: Honestly, we're here because Arvel let someone steal the letter! /
+  variant3: We would not be here had Arvel not allowed the official letter to be stolen. /
+M01F_00C M01F dialogue
+There's a pile of rubbish here. Maybe the letter's in it? /
+  variant2: Maybe the letter's => Could our letter be; it? => there?
+  variant3: Maybe => Might; letter's in => letter we seek be among
+M01F_00D M01F dialogue
+No good. Just rubbish. /
+  variant2: Nothing but rubbish. /
+  variant3: It is no use. There is only rubbish here. /
+M01F_00E M01F dialogue
+Something's in the rubbish. /
+  variant2: Something's => There's something moving
+  variant3: There is something among the refuse. /
+M01F_00F M01F dialogue
+A monster? /
+  variant2: A => Is it a
+  variant3: A => Could it be a
+M01F_010 M01F dialogue
+No idea. /
+  variant2: I can't tell. /
+  variant3: I do not know. /
+M01F_011 M01F dialogue
+This is a monster? /
+  variant2: This is => That's supposed to be
+  variant3: Is this the supposed monster? /
+M01F_012 M01F dialogue
+Anyone can make a mistake. /
+  variant2: We all make mistakes. /
+  variant3: Anyone can be mistaken. /
+M01F_013 M01F dialogue
+Could it be...? /
+M01F_014 M01F dialogue
+This one again... /
+  variant2: This => It's that
+  variant3: The same creature again... /
+M01F_015 M01F dialogue
+It's got something in its mouth again. Shall we catch it? /
+  variant2: Shall => Should;  => try to
+  variant3: catch => attempt to capture
+M01F_016 M01F dialogue
+All right, got it! /
+  variant2: I've caught it! /
+  variant3: We have caught it. /
+M01F_017 M01F dialogue
+What? It's just a scrap of paper. /
+  variant2: Oh, all it's carrying is ordinary paper. /
+  variant3: It appears to be carrying nothing more than plain paper. /
+M01F_018 M01F dialogue
+Sorry for catching you. Off you go. /
+  variant2: I'm sorry we caught you. Go wherever you like. /
+  variant3: My apologies for capturing you. You are free to go. /
+M01F_019 M01F dialogue
+Hey, stop struggling! Want to be let go? /
+  variant2: Don't struggle! Do you want us to release you? /
+  variant3: Please stop struggling. Do you wish to be released? /
+M01F_01A M01F dialogue
+Oh, all right. I'll let you go. /
+  variant2: It can't be helped. I'll release you. /
+  variant3: Very well. I shall release you. /
+M01F_01B M01F dialogue
+It really likes rubbish. /
+  variant2: It does love rummaging through rubbish. /
+  variant3: It seems very fond of refuse. /
+M01F_01C M01F dialogue
+Sorry, but come along a bit longer to keep the rats away. /
+  variant2: Sorry, but stay with us a little longer and scare off the rats. /
+  variant3: Sorry, but please accompany us a little longer to deter the rats. /
+M01F_01D M01F dialogue
+The rats are in a panic. Step in there and they'll bite us. /
+  variant2: The rats are in a panic. They'll bite if we step into the swarm. /
+  variant3: The rats are in a panic. We will be bitten if we enter that swarm. /
+M01F_01E M01F dialogue
+The vermin are in a panic. There's nowhere to put a foot! /
+  variant2: nowhere => no room even; put a foot! => step!
+  variant3: The vermin are in a panic. There is no clear footing anywhere. /
+M01F_01F M01F dialogue
+Why are there chimeras in the sewers?! And two of them! /
+  variant2: What are chimeras doing down here?! And two of them! /
+  variant3: the => these underground
+M01F_020 M01F dialogue
+So the rats and insects were scared of these chimeras. /
+  variant2: The chimeras were what frightened all those rats and insects. /
+  variant3: So the => The; scared of => agitated because they feared
+M01F_021 M01F dialogue
+Why were chimeras down here? /
+  variant2: What brought those chimeras here? /
+  variant3: Why would chimeras inhabit such a place? /
+M01F_022 M01F dialogue
+Hey, stop struggling. What, do you want to go over there? /
+  variant2: Hey, stop struggling. => Come on, don't struggle.
+  variant3: Hey, stop struggling. => Please remain still.
+M01F_023 M01F dialogue
+All right. Let's try going upstairs. /
+  variant2: All right. => I understand.
+  variant3: All right. => Very well.
+M01F_024 M01F dialogue
+A familiar? Then this cat was searching the rubbish because... /
+  variant2: A familiar? So the reason it was rummaging around was... /
+  variant3: A familiar? Then the cat's search through the refuse was... /
+M01F_025 M01F dialogue
+What's going on? /
+  variant2: What does this mean? /
+  variant3: Could you explain what this means? /
+M01F_026 M01F dialogue
+I see. Is that pile of scrolls the rubbish this cat found? /
+  variant2: I see. Are those scrolls what the cat brought back? /
+  variant3: I see. Are those piles of scrolls the refuse collected by this cat? /
+M01F_027 M01F dialogue
+Was there anything like an official letter among them? /
+  variant2: Did you find anything resembling an official letter? /
+  variant3: anything like => ; them? => the recovered papers?
+M01F_028 M01F dialogue
+Hmm. Hasn't the letter washed down this way? /
+  variant2: Hmm. I wonder if the letter hasn't reached here. /
+  variant3: Hmm. Has the letter not been carried to this area? /
+M01F_029 M01F dialogue
+Let's go back to the surface for now. See you. /
+  variant2: Let's return to the surface. Goodbye. /
+  variant3: We should return above ground for now. Farewell. /
+M01F_02A M01F dialogue
+Honestly, all we did was get dirty. /
+M01F_02B M01F dialogue
+Will we find it? /
+  variant2: I wonder if we'll ever find it. /
+  variant3: Will => Do you think;  => will
+M01F_02C M01F dialogue
+It wasn't anywhere. /
+  variant2: We couldn't find it anywhere. /
+  variant3: It was nowhere to be found. /
+M01F_02E M01F dialogue
+If Zank read the letter, couldn't he pose as us to get Palmar's secret treasure? /
+  variant2: couldn't => might; pose as us => try; get => take our place and claim
+  variant3: couldn't => might; pose as => impersonate; get => obtain
+M01F_02F M01F dialogue
+You're Zank?! /
+  variant2: So you're Zank?! /
+  variant3: Are you Zank?! /
+M01F_030 M01F dialogue
+If you won't hand it over, we'll take it by force... /
+M01F_031 M01F dialogue
+The Thieves' Guild might know something. Let's go ask. /
+  variant2: Let's go ask. => We should ask them.
+  variant3: Let's go ask. => Let us inquire there.
+M01F_032 M01F dialogue
+Let's hurry to Palmar! /
+  variant2: We must get to Palmar quickly! /
+  variant3: Let us make haste to Palmar! /
+M020_000 M020 dialogue
+You look well. /
+  variant2: look => seem to be doing
+  variant3: You appear to be in good health. /
+M020_001 M020 dialogue
+Then you want us to get rid of the lizardmen? /
+M020_002 M020 dialogue
+That's odd. The only lizardmen here are the elderly, women, and children. /
+  variant2: That's odd. => How strange.
+  variant3: That's odd. => That is unusual.
+M020_003 M020 dialogue
+Maybe the men went hunting. /
+  variant2: Could the men have gone out to hunt? /
+  variant3: Perhaps the men have departed on a hunt. /
+M020_004 M020 dialogue
+Anyway, we need to find a lizardman we can communicate with. /
+M020_005 M020 dialogue
+Now that you mention it, the village did seem strange. Where did the men go? /
+  variant2: did => have; men go? => male lizardmen gone?
+  variant3: did => are; men go? => adult male lizardmen?
+M020_006 M020 dialogue
+A monster? /
+M020_007 M020 dialogue
+So the men went to the western forest to kill it. /
+  variant2: The men have gone west to slay the monster, then. /
+  variant3: went to => entered; kill it. => defeat the creature.
+M020_008 M020 dialogue
+Don't tell me they were killed instead... /
+M020_009 M020 dialogue
+If we defeat the monster, you'll return west, right? Then we have no choice but to investigate. /
+  variant2: right? => won't you?
+  variant3: right? => is that correct?
+M020_00A M020 dialogue
+What sort of monster is it? /
+  variant2: What kind of creature are we dealing with? /
+  variant3: Could you describe the monster? /
+M020_00B M020 dialogue
+One eye, one leg, and a huge body? A monster with a mane too... /
+  variant2: a huge => an enormous
+  variant3: huge => large
+M020_00C M020 dialogue
+That's a creature called Humbaba. It's got one eye and fires a petrifying beam. /
+  variant2: It's got one => It has a single; and fires a => that emits; beam. => light.
+  variant3: It's got one eye and fires a => It is said to emit; beam. => light from its single eye.
+M020_00D M020 dialogue
+Then we'll need a mirror to reflect the light. Got one in the village? /
+  variant2: Got => Is there; the => this
+  variant3: Got one in the village? => Does your village have one?
+M020_00E M020 dialogue
+It's like hard glass that shows your reflection. /
+  variant2: It's a hard, glasslike thing that reflects your face. /
+  variant3: It is a hard, glasslike surface that reflects your image. /
+M020_00F M020 dialogue
+If we know what we're facing, there's nothing to fear. Let's go kill it! /
+  variant2: kill => and defeat
+  variant3: Let's go kill it! => Let us set out to defeat the creature!
+M020_010 M020 dialogue
+Hmm. Nothing comes to mind. It seems we'll have to see it for ourselves. /
+  variant2: Nothing comes to mind. => I can't think what it could be.
+  variant3: Nothing comes to mind. => I cannot identify it from that description.
+M020_011 M020 dialogue
+Let's go kill that monster! /
+  variant2: kill that => and defeat the
+  variant3: Let us set out to defeat the monster! /
+M020_012 M020 dialogue
+This is the mirror? /
+  variant2: Is this a mirror? /
+  variant3: Is this what you call a mirror? /
+M020_013 M020 dialogue
+It's awfully cloudy... Well, it still seems usable. /
+  variant2: awfully cloudy... => rather clouded...
+  variant3: It's awfully => Its surface is very
+M020_014 M020 dialogue
+All right. We'll take it. /
+  variant2: Fine. Let's take it along. /
+  variant3: Very well. We shall take it. /
+M020_015 M020 dialogue
+Is this a mirror? /
+  variant2: Is => Could;  => be
+  variant3:  => indeed
+M020_016 M020 dialogue
+It's very cloudy, but it seems so. They probably stole it from a human home. /
+  variant2: They => It was; stole it => taken; home. => house.
+  variant3: They probably stole it => It was most likely stolen; home. => dwelling.
+M020_017 M020 dialogue
+Doesn't seem worth much. /
+  variant2: It doesn't look particularly valuable. /
+  variant3: It appears to have little monetary value. /
+M020_018 M020 dialogue
+We need a mirror to reflect the monster's petrifying light. Could we make this work? /
+  variant2: Could => I wonder if; make this work? => could use this.
+  variant3: we make => ; work? => serve our purpose?
+M020_019 M020 dialogue
+The monster's dead. Let's tell the lizardmen it's safe. /
+  variant2: The monster's dead. Let's reassure the lizardman village. /
+  variant3: Let's tell => We should inform; it's safe. => that the danger has passed.
+M020_01A M020 dialogue
+All right. We're counting on you. /
+  variant2: Understood. I'll leave it to you. /
+  variant3: Very well. We shall rely on you. /
+M020_01B M020 dialogue
+What happened here? /
+  variant2: What on earth happened? /
+  variant3:  => has
+M020_01C M020 dialogue
+The whole village is burning! /
+  variant2: The entire village is in flames! /
+  variant3: The village is engulfed in fire! /
+M020_01D M020 dialogue
+This is awful. What happened? /
+  variant2:  => in the world
+  variant3: happened? => has happened here?
+M020_01E M020 dialogue
+What happened here?! /
+  variant2: What on earth happened?! /
+  variant3: What has happened?! /
+M020_01F M020 dialogue
+Hey, hold on! /
+  variant2: Please, stay with us! /
+  variant3: Stay with us! /
+M020_020 M020 dialogue
+Where did they go? /
+M020_021 M020 dialogue
+Hold on! /
+M020_022 M020 dialogue
+Don't tell me Parmia too? /
+M020_023 M020 dialogue
+There may be survivors. Let's ask a little more. /
+  variant2: Let's ask a little => We should hear
+  variant3: Let's ask a little => Let us try to learn

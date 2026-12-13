@@ -1,0 +1,90 @@
+{
+  "before_sha256": "074f427e6ec55c8fa627495f4ec13c13ebeab2cce1096500e968dbd7a9c0e6d6",
+  "changes": [
+    {
+      "id": "G01DBDE",
+      "action": "quarantine",
+      "reason": "Starts one byte before equipment text; correct entry is G01DBDF."
+    },
+    {
+      "id": "G01ADA9",
+      "action": "quarantine",
+      "reason": "Beyond nine-entry bard-name table; accidental pointer."
+    },
+    {
+      "id": "G01B487",
+      "action": "quarantine",
+      "reason": "Beyond 41-entry sorcery-name table; accidental pointer."
+    },
+    {
+      "id": "G01BAB1",
+      "action": "quarantine",
+      "reason": "Beyond 41-entry sorcery-name table; accidental pointer."
+    },
+    {
+      "id": "G01B494",
+      "action": "quarantine",
+      "reason": "Beyond 29-entry spirit-name table; accidental pointer."
+    },
+    {
+      "id": "G01BC8D",
+      "action": "quarantine",
+      "reason": "Beyond 26-entry divine-name table; accidental pointer."
+    },
+    {
+      "id": "G0139BD",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "G0139E4",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "G013A15",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "G013ABB",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "G013AF1",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "G013B1A",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "G013B90",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "G01988A",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "G01EE5D",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "G01EF1A",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "G01EF24",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+M011_00D M011 dialogue
+J うさんくさい奴だな。 とっとと消えちまえ。 /
+  variant2: うさんくさい奴ね。 とっとと消えなさい。 /
+  variant3: うさんくさい奴ですね。 とっとと消えなさい。 /
+E What a shady character. Get lost. /
+  variant2: You're rather suspicious. Go away. /
+  variant3: You seem very suspicious. Please leave. /
+M011_00E M011 dialogue
+J 夜の倉庫街を見張ってみないか? まさかとは思うけど、 品物をすりかえられてるんじゃ...... /
+  variant2: 夜の倉庫街を見張ってみないか? => 夜の倉庫街を見張ってみない?
+  variant3: 夜の倉庫街を見張ってみないか? => 夜の倉庫街を見張ってませんか?
+E Why don't we watch the warehouses tonight? I can hardly believe it, but someone may be swapping the goods... /
+  variant2: Why don't => Shall;  => keep;  => at
+  variant3: Why don't => Could; warehouses => warehouse district
+M011_00F M011 dialogue
+J ああ、わかった。 /
+  variant2: ええ、わかったわ。 /
+  variant3: ええ、わかりました。 /
+E Yeah, got it. /
+  variant2: Yes, I understand. /
+  variant3: Yes, understood. /
+M011_010 M011 dialogue
+J しっ。 誰か来たぞ! /
+  variant2: しっ。 誰か来たわ! /
+  variant3: しっ。 誰か来ました! /
+E Shh! Someone's coming! /
+  variant2: coming! => here!
+  variant3: Shh! Someone has arrived! /
+M011_011 M011 dialogue
+J 盗賊の奴らが 倉庫の合鍵を持ってるとは。 /
+E Those thieves had a duplicate key to the warehouse! /
+M011_012 M011 dialogue
+J それだけじゃないぞ。 こいつらの荷物、 不良品の車輪じゃないか。 /
+  variant2: それだけじゃないわ。 こいつらの荷物、 不良品の車輪じゃないの。 /
+  variant3: それだけじゃないですよ。 こいつらの荷物、 不良品の車輪じゃないですか。 /
+E That's not all. Look at their cargo. Those are defective wheels! /
+  variant2: That's not all. => There's more.
+  variant3: That's => That is
+M011_013 M011 dialogue
+J それだけじゃないぞ。 こいつらの荷物、 不良品の手綱じゃないか。 /
+  variant2: それだけじゃないわ。 こいつらの荷物、 不良品の手綱じゃないの。 /
+  variant3: それだけじゃないですよ。 こいつらの荷物、 不良品の手綱じゃないですか。 /
+E That's not all. Look at their cargo. Those are defective reins! /
+  variant2: That's not all. => There's more.
+  variant3: That's => That is
+M011_014 M011 dialogue
+J やっぱり、 すりかえられていたんだな。 /
+  variant2: やっぱり、 すりかえられていたのね。 /
+  variant3: やっぱり、 すりかえられていたんですね。 /
+E So they were switching the goods after all! /
+  variant2: after all! => all along!
+  variant3: after all! => just as we suspected!
+M011_015 M011 dialogue
+J 待ってくれ。 馬車ギルドの見張りが何をしてるか、 気にならないか? / 馬車ギルドの倉庫を のぞいてみようぜ。 /
+  variant2: 待って。 馬車ギルドの見張りが何をしてるか、 気にならない? / 馬車ギルドの倉庫を のぞいてみましょうよ。 /
+  variant3: 待ってください。 馬車ギルドの見張りが何をしてるか、 気になりませんか? / 馬車ギルドの倉庫を のぞいてみましょうよ。 /
+E Hold on. Aren't you curious what the Carters' Guild's guards are doing? / Let's peek inside their warehouse. /
+  variant2: Hold on. => Wait.; peek inside => take a look in
+  variant3: Hold on. => Please wait.; Let's peek => We should look
+M011_016 M011 dialogue
+J 手綱が入っているぞ。 /
+  variant2: 手綱が入っているわ。 /
+  variant3: 手綱が入っていますよ。 /
+E There are reins inside. /
+  variant2: Look, there are reins in here. /
+  variant3: inside. => in here.
+M011_017 M011 dialogue
+J 商人のナルマンが持っていたみたいに どれもすぐに切れてしまいそうだな。 明らかに不良品だ。 /
+  variant2: 商人のナルマンが持っていたみたいに どれもすぐに切れてしまいそうね。 明らかに不良品だわ。 /
+  variant3: 商人のナルマンが持っていたみたいに どれもすぐに切れてしまいそうですね。 明らかに不良品です。 /
+  variant4: 明らかに不良品だ。 => 明らかに不良品じゃ。
+E They all look ready to snap, just like the ones Nalman had. They're clearly defective. /
+  variant2: clearly defective. => obviously faulty.
+  variant3: They're clearly => They are plainly
+M011_018 M011 dialogue
+J ということは、 馬車ギルドが品物を すりかえてたのか! /
+  variant2: すりかえてたのか! => すりかえてたのね!
+  variant3: すりかえてたのか! => すりかえてたのですね!
+E So the Carters' Guild was switching the goods! /
+  variant2: switching => behind;  => switched
+  variant3: switching => responsible for replacing
+M011_019 M011 dialogue
+J 車輪をすりかえた後は、 皮細工ギルドの倉庫に 忍びこむつもりだったんだな。 /
+  variant2: 忍びこむつもりだったんだな。 => 忍びこむつもりだったのね。
+  variant3: 忍びこむつもりだったんだな。 => 忍びこむつもりだったんですね。
+E After switching the wheels, they were going to sneak into the Leatherworkers' Guild's warehouse. /
+  variant2: were going => planned
+  variant3: were going => intended; sneak => break
+M011_01A M011 dialogue
+J 馬車ギルドへ行って、 幹部にかけあおう! /
+  variant2: 馬車ギルドへ行って、 幹部にかけあいましょう! /
+E Let's go to the Carters' Guild and confront its leaders! /
+  variant2: Let's talk to the leaders at the Carters' Guild! /
+  variant3: We should confront the leaders of the Carters' Guild! /
+M011_01B M011 dialogue
+J 車輪が入っているぞ。 /
+  variant2: 車輪が入っているわ。 /
+  variant3: 車輪が入っていますよ。 /
+E There are wheels inside. /
+  variant2: Look, there are wheels in here. /
+  variant3: inside. => in here.
+M011_01C M011 dialogue
+J ......商人のナルマンの馬車みたいに、 ジクがもろくなっているな。 明らかに不良品だ。 /
+  variant2: ......商人のナルマンの馬車みたいに、 ジクがもろくなっているわ。 明らかに不良品だわ。 /
+  variant3: ......商人のナルマンの馬車みたいに、 ジクがもろくなっています。 明らかに不良品です。 /
+  variant4: 明らかに不良品だ。 => 明らかに不良品じゃ。
+E ...The axles are weak, just like the one on Nalman's carriage. They're clearly defective. /
+  variant2: clearly defective. => obviously faulty.
+  variant3: They're clearly => They are plainly
+M011_01D M011 dialogue
+J 手綱をすりかえた後は、 鍛冶ギルドの倉庫に 忍びこむつもりだったんだな。 /
+  variant2: 忍びこむつもりだったんだな。 => 忍びこむつもりだったのね。
+  variant3: 忍びこむつもりだったんだな。 => 忍びこむつもりだったんですね。
+E After switching the reins, they were going to sneak into the Smiths' Guild's warehouse. /
+  variant2: were going => planned
+  variant3: were going => intended; sneak => break
+M011_01E M011 dialogue
+J とりあえず、 馬車ギルドへ行くのが先決だ。 /
+  variant2: とりあえず、 馬車ギルドへ行くのが先決だわ。 /
+  variant3: とりあえず、 馬車ギルドへ行くのが先決です。 /
+  variant4: とりあえず、 馬車ギルドへ行くのが先決じゃ。 /
+E First things first: the Carters' Guild. /
+  variant2: We should go to the Carters' Guild first. /
+  variant3: Our first priority is to visit the Carters' Guild. /
+M011_01F M011 dialogue
+J かまうものか。 馬車ギルドの幹部に 会わせてもらおう。 /
+  variant2: かまうものですか。 馬車ギルドの幹部に 会わせてもらいましょう。 /
+E Who cares? Let's see the leaders of the Carters' Guild. /
+  variant2: Who cares? => Does that matter?
+  variant3: Who cares? => Why should that concern us?
+M011_020 M011 dialogue
+J ふん、おまえたちがやっていることは ばれてるんだぞ。 / おれたちは、たったいま倉庫で、 しょうこの品物を見てきたばかりさ。 おとなしくあきらめろ。 /
+  variant2: ふん、あなたたちがやっていることは ばれてるのよ。 / 私たちは、たったいま倉庫で、 しょうこの品物を見てきたばかりよ。 おとなしくあきらめなさい。 /
+  variant3: ふん、あなたたちがやっていることは ばれてるんですよ。 / 私たちは、たったいま倉庫で、 しょうこの品物を見てきたばかりです。 おとなしくあきらめなさい。 /
+  variant4: おれたちは、たったいま倉庫で、 しょうこの品物を見てきたばかりさ。 => わしたちは、たったいま倉庫で、 しょうこの品物を見てきたばかりじゃ。
+E Hmph. We know what you're up to. / We just saw the evidence in your warehouse. Give it up! /
+  variant2: you're up to. => you've been doing.; Give it up! => You'd better give up.
+  variant3: We know what you're up to. => Your activities are no secret to us.; Give it up! => Please surrender quietly.
+M011_021 M011 dialogue
+J そのライーネはどこにいる!? /
+  variant2: そのライーネはどこにいるの!? /
+E Where is this Laine, then?! /
+  variant2: then?! => exactly?!
+M011_022 M011 dialogue
+J まて、逃げるつもりか? /
+  variant2: まって、逃げるつもり
+E Hold it! Trying to run away? /
+  variant2: Wait! Are you running away? /
+  variant3: Wait! Do you intend to flee? /
+M011_023 M011 dialogue
+J 捕まえろ! /
+  variant2: 捕まえるのよ! /
+  variant3: 捕まえましょう! /
+E Catch them! /
+  variant2: Don't let them escape! /
+  variant3: We must catch them! /
+M011_024 M011 dialogue
+J 後でちりょうできるさ。 それよりこいつは何者だ? /
+  variant2: 後でちりょうできるわ。 それよりこいつは何者なの? /
+  variant3: 後でちりょうできますよ。 それよりこいつは何者です? /
+  variant4: 後でちりょうできるさ。 それよりこいつは何者じゃ? /
+E We can treat that later. More to the point, who is this? /
+  variant2: We => That; treat that later. => be treated afterward.
+  variant3: treat that => attend to the injury
+M011_025 M011 dialogue
+J ぐずぐずしてはいられない。 ゴードンと馬車ギルドの幹部が いっしょにいるところを、 おさえよう。 / 何よりのしょうこになる。 /
+  variant2: ぐずぐずしてはいられないわ。 ゴードンと馬車ギルドの幹部が いっしょにいるところを、 おさえましょう。 / 何よりのしょうこになるわ。 /
+  variant3: ぐずぐずしてはいられません。 ゴードンと馬車ギルドの幹部が いっしょにいるところを、 おさえましょう。 / 何よりのしょうこになります。 /
+E We can't waste time. Let's catch Gordon together with the Carters' Guild's leaders. / That'll be all the proof we need. /
+  variant2: can't => mustn't;  => any; That'll => That would; all => ; proof we need. => best proof.
+  variant3: We can't waste time. => There is no time to lose.; That'll => That would; all the proof we need. => conclusive evidence.
+M011_026 M011 dialogue
+J どうしてあんた、 そんなこと知ってるんだ? /
+  variant2: どうしてあなた、 そんなこと知ってるの? /
+  variant3: どうしてあなた、 そんなこと知ってるんです? /
+  variant4: どうしてあんた、 そんなこと知ってるんじゃ? /
+E How do you know that? /
+  variant2: do => did;  => about
+  variant3: How did you come by that information? /
+M011_027 M011 dialogue
+J 待った。 話し声がするぞ...... /
+  variant2: 待って。 話し声がするわ...... /
+  variant3: 待って。 話し声がします...... /
+E Hold on. I can hear voices... /
+  variant2: Hold on. => Wait.
+  variant3: Hold on. => One moment.
+M011_028 M011 dialogue
+J しっかりと聞かせてもらったぞ。 鍛冶ギルドと皮細工ギルドを おとしいれようと たくらんでいたな。 /
+  variant2: しっかりと聞かせてもらったわ。 鍛冶ギルドと皮細工ギルドを おとしいれようと たくらんでいたわね。 /
+  variant3: しっかりと聞かせてもらいましたよ。 鍛冶ギルドと皮細工ギルドを おとしいれようと たくらんでいましたね。 /
+E We heard every word. You were plotting to frame the Smiths' Guild and the Leatherworkers' Guild! /
+  variant2: every word. => you quite clearly.
+  variant3:  => have; every word. => everything.
+M011_029 M011 dialogue
+J あ! あんた、 いつか馬車ギルドを出たところで 出会った...... /
+  variant2: あんた、 => あなた、
+E Ah! You're the one we met outside the Carters' Guild... /
+  variant2: the one => that person
+  variant3: You're => You are; one => person
+M011_02A M011 dialogue
+J あんた、 冒険者じゃなかったのか。 /
+  variant2: あなた、 冒険者じゃなかったのね。 /
+  variant3: あなた、 冒険者じゃなかったのですね。 /
+E So you weren't an adventurer? /
+  variant2: You weren't an adventurer after all. /
+  variant3: So you are not an adventurer. /
+M011_02B M011 dialogue
+J 事件も解決したところで、 鍛冶ギルドに報告に 行くか。 /
+  variant2: 行くか。 => 行きましょうか。
+E Now that this is settled, let's report to the Smiths' Guild. /
+  variant2: let's => shall we;  => back; Guild. => Guild?
+  variant3: let's => we should
+M011_02C M011 dialogue
+J 事件も解決したところで、 皮細工ギルドに報告に 行くか。 /
+  variant2: 行くか。 => 行きましょうか。
+E Now that this is settled, let's report to the Leatherworkers' Guild. /
+  variant2: let's => shall we;  => back; Guild. => Guild?
+  variant3: let's => we should
+M011_02D M011 dialogue
+J 早くゴードンのやしきへ 行こう。 /
+  variant2: 行こう。 => 行きましょう。
+E Let's get to Gordon's mansion! /
+  variant2: Let's hurry to Gordon's mansion. /
+  variant3: We should hurry to Gordon's mansion. /
+M012_000 M012 dialogue
+J ザインで疫病が? まさか...... /
+E An epidemic in Zain? That can't be... /
+M012_001 M012 dialogue
+J だが...... 何か巨大なものが 通った跡にも見えるな...... /
+  variant2: でも...... 何か巨大なものが 通った跡にも見えるわ...... /
+  variant3: でも...... 何か巨大なものが 通った跡にも見えますね...... /
+E But... It also looks as if something enormous passed through here... /
+  variant2: But... => Still...
+  variant3: But... => However...
+M012_002 M012 dialogue
+J あれは......ゴーレムだ! /
+  variant2: あれは......ゴーレムよ! /
+  variant3: あれは......ゴーレムです! /
+  variant4: あれは......ゴーレムじゃ! /
+E That's a golem! /
+  variant2: golem! => golem, look!
+  variant3: golem! => golem, indeed!
+M012_003 M012 dialogue
+J 木をなぎ倒して 西に進んでいくぞ! /
+  variant2: 木をなぎ倒して 西に進んでいくわ! /
+  variant3: 木をなぎ倒して 西に進んでいきますよ! /
+E It's knocking down trees as it heads west! /
+  variant2: It's heading west, knocking down the trees! /
+  variant3: It is advancing westward, felling the trees! /
+M012_004 M012 dialogue
+J ふう...... /
+E Whew... /
+M012_005 M012 dialogue
+J ほら、見てみろる。 たぶん、 古代王国の遺跡だろう。 /
+  variant2: ほら、見てるわ。 たぶん、 古代王国の遺跡でしょう。 /
+  variant3: ほら、見てください! 東の方に、建物の屋根が見えます。 たぶん、 古代王国の遺跡でしょう。 /
+E Hey, look! You can see a roof to the east. It's probably a ruin from the ancient kingdom. /
+  variant2: Hey, look! => Look over there!
+  variant3: Hey, => Please
+M012_006 M012 dialogue
+J だめだ。強すぎる! /
+  variant2: だめよ。強すぎるわ! /
+  variant3: だめです。強すぎます! /
+  variant4: だめじゃ。強すぎる! /
+E No good. It's too strong! /
+  variant2: It's no use! It's too powerful! /
+  variant3: This is hopeless. It is too strong! /
+M012_007 M012 dialogue
+J ゴーレムを動かしたり、 とめたりするには合言葉が必要だ。 合言葉がわかれば、 あいつをとめられるかもしれない。 /
+  variant2: ゴーレムを動かしたり、 とめたりするには合言葉が必要よ。 合言葉がわかれば、 あいつをとめられるかもしれないわ。 /
+  variant3: とめたりするには合言葉が必要だ。 => とめたりするには合言葉が必要です。
+  variant4: とめたりするには合言葉が必要だ。 => とめたりするには合言葉が必要じゃ。
+E You need a command word to start or stop a golem. If we learn it, we might stop that thing. /
+  variant2: If => We might be able to stop it if; learn it, we might stop that thing. => find the word.
+  variant3: learn it, => discover the word,; might => may be able to; that thing. => it.
+M012_008 M012 dialogue
+J だが、間に合うのか? /
+  variant2: でも、間に合の? /
+  variant3: でも、間に合いますか? /
+E But can we make it in time? /
+  variant2: But will we be in time? /
+  variant3: But => However,; make => reach
+M012_009 M012 dialogue
+J もう、だいじょうぶだろう。 /
+  variant2: もう、だいじょうぶでしょう。 /
+E We should be all right now. /
+  variant2: Everything should be fine now. /
+  variant3: all right => safe
+M012_00A M012 dialogue
+J 台座にオーブが置かれているぞ。 「あらゆる魔力を打ち消す 消魔の宝珠」 と台座に書いてある。 / どうする、取ってみるか? /
+  variant2: 台座にオーブが置かれているわ。 「あらゆる魔力を打ち消す 消魔の宝珠」 と台座に書いてあるわ。 / どうしましょう、取ってみる? /
+  variant3: 台座にオーブが置かれています。 「あらゆる魔力を打ち消す 消魔の宝珠」 と台座に書いてあります。 / どうしましょう、取ってみますか? /
+E There's an orb on the pedestal. The inscription says: "The Null-Magic Orb, which nullifies all magic." / What do you say? Shall we take it? /
+  variant2: The inscription says: => It says here:; do you say? Shall => shall; take => do? Try taking
+  variant3: inscription says: => pedestal is inscribed:; do you say? => should we do?; it? => the orb?
+M012_00B M012 dialogue
+J これは...... 周囲にマナが満ちていく感じだ。 / この宝珠によって 打ち消されていた魔力が 再びもどってきたんだ。 /
+  variant2: これは...... 周囲にマナが満ちていく感じだわ。 / この宝珠によって 打ち消されていた魔力が 再びもどってきたんだわ。 /
+  variant3: これは...... 周囲にマナが満ちていく感じです。 / この宝珠によって 打ち消されていた魔力が 再びもどってきたんです。 /
+  variant4: これは...... 周囲にマナが満ちていく感じじゃ。 / この宝珠によって 打ち消されていた魔力が 再びもどってきたんじゃ。 /
+E This... I can feel mana filling the air. / The magic suppressed by this orb is returning. /
+  variant2: I can feel => It feels as though;  => is
+  variant3: can feel => sense; filling => returning to; air. => area.
+M012_00C M012 dialogue
+J ガーゴイルだ! でも、おかしいな。 ぴくりとも動かないぞ。 /
+  variant2: ガーゴイルよ! でも、おかしいわね。 ぴくりとも動かないわ。 /
+  variant3: ガーゴイルだ! でも、おかしいですね。 ぴくりとも動きませんよ。 /
+  variant4: ガーゴイルだ! => ガーゴイルじゃ!
+E A gargoyle! But that's odd. It isn't moving at all. /
+  variant2: A => It's a
+  variant3: A => That is a
+M012_00D M012 dialogue
+J 彫像が5体ならんでいる...... /
+E Five statues stand in a row... /
+M012_00E M012 dialogue
+J 竜のキバだ! 3本も落ちているぞ。 /
+  variant2: 竜のキバよ! 3本も落ちているわ。 /
+  variant3: 竜のキバです! 3本も落ちています。 /
+  variant4: 竜のキバだ! => 竜のキバじゃ!
+E Dragon fangs! There are three of them lying here. /
+  variant2: Dragon => They're dragon
+  variant3: Dragon => These are dragon
+M012_00F M012 dialogue
+J どれどれ、おれの出番だな。 /
+  variant2: どれどれ、私の出番ね。 /
+  variant3: どれどれ、私の出番ですね。 /
+  variant4: どれどれ、わしの出番だな。 /
+E Let's see. My turn, then. /
+  variant2: Let me see. This is where I come in. /
+  variant3: Let me have a look. It seems I am needed. /
+M012_010 M012 dialogue
+J がくっ。 /
+E ...Well, that was a letdown. /
+M012_011 M012 dialogue
+J 確かにあのゴーレムは今でも 西に向かって道を切り開いていた。 100年以上も前の命令を 今だに果たしているんだ。 /
+  variant2: 確かにあのゴーレムは今でも 西に向かって道を切り開いていたわ。 100年以上も前の命令を 今だに果たしているのね。 /
+  variant3: 確かにあのゴーレムは今でも 西に向かって道を切り開いていました。 100年以上も前の命令を 今だに果たしているんです。 /
+  variant4: 今だに果たしているんだ。 => 今だに果たしているんじゃ。
+E That golem was indeed still clearing a path to the west. It's still following an order from over a century ago. /
+  variant2: still following => obeying; from => given
+  variant3: It's => It is; following => carrying out; from => ; ago. => old.
+M012_012 M012 dialogue
+J ゴーレム? 何のことだ? /
+  variant2: ゴーレム? 何のこと? /
+  variant3: ゴーレム? 何のことです? /
+  variant4: ゴーレム? 何のことじゃ? /
+E A golem? What do you mean? /
+  variant2: do => are; mean? => talking about?
+  variant3: do => are; mean? => referring to?
+M012_013 M012 dialogue
+J 入口のところに倒れていた 冒険者たちは、 その封印を解いたのか...... /
+  variant2: その封印を解いたのか...... => その封印を解いたのね......
+E So those adventurers who collapsed at the entrance broke the seal... /
+  variant2: broke => must have broken
+  variant3:  => were the ones who
+M012_014 M012 dialogue
+J あのゴーレムには こんな秘密があったのか...... /
+  variant2: あのゴーレムには こんな秘密があったのね...... /
+E So that was the golem's secret... /
+  variant2: That's what lay behind the golem... /
+  variant3: So that explains the golem... /
+M012_015 M012 dialogue
+J この遺跡の西側の壁が こわされているのは ゴーレムのしわざなんだ! / そして、ゴーレムは今も 西に向かって進み続けている...... /
+  variant2: ゴーレムのしわざなんだ! => ゴーレムのしわざなのね!
+  variant3: ゴーレムのしわざなんだ! => ゴーレムのしわざなんです!
+  variant4: ゴーレムのしわざなんだ! => ゴーレムのしわざなんじゃ!
+E The golem smashed through the west wall of these ruins! / And even now, it keeps moving west... /
+  variant2: So the golem broke down the western wall! / And even now, it keeps moving west... /
+  variant3: golem smashed through => damage to; west => western; of these ruins! => was caused by the golem!
+M012_016 M012 dialogue
+J ん? この宝箱には、 誰かがワナを解除した跡があるぞ。 /
+  variant2: ん? この宝箱には、 誰かがワナを解除した跡があるわ。 /
+  variant3: ん? この宝箱には、 誰かがワナを解除した跡があります。 /
+E Hmm? Someone's disarmed the trap on this chest. /
+  variant2: Hmm? This chest shows signs of a disarmed trap. /
+  variant3: Hmm? There are signs that someone disarmed this chest's trap. /
+M012_017 M012 dialogue
+J 人が倒れているぞ! /
+  variant2: 人が倒れているわ! /
+  variant3: 人が倒れています! /
+E Someone's lying on the ground! /
+  variant2: Someone has collapsed! /
+  variant3: There is someone lying here! /
+M012_018 M012 dialogue
+J ん? おかしな物を持ってるぞ。 /
+  variant2: あら? おかしな物を持ってるわ。 /
+  variant3: ん? おかしな物を持っていますよ。 /
+E Hmm? They're holding something strange. /
+  variant2: Hmm? => Oh?
+  variant3: Hmm? => What is this?
+M012_019 M012 dialogue
+J オーブだな。 何か魔法の品のようだ。 /
+  variant2: オーブね。 何か魔法の品のようだわ。 /
+  variant3: オーブですね。 何か魔法の品のようです。 /
+  variant4: オーブだな。 何か魔法の品のようじゃ。 /
+E It's an orb. It seems to be some sort of magical item. /
+  variant2: It's an orb. => An orb, isn't it?
+  variant3: It's => It appears to be
+M012_01A M012 dialogue
+J このオーブは......たぶん、 さっきの台座のあった部屋に 置かれていたものだろう。 /
+  variant2: 置かれていたものだろう。 => 置かれていたものでしょう。
+E This orb... It probably came from that room with the pedestal. /
+  variant2: This orb... It was probably in that pedestal room. /
+  variant3: probably came from that => was most likely kept in the
+M012_01B M012 dialogue
+J ということは、これが 消魔の宝珠? /
+E Then this is the Null-Magic Orb? /
+M012_01C M012 dialogue
+J 壁がこわされている...... /
+E The wall has been broken down... /
+M012_01D M012 dialogue
+J 消魔の宝珠を台座におさめたので、 このあたりの マナが感じられないぞ。 /
+  variant2: マナが感じられないぞ。 => マナが感じられないわ。
+  variant3: マナが感じられないぞ。 => マナが感じられません。
+E Since we put the Null-Magic Orb on the pedestal, I can't sense mana around here. /
+  variant2: sense => feel any; around here. => in this area.
+  variant3: can't => can no longer; around here. => in the vicinity.
+M012_01E M012 dialogue
+J おかしいな。 ここならマナが感じられるのに。 /
+  variant2: おかしいな。 => おかしいわね。
+  variant3: おかしいな。 => おかしいですね。
+E That's odd. I can feel mana here, though. /
+  variant2: That's odd. => How strange.
+  variant3: That's odd. => That is peculiar.
+M012_01F M012 dialogue
+J 台座に何か書いてある。 下位古代語みたいだ。 /
+  variant2: 台座に何か書いてあるわ。 下位古代語みたいだわ。 /
+  variant3: 台座に何か書いてあります。 下位古代語みたいです。 /
+  variant4: 台座に何か書いてある。 下位古代語みたいじゃ。 /
+E There's something written on the pedestal. Looks like Low Ancient. /
+  variant2: Looks like => It seems to be
+  variant3: Looks like => It appears to be
+M012_020 M012 dialogue
+J 確かに、台座には 何かをはめこむような くぼみがあるな。 / だが、 かんじんの宝珠とやらは ここにはないぞ。 /
+  variant2: くぼみがあるな。 => くぼみがあるわ。; だが、 => でも、; ここにはないぞ。 => ここにはないわ。
+  variant3: くぼみがあるな。 => くぼみがあります。; だが、 => でも、; ここにはないぞ。 => ここにはありませんよ。
+E There is indeed a hollow in the pedestal, meant to hold something. / But the orb itself is nowhere to be seen. /
+  variant2: meant to hold something. => as though something fits into it.
+  variant3: meant => apparently intended

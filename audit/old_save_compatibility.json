@@ -1,0 +1,14 @@
+{
+  "output": "A6EEEDF3",
+  "status": "LIMITED_PASS",
+  "save_input": {
+    "size": 8192,
+    "sha1": "4f13f2b9c12cdef02d2b3736bece2ee0f0137b28",
+    "origin": "Existing Japanese-ROM Mesen save from clean_first_adventure smoke; not a user supplied late-game save"
+  },
+  "observed": "One early clean-ROM Japanese save loaded in a fresh process; original kana name readable in field HUD and dialogue after SAVE-001. No universal old-save compatibility claim.",
+  "evidence": [
+    "analysis/qa_old_save_fixed/02200.png",
+    "analysis/qa_old_save_fixed/05000.png"
+  ]
+}

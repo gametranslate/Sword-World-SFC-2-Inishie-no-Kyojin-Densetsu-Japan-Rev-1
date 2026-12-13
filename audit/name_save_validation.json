@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "output_sha1": "fa665de7469109fcc6345fdd033bab52e91302ee",
+  "guard": {
+    "name_hex": "13c113c113c113c113c10f",
+    "adjacent_before": "00806400000000000000000000000000",
+    "adjacent_after": "00806400000000000000000000000000"
+  },
+  "field": "WRAM $0664-$066E, 11 bytes",
+  "sram_offset": "0010",
+  "fresh_process_load": "PASS",
+  "registration_instrument": "Five lowercase letters seeded into input buffer; real native registration/save route. Keyboard input itself observed separately in qa_name5_verified.",
+  "scope": "One five-character lowercase name, slot one. All characters/slots/saves are not proven."
+}

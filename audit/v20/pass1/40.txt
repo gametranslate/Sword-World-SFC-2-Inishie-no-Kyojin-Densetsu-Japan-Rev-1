@@ -1,0 +1,360 @@
+M141_001 M141 dialogue
+J 私は、村長に頼まれて 巨人たちの動きを 見張っていた者です。 / 実は、巨人たちが北に向かうさいに、 先頭に立っている女性が、 「人間たちの街道を封鎖するために、 まずは強き力を手に入れるのだ」 / と言っているのを聞いたのです。 ひょっとしたら、巨人たちは 再び、この村にもどってくるのでは ないかと心配で...... /
+E The Village Elder asked me to watch the giants' movements. / As they headed north, I heard the woman leading them say, "First, we must obtain great power to block the humans' road." / I'm worried the giants may return to this village... /
+M141_002 M141 dialogue
+J 冒険者のみなさん。 やはり巨人たちは、 この村にもどってくるのでしょうか? / ......何ですって? あなたたちがたおしてしまった? ありがとうございます。 これで安心して眠れます。 /
+E Adventurers, do you think the giants will come back here? / ...What? You've already defeated them? Thank you! Now I can sleep peacefully. /
+M141_003 M141 dialogue
+J ありがとうございます。 これで安心して眠れます。 /
+E Thank you. Now I can sleep peacefully. /
+M142_000 M142 dialogue
+J 次の目的地に向かいます。 /
+E We proceed to our next destination. /
+M142_001 M142 dialogue
+J おまえたち。 私のかわいいオーガーたちを ずいぶんな目にあわせてくれたな。 /
+E You! You've done terrible things to my dear ogres. /
+M142_002 M142 dialogue
+J 我々は巨人たちの国で 静かにくらしていたのだ。 / ところが人間どもの 街道ができたおかげで そのくらしがおびやかされるように なってしまった。 / 生活がおびやかされれば 自衛のために戦うのは 当然のことだ。 /
+E We lived peacefully in the land of giants. / Then the humans built their road, and our way of life came under threat. / When our lives are threatened, fighting to defend ourselves is only natural. /
+M142_003 M142 dialogue
+J ぐううう......私は滅びぬ...... たとえ身体は失われようとも 我が魂は けっして失われることはないのじゃ。 /
+E Grrr... I shall not perish... Though my body is lost, my soul will never be destroyed. /
+M143_000 M143 dialogue
+J それは私よ。 /
+E That was me. /
+M143_001 M143 dialogue
+J そう、あなたたちが私の巨人たちの じゃまをする限り、 私は消えるわけにいかないの。 このような姿になってもね...... /
+E Yes. As long as you hinder my giants, I cannot fade away. Even in this form... /
+M143_002 M143 dialogue
+J あなたたちも見たでしょう? 街道を造った本人たちですら、 街道のぜひについて 確信が持てないでいるのよ。 / 人間なんて、そう...... 後先のことも考えずに 行動を起こすから。 /
+E You saw it yourselves. Even those who built the road cannot be certain whether it was right. / Humans are like that... Acting without considering the consequences. /
+M143_003 M143 dialogue
+J いいえ! パルマーも自由人も、 安らかに眠らせるわけにはいかない。 / 自分たちのしでかしたこと、 自分たちのせいで、 どれだけの巨人が傷ついたか、 / その目で見て、 同じ苦しみを味あわせてやる。 あなたたちにじゃまはさせないわ! /
+E No! I cannot let Palmar and the freemen rest in peace. / They must see what they've done, and how many giants suffered because of them... / They will witness it and feel that same pain. I won't let you interfere! /
+M143_004 M143 dialogue
+J これで終わったわけじゃないわ。 あなたたちの前には...... きっと巨人が立ちふさがる。 思うようには......させないから...... /
+E This isn't over. Giants will surely... stand in your way. I won't let you... have your way... /
+M144_000 M144 dialogue
+J 巨人のむれがおそってくるだって? そんなことになれば、 こんな小さな村、 ひとたまりもないぞ。 /
+E A band of giants is coming to attack? A little village like ours wouldn't stand a chance. /
+M144_001 M144 dialogue
+J そういうことなら、 この村の北に 大きな洞窟があったはず。 / そこなら村人全員が逃げこめます。 けれども中には モンスターがうろついています。 / お願いです。 巨人たちが来る前に 洞窟のモンスターを 退治してきてくれませんか? /
+E In that case, there should be a large cave north of the village. / Everyone could shelter there. But monsters roam inside. / Please, could you clear out the monsters before the giants arrive? /
+M144_002 M144 dialogue
+J あなたたちだけが頼りです。 どうかよろしくお願いします。 /
+E You're our only hope. Please help us. /
+M144_004 M144 dialogue
+J このままでは村は ぜんめつしてしまいます。 お願いです。北の洞窟の モンスターを退治してきてください。 /
+E At this rate, the village will be wiped out. Please defeat the monsters in the northern cave. /
+M144_005 M144 dialogue
+J モンスターを 退治してきてくれたのですね。 ありがとうございます。 / しかし、うれしいことに もう、ひなんする必要が なくなったのです。 /
+E You've defeated the monsters? Thank you. / Fortunately, however, there's no longer any need to evacuate. /
+M144_006 M144 dialogue
+J 巨人たちの動きを 見張りに行っていた者が 先ほど帰ってきたのです。 / 彼によると巨人たちは この村ではなく、北をめざして 歩いて行ったというのです。 もちろん、報酬はお支払いします。 /
+E The man watching the giants' movements just returned. / He says they went north rather than toward our village. Of course, we'll still pay your reward. /
+M144_007 M144 dialogue
+J さあ、この近くでは あなたがたに行ってきてもらった 洞窟ぐらいしかなかったと思いますよ。 /
+E Well, the only place nearby I can think of is the cave we sent you to. /
+M144_008 M144 dialogue
+J 村を逃げ出さずにすんで ほっとしました。 /
+E I'm relieved we didn't have to flee the village. /
+M144_009 M144 dialogue
+J 大変です! この男の話によると 巨人たちは街道を 封鎖するつもりのようです! / ......え? すでに倒してしまったですって? あれだけの巨人を倒してしまうとは... / 冒険者というのは たいしたお方ですな。 /
+E Terrible news! According to this man, the giants intend to block the road! / ...What? You've already defeated them? To overcome so many giants... / You adventurers are remarkable people. /
+M144_00A M144 dialogue
+J 冒険者というのは たいしたお方ですな。 /
+E You adventurers are remarkable people. /
+M145_000 M145 dialogue
+J こんにちは。 /
+E Hello. /
+M145_001 M145 dialogue
+J おつかれでしょう。 よかったら休んで行ってください。 /
+E You must be tired. Please rest here if you like. /
+M145_002 M145 dialogue
+J 洞窟のほかに 村人が逃げられるような 場所はありません。 どうか父の頼みを聞いてください。 /
+E There's nowhere else the villagers can escape to besides the cave. Please accept my father's request. /
+M145_003 M145 dialogue
+J おかえりなさい。 おつかれでしょう。 よかったら休んで行ってください。 /
+E Welcome back. You must be tired. Please rest here if you like. /
+M146_000 M146 dialogue
+J 侵入者たちよ。 この遺跡に何用があって入ってきた。 /
+E Intruders. Why have you entered these ruins? /
+M146_001 M146 dialogue
+J ひなん所だと? どういうことだ? /
+E A refuge? What do you mean? /
+M146_002 M146 dialogue
+J なるほど。 私の守る、古代の遺産が 目当てというわけではないのだな。 /
+E I see. Then you are not after the ancient relics I guard. /
+M146_003 M146 dialogue
+J 魔法がかかった武具のことだ。 この間も、我ら巨人の国の者が ゆずってくれと言ってきたので、 力づくで帰ってもらった。 / おまえたちも、そのような目的で 侵入した者かと思ったのだ。 /
+E Enchanted arms and armor. Recently, someone from our land of giants came demanding them. I forced them to leave. / I thought you had entered with the same purpose. /
+M146_004 M146 dialogue
+J もちろんだとも。 /
+E Of course. /
+M146_005 M146 dialogue
+J 早く、村人を ひなんさせてやるがいい。 ただし、古代の遺産には、 ぜったいに手だしするなよ。 /
+E Hurry and bring the villagers to safety. But do not lay a hand on the ancient relics. /
+M146_006 M146 dialogue
+J オーガーのむれが おそってくるだと? それだけの数でかかってこられては、 いくら私でもかなわない...... /
+E A band of ogres is coming? Even I cannot withstand so many... /
+M146_007 M146 dialogue
+J 私はこの扉の前を はなれることができない。 人間たちよ。どうか私のかわりに ワナをしかけてきてはくれまいか? /
+E I cannot leave this doorway. Humans, would you set the traps in my place? /
+M146_008 M146 dialogue
+J 私はこの扉の前を はなれることができない。 どうか頼んだぞ。 /
+E I cannot leave this doorway. I am counting on you. /
+M146_009 M146 dialogue
+J すまぬ、人間たちよ。 いきなり魔法のアミで からめとられてしまったのだ。 /
+E Forgive me, humans. They suddenly entangled me in a magical net. /
+M146_00A M146 dialogue
+J おまえたちがいなければ、 それもうばわれていただろう。 その礼として、 いくつかの武具をしんていしよう。 /
+E Without you, that too would have been stolen. In gratitude, I shall give you some arms and armor. /
+M147_000 M147 dialogue
+J うが? /
+E Ugh? /
+M147_001 M147 dialogue
+J うがああ! /
+E Ugaaah! /
+M148_000 M148 dialogue
+J あんたたち冒険者だね? 急ぎの仕事があるんだが、 頼まれてくれないか? /
+E You're adventurers? I have an urgent job. Will you take it? /
+M148_001 M148 dialogue
+J 時間はかからんだろうよ。 1日で終わる仕事だと聞いている。 / 戦う必要もないし、 ロマールから出ることもない。 話だけでも聞いてやったらどうだい。 /
+E It shouldn't take long. I'm told it can be done in a day. / No fighting, and no need to leave Romarl. Why not at least hear the offer? /
+M148_002 M148 dialogue
+J なら、そこでウロウロしている男に 話しかけてみな。 /
+E Then speak to the man pacing over there. /
+M148_003 M148 dialogue
+J その気になったらまた来てくれ。 /
+E Come back if you're interested. /
+M148_004 M148 dialogue
+J 依頼を聞く気になったかね? /
+E Ready to hear about the job? /
+M149_000 M149 dialogue
+J よかった、 あなたたちが 仕事を引き受けてくれるんですな。 /
+E Excellent. You're going to take the job. /
+M149_001 M149 dialogue
+J ええっ、そうなんですか? そこをなんとか頼みますよ。 私は、とある高貴なお方の側近で、 マズルといいます。 /
+E What? You're not? Please reconsider. I'm Muzzle, an attendant to a person of noble rank. /
+M149_002 M149 dialogue
+J それは教えられませんよ。 おしのびで来てるんですからね。 ラムリアースから来た、 とだけ言っておきましょう。 /
+E I can't tell you that. We're traveling incognito. I'll only say that we're from Ramurias. /
+M149_003 M149 dialogue
+J ダンナ様は ロマールで買物なさるのを それはもう、 楽しみにしてらしたんです。 / ところが急用ができてしまい、 明日にも 旅立たねばならなくなりました。 / まだおみやげも何も、 買ってらっしゃらないというのに...... そこで、です。 / 今から闇市に行って、 ダンナ様が気に入りそうな品物を 買い集めていただきたい。 私はこのような買物にはなれてないし、 / あなたたち冒険者のほうが、 品物を見る目はあるでしょうからね。 もちろん元手となる金は渡しますし、 報酬もおしまずさしあげましょう。 /
+E My master was looking forward to shopping in Romarl. / But urgent business has arisen, and we must depart tomorrow. / He hasn't bought any souvenirs yet... Which brings me to my request. / Please visit the black market and buy things my master would like. I'm not accustomed to this sort of shopping. / You adventurers should have a better eye for merchandise. Naturally, I'll provide the funds and reward you generously. /
+M149_004 M149 dialogue
+J おお。 引き受けてくれるのですね? /
+E Oh! You'll accept? /
+M149_005 M149 dialogue
+J では、闇市で待っています。 /
+E Then I'll wait at the black market. /
+M149_006 M149 dialogue
+J ならば、 こうしちゃいられません。 ほかの冒険者を探すとしましょう。 /
+E Then I can't waste any more time. I'll find other adventurers. /
+M149_007 M149 dialogue
+J ああ、来てくれましたか。 ここに10000ガメルあります。 これを使って、 5つの品物を買ってきてください。 /
+E Ah, you've come. Here are 10,000 Gamel. Use this to buy five items. /
+M149_008 M149 dialogue
+J それはおまかせします。 あなたたちが 真に価値があると思うもの、 / 貴族であり剣士でもあられる、 ダンナ様がよろこびそうなもの、 私たちにとってめずらしいもの。 / 何せ時間がないんです。 あなたたちが自信を持って おくることのできるものを お願いします。 /
+E I'll leave the choice to you. Things you believe have true value... / Things that would please my master, who is both a noble and a swordsman, or things that are rare in our country. / We have so little time. Please choose gifts you can offer with confidence. /
+M149_009 M149 dialogue
+J 30代に入ったばかりで、 剣術にたけておられます。 体格は人なみ以上、 / 知識もほうふでいらっしゃって、 私たちお仕えする者のほこりです。 ......だからこそ、生半可なものは おくれなくてこまるんですけどねえ。 / 1か月後に 結婚が決まっているのですが、 婚約者の女性がご病気で倒れられて、 急いで帰ることになりまして。 /
+E He's just entered his thirties and is skilled with a sword. He has an impressive build... / and is very knowledgeable. We who serve him are proud of him. Which makes choosing a worthy gift all the harder. / He's to be married in a month, but his fiancee has fallen ill, so we must return in haste. /
+M149_00A M149 dialogue
+J ふん、わかるものですか。 /
+E Hmph. We'll see about that. /
+M149_00B M149 dialogue
+J デビアスも、私と同じように 別の冒険者に買物を依頼したんです。 /
+E Devious has hired other adventurers to shop for him, just as I have. /
+M149_00C M149 dialogue
+J 品物がそろったら、 ここにもどってきてください。 / それから、 まちがいがあるといけないので、 あなた方のお金は 私があずかっておきます。 / ご心配なく。 ネコババしたりしませんよ。 /
+E Come back here when you've gathered the items. / Also, to avoid any confusion, I'll hold your own money for now. / Don't worry. I won't pocket it. /
+M149_00D M149 dialogue
+J 早く品物をそろえてください。 出発の時間がせまっているし、 デビアスには負けられないんです。 /
+E Please hurry and gather the goods. Our departure is near, and I can't lose to Devious. /
+M149_00E M149 dialogue
+J どれ、見せてもらいましょうか? /
+E Well, may I see it? /
+M149_00F M149 dialogue
+J ふむ、???(品物名)ですか。 /
+E Hmm, ??? (item name). /
+M149_010 M149 dialogue
+J これはめずらしいですね。 きっとダンナ様も およろこびになるでしょう。 /
+E This is unusual. I'm sure my master will be delighted. /
+M149_011 M149 dialogue
+J う〜ん。このくらいのものなら、 ラムリアースでも 手に入りそうですが...... 悪くはないんですけど...... /
+E Hmm. Something like this could probably be found in Ramurias... It's not bad, but... /
+M149_012 M149 dialogue
+J いいでしょう。 ダンナ様にお渡ししましょう。 /
+E Very well. I'll present it to my master. /
+M149_013 M149 dialogue
+J では、代わりとなるものを 探してきてください。 /
+E Then please find something to replace it. /
+M149_014 M149 dialogue
+J おや、もうお金がつきたんですか? こまりましたねえ...... 数でデビアスに 負けることになるでしょうが、 / 中身で勝負するしかありません。 少ないですが、 これでよしとしましょう。 /
+E Oh, have you run out of money already? That's a problem... Devious may beat us in quantity... / so we'll have to compete on quality. It's not much, but this will have to do. /
+M149_015 M149 dialogue
+J ありがとう。 これで5つそろいました。 /
+E Thank you. That makes five. /
+M149_016 M149 dialogue
+J よし。ではダンナ様のところへ もどるとしましょう。 /
+E Good. Then let us return to my master. /
+M149_017 M149 dialogue
+J 私はこれから ダンナ様のところへ急ぎます。 悪いですが、 残った資金を返してください。 /
+E I must hurry to my master now. Please return the remaining funds. /
+M149_018 M149 dialogue
+J あとで報酬を持って行きます。 「赤いヨロイ亭」で 待っていてください。 /
+E I'll bring your reward later. Wait at the Red Armor Inn. /
+M149_019 M149 dialogue
+J ありがとう! ご主人様は、 それはよろこばれましたよ。 / デビアスの奴はぎゃくに怒られて、 いい気分でしたねえ。 これで私も、出世まちがいなしです。 /
+E Thank you! My master was absolutely delighted. / Devious was scolded instead. That felt wonderful. My promotion is assured! /
+M149_01A M149 dialogue
+J ダンナ様からあずかっています。 買物の資金の残りも、 このさいだから 渡してしまいましょう。 /
+E My master entrusted this to me for you. I'll give you all the remaining shopping funds too. /
+M149_01B M149 dialogue
+J このたびは世話になりました。 ダンナ様はよろこばれましたが...... 勝負はデビアスの奴と 五分五分でねえ。 /
+E Thank you for your help. My master was pleased, but... Devious and I ended in a tie. /
+M149_01C M149 dialogue
+J とはいえ、 ダンナ様から報酬をあずかってます。 / 買物の資金の残りも、 このさいだから半分だけ、 渡してしまいましょう。 /
+E Still, my master has sent you a reward. / I'll also give you half of the remaining shopping funds. /
+M149_01D M149 dialogue
+J とほほ...... ダンナ様はよろこばれませんでした。 デビアスの奴のほうが、 おほめの言葉をいただいて...... /
+E Oh dear... My master wasn't pleased. Devious received all the praise... /
+M149_01E M149 dialogue
+J あなたたちに 頼んだのはまちがいでしたよ。 まあ、報酬は渡しますがね。 少ないですが、あきらめてください。 /
+E Hiring you was a mistake. Still, I'll pay your reward. It's small, but you'll have to accept it. /
+M149_01F M149 dialogue
+J ナテイラの店というのは、 闇市でも一番大きな店だそうです。 / めずらしい魔法の品物を 置いていると聞いてますから、 見せてもらうといいでしょう。 / 私たちはすぐに、 ラムリアースに旅立ちます。 / あなたたちも、 旅が無事に終わるといいですね。 さようなら。 /
+E Nateira's shop is apparently the largest in the black market. / I hear it stocks rare magical goods. You should take a look. / We'll soon leave for Ramurias. / I hope your own journey ends safely. Farewell. /
+M149_020 M149 dialogue
+J う〜ん。 こまった、こまった。 /
+E Hmm... What a predicament. /
+M14A_000 M14A dialogue
+J どうなることか、楽しみだな。 私がやとった冒険者には、 しょせん、かなうまいが...... /
+E I look forward to the outcome. Though you'll never match the adventurers I hired... /
+M14A_001 M14A dialogue
+J これは失礼。 私はデビアス。 マズルと同じお方にお仕えしている。 /
+E Forgive me. I am Devious. I serve the same master as Muzzle. /
+M14A_002 M14A dialogue
+J どちらのほうが ダンナ様にちゅう義があついか、 はっきりさせようと思ってね。 /
+E I intend to make it clear which of us is more devoted to our master. /
+M14A_003 M14A dialogue
+J 私がやとった冒険者には、 しょせん、かなうまいが...... この勝負、もらったな。 /
+E You'll never match the adventurers I hired... This contest is mine. /
+M14A_004 M14A dialogue
+J おそかったじゃないか。 まあ、 これで私のところもそろったな。 /
+E You're late. Well, that completes our collection too. /
+M14A_005 M14A dialogue
+J あとはダンナ様のはんだんに まかせるだけだな。 まあ、勝負は見えているがな。 /
+E All that remains is our master's judgment. Though the outcome is obvious. /
+M14B_000 M14B dialogue
+J いらっしゃい。 ここにあるのは 一流の武器ばかりだよ。 /
+E Welcome. We sell only the finest weapons here. /
+M14C_000 M14C dialogue
+J うちのドレイは、 よくはたらくって ひょうばんさ。 /
+E My slaves are known for working hard. /
+M14D_000 M14D dialogue
+J 頼む...... 村に妻と子供を残してきてるんだ。 このまま、逃がしてくれないか? /
+E Please... I left my wife and child in my village. Won't you let me escape? /
+M14D_001 M14D dialogue
+J あ、ありがとうございます! /
+E Th-thank you so much! /
+M14E_000 M14E dialogue
+J ......ここにならんでるのは、 どれもよく効く薬ばかり。 薬ってものは、 裏返せば毒にもなるがな。 /
+E ...Every medicine here is effective. Though medicine, used differently, can also be poison. /
+M14F_000 M14F dialogue
+J さあさあ、めずらしい宝石に そうしょく品だよ。 誰かにおくり物するなら、 これが一番だ。 /
+E Come and see our rare gems and ornaments! Nothing makes a better gift. /
+M150_000 M150 dialogue
+J ブタにニワトリ、 馬はいかがかねえ? /
+E Pigs, chickens... How about a horse? /
+M151_000 M151 dialogue
+J ......芸術は人間のほこりです。 あなたがたも、 ここにならぶ芸術品の数々、 ご理解いただけますよね。 /
+E ...Art is humanity's pride. Surely you appreciate the many works of art on display here. /
+M152_000 M152 dialogue
+J 古代王国の遺跡で見つかった、 めずらしい宝物はどうだい? どれもふしぎな力が あるものばかりだよ。 /
+E How about rare treasures found in the ancient kingdom's ruins? Every one has mysterious powers. /
+M152_001 M152 dialogue
+J もちろんでさあ。 カウンター・マジックの呪文と 同じ効果があるはずだよ。 /
+E Of course. It should have the same effect as Counter Magic. /
+M152_002 M152 dialogue
+J ありゃ、そんなはずは...... どうもすみません。 /
+E Oh? That can't be... I'm terribly sorry. /
+M152_003 M152 dialogue
+J もちろんでさあ。 安らぎっていうくらいだから、 呪歌のピースと 同じ効力があるはずだよ。 /
+E Of course. With a name like Tranquility, it should have the same effect as the bard song Peace. /
+M152_004 M152 dialogue
+J もちろんでさあ。 これは古代王国時代から、 ずっとずっと さき続けてる花束ですよ。 / 女性におくれば、 さぞよろこばれるでしょう。 /
+E Of course. This bouquet has been blooming ever since the age of the ancient kingdom. / A lady would surely be delighted to receive it. /
+M153_000 M153 dialogue
+J いらっしゃい。 ここにはどんな食べ物でもあるよ。 /
+E Welcome. You'll find every kind of food here. /
+M154_000 M154 dialogue
+J てめえ、ぶつかっといて、 あやまらないつもりかよ。 /
+E You bump into me and don't even apologize? /
+M154_001 M154 dialogue
+J おー、いててて。 ウデのホネがおれちまった。 ちりょう代をもらわないとなあ。 /
+E Ow, ow! You've broken my arm. You'll have to pay for treatment. /
+M154_002 M154 dialogue
+J 何だと。 一体、どうしてくれるのかなあ! /
+E What!? Then what are you going to do about it!? /
+M154_003 M154 dialogue
+J とにかく、 いっしょにそこまで来てもらおうか。 /
+E Anyway, you're coming with me. /
+M154_004 M154 dialogue
+J な、何だよ。 あんたたちが ちりょう代を払ってくれるのか? /
+E W-what? Are you going to pay for my treatment? /
+M154_005 M154 dialogue
+J ふん。 まあ、ゆるしてやらあ! /
+E Hmph. Fine, I'll let you off! /
+M155_000 M155 dialogue
+J はあ、すみませんです。 でも、あんたさんのほうが ぶつかってきたような...... /
+E Oh, I'm sorry. But I thought you were the one who bumped into me... /
+M155_001 M155 dialogue
+J そ、そんな。 わしは金は持っておらんで...... /
+E B-but... I have no money... /
+M155_002 M155 dialogue
+J どなたか知りませんが、 ありがとうございました。 何のお礼もできん年よりですが、 せめてこの指輪を受け取ってくだせえ。 /
+E I don't know who you are, but thank you. I'm an old man with nothing to give. Please at least accept this ring. /
+M155_003 M155 dialogue
+J そ、そんな価値のあるものとは...... どうぞどうぞ、 持って行ってくだされ。 /
+E I-I had no idea it was so valuable... Please, take it. /
+M156_000 M156 dialogue
+J あっ。ごめんなさい! /
+E Oh! Sorry! /
+M156_001 M156 dialogue
+J あ〜あ、見つかっちゃったか。 /
+E Aw, you caught me. /
+M156_002 M156 dialogue
+J はい、ちゃんと返したからね。 もういいだろ。バイバイ! /
+E There, I've returned it. We're done now, right? Bye! /
+M157_000 M157 dialogue
+J きさまたちだな。 おれたちと 同じ依頼を受けてるってのは? 報酬のためだ。負けられねえぜ。 /
+E So you're the ones hired for the same job as us? There's a reward at stake. We won't lose. /
+M157_001 M157 dialogue
+J おい、耳かしな。 おれたちには金がたりなくて 買えなかったがよ。 / 武具の店で売ってた シルバーチェイン、 あれはいいぜ。 /
+E Hey, listen. We didn't have enough money to buy it... / but that Silver Chain at the weapons shop is good stuff. /
+M157_002 M157 dialogue
+J 残念だけど、勝負はいただいたぜ。 おれたち、もうすぐ買物は終わるんだ。 どの品物も、よろこばれること まちがいなしだな。 /
+E Sorry, but we've won this one. We're nearly done shopping, and every item is sure to please. /
+M157_003 M157 dialogue
+J へへへ、報酬が楽しみだな。 おれたちも行くぜ。じゃあな! /
+E Heh heh, can't wait for our reward. We're off. See you! /
+M158_000 M158 dialogue
+J いいこと教えてあげるわ。 宝石店で売ってる アメジストの耳かざり、 あれ、ステキよねえ。 / 女性がもらったらよろこぶわあ。 /
+E I'll give you a tip. Those amethyst earrings at the jeweler's are lovely. / Any woman would be happy to receive them. /
+M158_001 M158 dialogue
+J こっそり聞いたんだけどさあ。 例のダンナの婚約者って、 じつは結婚をいやがってるんだって。 / ホレ薬でも、 プレゼントすりゃいいのにねえ。 /
+E I heard a little secret. That lord's fiancee doesn't actually want to marry him. / Someone should give him a love potion. /
+M159_000 M159 dialogue
+J ハァ、ハァ。 さっきナテイラの店で買物をしたのは、 あなたたちですね。 / すみませんが、ちょっと品物を 見せていただけませんか? /
+E Huff, huff... You're the ones who just bought something at Nateira's shop, aren't you? / Sorry, but could you show me what you bought? /
+M159_001 M159 dialogue
+J どうも。 あれ? ちがうのかな? /
+E Thank you. Huh? Could I be mistaken? /
+M159_002 M159 dialogue
+J いや、でも...... すみませんが、ちょっとこれを 貸してもらえませんか? すぐ返しますから。 /
+E No, but... Sorry, could you lend me this for a moment? I'll return it right away. /
+M159_003 M159 dialogue
+J そ、そうですよねえ。 これだけ価値のあるものですから...... /
+E Y-yes, of course. Something this valuable... /

@@ -1,0 +1,8 @@
+id	en_old	en_new	reason
+U03AA54	Choose a gender.[c01:01][c02]Male    Female	Choose a gender.[c01:01][c02]Male[c03:0907]Female	CREATE-002: explicit female position aligns with moved cursor. ok:tokens
+U03AA9B	Choose a race.[c01:01][c02][c03:0413][c05:02]Help[c05:00][c03:0D0F]/ Human-raised[n]/ Elf-raised[n][c03:0407]	Choose a race.[c01:01][c02][c03:0313][c05:02]Help[c05:00][c03:070F]/ Human-raised[n]/ Elf-raised[n][c03:0307]	CREATE-002: cursor/text shift left; upbringing slash 1 px after Half-Elf. ok:tokens
+U03AB80	Human:[n] Balanced abilities.[n] Can learn every skill.	Human:[n]Balanced abilities.[n]Can learn every skill.	CREATE-003: description lines align with race heading
+U03ABCC	Elf:[n] Gifted at magic, but physically weak.[n] Cannot learn Priest skills.	Elf:[n]Gifted at magic, but physically weak.[n]Cannot learn Priest skills.	CREATE-003: description lines align with race heading
+U03AC37	Dwarf:[n] Strong in body and spirit.[n] Cannot learn Sorcerer or Shaman skills.	Dwarf:[n]Strong in body and spirit.[n]Cannot learn Sorcerer or Shaman skills.	CREATE-003: description lines align with race heading
+U03ACA4	Grassrunner:[n] Quick and dexterous.[n] Cannot learn spellcasting skills.	Grassrunner:[n]Quick and dexterous.[n]Cannot learn spellcasting skills.	CREATE-003: description lines align with race heading
+U03AD0B	Half-Elf:[n] Abilities fall between humans and elves.[n] Available skills depend on upbringing.	Half-Elf:[n]Abilities fall between humans and elves.[n]Available skills depend on upbringing.	CREATE-003: description lines align with race heading

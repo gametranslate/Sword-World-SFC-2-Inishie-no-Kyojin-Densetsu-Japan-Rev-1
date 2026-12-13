@@ -1,0 +1,439 @@
+M00F_000 M00F dialogue
+Looks dazed. /
+  variant2: So absent-minded. /
+  variant3: Rather dazed, it seems. /
+M00F_001 M00F dialogue
+What on earth happened? /
+M00F_002 M00F dialogue
+Yard, what on earth happened? /
+M00F_003 M00F dialogue
+...? The mind spirits are acting strangely. /
+  variant2: ...? The mind spirits feel rather strange. /
+  variant3: ...? The activity of the mind spirits is unusual. /
+  variant4: ...? Something is amiss with the mind spirits. /
+M00F_004 M00F dialogue
+He must have seen something terrifying. /
+  variant2: He must have had a dreadful experience. /
+  variant3: seen => experienced; terrifying. => truly frightening.
+  variant4: A terrible ordeal he must have endured. /
+M00F_005 M00F dialogue
+That's odd. I can't tell if the spell worked. /
+  variant2: How strange. I'm not sure the spell did anything. /
+  variant3: This is unusual. I cannot determine whether the spell took effect. /
+M00F_006 M00F dialogue
+Maybe you're just having an off day, eh? /
+  variant2: day, eh? => day?
+  variant3: eh? => perhaps?
+M00F_007 M00F dialogue
+There were other survivors, then! /
+  variant2: There were other survivors! /
+  variant3: then! => after all!
+M00F_008 M00F dialogue
+We heard that you'd all been killed. That's why we're investigating this mine. /
+  variant2: We heard that you had all been killed. We came to look into what happened here. /
+  variant3: We heard that you had all been killed. We have come to investigate the mine. /
+  variant4: That's why we're investigating => So we came to investigate
+M00F_009 M00F dialogue
+About Yard... /
+M00F_00A M00F dialogue
+We will deal with that monster. You should be safe now. /
+  variant2: safe => all right
+  variant3: now. => from harm.
+  variant4: be safe now. => have nothing more to fear.
+M00F_00E M00F dialogue
+Look at this! /
+  variant2: Take a look! /
+  variant3: Look => Please look
+M00F_00F M00F dialogue
+What is this? /
+  variant2: What's this supposed to be? /
+  variant3: What might this be? /
+  variant4: What have we here? /
+M00F_010 M00F dialogue
+I think it's a pickaxe, but the metal part's falling to pieces. /
+  variant2: It looks like a pickaxe, but the metal part is crumbling. /
+  variant3: I believe this is a pickaxe, but the essential metal part has disintegrated. /
+  variant4: I think it's a pickaxe, but its metal head has crumbled away. /
+M00F_011 M00F dialogue
+Did the monster farther in do this, then? /
+  variant2: this, then? => this?
+  variant3: then? => perhaps?
+M00F_012 M00F dialogue
+Probably. /
+  variant2: I think so. /
+  variant3: That seems likely. /
+M00F_013 M00F dialogue
+Isn't that black thing the monster we're after? /
+  variant2: monster we're after? => monster?
+  variant3: we're after? => in question?
+M00F_014 M00F dialogue
+Just like Yard said. What a disgusting thing. /
+  variant2: It's exactly as Yard said. What a revolting creature. /
+  variant3: It is just as Yard described. A most unpleasant creature. /
+  variant4: Just like => It is as; said. => described.
+M00F_015 M00F dialogue
+That monster... I think it's... /
+M00F_016 M00F dialogue
+No time to stand around thinking! / Here it comes! /
+  variant2: There's no time to think about it! / Look, here it comes! /
+  variant3: We have no time to contemplate it! / Here it comes! /
+M00F_01A M00F dialogue
+You lot?! /
+  variant2: You people?! /
+M00F_01B M00F dialogue
+It can disguise itself as a human! /
+  variant2: It can look exactly like a human! /
+  variant3: It takes on a perfect human form! /
+M00F_01C M00F dialogue
+That's a magical creature called a Thing. I've heard they were abandoned in the ancient kingdom's age and went wild. /
+  variant2: That's => I think it's; I've heard => They say; in => during; kingdom's age => kingdom; went => became
+  variant3: That's => This is; called => known as; I've heard => I understand; age => era;  => subsequently; wild. => feral.
+  variant4: That's a => A; creature => being; Thing. => Thing, I believe.
+M00F_01D M00F dialogue
+Could Yard at the inn be one of them too? /
+  variant2: them too? => them?
+  variant3: too? => as well?
+M00F_01E M00F dialogue
+So it really was another Thing! /
+  variant2: So it was one of the Things after all! /
+M00F_01F M00F dialogue
+It's an emergency! We're coming upstairs! /
+  variant2: Something terrible's happened! Let us upstairs! /
+  variant3: It's => This is; We're coming => Please allow us
+  variant4: It's an emergency! => There is urgent trouble!
+M00F_020 M00F dialogue
+No, it's nothing. /
+M00F_021 M00F dialogue
+We're very sorry. /
+M00F_022 M00F dialogue
+What about us looks like a bunch of robbers? /
+  variant2: What about us makes you think we're robbers? /
+  variant3: looks => makes us look; a bunch of => 
+  variant4: What about us suggests that we are robbers? /
+M00F_023 M00F dialogue
+Our faces, probably? /
+  variant2: Perhaps it's our faces? /
+M00F_024 M00F dialogue
+Ah, no. /
+M00F_025 M00F dialogue
+Oh, no, well... Excuse us! /
+M00F_026 M00F dialogue
+No matter how human a Thing looks, Sense Aura ought to reveal a difference. /
+  variant2: Even if a Thing looks perfectly human, Sense Aura should show something different. /
+  variant3: However closely a Thing resembles a human, Sense Aura should reveal a difference. /
+  variant4: However human a Thing appears, Sense Aura must reveal its true nature. /
+M00F_027 M00F dialogue
+This aura! You're a Thing! /
+  variant2: You're a => So you're the
+M00F_028 M00F dialogue
+This person doesn't seem to be one. /
+  variant2: This person seems different. /
+  variant3: This person does not appear to be a Thing. /
+  variant4: This one seems innocent. /
+M00F_029 M00F dialogue
+I see... Please forgive us. /
+M00F_02A M00F dialogue
+Too early to leave yet. /
+  variant2: We shouldn't leave just yet. /
+  variant3: It is still too soon to leave. /
+M00F_02B M00F dialogue
+It fled upstairs! Let's follow it. /
+  variant2: It ran up to the second floor! We should pursue it. /
+  variant3: It escaped to the second floor! We should pursue it. /
+M010_000 M010 dialogue
+Good grief... /
+M010_001 M010 dialogue
+Mmm... Zzz... It's not even dawn yet, is it? /
+  variant2: is it? => you know?
+  variant3: it? => it now?
+M010_002 M010 dialogue
+Let's go and see, anyway. /
+  variant2: We should take a look regardless. /
+M010_003 M010 dialogue
+Could you explain in a little more detail? /
+M010_004 M010 dialogue
+Burned to a crisp? /
+M010_005 M010 dialogue
+It could have been a Fireball spell... /
+M010_006 M010 dialogue
+The door was locked, right? /
+  variant2: right? => wasn't it?
+  variant3: right? => is that correct?
+M010_007 M010 dialogue
+So it was a locked room... /
+  variant2: A locked room, then... /
+  variant3: So the room was sealed from within... /
+M010_008 M010 dialogue
+Please let us examine the scene. /
+M010_009 M010 dialogue
+Where did the sound come from? /
+M010_00A M010 dialogue
+Burned to death... /
+  variant2: Burned => Oh, burned
+M010_00B M010 dialogue
+It certainly looks like a Fireball spell. /
+  variant2: It does appear to have been a Fireball spell. /
+M010_00C M010 dialogue
+Then is the killer a mage? /
+  variant2: is => could;  => be
+  variant3: Then might the culprit be a magic user? /
+M010_00D M010 dialogue
+Don't look at me! I was with you lot all last night, wasn't I? /
+  variant2: Stop looking at me! I was with all of you all last night, remember? /
+  variant3: Don't => Please don't;  => all of; lot => ; wasn't I? => remember?
+M010_00E M010 dialogue
+Tack, you can use magic, can't you? /
+  variant2: can't you? => isn't that right?
+  variant3: can't you? => if I recall correctly?
+M010_00F M010 dialogue
+Kelvin was burned to death. Looks like a Fireball killed him. /
+  variant2: Kelvin was killed, burned to a crisp. It seems he was killed with Fireball. /
+  variant3: Kelvin's body was burned black. He appears to have been killed by a Fireball spell. /
+  variant4: burned to death. => found charred and dead.
+M010_010 M010 dialogue
+No. That's not what I meant... /
+  variant2: No, no. That's not... /
+M010_012 M010 dialogue
+Hmm...? Something about this rug bothers me. /
+  variant2: Hmm...? This rug seems odd somehow. /
+  variant3: Hmm...? There is something suspicious about this rug. /
+M010_013 M010 dialogue
+Surely not. Don't say that, come on. /
+  variant2: that, come on. => that.
+  variant3: come on. => please.
+M010_014 M010 dialogue
+Does anything come to mind...? /
+M010_015 M010 dialogue
+Huh? This person is clutching a holy symbol. /
+  variant2: Huh? There's a holy symbol clenched in this person's hand. /
+  variant3: Huh? This person has a holy symbol clasped in their hand. /
+M010_016 M010 dialogue
+Even though they were struck by a Fireball... What were they trying to do? /
+  variant2: were => could; trying to do? => have intended?
+  variant3: were => might; trying to do? => have been attempting?
+M010_017 M010 dialogue
+They said this inn was haunted lately, didn't they? / Perhaps this person saw the ghost and meant to cast Turn Undead... /
+  variant2: They said => We were told a ghost had appeared in; was haunted lately, didn't they? => recently?
+M010_018 M010 dialogue
+So you're saying a ghost is the killer, then? /
+  variant2: killer, then? => killer?
+  variant3: killer, then? => killer in this case?
+M010_019 M010 dialogue
+Well, I don't know about that... /
+M010_01A M010 dialogue
+Burned to death, just like the other one. /
+  variant2: Another body burned to death. /
+  variant3: This victim was also burned to death. /
+M010_01B M010 dialogue
+Was it Fireball? /
+  variant2: Was => Could;  => have been
+  variant3: Might this be the result of a Fireball spell? /
+M010_01C M010 dialogue
+Hmm... Something doesn't quite add up. /
+  variant2: Hmm... Something about this bothers me. /
+  variant3: Hmm... There is something troubling about this. /
+M010_01D M010 dialogue
+What do you mean? /
+M010_01E M010 dialogue
+Casting Fireball in such a small room would catch the caster in the blast as well... /
+M010_01F M010 dialogue
+That's Lucas the bard... What's he doing? /
+  variant2: Lucas => Lucas,; What's => What could;  => be
+  variant3: What's => I wonder what;  => is
+  variant4: Lucas => ; bard... => bard Lucas...
+M010_020 M010 dialogue
+What are you talking about? We... /
+  variant2: What do you mean? We... /
+  variant3: talking about? => saying?
+M010_021 M010 dialogue
+That's ridiculous! We are innocent. /
+  variant2: innocent. => innocent, you know.
+  variant3:  => entirely
+  variant4: innocent. => blameless.
+M010_022 M010 dialogue
+So you finally believe us? We didn't do it. /
+  variant2: We didn't do it. => It wasn't us.
+  variant3: didn't => had nothing to;  => with
+M010_023 M010 dialogue
+A specter... Was that what killed everyone, then? /
+  variant2: everyone, then? => everyone?
+  variant3: then? => after all?
+M010_024 M010 dialogue
+So that was it... If we'd searched the inn more thoroughly... /
+  variant2: we'd => we had
+M010_025 M010 dialogue
+Hmm...? Something about that rug bothers me. /
+  variant2: Hmm...? That rug seems strange somehow. /
+  variant3: Hmm...? There is something suspicious about that rug. /
+M010_026 M010 dialogue
+Stairs! They lead down. /
+  variant2: There are stairs! They're going down. /
+  variant3: A staircase! It leads below. /
+  variant4: Stairs! => A stairway!
+M010_027 M010 dialogue
+I thought a fancy rug looked suspicious in a place like this. /
+  variant2: I thought it odd to find a decorative rug here. /
+  variant3: I suspected something when I saw a decorative rug in such a place. /
+  variant4: A decorative rug seemed strange in such a place. /
+M010_028 M010 dialogue
+We're tired. Let's spend the night at the Silver Fox Inn. /
+  variant2: We're tired. We should stay at the Silver Fox Inn tonight. /
+M011_004 M011 dialogue
+The wheel's broken. We'll have to replace it. /
+  variant2: We'll => It'll; replace it. => be replaced.
+  variant3: We'll => We;  => no choice but
+M011_005 M011 dialogue
+So these scattered reins are the goods you just bought, eh? / Hmm? Some of them are really shoddy. These reins will snap in no time! /
+  variant2: eh? => then?; really shoddy. => awfully poor quality.
+  variant3: eh? => is that right?; really shoddy. => of very poor quality.
+M011_006 M011 dialogue
+A broken wheel and reins that are about to snap... Looks like you were sold some real junk. /
+  variant2: Looks like you were sold => You seem to have bought; real junk. => shoddy goods.
+  variant3: Looks like => It seems someone sold; were sold some real junk. => defective goods.
+M011_007 M011 dialogue
+We're just leaving Elemia. We haven't got time for a detour. /
+  variant2: haven't got => don't have; for a detour. => to stop along the way.
+  variant3: haven't got => have no
+M011_008 M011 dialogue
+What is it? Does it have something to do with those defective goods? /
+  variant2: What is it? => What?
+  variant3: is it? => do you mean?
+M011_009 M011 dialogue
+We've heard rumors of defective carriage supplies being sold. /
+M011_00A M011 dialogue
+Hey, someone's following us. /
+  variant2: Hey, => Listen,
+  variant3: Excuse me, someone seems to be following us. /
+M011_00B M011 dialogue
+Who's there? Come out! /
+  variant2: Come out! => Show yourself!
+  variant3: Come out! => Please show yourself!
+M011_00C M011 dialogue
+So you've been following us since the Carters' Guild. What do you want? /
+  variant2: do => are; want? => after?
+  variant3: do you want? => is your purpose?
+M011_00D M011 dialogue
+What a shady character. Get lost. /
+  variant2: You're rather suspicious. Go away. /
+  variant3: You seem very suspicious. Please leave. /
+M011_00E M011 dialogue
+Why don't we watch the warehouses tonight? I can hardly believe it, but someone may be swapping the goods... /
+  variant2: Why don't => Shall;  => keep;  => at
+  variant3: Why don't => Could; warehouses => warehouse district
+M011_00F M011 dialogue
+Yeah, got it. /
+  variant2: Yes, I understand. /
+  variant3: Yes, understood. /
+M011_010 M011 dialogue
+Shh! Someone's coming! /
+  variant2: coming! => here!
+  variant3: Shh! Someone has arrived! /
+M011_011 M011 dialogue
+Those thieves had a duplicate key to the warehouse! /
+M011_012 M011 dialogue
+That's not all. Look at their cargo. Those are defective wheels! /
+  variant2: That's not all. => There's more.
+  variant3: That's => That is
+M011_013 M011 dialogue
+That's not all. Look at their cargo. Those are defective reins! /
+  variant2: That's not all. => There's more.
+  variant3: That's => That is
+M011_014 M011 dialogue
+So they were switching the goods after all! /
+  variant2: after all! => all along!
+  variant3: after all! => just as we suspected!
+M011_015 M011 dialogue
+Hold on. Aren't you curious what the Carters' Guild's guards are doing? / Let's peek inside their warehouse. /
+  variant2: Hold on. => Wait.; peek inside => take a look in
+  variant3: Hold on. => Please wait.; Let's peek => We should look
+M011_016 M011 dialogue
+There are reins inside. /
+  variant2: Look, there are reins in here. /
+  variant3: inside. => in here.
+M011_017 M011 dialogue
+They all look ready to snap, just like the ones Nalman had. They're clearly defective. /
+  variant2: clearly defective. => obviously faulty.
+  variant3: They're clearly => They are plainly
+M011_018 M011 dialogue
+So the Carters' Guild was switching the goods! /
+  variant2: switching => behind;  => switched
+  variant3: switching => responsible for replacing
+M011_019 M011 dialogue
+After switching the wheels, they were going to sneak into the Leatherworkers' Guild's warehouse. /
+  variant2: were going => planned
+  variant3: were going => intended; sneak => break
+M011_01A M011 dialogue
+Let's go to the Carters' Guild and confront its leaders! /
+  variant2: Let's talk to the leaders at the Carters' Guild! /
+  variant3: We should confront the leaders of the Carters' Guild! /
+M011_01B M011 dialogue
+There are wheels inside. /
+  variant2: Look, there are wheels in here. /
+  variant3: inside. => in here.
+M011_01C M011 dialogue
+...The axles are weak, just like the one on Nalman's carriage. They're clearly defective. /
+  variant2: clearly defective. => obviously faulty.
+  variant3: They're clearly => They are plainly
+M011_01D M011 dialogue
+After switching the reins, they were going to sneak into the Smiths' Guild's warehouse. /
+  variant2: were going => planned
+  variant3: were going => intended; sneak => break
+M011_01E M011 dialogue
+First things first: the Carters' Guild. /
+  variant2: We should go to the Carters' Guild first. /
+  variant3: Our first priority is to visit the Carters' Guild. /
+M011_01F M011 dialogue
+Who cares? Let's see the leaders of the Carters' Guild. /
+  variant2: Who cares? => Does that matter?
+  variant3: Who cares? => Why should that concern us?
+M011_020 M011 dialogue
+Hmph. We know what you're up to. / We just saw the evidence in your warehouse. Give it up! /
+  variant2: you're up to. => you've been doing.; Give it up! => You'd better give up.
+  variant3: We know what you're up to. => Your activities are no secret to us.; Give it up! => Please surrender quietly.
+M011_021 M011 dialogue
+Where is this Laine, then?! /
+  variant2: then?! => exactly?!
+M011_022 M011 dialogue
+Hold it! Trying to run away? /
+  variant2: Wait! Are you running away? /
+  variant3: Wait! Do you intend to flee? /
+M011_023 M011 dialogue
+Catch them! /
+  variant2: Don't let them escape! /
+  variant3: We must catch them! /
+M011_024 M011 dialogue
+We can treat that later. More to the point, who is this? /
+  variant2: We => That; treat that later. => be treated afterward.
+  variant3: treat that => attend to the injury
+M011_025 M011 dialogue
+We can't waste time. Let's catch Gordon together with the Carters' Guild's leaders. / That'll be all the proof we need. /
+  variant2: can't => mustn't;  => any; That'll => That would; all => ; proof we need. => best proof.
+  variant3: We can't waste time. => There is no time to lose.; That'll => That would; all the proof we need. => conclusive evidence.
+M011_026 M011 dialogue
+How do you know that? /
+  variant2: do => did;  => about
+  variant3: How did you come by that information? /
+M011_027 M011 dialogue
+Hold on. I can hear voices... /
+  variant2: Hold on. => Wait.
+  variant3: Hold on. => One moment.
+M011_028 M011 dialogue
+We heard every word. You were plotting to frame the Smiths' Guild and the Leatherworkers' Guild! /
+  variant2: every word. => you quite clearly.
+  variant3:  => have; every word. => everything.
+M011_029 M011 dialogue
+Ah! You're the one we met outside the Carters' Guild... /
+  variant2: the one => that person
+  variant3: You're => You are; one => person
+M011_02A M011 dialogue
+So you weren't an adventurer? /
+  variant2: You weren't an adventurer after all. /
+  variant3: So you are not an adventurer. /
+M011_02B M011 dialogue
+Now that this is settled, let's report to the Smiths' Guild. /
+  variant2: let's => shall we;  => back; Guild. => Guild?
+  variant3: let's => we should
+M011_02C M011 dialogue
+Now that this is settled, let's report to the Leatherworkers' Guild. /
+  variant2: let's => shall we;  => back; Guild. => Guild?
+  variant3: let's => we should

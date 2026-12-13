@@ -1,0 +1,1164 @@
+G01B261 DATA_skill skill
+J アースクエイク
+E Earthquake
+G01B269 DATA_skill skill
+J フリーズ
+E Freeze
+G01B26F DATA_skill skill
+J こんらんのふえ
+E Flute of Confusion
+G01B2C9 DATA_skill_desc skill_desc
+J 敵を転倒させる
+E Knocks enemies down.
+G01B2D4 DATA_skill_desc skill_desc
+J 精神集中をみだし 魔法を使えなくする
+E Disrupts concentration, preventing spellcasting.
+G01B2EB DATA_skill_desc skill_desc
+J 炎の矢を飛ばす
+E Fires a flaming bolt.
+G01B310 DATA_skill_desc skill_desc
+J 炎によるダメージをへらす
+E Reduces fire damage.
+G01B320 DATA_skill_desc skill_desc
+J 敵を混乱させる
+E Confuses enemies.
+G01B32B DATA_skill_desc skill_desc
+J 闇の精霊をぶつけて 精神力にダメージを与える
+E Strikes with a dark spirit to damage MP.
+G01B349 DATA_skill_desc skill_desc
+J 回避力をへらし攻撃力をふやす 男性のみ使える
+E Lowers Evasion and raises Accuracy. Men only.
+G01B366 DATA_skill_desc skill_desc
+J 敵の移動を封じる
+E Prevents enemies from moving.
+G01B380 DATA_skill_desc skill_desc
+J 敵の行動を封じる
+E Prevents enemies from acting.
+G01B38D DATA_skill_desc skill_desc
+J 傷をなおす 女性のみ使える
+E Heals wounds. Women only.
+G01B39E DATA_skill_desc skill_desc
+J 敵の魔法を封じる
+E Prevents enemies from casting spells.
+G01B3AA DATA_skill_desc skill_desc
+J 石を飛ばして ダメージを与える
+E Hurls stones to deal damage.
+G01B3C0 DATA_skill_desc skill_desc
+J 敵を永遠の眠りにつかせる
+E Puts enemies into an endless sleep.
+G01B3D1 DATA_skill_desc skill_desc
+J 敵に恐怖を与える
+E Fills enemies with fear.
+G01B3DE DATA_skill_desc skill_desc
+J 体内の毒や病気をなおす 女性のみ使える
+E Cures poison and disease. Women only.
+G01B3F9 DATA_skill_desc skill_desc
+J 光のヤリをぶつける
+E Strikes with a spear of light.
+G01B405 DATA_skill_desc skill_desc
+J 範囲内の者を 飛び道具から守る
+E Protects everyone in the area from projectiles.
+G01B41D DATA_skill_desc skill_desc
+J 必ず命中する矢を飛ばす
+E Fires an arrow that always hits.
+G01B430 DATA_skill_desc skill_desc
+J 範囲内の音をあやつる
+E Controls sound within an area.
+G01B43F DATA_skill_desc skill_desc
+J 竜巻で、 毎ラウンド範囲内の目標に ダメージを与える
+E A tornado damages targets in the area every round.
+G01B467 DATA_skill_desc skill_desc
+J 防具にエネルギーの シールドをほどこす
+E Adds an energy shield to armor.
+G01B487 DATA_skill unused?
+J 、範囲内の目標に ダメージを与える
+E 、範囲内の目標に ダメージを与える
+G01B494 DATA_skill unused?
+J ダメージを与える
+E ダメージを与える
+G01B4C2 DATA_skill_desc skill_desc
+J 地震で、 毎ラウンド範囲内の目標に ダメージを与える
+E An earthquake damages targets in the area every round.
+G01B4EA DATA_skill_desc skill_desc
+J 目標を冷凍し、即死させる
+E Freezes the target, killing it instantly.
+G01B737 DATA_skill skill
+J キュアーウーンズ
+E Cure Wounds
+G01B741 DATA_skill skill
+J トランスファー
+E Transfer
+G01B749 DATA_skill skill
+J ターンアンデッド
+E Turn Undead
+G01B754 DATA_skill skill
+J サニティ
+E Sanity
+G01B759 DATA_skill skill
+J ラック
+E Luck
+G01B75D DATA_skill skill
+J キュアーブラインドネス
+E Cure Blindness
+G01B76B DATA_skill skill
+J キュアーデフネス
+E Cure Deafness
+G01B775 DATA_skill skill
+J ホーリーウェポン
+E Holy Weapon
+G01B77F DATA_skill skill
+J フォース
+E Force
+G01B784 DATA_skill skill
+J キュアーポイズン
+E Cure Poison
+G01B78F DATA_skill skill
+J ホーリーライト
+E Holy Light
+G01B797 DATA_skill skill
+J ウィークポイント
+E Weak Point
+G01B7A6 DATA_skill skill
+J キュアーディジーズ
+E Cure Disease
+G01B7B3 DATA_skill skill
+J ヒートプロテクティブ
+E Heat Protection
+G01B7C0 DATA_skill skill
+J コールドプロテクティブ
+E Cold Protection
+G01B7CF DATA_skill skill
+J リムーブカース
+E Remove Curse
+G01B7D8 DATA_skill skill
+J バトルソング
+E Battle Song
+G01B7E1 DATA_skill skill
+J フォースイクスプロージョン
+E Force Explosion
+G01B7F1 DATA_skill skill
+J デバインアーマー
+E Divine Armor
+G01B7FC DATA_skill skill
+J デバインウェポン
+E Divine Weapon
+G01B808 DATA_skill skill
+J リフレッシュ
+E Refresh
+G01B80F DATA_skill skill
+J バニッシュ
+E Banish
+G01B816 DATA_skill skill
+J リザレクション
+E Resurrection
+G01B81F DATA_skill skill
+J レスキュー
+E Rescue
+G01B825 DATA_skill skill
+J ジハド
+E Holy War
+G01B99B DATA_skill_desc skill_desc
+J 傷をなおす
+E Heals wounds.
+G01B9A2 DATA_skill_desc skill_desc
+J 精神力を分けあたえる
+E Transfers some of your MP.
+G01B9AF DATA_skill_desc skill_desc
+J アンデッドに 影響を与える
+E Affects the undead.
+G01B9D0 DATA_skill_desc skill_desc
+J かけておくと、生命抵抗などの 失敗を一度だけ成功に変える
+E Once cast, turns one failed resistance roll, such as Physical Resist, into a success.
+G01B9F9 DATA_skill_desc skill_desc
+J 魔法によって失った視力を 回復する
+E Restores sight lost through magic.
+G01BA0F DATA_skill_desc skill_desc
+J 魔法によって失った聴力を 回復する
+E Restores hearing lost through magic.
+G01BA25 DATA_skill_desc skill_desc
+J 武器の、アンデッドに対する 打撃力を+10する
+E Weapon Power against undead +10.
+G01BA44 DATA_skill_desc skill_desc
+J しょうげき波を飛ばして ダメージを与える
+E Fires a shock wave to deal damage.
+G01BA60 DATA_skill_desc skill_desc
+J 体内の毒を消す
+E Removes poison from the body.
+G01BA6C DATA_skill_desc skill_desc
+J アンデッドに ダメージを与える光を放つ
+E Emits light that damages the undead.
+G01BA87 DATA_skill_desc skill_desc
+J 敵の弱点をさらけ出す
+E Exposes an enemy's weakness.
+G01BA95 DATA_skill_desc skill_desc
+J 相手の敵意をうばう
+E Removes the target's hostility.
+G01BAA3 DATA_skill_desc skill_desc
+J 病気をなおす
+E Cures disease.
+G01BAAC DATA_skill_desc skill_desc
+J 高熱からパーティを守る
+E Protects the party from intense heat.
+G01BAB1 DATA_skill unused?
+J らパーティを守る
+E らパーティを守る
+G01BABC DATA_skill_desc skill_desc
+J 低熱からパーティを守る
+E Protects the party from intense cold.
+G01BACC DATA_skill_desc skill_desc
+J 呪いの呪文から解放する
+E Frees the target from a curse spell.
+G01BADD DATA_skill_desc skill_desc
+J 歌を聞く者の 攻撃力を+2する
+E Listeners' Accuracy +2.
+G01BAF0 DATA_skill_desc skill_desc
+J 自分を中心に爆発を起こし、 無差別にダメージを与える
+E An explosion centered on you damages everyone nearby.
+G01BB18 DATA_skill_desc skill_desc
+J 防御力30の ヨロイの力場を作る
+E Creates force-field armor with Armor 30.
+G01BB2D DATA_skill_desc skill_desc
+J 打撃力30の 武器の力場を作る
+E Creates a force-field weapon with Power 30.
+G01BB43 DATA_skill_desc skill_desc
+J 目標を完全に健康な状態にする
+E Restores the target to perfect health.
+G01BB5A DATA_skill_desc skill_desc
+J 自然ならざる存在を消し去る
+E Banishes unnatural beings.
+G01BB6F DATA_skill_desc skill_desc
+J 死者をよみがえさせる
+E Brings the dead back to life.
+G01BB7C DATA_skill_desc skill_desc
+J パーティを 安全な場所に脱出させる
+E Lets the party escape to safety.
+G01BB94 DATA_skill_desc skill_desc
+J ファリスの信者に 大きな戦いの能力を与える
+E Grants Falis's followers great prowess in battle.
+G01BC44 DATA_skill skill
+J ウーンズ
+E Wounds
+G01BC4A DATA_skill skill
+J メンタルアタック
+E Mental Attack
+G01BC53 DATA_skill skill
+J インサニティ
+E Insanity
+G01BC64 DATA_skill skill
+J ブラインドネス
+E Blindness
+G01BC73 DATA_skill skill
+J ポイズン
+E Poison
+G01BC7A DATA_skill skill
+J スティールライフ
+E Steal Life
+G01BC8D DATA_skill unused?
+J ブ
+E ブ
+G01BC9F DATA_skill skill
+J メズマライズ
+E Mesmerize
+G01BCA8 DATA_skill skill
+J ホォースイクスプロージョン
+E Force Explosion
+G01BCB8 DATA_skill skill
+J クリップル
+E Cripple
+G01BCBF DATA_skill skill
+J プレーグ
+E Plague
+G01BCC6 DATA_skill skill
+J デス
+E Death
+G01DBDE DATA_item unused?
+J [c00:615864510F96C08CC0]ー
+E [c00:615864510F96C08CC0]ー
+G01DBDF DATA_item item
+J つけない
+E None
+G01DBE4 DATA_item item
+J ダガー
+E Dagger
+G01DBEA DATA_item item
+J カタール
+E Katar
+G01DBEF DATA_item item
+J ショートソード
+E Short Sword
+G01DBF8 DATA_item item
+J ブロードソード
+E Broadsword
+G01DC03 DATA_item item
+J バスタードソード
+E Bastard Sword
+G01DC0F DATA_item item
+J レイピア
+E Rapier
+G01DC15 DATA_item item
+J シミター
+E Scimitar
+G01DC1A DATA_item item
+J ファルシオン
+E Falchion
+G01DC21 DATA_item item
+J カトラス
+E Cutlass
+G01DC26 DATA_item item
+J サーベル
+E Saber
+G01DC2C DATA_item item
+J グレートソード
+E Greatsword
+G01DC36 DATA_item item
+J エストック
+E Estoc
+G01DC3C DATA_item item
+J フランベルジュ
+E Flamberge
+G01DC46 DATA_item item
+J シャムシール
+E Shamshir
+G01DC4D DATA_item item
+J ハンドアックス
+E Hand Axe
+G01DC56 DATA_item item
+J バトルアックス
+E Battle Axe
+G01DC5F DATA_item item
+J グレートアックス
+E Greataxe
+G01DC69 DATA_item item
+J ショートスピア
+E Short Spear
+G01DC7B DATA_item item
+J [c0E:0480]ジャベリン[c0E:0400]
+E [c0E:0480]Javelin[c0E:0400]
+G01DC89 DATA_item item
+J トライデント
+E Trident
+G01DC91 DATA_item item
+J ライトメイス
+E Light Mace
+G01DC98 DATA_item item
+J ヘビーメイス
+E Heavy Mace
+G01DCA0 DATA_item item
+J モール
+E Maul
+G01DCA4 DATA_item item
+J クラブ
+E Club
+G01DCA9 DATA_item item
+J クォータースタッフ
+E Quarterstaff
+G01DCB3 DATA_item item
+J ビッグクラブ
+E Greatclub
+G01DCBD DATA_item item
+J モーニングスター
+E Morning Star
+G01DCC7 DATA_item item
+J ライトフレイル
+E Light Flail
+G01DCCF DATA_item item
+J ヘビーフレイル
+E Heavy Flail
+G01DCD8 DATA_item item
+J ピック
+E Pick
+G01DCDD DATA_item item
+J ウォーハンマー
+E War Hammer
+G01DCE5 DATA_item item
+J マトック
+E Mattock
+G01DCEA DATA_item item
+J アロー
+E Arrow
+G01DCEE DATA_item item
+J ショートボウ
+E Short Bow
+G01DCF6 DATA_item item
+J ロングボウ
+E Longbow
+G01DCFE DATA_item item
+J クォーレル
+E Bolt
+G01DD04 DATA_item item
+J ライトクロスボウ
+E Light Crossbow
+G01DD19 DATA_item item
+J スリング
+E Sling
+G01DD1F DATA_item item
+J スタッフスリング
+E Staff Sling
+G01DD29 DATA_item item
+J メイジスタッフ
+E Mage Staff
+G01DD32 DATA_item item
+J たてごと
+E Harp
+G01DD38 DATA_item item
+J リュート
+E Lute
+G01DD3D DATA_item item
+J よこぶえ
+E Flute
+G01DD4F DATA_item item
+J レイガルブレード
+E Regal Blade
+G01DD5B DATA_item item
+J スモールシールド
+E Small Shield
+G01DD65 DATA_item item
+J ラージシールド
+E Large Shield
+G01DD79 DATA_item item
+J クロース
+E Cloth
+G01DD7E DATA_item item
+J ソフトレザー
+E Soft Leather
+G01DD86 DATA_item item
+J ハードレザー
+E Hard Leather
+G01DD8F DATA_item item
+J チェインメイル
+E Chain Mail
+G01DD97 DATA_item item
+J プレートメイル
+E Plate Mail
+G01DDAA DATA_item item
+J シルバープレート
+E Silver Plate
+G01DDD8 DATA_item item
+J ぼうぎよのルーン
+E Defense Rune
+G01DDE3 DATA_item item
+J しゅごのタブレット
+E Guardian Tablet
+G01DDEF DATA_item item
+J とうぞくのてぶくろ
+E Thief's Gloves
+G01DDFB DATA_item item
+J しょうまのほうじゅ
+E Null-Magic Orb
+G01DE06 DATA_item item
+J まもりいし
+E Guardian Stone
+G01DE1F DATA_item item
+J サテュロスのつのぶえ
+E Satyr's Horn
+G01DE2B DATA_item item
+J いのちのゆびわ
+E Ring of Life
+G01DE34 DATA_item item
+J はいまのゆびわ
+E Ring of Magic Ward
+G01DE3D DATA_item item
+J ぼうぎょのゆびわ
+E Ring of Defense
+G01DE49 DATA_item item
+J まほうのゆびわ
+E Ring of Magic
+G01DE52 DATA_item item
+J たいえんのゆびわ
+E Ring of Fire Ward
+G01EE80 DATA_item_desc item_desc
+J エンチャントウェポンの 呪文が使える
+E Lets you cast Enchant Weapon.
+G01EE97 DATA_item_desc item_desc
+J カウンターマジックの 呪文が使える
+E Lets you cast Counter Magic.
+G01EEAD DATA_item_desc item_desc
+J プロテクションの 呪文が使える
+E Lets you cast Protection.
+G01EEC1 DATA_item_desc item_desc
+J あらゆる魔法をはねかえす
+E Reflects all magic.
+G01EECE DATA_item_desc item_desc
+J 器用度ボーナスが+1される
+E Dexterity bonus +1.
+G01EEE1 DATA_item_desc item_desc
+J あらゆる魔法を無効にする
+E Nullifies all magic.
+G01EEF0 DATA_item_desc item_desc
+J 一度だけ 死から守ってくれる
+E Protects you from death once.
+G01EF03 DATA_item_desc item_desc
+J 混乱をもたらす メロディーをかなでる
+E Plays a melody that causes confusion.
+G01EF2F DATA_item_desc item_desc
+J 生命抵抗力が+3される
+E Physical Resist +3.
+G01EF40 DATA_item_desc item_desc
+J 精神抵抗力が+3される
+E Mental Resist +3.
+G01EF50 DATA_item_desc item_desc
+J ダメージ減少値が+1される
+E Damage Reduction +1.
+G01EF64 DATA_item_desc item_desc
+J メイジスタッフを 装備していなくても 古代語魔法が使える
+E Lets you cast sorcery without equipping a Mage Staff.
+G01EF88 DATA_item_desc item_desc
+J 炎によるダメージを減少させる
+E Reduces fire damage.
+G02042E DATA_name name
+J ななし
+E Nameless
+G020432 DATA_name name
+J デバッグ
+E Debug
+G02043A DATA_name name
+J アーヴェル
+E Arvel
+G020441 DATA_name name
+J サレム
+E Salem
+G020445 DATA_name name
+J マティアラ
+E Matiara
+G02044B DATA_name name
+J ルナンド
+E Lunand
+G020451 DATA_name name
+J パーミア
+E Parmia
+G020457 DATA_name name
+J バート
+E Bart
+G02045C DATA_name name
+J リザン
+E Rizan
+G020461 DATA_name name
+J シラルム
+E Shiralm
+G020466 DATA_name name
+J プラム
+E Plum
+G02046B DATA_name name
+J ラムザ
+E Ramza
+G020470 DATA_name name
+J シンシア
+E Cynthia
+G020475 DATA_name name
+J ガイウス
+E Gaius
+G02047B DATA_name name
+J ラウダ
+E Lauda
+G020480 DATA_name name
+J マクロイ
+E McRoy
+G020485 DATA_name name
+J 受付
+E Receptionist
+G02048A DATA_name name
+J ソールト・ドック
+E Salt Dock
+G020494 DATA_name name
+J 店番
+E Shopkeeper
+G020499 DATA_name name
+J ファリス神官
+E Falis Priest
+G0204A1 DATA_name name
+J マイリー神官
+E Myrii Priest
+G0204A9 DATA_name name
+J ラーダ神官
+E Rada Priest
+G0204B1 DATA_name name
+J チゃ・ザ神官
+E Cha Za Priest
+G0204BA DATA_name name
+J マーファ神官
+E Marfa Priest
+G0204C2 DATA_name name
+J 主人
+E Proprietor
+G0204C6 DATA_name name
+J おやじ
+E Old Man
+G0204CB DATA_name name
+J ドイマール
+E Doimar
+G0204D2 DATA_name name
+J ハルセン
+E Halsen
+G0204D7 DATA_name name
+J 男
+E Man
+G0204DA DATA_name name
+J 係員
+E Attendant
+G0204DF DATA_name name
+J 情報屋
+E Informant
+G0204E6 DATA_name name
+J ワンウェイ・チケット
+E One-Way Ticket
+G0204F1 DATA_name name
+J 冒険者
+E Adventurer
+G0204F5 DATA_name name
+J ガーゴイル
+E Gargoyle
+G0204FD DATA_name name
+J スケルトン・ウォリアー
+E Skeleton Warrior
+G020509 DATA_name name
+J フレッシュ・ゴーレム
+E Flesh Golem
+G020515 DATA_name name
+J 暗殺者
+E Assassin
+G02051A DATA_name name
+J 船乗り
+E Sailor
+G020520 DATA_name name
+J カイアルタード7世
+E Kaialtard VII
+G02052C DATA_name name
+J ジャン
+E Jean
+G020531 DATA_name name
+J ベンド
+E Bend
+G020537 DATA_name name
+J セレナ
+E Serena
+G02053B DATA_name name
+J マリータ
+E Marita
+G020540 DATA_name name
+J ツァルーガ
+E Tsaluga
+G020547 DATA_name name
+J 山賊
+E Bandit
+G02054C DATA_name name
+J 山賊の頭
+E Bandit Chief
+G020554 DATA_name name
+J トロール
+E Troll
+G020559 DATA_name name
+J オーガ
+E Ogre
+G02055E DATA_name name
+J 村人
+E Villager
+G020561 DATA_name name
+J 旅人
+E Traveler
+G020565 DATA_name name
+J 村長
+E Village Elder
+G020568 DATA_name name
+J 船頭
+E Boatman
+G02056D DATA_name name
+J ウンディーネ
+E Undine
+G020575 DATA_name name
+J スケルトン
+E Skeleton
+G02057B DATA_name name
+J ゾンビ
+E Zombie
+G020581 DATA_name name
+J グール
+E Ghoul
+G020586 DATA_name name
+J ウルフ
+E Wolf
+G02058A DATA_name name
+J グリズリー
+E Grizzly
+G020592 DATA_name name
+J タイガー
+E Tiger
+G020598 DATA_name name
+J スキュラ
+E Scylla
+G02059D DATA_name name
+J 子供
+E Child
+G0205A2 DATA_name name
+J レイナ
+E Reina
+G0205A6 DATA_name name
+J 団長
+E Ringmaster
+G0205AA DATA_name name
+J 団員
+E Performer
+G0205AF DATA_name name
+J イヌ
+E Dog
+G0205B5 DATA_name name
+J ヒョウ
+E Panther
+G0205BE DATA_name name
+J サル
+E Monkey
+G0205C1 DATA_name name
+J ピクシー
+E Pixie
+G0205C7 DATA_name name
+J バイパー
+E Viper
+G0205CE DATA_name name
+J ジャイアントバット
+E Giant Bat
+G0205DA DATA_name name
+J エラン
+E Elan
+G0205DE DATA_name name
+J 女
+E Woman
+G0205E1 DATA_name name
+J 老人
+E Elder
+G0205E5 DATA_name name
+J ロウジン
+E Roujin
+G0205EB DATA_name name
+J 亡霊
+E Apparition
+G0205EF DATA_name name
+J エルバルト
+E Elbart
+G0205F6 DATA_name name
+J スペクター
+E Specter
+G0205FD DATA_name name
+J ゴースト
+E Ghost
+G020603 DATA_name name
+J ハーピー
+E Harpy
+G020610 DATA_name name
+J ヤード
+E Yard
+G020615 DATA_name name
+J 船員
+E Crew Member
+G02061A DATA_name name
+J 調査隊員
+E Expedition Member
+G020623 DATA_name name
+J ジャイアントアント
+E Giant Ant
+G020633 DATA_name name
+J ブロブ
+E Blob
+G02063E DATA_name name
+J タック
+E Tack
+G020642 DATA_name name
+J フィル
+E Phil
+G020646 DATA_name name
+J サイファ
+E Saifa
+G02064B DATA_name name
+J ジェイク
+E Jake
+G020651 DATA_name name
+J ルカス
+E Lucas
+G020655 DATA_name name
+J ケルヴィン
+E Kelvin
+G02065C DATA_name name
+J 衛兵
+E Guard
+G020668 DATA_name name
+J 巨人像
+E Giant Statue
+G02066E DATA_name name
+J ナルマン
+E Nalman
+G020673 DATA_name name
+J クリン
+E Krin
+G020677 DATA_name name
+J ギルド員
+E Guild Member
+G02067F DATA_name name
+J カザク
+E Kazak
+G020684 DATA_name name
+J ライーネ
+E Laine
+G020689 DATA_name name
+J チット
+E Chit
+G02068D DATA_name name
+J 警備員
+E Watchman
+G020694 DATA_name name
+J ゴードン
+E Gordon
+G02069B DATA_name name
+J 盗賊
+E Thief
+G0206A0 DATA_name name
+J 用心棒
+E Bodyguard
+G0206A7 DATA_name name
+J アイアンゴーレム
+E Iron Golem
+G0206B1 DATA_name name
+J フロアイミテーター
+E Floor Imitator
+G0206BB DATA_name name
+J ファンガス
+E Fungus
+G0206C2 DATA_name name
+J ランド
+E Land
+G0206C7 DATA_name name
+J エスノア
+E Esnoa
+G0206CC DATA_name name
+J キラークリーパー
+E Killer Creeper
+G0206D6 DATA_name name
+J マンドレイク
+E Mandrake
+G0206DE DATA_name name
+J マンドレイクリーダー
+E Mandrake Leader
+G0206EB DATA_name name
+J 女冒険者
+E Woman Adventurer
+G0206F1 DATA_name name
+J タルヴァ
+E Talva
+G0206F7 DATA_name name
+J 木こり
+E Woodcutter
+G0206FC DATA_name name
+J ドベルグ
+E Dvergr
+G020704 DATA_name name
+J 騎士
+E Knight
+G020709 DATA_name name
+J シグルド
+E Sigurd
+G020710 DATA_name name
+J ラーノス伯爵
+E Count Larnos
+G020719 DATA_name name
+J 手下
+E Henchman
+G02071C DATA_name name
+J ラーノスのさんぼう
+E Larnos's Adviser
+G020727 DATA_name name
+J アビィ
+E Abby
+G02072C DATA_name name
+J ディクトン
+E Dicton
+G020733 DATA_name name
+J ワー・ウルフ
+E Werewolf
+G02073A DATA_name name
+J ヒツジ
+E Sheep
+G02073F DATA_name name
+J ジョシュア
+E Joshua
+G020746 DATA_name name
+J ガイス
+E Geiss
+G02074B DATA_name name
+J メリー・ベル
+E Merry Bell
+G020753 DATA_name name
+J ぐれん隊
+E Hooligan
+G02075A DATA_name name
+J グリフィン
+E Griffin
+G020761 DATA_name name
+J レプラコーン
+E Leprechaun
+G020769 DATA_name name
+J ジャイアントスパイダー
+E Giant Spider
+G020778 DATA_name name
+J 狂えるシルフ
+E Frenzied Sylph
+G020780 DATA_name name
+J 狂えるバルキリー
+E Frenzied Valkyrie
+G02078B DATA_name name
+J 村長の娘
+E Elder's Daughter
+G020791 DATA_name name
+J ヘカトンケイレス
+E Hecatoncheires
+G02079A DATA_name name
+J ゲセナ
+E Gesena
+G02079F DATA_name name
+J ジャイアントスラッグ
+E Giant Slug
+G0207AC DATA_name name
+J グレムリン
+E Gremlin
+G0207B3 DATA_name name
+J ヘルハウンド
+E Hellhound
+G0207BB DATA_name name
+J ゴブリン
+E Goblin
+G0207C2 DATA_name name
+J ホブゴブリン
+E Hobgoblin
+G0207CC DATA_name name
+J ゴブリンシャーマン
+E Goblin Shaman
+G0207D8 DATA_name name
+J ジャイアントクラブ
+E Giant Crab
+G0207E4 DATA_name name
+J チェストイミテーターミラーイミテーター
+E Chest Imitator
+G0207EE DATA_name name
+J ミラーイミテーター
+E Mirror Imitator
+G0207F8 DATA_name name
+J マズル
+E Muzzle
+G0207FD DATA_name name
+J デビアス
+E Devious
+G020804 DATA_name name
+J どれい
+E Slave
+G020809 DATA_name name
+J ごろつき
+E Ruffian
+G02080F DATA_name name
+J ナテイラ
+E Nateira
+G020814 DATA_name name
+J 娘
+E Young Woman
+G020817 DATA_name name
+J サラマンダー
+E Salamander
+G02081F DATA_name name
+J 見物人
+E Spectator
+G020823 DATA_name name
+J エルダードラゴン
+E Elder Dragon
+G02082F DATA_name name
+J 巨人
+E Giant
+G020833 DATA_name name
+J 地を裂く剣
+E Earthcleaver
+G02083C DATA_name name
+J カザック
+E Kazack
+G020842 DATA_name name
+J 剣闘士
+E Gladiator
+G020849 DATA_name name
+J 女剣闘士
+E Woman Gladiator
+G020852 DATA_name name
+J 司祭
+E High Priest
+G020857 DATA_name name
+J デュナス卿
+E Lord Dynas
+G02085F DATA_name name
+J ほりょの兵士
+E Captive Soldier
+G020868 DATA_name name
+J ミノタウロス
+E Minotaur
+G02086F DATA_name name
+J バジリスク
+E Basilisk
+G020877 DATA_name name
+J アッデン
+E Adden
+G02087D DATA_name name
+J ミザル
+E Mizar
+G020882 DATA_name name
+J リズマ
+E Rizma
+G020887 DATA_name name
+J ズアイア
+E Zuaia
+G02088D DATA_name name
+J シンバ
+E Simba
+G020892 DATA_name name
+J ミディスン
+E Midison
+G020899 DATA_name name
+J サンドウォーム
+E Sandworm
+G0208A2 DATA_name name
+J ドアイミテーター
+E Door Imitator
+G0208AC DATA_name name
+J ジャイアントウェブスピナー
+E Giant Webspinner
+G0208BD DATA_name name
+J アースウォーム
+E Earthworm
+G0208C5 DATA_name name
+J ラージガーゴイル
+E Large Gargoyle
+G0208D1 DATA_name name
+J ジャイアントマスターマミー
+E Giant Master Mummy
+G0208EC DATA_name name
+J シャドゥストーカー
+E Shadow Stalker
+G0208F7 DATA_name name
+J レアン
+E Lean
+G0208FB DATA_name name
+J ジャール
+E Jarl
+G020901 DATA_name name
+J シャドーブレイド
+E Shadow Blade
+G02090D DATA_name name
+J ドーアン
+E Doan
+G020913 DATA_name name
+J 商人
+E Merchant
+G020917 DATA_name name
+J 農民
+E Farmer
+G02091C DATA_name name
+J 傭兵
+E Mercenary
+G020921 DATA_name name
+J 警備兵
+E Watch Soldier
+G020928 DATA_name name
+J サテュロス
+E Satyr
+G02092E DATA_name name
+J ハーピィ
+E Harpy
+G020934 DATA_name name
+J ブラッディーペタル
+E Bloody Petal
+G020941 DATA_name name
+J マンティコア
+E Manticore
+G020948 DATA_name name
+J アリシアン
+E Alician
+G02094E DATA_name name
+J ケイン
+E Kane
+G020952 DATA_name name
+J ケッチャ
+E Ketcha
+G020957 DATA_name name
+J ザボ
+E Zabo
+G02095C DATA_name name
+J ディーボ
+E Deebo
+G020963 DATA_name name
+J ユズ
+E Yuzu
+G020967 DATA_name name
+J パルマー
+E Palmar
+G020972 DATA_name name
+J ワイト
+E Wight
+G020976 DATA_name name
+J 番台
+E Counter Attendant
+G02097B DATA_name name
+J 客
+E Customer
+G020984 DATA_name name
+J デーモン
+E Demon
+G02098A DATA_name name
+J ゴド
+E Godo
+G02098F DATA_name name
+J テエム
+E Teem
+G020993 DATA_name name
+J マイゼルオン
+E Meizeron
+G02099B DATA_name name
+J ダリム
+E Darim
+G0209A0 DATA_name name
+J 死体
+E Corpse
+G0209A5 DATA_name name
+J ザルバード
+E Zalbard
+G0209AE DATA_name name
+J グルネル
+E Grunel
+G0209B4 DATA_name name
+J ラグナカング
+E Ragnakang
+G0209BD DATA_name name
+J リンプ
+E Limp
+G0209C2 DATA_name name
+J 通行人
+E Passerby
+G0209C7 DATA_name name
+J ねずみ
+E Rat
+G0209CC DATA_name name
+J ゴキブリ
+E Cockroach
+G0209D3 DATA_name name
+J ねこ
+E Cat
+G0209D6 DATA_name name
+J 魔法使い
+E Mage
+G0209DB DATA_name name
+J ファンズ
+E Fanz
+G0209E1 DATA_name name
+J ザンク
+E Zank
+G0209E6 DATA_name name
+J キマイラ
+E Chimera
+G0209EB DATA_name name
+J マシュー
+E Matthew
+G0209F0 DATA_name name
+J リザードマン
+E Lizardman
+G0209F9 DATA_name name
+J こどもリザードマン
+E Young Lizardman

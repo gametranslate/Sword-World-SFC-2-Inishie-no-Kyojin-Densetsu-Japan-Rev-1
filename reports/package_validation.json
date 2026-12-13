@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "extract_zip_crc": "PASS",
+  "fresh_tool_download": "PASS",
+  "extracted_release_command": "PASS",
+  "rom_identical": "PASS",
+  "bps_identical": "PASS",
+  "source_reextract": "Extracted 5881 catalog source records; master unchanged",
+  "master_unchanged": true,
+  "output": {
+    "size": 4194304,
+    "sha1": "ff2c46f4d33d758890e8a43a387ab476b08de5b3",
+    "crc32": "492785BD"
+  },
+  "patch": {
+    "size": 278428,
+    "sha1": "12808f5b391b0aa63babdfe142ad73adb60fff2b",
+    "crc32": "2144DF1C"
+  },
+  "toolchain": {
+    "asar": {
+      "url": "https://github.com/RPGHacker/asar/releases/download/v1.91/asar191.zip",
+      "archive_sha256": "5d40f9cfa574360d8a3f382583556ba8757435274b35207977bf1cf20397b1e7",
+      "exe_sha256": "ecb04bce4a9a5a3b4dab4c9fafdc7875f30763fec15dec640b9cac11e11496e8"
+    },
+    "flips": {
+      "url": "https://github.com/Sir-Walrus/Flips/releases/download/v198/flips-windows.zip",
+      "archive_sha256": "802bfb315dca08a2f765dd6864472ecbb2b482681045c573d5e4b657b8e5295d",
+      "exe_sha256": "ca6b364ccb23ab83ff0f4458f589eac001e7baf74315decde73c878a8eb519fd"
+    }
+  },
+  "scope": "The candidate ZIP was extracted; only the separately supplied clean ROM was added. Final additions are this proof, its log and the file manifest."
+}

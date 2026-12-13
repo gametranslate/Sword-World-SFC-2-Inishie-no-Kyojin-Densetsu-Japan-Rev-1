@@ -1,0 +1,2 @@
+id	en_old	en_new	reason
+U021DC4	What will you do?[c05:00][c0A:02201B080212][c0A:03121B080220]	What will you do?[c05:00][c0A:02201A080312][c0A:03121A080220]	v18: move the complete choice rectangle to x3 and back; cursor x2 stays clear of FE glyphs. ok:tokens

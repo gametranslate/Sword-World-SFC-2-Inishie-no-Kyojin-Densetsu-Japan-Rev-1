@@ -1,0 +1,374 @@
+M075_004 M075 dialogue
+J パルマーの村は、 巨人たちにおそわれたんだぞ。 知らないのか? / あんたたちは、 パルマーの人たちじゃないのか? /
+  variant2: パルマーの村は、 巨人たちにおそわれたのよ。 知らないの? / あなたたちは、 パルマーの人たちじゃないの? /
+  variant3: パルマーの村は、 巨人たちにおそわれたんですよ。 知らないのですか? / あなたたちは、 パルマーの人たちじゃないのですか? /
+E Giants attacked Palmar's village. Didn't you know? / Aren't you people from Palmar? /
+  variant2: Palmar's village was attacked by giants. Hadn't you heard? / You're from Palmar, aren't you? /
+  variant3: Palmar's village was attacked by giants. Were you unaware? / Are you not inhabitants of Palmar? /
+M075_005 M075 dialogue
+J そういえば...... あんたの顔、見覚えがあるぞ。 /
+  variant2: そういえば...... あなたの顔、見覚えがあるわ。 /
+  variant3: そういえば...... あなたの顔、見覚えがあります。 /
+E Come to think of it... I've seen your face before. /
+  variant2: Now that you mention it... I recognize you. /
+  variant3: Now that I think of it... Your face is familiar. /
+M075_006 M075 dialogue
+J 恐ろしいこと? /
+E Something terrible? /
+M075_007 M075 dialogue
+J 何だって! 「墜とされし巨人」とかいう奴は、 一体、何のために...... /
+  variant2: 何だって! => 何ですって!
+E What!? What is this Fallen Giant planning...? /
+  variant2: What did you say!? Why would the Fallen Giant...? /
+  variant3: is => could; planning...? => intend...?
+M075_008 M075 dialogue
+J とりあえず、 レイドの街にもどろう。 ここでゆっくりしているのはまずい。 /
+  variant2: とりあえず、 レイドの街にもどりましょう。 ここでゆっくりしているのはまずいわ。 /
+  variant3: レイドの街にもどろう。 => レイドの街にもどりましょう。
+E Let's get back to Reid for now. We shouldn't linger here. /
+  variant2: We should return to Reid. It isn't wise to stay here. /
+  variant3: For now, let us return to Reid. It would be unwise to linger here. /
+M075_009 M075 dialogue
+J 「墜とされし巨人」、か...... どうする、おれたちだけでは 手に負えそうな話じゃないぞ。 /
+  variant2: 「墜とされし巨人」、か...... どうする、私たちだけでは 手に負えそうな話じゃないわ。 /
+  variant3: 「墜とされし巨人」、か...... どうする、私たちだけでは 手に負えそうな話じゃないです。 /
+  variant4: どうする、おれたちだけでは => どうする、わしたちだけでは
+E The Fallen Giant... What now? This sounds like more than we can handle alone. /
+  variant2: The Fallen Giant... What should we do? This seems beyond us alone. /
+  variant3: The Fallen Giant... How shall we proceed? This appears beyond our ability to resolve alone. /
+M075_00A M075 dialogue
+J ......まあ、おれたちは バレン師が来るのを 待っているわけには いかないからな。 / 連絡をすませたら、すぐに ドゥーデントに向かおう。 /
+  variant2: ......まあ、私たちは バレン師が来るのを 待っているわけには いかないものね。 / 連絡をすませたら、すぐに ドゥーデントに向かいましょう。 /
+  variant3: ......まあ、私たちは バレン師が来るのを 待っているわけには いきませんからね。 / 連絡をすませたら、すぐに ドゥーデントに向かいましょう。 /
+  variant4: ......まあ、おれたちは => ......まあ、わしたちは
+E ...Well, we can't wait for Master Balen to arrive. / Once we've sent word, let's head for Dudent right away. /
+  variant2: ...Still, we can't afford to wait for Master Balen. / Let's leave for Dudent as soon as we've contacted him. /
+  variant3: ...In any case, we cannot wait for Master Balen's arrival. / Once we have made contact, let us depart for Dudent immediately. /
+M075_00B M075 dialogue
+J オランの魔術師ギルドにいる バレン師に、 連絡を取りたいんだが...... /
+  variant2: 連絡を取りたいんだが...... => 連絡を取りたいんだけど......
+  variant3: 連絡を取りたいんだが...... => 連絡を取りたいんですが......
+E We'd like to contact Master Balen at Oran's Mages' Guild... /
+  variant2: We want to get word to Master Balen at the Mages' Guild in Oran... /
+  variant3: We wish to contact Master Balen at the Mages' Guild in Oran... /
+M075_00C M075 dialogue
+J これでよし。 さあ、おれたちは ドゥーデントに急ごう。 /
+  variant2: これでいいわ。 さあ、私たちは ドゥーデントに急ぎましょう。 /
+  variant3: これでよし。 さあ、私たちは ドゥーデントに急ぎましょう。 /
+  variant4: さあ、おれたちは => さあ、わしたちは
+E That's done. Now let's hurry to Dudent. /
+  variant2: All settled. Let's make haste to Dudent. /
+  variant3: That is settled. Now let us hurry to Dudent. /
+M075_00D M075 dialogue
+J ドゥーデントに急ごう。 /
+  variant2: ドゥーデントに急ぎましょう。 /
+E Let's hurry to Dudent. /
+  variant2: Let's => We must
+  variant3: Let us make haste to Dudent. /
+M076_000 M076 dialogue
+J 聞いてくれ。おれたちは、 巨人の軍団にさらわれた パルマーの村人を助けに来たんだ! /
+  variant2: 聞いて。私たちは、 巨人の軍団にさらわれた パルマーの村人を助けに来たのよ! /
+  variant3: 聞いてください。私たちは、 巨人の軍団にさらわれた パルマーの村人を助けに来たんです! /
+  variant4: 聞いてくれ。わしたちは、 巨人の軍団にさらわれた パルマーの村人を助けに来たんじゃ! /
+E Listen. We've come to rescue the people of Palmar's village who were kidnapped by an army of giants! /
+  variant2: Please listen. We're here to save the people of Palmar's village taken by the giant army! /
+  variant3: Please hear us. We have come to rescue the villagers of Palmar who were abducted by an army of giants! /
+M076_001 M076 dialogue
+J 信じてくれ! おれたちは、あんたたちの国を 侵略しにきたわけじゃない。 / パルマーの村人たちを生けにえにして、 「墜とされし巨人」は 神になるための力を 得ようとしているそうじゃないか。 / そのような邪悪なたくらみを 見すごすわけにはいかない! /
+  variant2: 信じて! 私たちは、あなたたちの国を 侵略しにきたわけじゃないわ。 / パルマーの村人たちを生けにえにして、 「墜とされし巨人」は 神になるための力を 得ようとしているそうじゃないの。 / そのような邪悪なたくらみを 見すごすわけにはいかないわ! /
+  variant3: 信じてください! 私たちは、あなたたちの国を 侵略しにきたわけじゃありません。 / パルマーの村人たちを生けにえにして、 「墜とされし巨人」は 神になるための力を 得ようとしているそうじゃないですか。 / そのような邪悪なたくらみを 見すごすわけにはいきません! /
+  variant4: おれたちは、あんたたちの国を => わしたちは、あんたたちの国を
+E Believe us! We haven't come to invade your country. / We hear the Fallen Giant plans to sacrifice the people of Palmar to gain the power to become a god. / We can't let such an evil plan go ahead! /
+  variant2: Please believe us! We're not here to invade your land. / The Fallen Giant intends to sacrifice Palmar's villagers to gain the strength to become a god, doesn't he? / We cannot ignore something so evil! /
+  variant3: Believe us! => Please believe us.; haven't => have not; hear => understand; plans => intends; the people of Palmar => Palmar's villagers; can't let => cannot permit; plan go ahead! => scheme!
+M076_002 M076 dialogue
+J 「地を裂く剣」! 聞いてくれ。 大変なことになっているんだ。 /
+  variant2: 「地を裂く剣」! 聞いて。 大変なことになっているのよ。 /
+  variant3: 「地を裂く剣」! 聞いてください。 大変なことになっているんです。 /
+  variant4: 「地を裂く剣」! 聞いてくれ。 大変なことになっているんじゃ。 /
+E Earthcleaver! Listen. Something terrible's happening. /
+  variant2: Listen. => Please listen.; terrible's => dreadful is
+  variant3: Earthcleaver! Please hear us. A terrible crisis has arisen. /
+M076_003 M076 dialogue
+J ありがたい! でも、いいのか? /
+  variant2: ありがとう! でも、いいの? /
+  variant3: ありがたい! でも、いいのですか? /
+E Thanks! But are you sure? /
+  variant2: Thank you! But is that all right? /
+  variant3: We are grateful! But are you certain? /
+M076_004 M076 dialogue
+J 「墜とされし巨人」という サイクロプスが、 パルマーの村をおそわせたんだ。 /
+  variant2: パルマーの村をおそわせたんだ。 => パルマーの村をおそわせたの。
+  variant3: パルマーの村をおそわせたんだ。 => パルマーの村をおそわせたんです。
+  variant4: パルマーの村をおそわせたんだ。 => パルマーの村をおそわせたんじゃ。
+E A cyclops called the Fallen Giant ordered the attack on Palmar's village. /
+  variant2: The Fallen Giant, a cyclops, had Palmar's village attacked. /
+  variant3: called => known as; the attack => an assault
+M076_005 M076 dialogue
+J そして、「墜とされし巨人」は パルマーの村人たちをさらって、 ドゥーデントに連れていったんだ。 / 「墜とされし巨人」は、 パルマーの村人たちを使って 生けにえの儀式を 始めるつもりなんだ! /
+  variant2: ドゥーデントに連れていったんだ。 => ドゥーデントに連れていったの。; 始めるつもりなんだ! => 始めるつもりなのよ!
+  variant3: ドゥーデントに連れていったんだ。 => ドゥーデントに連れていったんです。; 始めるつもりなんだ! => 始めるつもりなんです!
+  variant4: ドゥーデントに連れていったんだ。 => ドゥーデントに連れていったんじゃ。; 始めるつもりなんだ! => 始めるつもりなんじゃ!
+E The Fallen Giant kidnapped the villagers and took them to Dudent. / He's going to use them in a sacrificial ritual! /
+  variant2: The Fallen Giant had the villagers abducted and taken to Dudent. / He intends to sacrifice the villagers in a ritual! /
+  variant3: The Fallen Giant abducted the villagers of Palmar and brought them to Dudent. / He intends to conduct a ritual in which the villagers will be sacrificed! /
+M076_006 M076 dialogue
+J 全き巨人の伝説? /
+E The legend of the Perfect Giant? /
+M076_007 M076 dialogue
+J 「地を裂く剣」。 その伝説は本当なのか? /
+  variant2: 「地を裂く剣」。 その伝説は本当なの? /
+  variant3: 「地を裂く剣」。 その伝説は本当なのですか? /
+E Earthcleaver. Is that legend true? /
+  variant2:  => there truth in; legend true? => legend?
+  variant3: true? => based in truth?
+M076_008 M076 dialogue
+J 伝説が、ほんとうかどうかは 問題じゃない。 / パルマーの村人たちを、 生けにえにさせるわけには いかないんだ。 /
+  variant2: 問題じゃない。 => 問題じゃないわ。; いかないんだ。 => いかないわ。
+  variant3: 問題じゃない。 => 問題じゃありません。; いかないんだ。 => いかないんです。
+  variant4: いかないんだ。 => いかないんじゃ。
+E It doesn't matter whether the legend's true. / We can't let them sacrifice the people of Palmar. /
+  variant2: Whether the legend is true isn't the point. / We mustn't let Palmar's villagers be sacrificed. /
+  variant3: The truth of the legend is not the issue. / We cannot allow the villagers of Palmar to be sacrificed. /
+M076_009 M076 dialogue
+J 悪いが、そんなヒマはない。 いつ、パルマーの村人たちが 生けにえにされるか わからないんだ。 /
+  variant2: 悪いけど、そんなヒマはないわ。 いつ、パルマーの村人たちが 生けにえにされるか わからないの。 /
+  variant3: 悪いが、そんなヒマはありません。 いつ、パルマーの村人たちが 生けにえにされるか わからないんです。 /
+  variant4: わからないんだ。 => わからないんじゃ。
+E Sorry, but we don't have time. The people of Palmar could be sacrificed at any moment. /
+  variant2: I'm sorry, there's no time for that. We don't know when they'll sacrifice the villagers. /
+  variant3: I am sorry, but we have no time. We do not know when Palmar's villagers will be sacrificed. /
+M076_00A M076 dialogue
+J ......わかった。 行くよ。 /
+  variant2: ......わかったわ。 行くわ。 /
+  variant3: ......わかりました。 行きます。 /
+E ...All right. We'll go. /
+  variant2: ...I understand. We'll go. /
+  variant3: ...Understood. We shall go. /
+M076_00B M076 dialogue
+J そうではありません。 我々は「地を裂く剣」の意思を受けて、 あなたに会いにきたのです。 /
+E No, that is not the case. We have come to see you at Earthcleaver's request. /
+M076_00C M076 dialogue
+J 「墜とされし巨人」が、 パルマーの村人たちをさらって 生けにえの儀式を 行おうとしています。 / 我々は、その儀式をやめさせ、 村人たちを救い出したいのです。 /
+E The Fallen Giant has kidnapped the people of Palmar's village and plans to sacrifice them in a ritual. / We wish to stop the ritual and rescue the villagers. /
+M076_00D M076 dialogue
+J あの時は、力になれなくて...... 今も残念に思っている。 /
+  variant2: 今も残念に思っている。 => 今も残念に思っているわ。
+  variant3: 今も残念に思っている。 => 今も残念に思っています。
+E We couldn't help you then... I still regret it. /
+  variant2: I'm still sorry... that we couldn't help you then. /
+  variant3: I still regret... that we were unable to help you at that time. /
+M076_00E M076 dialogue
+J おれたちは前に一度、 あなた方の村に 入れてもらってるんだ。 /
+  variant2: 私たちは前に一度、 あなた方の村に 入れてもらってるのよ。 /
+  variant3: 私たちは前に一度、 あなた方の村に 入れてもらってるんです。 /
+  variant4: わしたちは前に一度、 あなた方の村に 入れてもらってるんじゃ。 /
+E We've been allowed into your village once before. /
+  variant2: You let us enter your village on a previous visit. /
+  variant3: We were permitted to enter your village on a previous occasion. /
+M076_00F M076 dialogue
+J あっ、すいません。 いまのは本心ではないんです。 もう1度チャンスをください。 /
+E Oh, I'm sorry. I didn't mean that. Please give us another chance. /
+M077_001 M077 dialogue
+J 「墜とされし巨人」の やろうとしていることは、 確かにまちがっていると 言っていたよ。 / でも、 自分がかいにゅうするつもりは ないらしい。 /
+  variant2: 言っていたよ。 => 言っていたわ。; ないらしい。 => ないらしいわ。
+  variant3: 言っていたよ。 => 言っていました。
+E He said what the Fallen Giant's doing is definitely wrong. / But he doesn't seem willing to interfere. /
+  variant2: He agreed that the Fallen Giant's actions are wrong. / But apparently he won't intervene himself. /
+  variant3: He stated that the Fallen Giant's intentions are unquestionably wrong. / However, he appears to have no intention of intervening personally. /
+M077_002 M077 dialogue
+J それは仕方ないさ。 それにしても、 まさかあんたの持っていた剣が 「巨人殺し」の魔剣だったとは...... /
+  variant2: それは仕方ないわ。 それにしても、 まさかあなたの持っていた剣が 「巨人殺し」の魔剣だったとは...... /
+  variant3: それは仕方ないですよ。 それにしても、 まさかあなたの持っていた剣が 「巨人殺し」の魔剣だったとは...... /
+E Nothing we can do about that. Still, to think your sword was the Giant-Slaying Sword... /
+  variant2: That can't be helped. But I never imagined your sword was the Giant-Slaying Sword... /
+  variant3: That is unavoidable. Nevertheless, I never imagined that your weapon was the Giant-Slaying Sword... /
+M077_003 M077 dialogue
+J ああ。 /
+  variant2: ええ。 /
+E Yeah. /
+  variant2: Yes. /
+  variant3: Indeed. /
+M077_004 M077 dialogue
+J そうだ。 /
+  variant2: そうよ。 /
+  variant3: そうです。 /
+  variant4: そうじゃ。 /
+E That's right. /
+  variant2: Yes, that's so. /
+  variant3: That is correct. /
+M077_005 M077 dialogue
+J バレン師! /
+E Master Balen! /
+M077_006 M077 dialogue
+J 「墜とされし巨人」に したがう者たちか? /
+  variant2: 「墜とされし巨人」に したがう者たちなの? /
+E Followers of the Fallen Giant? /
+  variant2: Followers of => Do they serve
+  variant3: Followers => Are they followers
+M077_007 M077 dialogue
+J ......誰だ? /
+  variant2: ......誰よ? /
+  variant3: ......誰じゃ? /
+E ...Who's there? /
+  variant2: ...Who is it? /
+  variant3: ...Who are you? /
+M077_008 M077 dialogue
+J 本当だ。 氷のようなオーラを放つ巨人が 炎の上に氷の橋をかけている。 /
+  variant2: 本当ね。 氷のようなオーラを放つ巨人が 炎の上に氷の橋をかけているわ。 /
+  variant3: 炎の上に氷の橋をかけている。 => 炎の上に氷の橋をかけています。
+  variant4: 本当だ。 => 本当じゃ。
+E You're right. A giant with an icy aura is making an ice bridge over the flames. /
+  variant2: It's true. The giant gives off an icy aura and builds a frozen bridge above the fire. /
+  variant3: Indeed. A giant emanating an icy aura is forming a bridge of ice over the flames. /
+M077_009 M077 dialogue
+J 嵐の様子をえがいた絵だ。 1人の巨人が風をふかせ、 もう1人の巨人が 雨をふらせている。 /
+  variant2: 嵐の様子をえがいた絵よ。 1人の巨人が風をふかせ、 もう1人の巨人が 雨をふらせているわ。 /
+  variant3: 嵐の様子をえがいた絵です。 1人の巨人が風をふかせ、 もう1人の巨人が 雨をふらせています。 /
+  variant4: 嵐の様子をえがいた絵だ。 => 嵐の様子をえがいた絵じゃ。
+E It's a picture of a storm. One giant makes the wind blow, while another brings the rain. /
+  variant2: This painting shows a storm. One giant blows the wind, and another makes it rain. /
+  variant3: The painting depicts a storm. One giant creates wind, while another produces rain. /
+M077_00A M077 dialogue
+J この宝珠は、 何かの役に立つかもしれない。 持って行こう。 /
+  variant2: この宝珠は、 何かの役に立つかもしれないわ。 持って行きましょう。 /
+  variant3: 持って行こう。 => 持って行きましょう。
+E This orb might come in handy. Let's take it. /
+  variant2: This orb could be useful. Let's bring it along. /
+  variant3: This orb may prove useful. Let us take it with us. /
+M077_00B M077 dialogue
+J ちょうど、台座に宝珠が はまるんじゃないか? /
+  variant2: ちょうど、台座に宝珠が はまるんじゃない? /
+  variant3: ちょうど、台座に宝珠が はまるんじゃないですか? /
+E Won't the orb fit right into the pedestal? /
+  variant2: Doesn't the orb look like a perfect fit for the pedestal? /
+  variant3: Won't => Would;  => not; right => precisely
+M077_00C M077 dialogue
+J 火山を造るものかな? 宝珠を2つ、 はめ込めばいいんじゃないか? /
+  variant2: 火山を造るものかしら? 宝珠を2つ、 はめ込めばいいんじゃない? /
+  variant3: 火山を造るものでしょうか? 宝珠を2つ、 はめ込めばいいんじゃないですか? /
+E Something that makes a volcano? Maybe we need to put in two orbs. /
+  variant2: Does it create a volcano? Perhaps we should insert two orbs. /
+  variant3: Does this create a volcano? Perhaps we should insert two orbs. /
+M077_00D M077 dialogue
+J これなら だいじょうぶだろう。 イチかバチか、飛びこむぞ! /
+  variant2: これなら だいじょうぶでしょう。 イチかバチか、飛びこむわよ! /
+  variant3: これなら だいじょうぶでしょう。 イチかバチか、飛びこみますよ! /
+E This should work. All or nothing, let's jump! /
+  variant2: We should be all right now. Let's take the plunge! /
+  variant3: This should suffice. We must take our chances and jump! /
+M077_00E M077 dialogue
+J これだけ、 はげしいいきおいの滝だ。 飛びこんだら死んでしまうぞ。 /
+  variant2: これだけ、 はげしいいきおいの滝よ。 飛びこんだら死んでしまうわ。 /
+  variant3: これだけ、 はげしいいきおいの滝です。 飛びこんだら死んでしまいますよ。 /
+  variant4: はげしいいきおいの滝だ。 => はげしいいきおいの滝じゃ。
+E That waterfall's too powerful. Jump in and we'll die. /
+  variant2: The waterfall is so fierce. We'd be killed if we jumped in. /
+  variant3: The waterfall's force is tremendous. Jumping into it would be fatal. /
+M077_00F M077 dialogue
+J やっぱり、宝珠を 台座に置くか? /
+  variant2: やっぱり、宝珠を 台座に置く? /
+  variant3: やっぱり、宝珠を 台座に置きますか? /
+E Shall we put the orb on the pedestal after all? /
+  variant2: Should we place the orb on the pedestal, then? /
+  variant3: put => place
+M077_010 M077 dialogue
+J でも、他に道はなさそうだし、 仕方ないだろう。 /
+  variant2: 仕方ないだろう。 => 仕方ないでしょう。
+E But there doesn't seem to be another way. What choice do we have? /
+  variant2: Still, there seems to be no other way. We can't help it. /
+  variant3: However, there appears to be no alternative route. We have no choice. /
+M077_011 M077 dialogue
+J 嵐を造るものかな? 宝珠を2つ、 はめ込めばいいんじゃないか? /
+  variant2: 嵐を造るものかしら? 宝珠を2つ、 はめ込めばいいんじゃない? /
+  variant3: 嵐を造るものでしょうか? 宝珠を2つ、 はめ込めばいいんじゃないですか? /
+E Something that makes a storm? Maybe we need to put in two orbs. /
+  variant2: Does this make a storm? Perhaps two orbs will do it. /
+  variant3: Does this create a storm? Perhaps we should insert two orbs. /
+M077_012 M077 dialogue
+J ひどい目にあいましたよ。 実は...... /
+E We had a dreadful time. You see... /
+M077_013 M077 dialogue
+J かまいませんが...... バレン師は、 今まで何をなさってたんですか? /
+E That's fine, but... Master Balen, what have you been doing all this time? /
+M077_014 M077 dialogue
+J わかりました。 /
+E Understood. /
+M077_015 M077 dialogue
+J わかりましたか? /
+E Have you worked it out? /
+M077_016 M077 dialogue
+J 儀式だと? パルマーの村人たちを 生けにえにささげる儀式など、 認めるわけにはいかない! /
+  variant2: 儀式だと? => 儀式ですって?; 認めるわけにはいかない! => 認めるわけにはいかないわ!
+  variant3: 儀式だと? => 儀式じゃと?; 認めるわけにはいかない! => 認めるわけにはいかん!
+E A ritual? We won't let you sacrifice the people of Palmar! /
+  variant2: A ritual, you say? We can't allow you to sacrifice Palmar's villagers! /
+  variant3: A ritual? We cannot permit the sacrifice of Palmar's villagers! /
+M077_017 M077 dialogue
+J 急ごう。 パーミアが...... パルマーの村人たちが危ない! /
+  variant2: 急ぎましょう。 パーミアが...... パルマーの村人たちが危ないわ! /
+  variant3: 急ごう。 => 急ぎましょう。
+E Hurry! Parmia... and all the people of Palmar are in danger! /
+  variant2: Let's hurry! Parmia... The villagers are in danger! /
+  variant3: Hurry! => Let us hurry.; and all the people => The villagers
+M077_018 M077 dialogue
+J ......やめろ! /
+  variant2: ......やめて! /
+E ...Stop it! /
+  variant2: ...Stop! /
+  variant3: it! => this!
+M077_019 M077 dialogue
+J パーミア! 目を覚ませ! 早く、こっちに来るんだ! /
+  variant2: パーミア! 目を覚まして! 早く、こっちに来るのよ! /
+  variant3: 目を覚ませ! => 目を覚まして!
+  variant4: パーミア! 目を覚ませ! 早く、こっちに来るんじゃ! /
+E Parmia! Wake up! Get over here, quickly! /
+  variant2: Parmia! Wake up! Hurry, come to us! /
+  variant3: Parmia! Awaken! Come here immediately! /
+M077_01A M077 dialogue
+J 当然だ。邪悪な巨人め、 おまえのたくらみを みすごすわけにはいかない! /
+  variant2: 当然よ。邪悪な巨人め、 おまえのたくらみを みすごすわけにはいかないわ! /
+  variant3: 当然だ。邪悪な巨人め、 => 当然じゃ。邪悪な巨人め、
+E Of course! You vile giant, we won't stand by and let you do this! /
+  variant2: Naturally! You wicked giant, we won't let your plan succeed! /
+  variant3: Naturally. Evil giant, we cannot allow your scheme to proceed! /
+M077_01B M077 dialogue
+J やった...... /
+E We did it... /
+M077_01C M077 dialogue
+J パーミア......無事でよかった。 /
+  variant2: パーミア......無事でよかったわ。 /
+E Parmia... I'm so glad you're safe. /
+M077_01D M077 dialogue
+J ......ああ。だが、もうこれ以上、 巨人の生けにえとなることは ない。 パーミア、もどろう。 /
+  variant2: ......ええ。でも、もうこれ以上、 巨人の生けにえとなることは ないわ。 パーミア、もどりましょう。 /
+  variant3: ......ええ。でも、もうこれ以上、 巨人の生けにえとなることは ありません。 パーミア、もどりましょう。 /
+E ...Yeah. But no one else will be sacrificed to the giant. Let's go back, Parmia. /
+  variant2: ...Yes. But there won't be any more sacrifices to the giant. Parmia, let's return. /
+  variant3: ...Yes. But there will be no further sacrifices to the giant. Parmia, let us return. /
+M077_01E M077 dialogue
+J ばかな...... /
+  variant2: そんな...... /
+E Impossible... /
+  variant2: It can't be... /
+  variant3: That is impossible... /
+M077_01F M077 dialogue
+J しかし、肉体を持たない相手を どうやって傷つけたらいい? /
+  variant2: だけど、肉体を持たない相手を どうやって傷つけたらいいの? /
+  variant3: しかし、肉体を持たない相手を どうやって傷つけたらいいのですか? /
+E But how do we hurt something with no body? /
+  variant2: But how can we wound an opponent without a body? /
+  variant3: How can we harm an opponent that has no physical body? /
+M077_023 M077 dialogue
+J ああ。 生き残った村人たちを連れて ふもとの村にもどろう。 /
+  variant2: ええ。 生き残った村人たちを連れて ふもとの村にもどりましょう。 /
+  variant3: ふもとの村にもどろう。 => ふもとの村にもどりましょう。
+E Yeah. Let's take the surviving villagers back to the village at the foot of the mountain. /
+  variant2: Yes. We should bring the survivors back to the village below. /
+  variant3: Indeed. Let us escort the surviving villagers to the village at the mountain's foot. /
+M077_027 M077 dialogue
+J ......ああ。 /
+  variant2: ......ええ。 /
+E ...Yeah. /
+  variant2: ...Yes. /
+  variant3: ...Indeed. /

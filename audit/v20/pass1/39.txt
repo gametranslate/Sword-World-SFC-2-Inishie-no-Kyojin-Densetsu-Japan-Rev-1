@@ -1,0 +1,414 @@
+M129_000 M129 dialogue
+J 街道が封鎖されてるから、 しばらくはこの街から 出られそうにないね。 / まあ、こしを落ち着けて 冒険のネタでも探すさ。 /
+E The road is closed, so it looks like we're stuck in town for a while. / I'll settle in and look for an adventure. /
+M129_001 M129 dialogue
+J 巨人......? そう言えば、街の近くの林で とても大きな足跡を見たよ。 /
+E A giant...? Come to think of it, I saw enormous footprints in the woods near town. /
+M129_002 M129 dialogue
+J また巨人の話かい? /
+E More questions about the giant? /
+M129_003 M129 dialogue
+J へえ! それはすごいわ。 で、今度は何の用なの? /
+E Really? That's impressive! What do you need this time? /
+M129_004 M129 dialogue
+J うーん...... 悪いけど、 あたしは何も知らないよ。 /
+E Hmm... Sorry, I don't know anything. /
+M129_005 M129 dialogue
+J 街道の封鎖がとけたらしいね。 やっと、ザインを出て行けるよ。 /
+E Apparently the roads are open again. I can finally leave Zain. /
+M12A_000 M12A dialogue
+J やあ。冒険者の方だね。 実は、 オランの奇跡の店で仕入れた めずらしい品物があるんだが...... /
+E Hello. You're adventurers, aren't you? I have some rare goods from Oran's Miracle Shop... /
+M12A_004 M12A dialogue
+J さあ、冒険者のみなさん。 こっからが正念場だ。 しっかり準備をととのえてくださいな。 / あっしは、これから村の酒場に もどっています。 用があったら、村に来てください。 /
+E Now, adventurers, the real challenge begins here. Make sure you're ready. / I'll return to the village tavern. Come find me there if you need anything. /
+M12B_000 M12B dialogue
+J おや。 こんな所にめずらしいな。 ザインの街の人かい? /
+E Oh? We don't often see visitors here. Are you from Zain? /
+M12B_001 M12B dialogue
+J さあねぇ。 おれは知らないな。 /
+E Who knows? I don't. /
+M12C_000 M12C dialogue
+J 街のほうじゃ、 病気がはやって大変らしいな。 この集落でも近ごろ、 病人が出始めてなあ。 / きっと、この前 おかしな旅人を泊めたのが いけなかったんだ。 /
+E I hear the plague is causing terrible trouble in town. People in our settlement have started falling ill too. / It must be because we put up that strange traveler the other day. /
+M12C_001 M12C dialogue
+J そうさ。片目にガンタイをした うさんくさい奴でな。 それに、ごまかしちゃいたが 言葉に少しなまりがあった。 /
+E Yes. A shady fellow with an eyepatch. He tried to hide it, but he had a slight accent. /
+M12C_002 M12C dialogue
+J そうじゃないさ。 / そいつは、ここを出て行く時に おかしな呪文みたいなものを おれのかみさんに、 かけていきやがったんだ! /
+E No, that's not what I mean. / When he left, he cast some strange spell on my wife! /
+M12C_003 M12C dialogue
+J さあ。 悪いけど、何も知らないな。 /
+E Sorry, I don't know anything. /
+M12D_000 M12D dialogue
+J うーん。そういえば...... 近くの洞くつを通りかかった時、 洞くつの奥の方からごぉぉーっていう、 風みたいな音が聞こえてきたよ。 / あれはひょっとしたら 巨人のいびきだったのかも...... /
+E Hmm, now that you mention it... When I passed a nearby cave, I heard a roaring sound deep inside, like wind. / Maybe it was a giant snoring... /
+M12D_001 M12D dialogue
+J ああ。ここから西に半日ほど 行ったところだよ。 でも、巨人が出るんだったら、 近付かないほうがいいぞ。 /
+E Yes. About half a day's journey west of here. But if there's a giant, you'd better stay away. /
+M12E_000 M12E dialogue
+J 何だ、おまえたちは? /
+E Who are you? /
+M12E_001 M12E dialogue
+J おまえら、 おれを知っているのか? /
+E You know who I am? /
+M12E_002 M12E dialogue
+J ばかめ。教えるわけがなかろう。 かくごしろ。 レプラコーンよ、 こ奴らの体内でおどり狂うのだ! /
+E Fools. As if I'd tell you. Prepare yourselves! Leprechauns, dance wildly within their bodies! /
+M12E_003 M12E dialogue
+J ふははは。 だとしたらどうする? /
+E Hahaha. And what if I did? /
+M12F_000 M12F dialogue
+J 何だ、君たちは? /
+E Who are you? /
+M12F_001 M12F dialogue
+J タルヴァの? /
+E Talva's friends? /
+M12F_002 M12F dialogue
+J タルヴァは...... 殺されたんだ! /
+E Talva... was murdered! /
+M130_000 M130 dialogue
+J タルヴァは、 街の路地で倒れていた。 全身をめったぎりにされてな......! /
+E Talva was found collapsed in an alley. His whole body had been slashed to pieces...! /
+M131_000 M131 dialogue
+J タルヴァは、 巨人を倒した時に、 気になる情報をつかんだと 言っていた。 / そのせいで、 口を封じられたのかもしれん。 /
+E Talva said he'd found troubling information when he defeated the giant. / Perhaps he was killed to keep him quiet. /
+M132_000 M132 dialogue
+J このごろ、 武器がよく売れるんだ。 買って行くのも、 冒険者ふうでないのが多い。 / この前に来た奴なんか、 どうみても騎士だったなあ。 /
+E Weapons have been selling well lately. Many buyers don't look like adventurers. / One fellow who came recently was clearly a knight. /
+M132_001 M132 dialogue
+J ずいぶんと たくさん買ってくれたよ。 黒いかみと灰色のひとみの、 ひたいに傷のある若い男だったな。 /
+E He bought a great deal. A young man with black hair, gray eyes, and a scar on his forehead. /
+M132_002 M132 dialogue
+J そうそう。 知ってるのかい。 /
+E Yes, that's right. Do you know him? /
+M133_003 M133 dialogue
+J おれは、騎士団の詰所で 下ばたらきをしてたことがあるんだ。 だから、 騎士たちの顔はよく覚えてる。 /
+E I used to do odd jobs at the knights' guardhouse. I remember their faces well. /
+M134_000 M134 dialogue
+J 何の用かな? /
+E What can I do for you? /
+M134_001 M134 dialogue
+J ザインはよい国だ。 農業やぼくちくがさかんで 人々のくらしもゆたかだ。 /
+E Zain is a fine country. Farming and livestock thrive, and the people live well. /
+M134_002 M134 dialogue
+J ところで、 君たちはどこの出身なんだね? /
+E By the way, where are you from? /
+M134_003 M134 dialogue
+J ほほう...... 気楽でけっこうなことだ。 /
+E Oh... A carefree life. How nice. /
+M134_004 M134 dialogue
+J 武器を集めているのは確かだ。 騎士として、 この国を守らなければならんからな。 /
+E It's true I'm collecting weapons. As a knight, I must protect this country. /
+M134_005 M134 dialogue
+J どうしたのかね。 何か言いたそうだが...... /
+E What's the matter? You seem to have something to say... /
+M134_006 M134 dialogue
+J どこでもいいだろう。 きみたちの知ったことではない。 /
+E Wherever I please. It's none of your business. /
+M134_007 M134 dialogue
+J くそっ。 こうなったら、 おまえたちの口を封じさせてもらう! /
+E Damn it. Then I'll have to silence you! /
+M134_008 M134 dialogue
+J おまえたちも、 あのタルヴァとかいう騎士の後を 追わせてやるぞ! /
+E You'll follow that knight Talva to the grave! /
+M134_009 M134 dialogue
+J くそっ...... /
+E Damn... /
+M135_000 M135 dialogue
+J 何だ、おまえたちは! あきすか! /
+E Who are you!? Burglars!? /
+M135_001 M135 dialogue
+J げげっ。 くそ、やってしまえ! /
+E Oh no! Damn it, get them! /
+M135_002 M135 dialogue
+J うう...... /
+E Urgh... /
+M135_003 M135 dialogue
+J おれは何にも知らない。 本当だよぉ。 /
+E I don't know anything. It's true! /
+M135_004 M135 dialogue
+J ひええ...... /
+E Eeeek... /
+M136_000 M136 dialogue
+J 君たちは冒険者かね? /
+E Are you adventurers? /
+M136_001 M136 dialogue
+J うらやましいことだ。 貴族である私には、 自由に生きることなど できはしない。 /
+E How enviable. As a noble, I cannot live so freely. /
+M136_002 M136 dialogue
+J おもしろいことを言う者たちだ。 そのような事を私に知らせたら、 どうなるか考えてみたのかね? /
+E What an interesting thing to say. Have you considered what might happen when you tell me such things? /
+M136_003 M136 dialogue
+J ちょっと待ってくれたまえ。 この間、めずらしい酒を 手に入れたのでね。 ごちそうしよう。 /
+E Wait a moment. I recently acquired some rare wine. Let me offer you a drink. /
+M136_004 M136 dialogue
+J えんりょすることはない。 ふふ...... /
+E No need to be shy. Heh heh... /
+M136_005 M136 dialogue
+J ほら、これだ。 なかなか手に入らない 貴重なぶどう酒だ。 /
+E Here it is. A precious wine, quite difficult to obtain. /
+M136_006 M136 dialogue
+J さあ、のんでくれたまえ。 /
+E Go on, drink. /
+M136_007 M136 dialogue
+J ほほう...... いいのみっぷりだ。 /
+E Oh... You drink with gusto. /
+M136_008 M136 dialogue
+J なかなかの味だろう? ふふふ......君たちは、なかなか どきょうがあるな。 / だが、世の中には 首をつっこまない方が よいこともあるのだ。 /
+E Quite a flavor, isn't it? Heh heh... You have considerable nerve. / But there are matters in this world best left alone. /
+M136_009 M136 dialogue
+J どうした? のまんのか。 /
+E What's wrong? Won't you drink? /
+M136_00A M136 dialogue
+J 何をけいかいしているのか 知らんが...... 用心深いことだ。 /
+E I don't know what you're wary of... but you are cautious. /
+M136_00B M136 dialogue
+J ほう......? これは確かに、私の紋章だが...... どうしてこれを? /
+E Oh...? That is indeed my crest... How did you come by it? /
+M136_00C M136 dialogue
+J そうか......それはそれは、 とどけてくれて、どうもありがとう。 礼を言わせてもらう。 /
+E I see... Well, thank you for bringing it back. You have my gratitude. /
+M136_00D M136 dialogue
+J ほほう? そのような者が、 どうして私の指輪を 持っていたのだろうね? /
+E Oh? Why would such a man have my ring? /
+M136_00E M136 dialogue
+J 私が、ザインの街に 疫病をはやらせたとでも 言いたいのかね。 /
+E Are you suggesting I spread the plague in Zain? /
+M136_00F M136 dialogue
+J じょうだんはやめたまえ。 そんな事をして、 この私に何の得がある? /
+E Don't be absurd. What would I gain by doing that? /
+M136_010 M136 dialogue
+J ふむ。 ならいいが...... /
+E Hmm. Very well, then... /
+M136_011 M136 dialogue
+J しっけいな。 言いがかりはよしてもらおう。 /
+E How rude. Spare me your accusations. /
+M136_012 M136 dialogue
+J ばかばかしい...... おまえたちが捕まえたとかいう奴らが、 この私と関係があるとでも? /
+E Ridiculous... Are you suggesting those men you captured have anything to do with me? /
+M136_013 M136 dialogue
+J ばかばかしい...... おまえたちが捕まえたとかいう奴らが、 この私と関係があるとでも? / それに......タルヴァだと? ふん。そんな騎士は知らぬ。 /
+E Ridiculous... Are you suggesting those men you captured have anything to do with me? / And... Talva? Hmph. I know no knight by that name. /
+M136_014 M136 dialogue
+J くだらん。 ねごとは、 眠っている時だけに言うがいい。 /
+E Nonsense. Keep your dreams for when you're asleep. /
+M136_015 M136 dialogue
+J むむむ......もはや、これまでか。 こうなったら仕方がない。 きさまたちを 生かして帰すわけにはいかん! /
+E Grr... So it ends here. Then I have no choice. I cannot let you leave alive! /
+M136_016 M136 dialogue
+J むねん...... ザインの街を疫病で混乱させ、 そのすきに決起する 手はずだったのに...... /
+E Curse it... The plan was to throw Zain into chaos with the plague and rise up while it was vulnerable... /
+M136_018 M136 dialogue
+J ん? 指輪は返してもらったが...... /
+E Hmm? You already returned the ring... /
+M137_000 M137 dialogue
+J 「で、武器は集まっているのか」 / 「もちろんでございます。 シグルド様」 / 「よろしく頼むぞ。 来たるべき決起の時にそなえて 準備を進めておかねばな」 / 「心得ております。 ザイン王家をくつがえした あかつきには、 私もお引き立てのほどを......」 / 「わかっておる。 あの方にも伝えておこう。 ......では、私はそろそろもどる。 / 私の方でも、武器を 仕入れておかねばな」 /
+E "Well? Have you gathered the weapons?" / "Of course, Sir Sigurd." / "I'm counting on you. We must continue preparing for the coming uprising." / "Understood. Once we've overthrown Zain's royal family, I hope you'll remember my service..." / "I know. I'll put in a word with our patron. Now, I should return. / I must procure weapons on my side as well." /
+M137_004 M137 dialogue
+J きゃああ! /
+E Aaaah! /
+M137_007 M137 dialogue
+J ......ふふ。おろか者どもが たがいに殺し合うさまを 見れると思うたが...... 仕方がない。 / ......我らの手で 印導を渡してくれようぞ...... /
+E ...Heh. I hoped to watch you fools slaughter one another... No matter. / ...We shall send you to your graves ourselves... /
+M137_008 M137 dialogue
+J ......ありがとうよ。 そいつは、 ドレックノールの元暗殺者でな。 / 組織をぬけたから、 追っていたんだが...... あげくのはてに自滅しちまった。 /
+E ...Thanks. That man was a former assassin from Drecknoor. / We were hunting him for leaving the organization... But he ended up destroying himself. /
+M137_009 M137 dialogue
+J ......世の中、 知らない方が身のためってコト、 少しは知っといた方がいいぜ...... /
+E ...You'd do well to learn that some things are better left unknown... /
+M137_00D M137 dialogue
+J 「......だから、道なんか造っても、 仕方ないって言ってるだろう!」 / 「何を言う! 街道は旅を安全に してくれるじゃないか!」 / 「街道を行き来して交流することで、 文化ははってんするんですよ。 ねえ、パルマーさん?」 / 「ちっ。えらそうなことを。 街道なんざ、争いのもとなんだよ」 / 「おーい。それよりも、 新王国れき328年の5月7日の昼、 べんとうのしきゅうがなかったぜ。 あれはどうなってるんだ?」 / 「そう言えばおれも、もらいそこねた きゅうかがあったんだ。 なあ、パルマー、 あの貸しはどうしてくれる?」 /
+E "...I keep telling you, there's no point in building a road!" / "What are you saying? The road makes travel safer!" / "Exchanges between people along the road help culture flourish. Isn't that right, Palmar?" / "Tch. Fine words. Roads only lead to conflict." / "Hey! What about lunch on May 7, 328 of the New Kingdom Calendar? We never got our meals. What happened to them?" / "Come to think of it, I never got some of my days off. Palmar, what are you going to do about that?" /
+M137_011 M137 dialogue
+J 我にアダなすおろかものよ...... /
+E Fools who would defy me... /
+M137_012 M137 dialogue
+J 我は「墜とされし巨人」。 我にしたがわぬ者が、あの魔法陣に 乗ったなら、この迷宮へと 転送されるのだ。 /
+E I am the Fallen Giant. Any who step upon that magic circle without serving me are transported into this labyrinth. /
+M137_013 M137 dialogue
+J 我が、かつて ひとつの世界を造ろうとして きずいた迷宮...... / 四大精霊の巨人の守るこの迷宮で くち果てるがいい...... /
+E A labyrinth I once built in an attempt to create a world... / Perish within these halls, guarded by the giants of the four great elements... /
+M138_000 M138 dialogue
+J ハァハァ、そこの人たち。 このあたりは危ないですから、 はあはあ、気をつけたほうが、 いいですよ。 /
+E Huff, huff... You there. It's dangerous around here... Hah... You'd better be careful. /
+M138_001 M138 dialogue
+J ハァハァ、牧草地にオオカミが出て、 ヒツジたちが逃げ出しちゃって...... /
+E Huff... Wolves appeared in the pasture, and the sheep scattered... /
+M138_002 M138 dialogue
+J 今までオオカミなんて、 出たことなかったのに......ハァハァ。 /
+E We've never had wolves here before... Hah, hah... /
+M138_003 M138 dialogue
+J ま、待て〜! /
+E W-wait! /
+M138_004 M138 dialogue
+J だけどヒツジをつかまえないと、 ご主人のディクトンさんが こまるし...... それにヒツジもかわいそうだよ。 /
+E But if I don't catch the sheep, my master Dicton will be in trouble... And I feel sorry for the sheep too. /
+M138_005 M138 dialogue
+J そうですよ。 ぼくにはとても、 お礼なんか出せませんし。 /
+E That's right. I couldn't possibly afford a reward. /
+M138_006 M138 dialogue
+J じゃあ、ぼくは急ぐので。 /
+E Well, I have to hurry. /
+M138_007 M138 dialogue
+J ぼくのことは、 アビィと呼んでください。 / 助けてくださるのはうれしいですけど、 ヒツジはぜったいに 傷つけないでくださいね。 /
+E Please call me Abby. / I'm glad you're helping, but please don't hurt the sheep. /
+M138_008 M138 dialogue
+J ありがとうございます。 今のところ??頭、 助けていただきました。 / ??頭は残念でしたが...... あと??頭、どこかにいるはずです。 ぼくもがんばりますからお願いします。 /
+E Thank you. You've rescued ?? sheep so far. / Sadly, ?? were lost... There should still be ?? out there. I'll keep trying too, so please help. /
+M138_009 M138 dialogue
+J つかまえ方を説明します。 ヒツジはたぶん数頭で かたまっているはずです。 / まわりをオオカミに囲まれていたら、 オオカミを全部やっつけてください。 ヒツジが自由になれば、 あとはぼくが連れていきます。 / ヒツジは全部で20頭いると思います。 できるだけ無事に助け出してください。 /
+E I'll explain how to catch them. The sheep will probably be in small groups. / If wolves surround them, defeat all the wolves. Once the sheep are free, I'll lead them away. / There should be 20 sheep in all. Please rescue as many as you can unharmed. /
+M138_00A M138 dialogue
+J ありがとうございます。 この子たちは、 ぼくが連れていきます。 / あなたがたもつかれたでしょう。 まだ手を貸してくれますか? /
+E Thank you. I'll take these sheep back. / You must be tired too. Will you keep helping? /
+M138_00B M138 dialogue
+J ヒツジはみんな殺されたんですね。 かわいそうに...... / あなたがたもつかれたでしょう。 まだ手を貸してくれますか? /
+E All the sheep were killed? Those poor things... / You must be tired too. Will you keep helping? /
+M138_00D M138 dialogue
+J どうも助かりました。 あとはぼく1人でなんとかします。 お礼ができなくてごめんなさい。 /
+E You've been a great help. I'll manage the rest myself. I'm sorry I can't reward you. /
+M138_00E M138 dialogue
+J だめです。 この子をそんな目にあわせられない。 /
+E No! I can't let that happen to this little one. /
+M138_00F M138 dialogue
+J ......どうもすみませんでした、 ディクトンさん。 /
+E ...I'm sorry, Dicton. /
+M138_010 M138 dialogue
+J ディクトンさん...... /
+E Dicton... /
+M138_011 M138 dialogue
+J どうも、 ありがとうございました。 /
+E Thank you very much. /
+M138_012 M138 dialogue
+J はいっ! /
+E Yes! /
+M139_000 M139 dialogue
+J メエ、メエエ〜! /
+E Baa, baaaa! /
+M13A_000 M13A dialogue
+J 仲間を殺したのは、 おまえらか? /
+E Did you kill our kin? /
+M13A_001 M13A dialogue
+J ......森に大食らいの巨人が現れて、 おまけに変な病気まではやってくれた。 気がついたら食料はみんな なくなっちまったんだ。 / うえのあまり、 こうするしかなくなった仲間を よくも...... /
+E ...A ravenous giant appeared in the forest, and then a strange disease spread. Before we knew it, all our food was gone. / Hunger left our kin no choice... How dare you kill them! /
+M13B_000 M13B dialogue
+J いいだろ、メリー・ベル。 おまえの持ってる 虹のケープを貸してくれや。 /
+E Come on, Merry Bell. Lend me that Rainbow Cape of yours. /
+M13B_001 M13B dialogue
+J 金なら出すって言ってんだろ。 貸せよ! どこにかくしてやがるんだ? /
+E I said I'd pay! Hand it over! Where are you hiding it? /
+M13B_002 M13B dialogue
+J けっ! じゃま者が帰って来やがったな。 さえない奴らを連れて いい気になりやがって。 /
+E Tch! The nuisance is back. Bringing a bunch of losers along and acting so proud. /
+M13B_003 M13B dialogue
+J じょうとうだ。 やるってのか? やろうども、奴をたたんじまえ! /
+E Fine by me. Want a fight? Boys, flatten him! /
+M13B_004 M13B dialogue
+J お、おれさまの顔に傷をつけたな! おやじに頼んで、きさまなんぞ、 この村に住めないように してやるからな。 / お、おぼえてやがれ! /
+E Y-you scratched my face! I'll get my father to make sure you can't live in this village anymore! / Y-you'll pay for this! /
+M13B_005 M13B dialogue
+J 逃がすか! /
+E You won't escape! /
+M13B_006 M13B dialogue
+J ......ということで、 これからジョシュアの家を おそおうってすんぽうだ。 / 虹のケープを売りゃあ たんまり金が入るぜぇ。 /
+E ...And that's why we're going to attack Joshua's house. / Selling the Rainbow Cape will make us a fortune. /
+M13B_007 M13B dialogue
+J おそかったな、こしぬけ! /
+E You're late, coward! /
+M13C_000 M13C dialogue
+J イヤよ。 /
+E No. /
+M13C_001 M13C dialogue
+J ジョシュア! /
+E Joshua! /
+M13C_002 M13C dialogue
+J 助けてくれて どうもありがとう。 /
+E Thank you for saving me. /
+M13C_003 M13C dialogue
+J ええ。あたしはメリー・ベル。 色彩の精霊の力を この世界に送りとどけていたの。 /
+E Yes. I'm Merry Bell. I was bringing the power of the spirits of color into this world. /
+M13C_004 M13C dialogue
+J ええ。 この物質界のすべてに、 精霊の力は はたらいているのよ。 / 色彩の精霊の力を借りられる 精霊使いはいないみたいだけどね。 /
+E Yes. The spirits' power works through everything in this material world. / Though no shaman seems able to call upon the spirits of color. /
+M13C_005 M13C dialogue
+J でも、それは無理だわ。 だって、虹のケープはもうないもの。 /
+E But that's impossible. I don't have the Rainbow Cape anymore. /
+M13C_006 M13C dialogue
+J あたしがこの世界に来て間もないころ、 出かけているすきに 盗まれてしまったの...... /
+E Not long after I came to this world, it was stolen while I was out... /
+M13C_008 M13C dialogue
+J ええ!? 本当? /
+E What!? Really? /
+M13C_009 M13C dialogue
+J こんどこそ、 おいしい食事を作ってあげるわね。 /
+E This time, I'll make you a truly delicious meal. /
+M13C_00A M13C dialogue
+J あざやかな色を...... かがやくほどのあざやかな色を...... /
+E Vivid colors... Colors so vivid they shine... /
+M13C_00B M13C dialogue
+J あたしは、 ジョシュアが生活のために 絵をかいていることが悲しいの。 / 今の彼の絵には、昔のあざやかな 色彩のかがやきはないわ。 あたしはそれが悲しいの...... いっしょにいると、時々つらくなるわ。 /
+E It saddens me that Joshua paints just to earn a living. / His paintings no longer have their old, brilliant colors. That makes me sad... Sometimes it hurts to stay with him. /
+M13C_00C M13C dialogue
+J 帰れないの。 /
+E I can't go back. /
+M13C_00D M13C dialogue
+J 虹のケープがないと、 妖精界に帰れないのよ...... /
+E Without the Rainbow Cape, I can't return to the fairy realm... /
+M13C_00E M13C dialogue
+J ......すみません。 /
+E ...I'm sorry. /
+M13C_00F M13C dialogue
+J ......すみません。 あたしのために...... /
+E ...I'm sorry... All this, for me... /
+M13C_010 M13C dialogue
+J ......ジョシュア。 /
+E ...Joshua. /
+M13C_011 M13C dialogue
+J ......灰色の。 灰色の部屋は、イヤ...... /
+E ...Gray. I don't want... a gray room... /
+M13C_012 M13C dialogue
+J ああ、色彩たちの よろこびの声が聞こえる...... あたしの身体に、 どんどん力が流れこんでくるわ。 /
+E Ah, I can hear the colors singing with joy... Strength is pouring into my body. /
+M13C_013 M13C dialogue
+J え? /
+E Huh? /
+M13C_014 M13C dialogue
+J これは...... 虹のケープじゃないの。 あなたが取りもどしてくれたの? /
+E This is... the Rainbow Cape! Did you recover it for me? /
+M13C_015 M13C dialogue
+J ジョシュア。 もうそんなこと、どうでもいいよ。 /
+E Joshua. None of that matters anymore. /
+M13C_016 M13C dialogue
+J ううん。 あなたがすばらしい絵を かき続けるかぎり、 あたしは、あなたのそばにいるわ。 / だって、あたしは色彩の妖精、 美しい絵といっしょにいるのが 一番、幸せなんだもの。 / ジョシュア、あたしには そのケープはもういらないよ。 /
+E No. As long as you keep painting beautiful pictures, I'll stay by your side. / I'm a fairy of color. Nothing makes me happier than being surrounded by beautiful paintings. / Joshua, I don't need that cape anymore. /
+M13C_017 M13C dialogue
+J [c19:00]さん、ありがとう。 あたしの生命を救ってくれて...... /
+E Thank you, [c19:00]... for saving my life. /
+M13D_000 M13D dialogue
+J へい、がってんで。 行くぞ、やろうども。 /
+E Right, boss! Let's go, boys. /
+M13D_001 M13D dialogue
+J お、おぼえてやがれ! /
+E Y-you'll pay for this! /
+M13D_002 M13D dialogue
+J ......へい。 /
+E ...Yes, boss. /
+M13E_000 M13E dialogue
+J バカなことを言うな。 得体のしれない妖精1匹 いなくなったくらいで ぬれぎぬを着せられるのは、心外だな。 /
+E Don't be absurd. I resent being falsely accused merely because some mysterious fairy has gone missing. /
+M13E_001 M13E dialogue
+J 出て行け! 村の共同体にさんかしてない者を 保護するせきにんは、私にはないぞ! /
+E Get out! I'm not responsible for protecting people who aren't part of this village's community! /
+M13F_000 M13F dialogue
+J ガイスたちは、村の西に広がる森の、 古代王国の遺跡の中に、 アジトをかまえています。 / たぶん、メリー・ベルさんは、 そこにいると思います。 /
+E Geiss and his men have a hideout in the ancient kingdom ruins in the forest west of the village. / I think Merry Bell is probably there. /
+M140_000 M140 dialogue
+J 巨人のむれが、 いきなりおそってきたんだ。 「人間たちに復讐するんだ」 と言っていた。 /
+E A band of giants attacked without warning. They said, "We will take revenge on the humans." /
+M140_001 M140 dialogue
+J 大変だ、あっちにも村があるんだ。 たぶん奴らはそこもおそうつもりだ。 先回りして 危険を知らせに行ってくれ。 /
+E This is terrible. There's another village over there. They're probably going to attack it too. Get there first and warn them. /
+M141_000 M141 dialogue
+J あなたがたは、 冒険者のかたですね? /
+E You're adventurers, aren't you? /

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "M06B_014",
+    "jp": "と゛ういうこと[c15]た゛[c18]し゛ゃ[c17]て゛す[c14]？[wait]",
+    "en": "[c15][c18]What do you mean?[c16]What does that mean?[c17]What do you mean by that?[c14][wait]",
+    "voices": [
+      "What do you mean?[wait]",
+      "What does that mean?[wait]",
+      "What do you mean by that?[wait]",
+      "What do you mean?[wait]"
+    ]
+  },
+  {
+    "id": "M071_00B",
+    "jp": "ちょっと、頼りなさそうた゛[c15][c18]か゛[c16][c17]けと゛[c14]、[n]彼らに手伝ってもら[c15][c18][c17]うか[c16]おうかしら[c14]。[wait]",
+    "en": "They don't seem very reliable, but [c15][c18]let's ask them[n]to help.[c16]perhaps they[n]could help us.[c17]perhaps we[n]should enlist their aid.[c14][wait]",
+    "voices": [
+      "They don't seem very reliable, but let's ask them[n]to help.[wait]",
+      "They don't seem very reliable, but perhaps they[n]could help us.[wait]",
+      "They don't seem very reliable, but perhaps we[n]should enlist their aid.[wait]",
+      "They don't seem very reliable, but let's ask them[n]to help.[wait]"
+    ]
+  }
+]

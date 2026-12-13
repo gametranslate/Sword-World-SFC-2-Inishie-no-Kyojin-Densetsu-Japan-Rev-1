@@ -1,0 +1,9 @@
+{
+  "glyphs": 95,
+  "discarded_grey_pixels": 231,
+  "Hello_advance_px": 19,
+  "width_source": "Original FE per-glyph advance, no Japanese 12px stride",
+  "white": "FE palette 2",
+  "shadow": "FE palette 3",
+  "removed": "FE palette 1 -> transparent"
+}

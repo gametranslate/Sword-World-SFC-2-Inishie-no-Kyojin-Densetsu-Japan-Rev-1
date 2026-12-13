@@ -1,0 +1,3 @@
+id	en_new	reason
+U012F1D	Dice Battle[c03:030C]Text Battle[c03:030E]Action Battle[c09:002011022001][c03:0020][c05:02]Battle Icon Guide[c05:00][c00:000302120601000000][c01:00][c02][c08:01011508]	field-v11: clear offscreen guide cache before copying; description clears only interior, preserving both native borders ok:tokens
+G01315D	Resolve actions with dice,[n]as in tabletop RPGs.[n]Battles take longer.	field-v11: preserve dice/action meaning in three full FE lines inside the native description frame

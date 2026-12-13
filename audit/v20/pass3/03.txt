@@ -1,0 +1,558 @@
+U012D2C UI_02 menu
+Movement Speed / Dialogue Speed / Battle Text Speed[c09:002011042001] / [c05:01]Wait for Button: On Show Window: Off[c05:00] / Slow / Fast[c0E:0100][c0E:0200] / [gED][gEE][gEE][gEE][gEF][c0E:0180] / Slow / Fast[c0E:0100][c0E:0200] / [gED][gEE][gEE][gEE][gEF][c0E:0180] / Slow / Fast[c0E:0100][c0E:0200] / [gED][gEE][gEE][gEE][gEF][c0E:0180]
+U012F1D UI_02 menu
+Dice Battle / Text Battle / Action Battle[c09:002011022001] / [c05:02]Battle Icon Guide[c05:00][c00:000302120601000000][c01:00] / [c08:01011508]
+U01301C UI_02 menu
+Automatic Success Automatic Failure Critical Hit No Effect Poison Disease Curse [c00:000302120601000000][c01:00] / [c08:01011508]
+U013298 UI_02 menu
+Races / Skills / Attributes
+U01333B UI_02 menu
+Accuracy Power Critical Bonus Dmg Evasion Armor Dmg Reduct XP / Dexterity Agility Intelligence Strength Vitality Spirit Phys. Res. Mental Res.[c00:000302120601000000][c01:00] / [c08:01011508]
+U0136C2 UI_02 menu
+Elf Dwarf Grassrunner Half-Elf / Human-raised Half-Elf / Elf-raised[c00:000202150601000000][c01:00] / [c08:01011708]
+U0138D3 UI_02 menu
+Fighter Thief Ranger Sage Bard / Sorcerer Shaman Priest / Falis / Cha Za / Myrii / Marfa / Rada[c00:000302120601000000][c01:00] / [c08:01011508]
+U01405E UI_02 menu
+Level Accuracy Power Critical Bonus Dmg Evasion Armor Dmg Reduc. G [c00:030C08091201002000][c01:03] / [c00:020C2809120300A400][c01:02] / Dex Agi Int Str Vit HP Spr MP [icon:physical] P. Resist [icon:mental] M. Resist XP No Skills
+U014928 UI_02 menu
+/ Save your adventure?[c05:00]
+U01496D UI_02 menu
+Save your adventure?[c05:00] / Load 1 2 3 Save 1 2 3
+U0149F8 UI_02 menu
+Adventure saved![c05:00]
+U014A35 UI_02 menu
+cannot be saved![c05:00]
+U014A8C UI_02 menu
+Adventure loaded![c05:00]
+U014AC9 UI_02 menu
+cannot be loaded![c05:00]
+U015C29 UI_02 menu
+/ Items / Status / Magic / System / Equipment / Options
+U015E1E UI_02 menu
+/ Who will you swap?
+U015E47 UI_02 menu
+You can't change formation alone![c05:00]
+U017BBD UI_02 menu
+Review past messages.
+U017BEC UI_02 menu
+No messages to review![c05:00]
+U018295 UI_03 menu
+Cannot use this in the field!
+U0182B0 UI_03 menu
+Cannot use this in battle!
+U0182CB UI_03 menu
+This item cannot be used!
+U0182EA UI_03 menu
+Cannot use this here!
+U01944D UI_03 menu
+You have no items![c05:00]
+U019A13 UI_03 unused?
+総亅資
+U019D0C UI_03 menu
+items. Discard which one?
+U019D94 UI_03 menu
+No items to discard![c05:00]
+U01A14B UI_03 menu
+You can't carry any more items![c05:00]
+U01A17F UI_03 menu
+Discard something?
+U01A1E2 UI_03 menu
+You can't carry any more![c05:00]
+U01A28F UI_03 menu
+found.
+U01A2A1 UI_03 menu
+obtained.
+U01A2B1 UI_03 menu
+left behind.
+U01A351 UI_03 menu
+You can't carry any more equipment![c05:00]
+U01B764 UI_03 unused?
+斡埖椏
+U01B7DA UI_03 unused?
+埀紛実
+U01C10E UI_03 menu
+Not enough MP![c05:00]
+U01C6AC UI_03 menu
+will fall unconscious![c05:00]
+U01C800 UI_03 menu
+More Targets
+U01C80C UI_03 menu
+Larger Area
+U01C818 UI_03 menu
+Reliable Damage
+U01C82E UI_03 menu
+Longer Duration
+U01C83E UI_03 menu
+Higher Success Value
+U01C84C UI_03 menu
+MP to Transfer
+U01C867 UI_03 menu
+MP Cost /
+U01CB86 UI_03 menu
+MP Cost / Mana Crystal Cost / [c0E:0200]
+U01CDD3 UI_03 menu
+No instrument equipped!
+U01CDED UI_03 menu
+No staff equipped!
+U01CE0B UI_03 menu
+Both hands are occupied!
+U01CE29 UI_03 menu
+Your armor prevents this!
+U01CE47 UI_03 menu
+Can't perform songs in the field!
+U01D012 UI_03 menu
+You have no arrows!
+U01DBFC UI_03 unused?
+埖閉埖
+U01E0A0 UI_03 menu
+/ Accuracy / Power / Critical / Bonus Dmg / Evasion / Armor
+U01E2E9 UI_03 menu
+Not equipped![c05:00]
+U01E69D UI_03 menu
+You can't change armor in battle![c05:00]
+U01EADE UI_03 menu
+Inventory full! Cannot unequip it![c05:00]
+U01F79D UI_03 menu
+Automap
+U0206B4 UI_04 unused?
+姶卍鳴
+U020E64 UI_04 shop
+You little punk! You picking a fight with me?! /
+U020EB1 UI_04 shop
+Ow! You'll pay for that! /
+U020F64 UI_04 shop
+Hey, hey! Cure Wounds, huh? What a pain... /
+U020FB6 UI_04 shop
+Transfer this time, huh? Oh, all right... /
+U02107C UI_04 shop
+You want me to replace my Dad Sword? It's my precious keepsake from Dad! What am I supposed to do? /
+U021DC4 UI_04 menu
+What will you do?[c05:00][c0A:02201A080212][c0A:03121A080220][c09:021201082001]
+U021E56 UI_04 shop
+Gained [c06:E605000240] XP. / [c0E:0001]
+U021EDF UI_04 shop
+Gamel obtained.[c0E:0001] /
+U021F26 UI_04 shop
+Gamel handed over. / [c0E:0001]
+U0230F2 UI_04 menu
+Map Control Scenario Control Sprite Viewer Dialogue Test Music Select
+U02322F UI_04 menu
+Map Control[c0E:0100] / MAP=[c06:A407000203] / X =[c06:E605000103] Y =[c06:E805000103] / CHR / X =[c06:9006000103] Y =[c06:9206000103] / BG1 OFF ON / BG2 OFF ON / SUB1 OFF ON / SUB2 OFF ON [c0E:0180][c05:02]Help[c05:00][c0E:0100]
+U023449 UI_04 menu
+Map Coordinate Controls[c05:00] / L Button Hold L and press a direction to scroll one screen at a time. / SELECT Button Toggle the display of windows and sprites.
+U02378E UI_04 menu
+Scenario Control[c0E:0100] / Scenario No. [c06:4E06000104] Scenario Flags Completion Flags
+U023830 UI_04 menu
+Scenario No. [c06:0000000104][c05:00]
+U0238AF UI_04 menu
+Scenario Flags[c05:00]
+U023950 UI_04 menu
+Completion Flags[c05:00]
+U023AC4 UI_04 menu
+Sprite Viewer[c0E:0100] / 0-255 / 256-511 / 0 1 2 3 4 5 6 7 / 0 / 1 / 2 / 3 / 4 / 5 / 6 / 7
+U023BE3 UI_04 menu
+Dialogue Test[c0E:0100] / Message No. [c06:0000000202] / Message Count [c06:0200000202] / Auto-Increment
+U023C9C UI_04 menu
+Message No. [c06:0000000202][c05:00]
+U023CFF UI_04 menu
+Message Count [c06:0200000202][c05:00]
+U023E0B UI_04 menu
+Music Select[c0E:0100] / Track No. [c06:961E000103]
+U023E8D UI_04 menu
+Track No. [c06:0000000103][c05:00]
+U02400C UI_04 menu
+Who will level up?
+U024048 UI_04 menu
+Cannot level up![c05:00]
+U024125 UI_04 menu
+Raise a Skill Raise an Ability
+U024596 UI_04 menu
+Dex[c0E:0100][c06:E605000103][c06:EC05000200] [c0E:0180]Agi[c0E:0100][c06:E705000103][c06:EC05000200] [c0E:0180]Int[c0E:0100][c06:E805000103][c06:EC05000200] [c0E:0180]Str[c0E:0100][c06:E905000103][c06:EC05000200] [c0E:0180]Vit[c0E:0100][c06:EA05000103][c06:EE05000200] [c0E:0180]Spr[c0E:0100][c06:EB05000103][c06:EE05000200][c0E:0180] / XP
+U0246F2 UI_04 menu
+Which skill will you raise?[c09:020801102021]
+U0249AC UI_04 menu
+skill: Raise to level [c06:E605000140]?
+U0249F6 UI_04 menu
+Fighter
+U024A08 UI_04 menu
+Ranger
+U024A15 UI_04 menu
+Sage
+U024A1E UI_04 menu
+Bard
+U024A29 UI_04 menu
+Sorcerer
+U024A34 UI_04 menu
+Shaman
+U024A3F UI_04 menu
+Priest
+U024A8D UI_04 menu
+skill is at maximum level![c05:00]
+U024AF1 UI_04 menu
+is at its maximum![c05:00]
+U024B30 UI_04 menu
+Not enough XP![c05:00]
+U024B90 UI_04 menu
+: raise to this value?
+U024BBF UI_04 menu
+Dexterity
+U024BC8 UI_04 menu
+Agility
+U024BD9 UI_04 menu
+Vitality
+U024BE0 UI_04 menu
+Spirit
+U024C62 UI_04 menu
+Which ability will you raise?[c09:020801102021]
+U024EC6 UI_04 menu
+Choose a song.[c09:010706060001][c09:080701102001][c00:0009070E1002000000][c01:00] / /
+U024FD3 UI_04 menu
+Choose a deity.[c09:010706060001][c09:080701102001][c00:0009070E1002000000][c01:00] / Falis Myrii Rada Cha Za Marfa
+U0250B2 UI_04 menu
+Talk Buy Equipment Sell Equipment
+U025123 UI_04 menu
+Buy equipment for whom?
+U0251BE UI_04 menu
+Buy Weapon Buy Shield Buy Armor
+U02525A UI_04 menu
+/ 1H Sword / 2H Sword / Axe / Spear / Blunt / Bow / Arrows
+U025336 UI_04 menu
+Inventory full![c05:00]
+U025390 UI_04 menu
+Cannot equip this![c05:00]
+U0253F4 UI_04 menu
+1H Swords
+U025420 UI_04 menu
+2H Swords
+U0254A0 UI_04 menu
+Blunt Weapons
+U025542 UI_04 menu
+Armor
+U0257A7 UI_04 menu
+Strength Req.
+U0258DD UI_04 menu
+Buy it?
+U02593C UI_04 menu
+Equip it?
+U025A8D UI_04 menu
+pieces of equipment. Sell which one?[c00:000020010100004000][c01:00] / [c09:00200F602001]
+U025AE0 UI_04 menu
+Sell it?
+U025B01 UI_04 menu
+No equipment to sell![c05:00]
+U025C76 UI_04 menu
+Talk / Stay the Night / Level Up
+U025D16 UI_04 shop
+Adventuring is easier with a party whose skills complement each other. /
+U025D64 UI_04 shop
+Remember what people tell you. That information could be useful. /
+U025DA2 UI_04 shop
+Staying the night? A good night's sleep will refresh your mind. /
+U025DDB UI_04 shop
+Don't spread everyone's skills too thin. I think it helps to give each person a clear role in the party. /
+U025E3A UI_04 shop
+The higher a skill gets, the more XP you'll need to reach the next level. /
+U025F9A UI_04 menu
+Stay the night?
+U025FBB UI_04 menu
+Stay another night?
+U026075 UI_04 menu
+Recovered [c06:A71E000140] HP. MP fully restored.
+U0260A8 UI_04 menu
+HP fully restored. MP fully restored.
+U0260D9 UI_04 menu
+No HP recovered. MP fully restored.
+U0262EE UI_04 menu
+Not enough money.[c05:00]
+U031FA2 UI_06 menu
+Physical Resist
+U031FAB UI_06 menu
+Mental Resist
+U031FB4 UI_06 menu
+Spellcasting
+U031FBD UI_06 menu
+Death Check
+U031FCB UI_06 menu
+Ability
+U031FD2 UI_06 menu
+Roll
+U031FF6 UI_06 menu
+Level Agility Attacks Accuracy Damage Evasion Armor HP MP Phys. Resist Mental Resist [c0E:0100] /
+U0389E7 UI_07 unused?
+庶纈香 / [c00:010202020203048580]潤[c06:8082EC8981]
+U03A47C UI_07 menu
+Kikitai
+U03A494 UI_07 menu
+Dean
+U03A4CF UI_07 menu
+/ Enter a name (5 letters):[c01:01] / / A / B / C / D / E / F / G / H / I / J / K / L / M / N / O / P / Q / R / S / T / U / V / W / X / Y / Z / a / b / c / d / e / f / g / h / i / j / k / l / m / n / o / p / q / r / s / t / u / v / w / x / y / z / 0 / 1 / 2 / 3 / 4 / 5 / 6 / 7 / 8 / 9 / / . / , / - / ! / ? / ' / " / ( / ) / : / ; / + / * / / / = / @ / # / $ / % / & / _ / | / END[c00:011602080203002000][c01:01] / [c01:01] /
+U03A6A1 UI_07 menu
+A B C D E F G H I J K L M N O P Q R S T U V W X Y Z a b c d e f g h i j k l m n o p q r s t u v w x y z 0 1 2 3 4 5 6 7 8 9 . , - ! ? ' " ( ) : ; + * / = @ # $ % & _ |
+U03AA54 UI_07 menu
+/ Choose a gender.[c01:01] / Male / Female
+U03AA9B UI_07 menu
+/ Choose a race.[c01:01] / / [c05:02]Help[c05:00] / / Human-raised / Elf-raised /
+U03AB2A UI_07 menu
+Half-Elf
+U03AB66 UI_07 menu
+= Help =[c05:00]
+U03AB80 UI_07 menu
+Human: Balanced abilities. Can learn every skill.
+U03ABCC UI_07 menu
+Elf: Gifted at magic, but physically weak. Cannot learn Priest skills.
+U03AC37 UI_07 menu
+Dwarf: Strong in body and spirit. Cannot learn Sorcerer or Shaman skills.
+U03ACA4 UI_07 menu
+Grassrunner: Quick and dexterous. Cannot learn spellcasting skills.
+U03AD0B UI_07 menu
+Half-Elf: Abilities fall between humans and elves. Available skills depend on upbringing.
+U03AD82 UI_07 menu
+/ Generate ability scores.[c01:01] / Automatic Manual [c05:02]Help[c05:00]
+U03ADC8 UI_07 menu
+Automatic: Automatically rolls your abilities, background, starting money, and more.
+U03AE10 UI_07 menu
+Manual: You make every roll required to create your character.
+U03AE62 UI_07 menu
+Ability Scores: Automatic
+U03AE82 UI_07 menu
+Ability Scores: Manual
+U03AF47 UI_07 menu
+Dexterity / Agility / Intelligence / Strength / Vitality / Spirit /
+U03AF7A UI_07 menu
+Background / Money / Create / [c05:02]Help[c05:00]
+U03AFB1 UI_07 menu
+Rolling: When the dice show question marks, the time you hold A determines how hard you roll.
+U03B01E UI_07 menu
+Base Scores: A-H vary according to your race. They are calculated automatically after you roll.
+U03B089 UI_07 menu
+Human:[c0E:0180] / A:2D / B:2D / C:2D / D:2D / E:2D / F:2D / G:2D / H:2D[c0E:0180]
+U03B0F1 UI_07 menu
+Elf:[c0E:0180] / A:1D+6 / B:1D+6 / C:1D+6 / D:1D+6 / E:1D / F:1D/2 / G:1D+4 / H:1D+6[c0E:0180]
+U03B177 UI_07 menu
+Dwarf:[c0E:0180] / A:2D+6 / B:1D/2 / C:1D+4 / D:1D / E:1D+4 / F:1D+6 / G:2D+4 / H:2D+4[c0E:0180]
+U03B201 UI_07 menu
+Grassrunner:[c0E:0180] / A:1D+6 / B:2D+4 / C:1D+6 / D:1D / E:1D/2 / F:1D/2 / G:2D+6 / H:2D+4[c0E:0180]
+U03B291 UI_07 menu
+Half-Elf:[c0E:0180] / A:1D+4 / B:1D+6 / C:1D+4 / D:1D+6 / E:1D+2 / F:1D+2 / G:1D+4 / H:2D[c0E:0180]
+U03B444 UI_07 menu
+/ Dexterity Agility Intelligence Strength Vitality Spirit / Money XP / Skills / Is this all right? / Yes / No /
+U03B4B2 UI_07 menu
+Background /
+U03B4EF UI_07 menu
+Commoner
+U03B4F8 UI_07 menu
+Merchant / Scholar
+U03B50D UI_07 menu
+Witch Doctor
+U03B514 UI_07 menu
+Knight / Noble
+U03B5A4 UI_07 menu
+Fighter 1
+U03B5B4 UI_07 menu
+Thief 1
+U03B5C4 UI_07 menu
+Ranger 1
+U03B5D6 UI_07 menu
+Sage 1
+U03B5E8 UI_07 menu
+Bard 1
+U03B5FC UI_07 menu
+Sorcerer 1
+U03B60C UI_07 menu
+Shaman 1
+U03B61C UI_07 menu
+Priest 1
+U03B64B UI_07 menu
+/ Raise your skills.[c01:01] / [c0E:0180]Fighter Thief Ranger Sage Bard Sorcerer Shaman Priest [c0E:0180] / [c05:02]Help[c05:00] / [c0E:0180][c06:5E1E000225][c0E:0180] /
+U03B72C UI_07 menu
+Fighter: Can equip weapons and armor up to your Strength score. No restrictions.
+U03B779 UI_07 menu
+Thief: Skilled at picking locks and disarming traps. Cannot use heavy weapons or armor.
+U03B7D0 UI_07 menu
+Ranger: Skilled at wilderness activities and ranged weapons. Heavy gear is restricted, except ranged weapons.
+U03B83B UI_07 menu
+Sage: Broad knowledge and understanding of all fields of study. No restrictions.
+U03B890 UI_07 menu
+Bard: Skilled in music, song, and local lore. Equip an instrument to perform magical songs.
+U03B8FB UI_07 menu
+Sorcerer: Casts ancient-language magic. Requires an equipped Mage Staff.
+U03B96A UI_07 menu
+Shaman: Casts spirit magic. Cannot cast with both hands occupied.
+U03B9C5 UI_07 menu
+Priest: Casts divine magic. No restrictions.
+U03BAB7 UI_07 menu
+/ Choose a deity.[c01:01] / [c0E:0180]Falis Myrii Rada Cha Za Marfa [c0E:0180] / [c05:02]Help[c05:00]
+U03BB3A UI_07 menu
+Falis: The supreme god of order and justice. Fought the dark god in the age of myth.
+U03BB8B UI_07 menu
+Myrii: God of war. Honors just battles, but condemns dishonor and cowardice.
+U03BBF8 UI_07 menu
+Rada: God of knowledge. Abhors barbarity and teaches an enlightened way of life.
+U03BC43 UI_07 menu
+Cha Za: God of commerce. Forbids acts that bring misfortune to others.
+U03BC92 UI_07 menu
+Marfa: The earth mother. Wishes people to live in harmony with their nature.
+U03BCEB UI_07 menu
+/ Choose a song.[c01:01] / / [c05:02]Help[c05:00][c0E:0180] /
+U03BDA2 UI_07 menu
+Morale: Inspires courage, allowing listeners to fight bravely.
+U03BDE2 UI_07 menu
+Peace: Saps the will to fight, reducing Accuracy.
+U03BE1E UI_07 menu
+Resistance: Invigorates body and mind, raising resistance.
+U03BE62 UI_07 menu
+Lullaby: Puts listeners to sleep after 4 rounds of continuous playing.
+U03BEAC UI_07 menu
+Sing: Makes listeners sing, preventing spellcasting.
+U03BEE2 UI_07 menu
+Dance: Makes listeners dance, preventing all magic except divine magic and common runes.
+U03BF3F UI_07 menu
+Requiem: Calms hostile undead after 4 rounds of continuous playing.
+U03BFAC UI_07 menu
+/ Register Character[c01:01] / / [c06:701E000122]/+[c06:711E000140] / [c06:721E000122]/+[c06:731E000140] / [c06:741E000122]/+[c06:751E000140] / [c06:761E000122]/+[c06:771E000140] / [c06:781E000122]/+[c06:791E000140] / [c06:7A1E000122]/+[c06:7B1E000140] / [c06:7C1E000225] / [c06:5E1E000225][c0E:0180] / Dexterity Agility Intelligence Strength Vitality Spirit Money / XP / Register Start Over
+U03C085 UI_07 menu
+Male
+U03C08D UI_07 menu
+Female
+U03C0FF UI_07 menu
+Music Mode
+U03C63D UI_07 menu
+60 Buy Lode Runner Too!
+U03C65E UI_07 menu
+61 Paral Land
+U03C675 UI_07 menu
+62 Justy's Theme
+U03C692 UI_07 menu
+63 Liberty's Theme
+U0438FD UI_08 shop
+Nothing here. /
+  variant2: here. => here, it seems.
+  variant3: There seems to be nothing here. /
+U0439EA UI_08 menu
+Who will examine it?
+U043A14 UI_08 menu
+cannot examine it![c05:00]
+U043CE9 UI_08 menu
+Disarm the trap?
+U043DA6 UI_08 menu
+Unlock it?
+U043E27 UI_08 menu
+Open the chest?
+U044078 UI_08 shop
+It's locked. /
+  variant2: It's locked, all right. /
+  variant3: It's => It appears to be
+U0440A6 UI_08 shop
+Got it open. /
+  variant2: There, it's open. /
+  variant3: I've unlocked it. /
+U0440D4 UI_08 shop
+Watch out! It's trapped. /
+  variant2: Be careful! There's a trap here. /
+  variant3: Be careful! A trap has been set here. /
+U04411A UI_08 shop
+I don't think it's trapped. /
+  variant2: I don't think there's a trap. /
+  variant3: I believe there is no trap. /
+U044144 UI_08 shop
+Trap disarmed. /
+  variant2: Trap => There, the trap's
+  variant3: I've disarmed the trap. /
+U04416F UI_08 shop
+Damn! /
+U044182 UI_08 shop
+The chest is empty. /
+  variant2: The => Oh, the
+  variant3: is => appears to be
+  variant4: An empty chest, eh. /
+U0441BA UI_08 shop
+Let's give up. /
+  variant2: We should leave it. /
+U0441DF UI_08 shop
+Sorry. I couldn't open it. /
+  variant2: Oh, sorry. I couldn't get it open. /
+  variant3: My apologies. I was unable to open it. /
+U04B3D8 UI_09 shop
+Thank you. /
+U04B3F7 UI_09 shop
+You've rescued [c06:5506000140] so far. /
+U04B42F UI_09 shop
+were lost, sadly... /
+U04B454 UI_09 shop
+must still be out there somewhere. I'll keep trying too. Please help us. / [c0E:0001]
+U069A14 UI_0D menu
+Keep Fighting Claim Prize
+U069A3C UI_0D shop
+The adventurers from the east have won [c06:7E607F0240] consecutive battles! The arena will award them a handsome prize! /
+U069AB1 UI_0D shop
+Well, now! That's incredible! You're the first to make it this far. / How about a match with our pride and joy, the elder dragon Slayer? /
+U069B79 UI_0D shop
+Incredible! You defeated it! You truly are heroes. / As arena champions and dragonslayers, you have earned the Hero's Emblem... /
+U06A20D UI_0D shop
+Want to place a bet? Wait a moment while I switch the view to the field. /
+U06A270 UI_0D shop
+The next match pays [c06:76607F0140].[c06:77607F0140] times your bet if Group A, above, wins, or [c06:78607F0140].[c06:79607F0140] times if Group B, below, wins. /
+U06A2FB UI_0D menu
+How many Gamel will you bet? / [c0E:0100][c06:E91B000202]
+U06A335 UI_0D shop
+Want to place a bet? Sorry, you haven't got enough money. Come back another time. /
+U06B328 UI_0D menu
+Suppress which spirit? / Earth / Water / Fire / Wind[c09:010917120001]
+U06CD16 UI_0D menu
+Items / Attack / Equipment / Magic / Status
+U06CE5D UI_0D menu
+Enemies encountered![c05:00]
+U06DE86 UI_0D menu
+Talk Heal / Cure Petrify / Revive / Buy Items / Cast Saint[c09:010B170C0001]
+U06DEEA UI_0D menu
+Talk Heal / Cure Petrify / Revive / Buy Items[c09:0109170E0001]
+U06DF35 UI_0D menu
+Restore HP Restore MP[c09:010717100001]
+U06DF6B UI_0D menu
+Restore whose HP?[c09:010717100001]
+U06DFAE UI_0D menu
+needs no HP restored![c09:010717100001][c05:00]
+U06DFFC UI_0D menu
+: restore HP?[c09:0109170E0001]
+U06E03C UI_0D menu
+Restore whose MP?[c09:010715100001]
+U06E07F UI_0D menu
+needs no MP restored![c09:010715100001][c05:00]
+U06E0C8 UI_0D menu
+: restore MP?[c09:0109150E0001]
+U06E108 UI_0D menu
+Cure whose petrification?[c09:010715100001]
+U06E147 UI_0D menu
+Not petrified![c09:010715100001][c05:00]
+U06E184 UI_0D menu
+: cure petrification?[c09:0109150E0001]
+U06E1BE UI_0D menu
+Revive whom?[c09:010715100001]
+U06E1F8 UI_0D menu
+does not need reviving![c09:010715100001][c05:00]
+U06E243 UI_0D menu
+Revive?[c09:0109150E0001]
+U06E2DB UI_0D menu
+Buy Holy Water?[c09:0109150E0001]
+U06E31C UI_0D menu
+Buy it?[c09:0109150E0001]
+U06E342 UI_0D menu
+Myrii's Blessing"
+U06E3A3 UI_0D menu
+Bless whom?[c09:010715100001]
+U06E3DF UI_0D menu
+Cast Saint?[c09:0109150E0001]
+U06E421 UI_0D menu
+O Lord, [c0E:0200]
+U06E431 UI_0D menu
+: grant your blessing and the strength to fulfill this sacred duty![c09:0109150E0001]
+U06E47B UI_0D menu
+Already, [c0E:0200]
+U06E48A UI_0D menu
+has received the god's blessing.[c09:010715100001][c05:00]
+U06E4DC UI_0D menu
+Not a follower of Falis.[c09:010715100001][c05:00]
+U06E8B3 UI_0D menu
+/ [c0E:0180]Enchantment Rune
+U06E8C6 UI_0D menu
+/ [c0E:0180]Warding Rune

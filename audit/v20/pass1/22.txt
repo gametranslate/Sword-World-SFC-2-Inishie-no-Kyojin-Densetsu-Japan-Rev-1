@@ -1,0 +1,406 @@
+M021_01E M021 dialogue
+J ん? 北側の壁には、 かくし扉があるみたいだぞ。 /
+  variant2: ん? 北側の壁には、 かくし扉があるみたいよ。 /
+  variant3: ん? 北側の壁には、 かくし扉があるみたいです。 /
+E Hmm? Looks like there's a hidden door in the north wall. /
+  variant2: Hmm? There seems to be a secret door to the north. /
+  variant3: Hmm? The northern wall appears to contain a concealed door. /
+M021_01F M021 dialogue
+J だめだ! 「よこしまな土」を すべて見つけ出さないかぎり、 こいつは何度でも復活するんだ! /
+  variant2: だめだわ! 「よこしまな土」を すべて見つけ出さないかぎり、 こいつは何度でも復活するのよ! /
+  variant3: こいつは何度でも復活するんだ! => こいつは何度でも復活するんです!
+  variant4: こいつは何度でも復活するんだ! => こいつは何度でも復活するんじゃ!
+E It's no use! It'll keep coming back until we find all the tainted earth! /
+  variant2: It's no use! Unless we find every patch of tainted earth, it will revive again! /
+  variant3: It's no use! It will revive indefinitely until all the tainted earth is found! /
+M021_020 M021 dialogue
+J よし。 これで「よこしまな土」は 浄化されたぞ。 /
+  variant2: やったわ。 これで「よこしまな土」は 浄化されたわね。 /
+  variant3: 浄化されたぞ。 => 浄化されました。
+E All right. The tainted earth is purified. /
+  variant2: We did it. The tainted earth has been cleansed. /
+  variant3: All right. => Success.; is => has been
+M021_021 M021 dialogue
+J 無理だろう。 依頼人については、 教えてくれるはずがない。 /
+  variant2: 無理でしょう。 依頼人については、 教えてくれるはずがないわ。 /
+  variant3: 無理でしょう。 依頼人については、 教えてくれるはずがありません。 /
+E No chance. They'll never tell us who their client is. /
+  variant2: No chance. => I doubt that's possible.
+  variant3: No chance. => That would be impossible.
+M022_000 M022 dialogue
+J 何だって? まさか、ドゥーデントの...... /
+  variant2: 何だって? => 何ですって?
+E What? Don't tell me they're from Dudent... /
+  variant2: What? => What did you say?
+  variant3: What? => Pardon?
+M022_001 M022 dialogue
+J それはきっと、パルマーの村から 連れ去られた人たちだ! /
+  variant2: 連れ去られた人たちだ! => 連れ去られた人たちよ!
+  variant3: 連れ去られた人たちだ! => 連れ去られた人たちです!
+  variant4: 連れ去られた人たちだ! => 連れ去られた人たちじゃ!
+E Those must be the people taken from Palmar Village! /
+  variant2: They must be the abducted villagers from Palmar! /
+  variant3: must be => are surely; taken => abducted
+M022_002 M022 dialogue
+J あの人が見たのは、ドゥーデントの 巨人たちにちがいない。 パルマーの村をおそって、 村人たちを連れ去った奴らだ。 /
+  variant2: あの人が見たのは、ドゥーデントの 巨人たちにちがいないわ。 パルマーの村をおそって、 村人たちを連れ去った奴らよ。 /
+  variant3: あの人が見たのは、ドゥーデントの 巨人たちにちがいありません。 パルマーの村をおそって、 村人たちを連れ去った奴らです。 /
+  variant4: 村人たちを連れ去った奴らだ。 => 村人たちを連れ去った奴らじゃ。
+E The giants that person saw must be from Dudent. They're the ones who raided Palmar Village and took its people. /
+  variant2: They're the ones who raided => They attacked; took its people. => carried off the villagers.
+  variant3: They're the ones => They must be those; raided => attacked; took => abducted; people. => inhabitants.
+M022_003 M022 dialogue
+J どうする、[c19:00]? /
+  variant2: どうするの、[c19:00]? /
+  variant3: どうします、[c19:00]? /
+E What do we do, [c19:00]? /
+  variant2: do => should
+  variant3: How should we proceed, [c19:00]? /
+M022_004 M022 dialogue
+J でも、 相手は100人以上もいるんだぞ。 とてもおれたちだけでは...... /
+  variant2: でも、 相手は100人以上もいるのよ。 とても私たちだけでは...... /
+  variant3: でも、 相手は100人以上もいるんですよ。 とても私たちだけでは...... /
+  variant4: とてもおれたちだけでは...... => とてもわしたちだけでは......
+E But there are over 100 of them! We can't do this alone... /
+  variant2: can't do this alone... => couldn't possibly manage by ourselves...
+  variant3: We can't do this alone... => With our numbers alone, we could never...
+M022_005 M022 dialogue
+J そうか! それはいい考えだ。 レイドは「傭兵の街」と 呼ばれているくらいだからな。 / じゃあ、今すぐ レイドの傭兵ギルドに行くか? /
+  variant2: そうね! それはいい考えよ。 レイドは「傭兵の街」と 呼ばれているくらいだから。 / じゃあ、今すぐ レイドの傭兵ギルドに行く? /
+  variant3: そうか! それはいい考えです。 レイドは「傭兵の街」と 呼ばれているくらいだから。 / じゃあ、今すぐ レイドの傭兵ギルドに行きますか? /
+  variant4: それはいい考えだ。 => それはいい考えじゃ。
+E That's a good idea! Reid is called the city of mercenaries, after all. / Shall we go straight to its Mercenaries' Guild? /
+  variant2: Shall => Should; go straight to its => head for Reid's; Guild? => Guild now?
+  variant3: straight => immediately; its => the; Guild? => Guild in Reid?
+M022_006 M022 dialogue
+J いや、それよりも、 先に巨人たちの進路を 確認しておいた方がいいと思う。 / 南東の山に進んでいたということは、 たぶん ドゥーデントにもどる途中だろう。 / どの辺でしゅうげきをかけるか、 下見に行った方が いいんじゃないか? /
+  variant2: いえ、それよりも、 先に巨人たちの進路を 確認しておいた方がいいと思うわ。 / 南東の山に進んでいたということは、 たぶん ドゥーデントにもどる途中でしょう。 / どの辺でしゅうげきをかけるか、 下見に行った方が いいんじゃない? /
+  variant3: いえ、それよりも、 先に巨人たちの進路を 確認しておいた方がいいと思います。 / 南東の山に進んでいたということは、 たぶん ドゥーデントにもどる途中でしょう。 / どの辺でしゅうげきをかけるか、 下見に行った方が いいんじゃないですか? /
+E No, I think we should check the giants' route first. / If they were headed for the southeastern mountains, they're probably returning to Dudent. / Shouldn't we scout out a place to attack them? /
+  variant2: they're probably returning => they must be on their way back
+  variant3: they're probably => they are most likely
+M022_007 M022 dialogue
+J ここには、 10人くらいの巨人が入れそうだ。 しっかり覚えておこう。 /
+  variant2: ここには、 10人くらいの巨人が入れそうよ。 しっかり覚えておきましょう。 /
+  variant3: ここには、 10人くらいの巨人が入れそうです。 しっかり覚えておきましょう。 /
+  variant4: ここには、 10人くらいの巨人が入れそうじゃ。 しっかり覚えておこう。 /
+E About 10 giants could fit here. Let's remember this spot. /
+  variant2: There seems to be room for about 10 giants. Let's remember this spot. /
+  variant3: This area could hold approximately 10 giants. Let's remember this spot. /
+M022_008 M022 dialogue
+J ヒル・ジャイアントだ! 10人いるぞ。 /
+  variant2: ヒル・ジャイアントよ! 10人いるわ。 /
+  variant3: ヒル・ジャイアントです! 10人います。 /
+  variant4: ヒル・ジャイアントじゃ! 10人いるぞ。 /
+E Hill Giants! There are 10! /
+  variant2: There are 10 Hill Giants! /
+  variant3: Ten Hill Giants are here! /
+M022_009 M022 dialogue
+J ここには、 10人くらいの巨人が入れそうだ。 /
+  variant2: ここには、 10人くらいの巨人が入れそうよ。 /
+  variant3: ここには、 10人くらいの巨人が入れそうです。 /
+  variant4: ここには、 10人くらいの巨人が入れそうじゃ。 /
+E About 10 giants could fit here. /
+  variant2: There seems to be room for about 10 giants. /
+  variant3: This area could hold approximately 10 giants. /
+M022_00A M022 dialogue
+J ここに生えている草は、 姿をかくすのに役立ちそうだ。 / ここには15人くらいの巨人が 入れそうだが、 不意をうてるかもしれないぞ。 /
+  variant2: ここに生えている草は、 姿をかくすのに役立ちそうよ。 / ここには15人くらいの巨人が 入れそうだけど、 不意をうてるかもしれないわ。 /
+  variant3: 姿をかくすのに役立ちそうだ。 => 姿をかくすのに役立ちそうです。; 不意をうてるかもしれないぞ。 => 不意をうてるかもしれません。
+  variant4: 姿をかくすのに役立ちそうだ。 => 姿をかくすのに役立ちそうじゃ。
+E The grass here could provide cover. / There's room for about 15 giants, but we might catch them off guard. /
+  variant2: might catch => could take; off guard. => by surprise.
+  variant3: might catch them off guard. => may be able to launch a surprise attack.
+M022_00B M022 dialogue
+J ここには、 15人くらいの巨人が入れそうだ。 /
+  variant2: ここには、 15人くらいの巨人が入れそうよ。 /
+  variant3: ここには、 15人くらいの巨人が入れそうです。 /
+  variant4: ここには、 15人くらいの巨人が入れそうじゃ。 /
+E About 15 giants could fit here. /
+  variant2: There seems to be room for about 15 giants. /
+  variant3: This area could hold approximately 15 giants. /
+M022_00C M022 dialogue
+J ここには、 5人くらいの巨人が入れそうだ。 /
+  variant2: ここには、 5人くらいの巨人が入れそうよ。 /
+  variant3: ここには、 5人くらいの巨人が入れそうです。 /
+  variant4: ここには、 5人くらいの巨人が入れそうじゃ。 /
+E About 5 giants could fit here. /
+  variant2: There seems to be room for about 5 giants. /
+  variant3: This area could hold approximately 5 giants. /
+M022_00D M022 dialogue
+J ここは広いぞ。 70人くらいの巨人が入れそうだ。 /
+  variant2: ここは広いわ。 70人くらいの巨人が入れそうよ。 /
+  variant3: ここは広いぞ。 70人くらいの巨人が入れそうです。 /
+  variant4: ここは広いぞ。 70人くらいの巨人が入れそうじゃ。 /
+E It's spacious here. About 70 giants could fit. /
+  variant2: It's spacious here. There would be room for about 70 giants. /
+  variant3: It's spacious here. It could accommodate approximately 70 giants. /
+M022_00E M022 dialogue
+J きっと、ここに村人たちは かんきんされるだろう。 ここなら、四方から取り囲むように 見張りをおけるからな。 /
+  variant2: かんきんされるだろう。 => かんきんされるでしょう。; 見張りをおけるからな。 => 見張りをおけるものね。
+  variant3: かんきんされるだろう。 => かんきんされるでしょう。; 見張りをおけるからな。 => 見張りをおけますからね。
+E They'll probably hold the villagers here. Guards could surround them on all sides. /
+  variant2: They'll => This is; hold the villagers here. => where they'll keep their prisoners.
+  variant3: They'll probably hold the => The;  => will most likely be confined
+M022_00F M022 dialogue
+J 西から? ああ、パルマーの村をおそった 帰りだったんだろう。 /
+  variant2: 帰りだったんだろう。 => 帰りだったんでしょう。
+E From the west? Right, on their way back from raiding Palmar Village. /
+  variant2: From the west? They must have been returning from the raid on Palmar Village. /
+  variant3: From the west? Then they were likely returning from their attack on Palmar Village. /
+M022_010 M022 dialogue
+J うーん...... 話が大きすぎて、 今ひとつ実感がわかないな...... /
+  variant2: うーん...... 話が大きすぎて、 今ひとつ実感がわかないわ...... /
+E Hmm... It's all so big, it doesn't quite feel real... /
+  variant2: Hmm... It's such an enormous story, I can hardly take it in... /
+  variant3: Hmm... The scale of this is so vast that it is difficult to comprehend... /
+M022_011 M022 dialogue
+J でも、いっこくも早く 捕らわれているパルマーの村人たちを 助けださなければ...... /
+E But we must rescue the captive villagers from Palmar as soon as possible... /
+M022_012 M022 dialogue
+J しかし、あまりにとっぴょうしのない 話だからなあ。 レイドの街の人々は、 協力してくれないだろう。 /
+  variant2: 話だからなあ。 => 話ですものね。; 協力してくれないだろう。 => 協力してくれないでしょう。
+E But it sounds so far-fetched. The people of Reid won't help. /
+  variant2: But it sounds so far-fetched. I doubt the townspeople will cooperate. /
+  variant3: won't help. => are unlikely to offer assistance.
+M022_013 M022 dialogue
+J そうだ。 オランにいるバレン師に 連絡を取ってみよう。 / バレン師なら、きっと 事態の重大さを わかってくださるだろう。 /
+  variant2: 連絡を取ってみよう。 => 連絡を取ってみましょう。; わかってくださるだろう。 => わかってくださるでしょう。
+  variant3: そうだ。 => そうじゃ。
+E That's it. Let's contact Master Balen in Oran. / He'll surely understand how serious this is. /
+  variant2: Let's contact => We should get in touch with
+  variant3: Let's => Let us
+M022_014 M022 dialogue
+J それはいい考えだが...... どうやって? /
+  variant2: それはいい考えだけど...... どうやって? /
+E Good idea, but... How? /
+  variant2: Good => That's a good
+  variant3: An excellent idea, however... How? /
+M022_015 M022 dialogue
+J 魔術師ギルドに頼めばいい。 テレポートの呪文で 手紙を運んでもらうんだ。 / たぶん、バレン師も テレポートで来られるはずだ。 /
+  variant2: 魔術師ギルドに頼めばいいわ。 テレポートの呪文で 手紙を運んでもらうの。 / たぶん、バレン師も テレポートで来られるはずよ。 /
+  variant3: 手紙を運んでもらうんだ。 => 手紙を運んでもらうんです。; テレポートで来られるはずだ。 => テレポートで来られるはずです。
+  variant4: 手紙を運んでもらうんだ。 => 手紙を運んでもらうんじゃ。; テレポートで来られるはずだ。 => テレポートで来られるはずじゃ。
+E We can ask the Mages' Guild. They can send a letter by Teleport. / Master Balen should be able to come by Teleport too. /
+  variant2: can send => could use Teleport to carry; letter by Teleport. => letter.
+  variant3: They => We; send => have them deliver; by => with
+M022_016 M022 dialogue
+J バレン師から、 もらってください。 /
+E Please collect the payment from Master Balen. /
+M022_017 M022 dialogue
+J おい、いいのか? /
+  variant2: ねぇ、いいの? /
+  variant3: ねぇ、いいのですか? /
+E Hey, is that all right? /
+  variant2: Are you sure that's all right? /
+  variant3: Is that really acceptable? /
+M022_018 M022 dialogue
+J だいじょうぶ。 バレン師なら、事の重大さを わかってくださるはずだ。 /
+  variant2: わかってくださるはずだ。 => わかってくださるはずよ。
+  variant3: わかってくださるはずだ。 => わかってくださるはずです。
+  variant4: わかってくださるはずだ。 => わかってくださるはずじゃ。
+E Don't worry. Master Balen will understand how serious this is. /
+  variant2: Don't worry. Master Balen is sure to see the gravity of it. /
+  variant3: Don't worry. Master Balen will surely appreciate the seriousness of the situation. /
+M022_019 M022 dialogue
+J 魔術師ギルドから、 バレン師へ 手紙を出すんじゃなかったのか? /
+  variant2: 魔術師ギルドから、 バレン師へ 手紙を出すんじゃなかったの? /
+  variant3: 魔術師ギルドから、 バレン師へ 手紙を出すんじゃなかったのですか? /
+E Weren't we sending Master Balen a letter from the Mages' Guild? /
+  variant2: Aren't we supposed to send a letter through the Mages' Guild? /
+  variant3: Were we not going to contact Master Balen through the Mages' Guild? /
+M023_000 M023 dialogue
+J 寄り道している場合じゃないだろう。 早くドゥーデントに行かなければ...... /
+  variant2: 寄り道している場合じゃないだろう。 => 寄り道している場合じゃないでしょう。
+E This isn't the time for detours. We have to reach Dudent quickly... /
+  variant2: This isn't => We can't stop along; time for detours. => way now.
+  variant3: This isn't the time for detours. => We cannot afford any diversions.
+M023_001 M023 dialogue
+J あんたは......「地を裂く剣」! /
+  variant2: あなたは......「地を裂く剣」! /
+E You're... Earthcleaver! /
+  variant2: You're... => It's you...
+  variant3: You're... => You are...
+M023_002 M023 dialogue
+J わからないだって? /
+  variant2: わからないですって? /
+E You don't know? /
+  variant2:  => mean you
+  variant3: You cannot say? /
+M023_003 M023 dialogue
+J そうか...... /
+  variant2: そう...... /
+E I see... /
+  variant2: Oh... /
+  variant3: So that is how it is... /
+M023_004 M023 dialogue
+J だからって、 出て行くわけにはいかないんだ。 /
+  variant2: だからって、 出て行くわけにはいかないの。 /
+  variant3: だからって、 出て行くわけにはいかないんです。 /
+  variant4: だからって、 出て行くわけにはいかないんじゃ。 /
+E Even so, we can't just leave. /
+  variant2: just leave. => simply go away.
+  variant3: Even so, we cannot withdraw. /
+M023_005 M023 dialogue
+J 「優しき巨人」? /
+E The "Gentle Giant"? /
+M023_006 M023 dialogue
+J その宮殿はどこに? /
+E Where is that palace? /
+M023_007 M023 dialogue
+J あと7日間はあるということか...... /
+  variant2: あと7日間はあるということね...... /
+E So we still have seven days... /
+  variant2: That gives us seven more days... /
+  variant3: Then seven days remain... /
+M023_008 M023 dialogue
+J キラークリーパーが むらがって、はえている...... /
+E A mass of Killer Creepers grows here... /
+M023_009 M023 dialogue
+J しかし、ここを通りぬけないと 頂上の宮殿にはたどりつけないぞ。 /
+  variant2: しかし、ここを通りぬけないと 頂上の宮殿にはたどりつけないわ。 /
+  variant3: しかし、ここを通りぬけないと 頂上の宮殿にはたどりつけないですよ。 /
+E But we have to get through to reach the palace at the top. /
+  variant2: But we can't reach the palace on the summit without passing here. /
+  variant3: have to get => must pass;  => here; top. => summit.
+M023_00A M023 dialogue
+J 戦って、 道を開いて行くしかないな。 /
+  variant2: 戦って、 道を開いて行くしかないわね。 /
+  variant3: 戦って、 道を開いて行くしかないですね。 /
+E We'll have to fight our way through. /
+  variant2: There's no choice but to fight our way past. /
+  variant3: We have no alternative but to clear a path by force. /
+M023_00B M023 dialogue
+J うわっ! ひどいにおいだ。 長くかいでいると、 気分が悪くなりそうだ。 /
+  variant2: えーっ! ひどいにおいだわ。 長くかいでいると、 気分が悪くなりそうよ。 /
+  variant3: 気分が悪くなりそうだ。 => 気分が悪くなりそうです。
+  variant4: うわっ! ひどいにおいじゃ。 長くかいでいると、 気分が悪くなりそうじゃ。 /
+E Ugh! What a stink! Breathe that too long and we'll get sick. /
+  variant2: Ugh! What a stink! If we stay in this smell, we'll feel ill. /
+  variant3: Ugh! What a stink! Prolonged exposure to this odor may cause illness. /
+M023_00C M023 dialogue
+J あまり 長くいたい場所じゃないな。 さっさと通りぬけよう。 /
+  variant2: あまり 長くいたい場所じゃないわね。 さっさと通りぬけましょう。 /
+  variant3: あまり 長くいたい場所じゃないですね。 さっさと通りぬけましょう。 /
+E I don't want to stay here long. Let's get through quickly. /
+  variant2: This isn't a place to linger. Let's get through quickly. /
+  variant3: We should not remain here any longer than necessary. Let's get through quickly. /
+M023_00D M023 dialogue
+J ......沼のガスのせいで 気分が悪くなってきた。 /
+  variant2: 気分が悪くなってきた。 => 気分が悪くなってきたわ。
+  variant3: 気分が悪くなってきた。 => 気分が悪くなってきました。
+E ...The swamp gas is making me sick. /
+  variant2: ...I'm starting to feel ill from the gas. /
+  variant3: ...The marsh gas is beginning to make me ill. /
+M023_00E M023 dialogue
+J こちらの岸は歩けないな。 流木に気をつけて川を渡ろう。 /
+  variant2: こちらの岸は歩けないわね。 流木に気をつけて川を渡りましょう。 /
+  variant3: こちらの岸は歩けないですね。 流木に気をつけて川を渡りましょう。 /
+E We can't walk along this bank. Let's cross and watch out for drifting logs. /
+  variant2: We can't walk along this bank. We'll have to cross, avoiding the driftwood. /
+  variant3: We can't walk along this bank. Let us cross the river, taking care to avoid the driftwood. /
+M023_00F M023 dialogue
+J あいてっ! /
+E Ouch! /
+M023_010 M023 dialogue
+J 洞窟だ! こいつが、 山の上の方に続いていると いいんだが...... /
+  variant2: 洞窟よ! これが、 山の上の方に続いていると いいんだけど...... /
+  variant3: 洞窟です! これが、 山の上の方に続いていると いいんですが...... /
+  variant4: 洞窟だ! => 洞窟じゃ!
+E A cave! Let's hope it leads up the mountain. /
+  variant2: Let's => I; leads => goes farther
+  variant3: Let's => I; up => to a higher part of
+M023_011 M023 dialogue
+J 今の声は、何だろう? /
+  variant2: 今の声は、何でしょう? /
+E What was that cry? /
+  variant2: I wonder what made that sound. /
+  variant3: was => could have made
+M023_012 M023 dialogue
+J まずい! あの声のせいで ガケの上の岩がくずれてくるぞんだ! /
+  variant2: まずい! あの声のせいで ガケの上の岩がくずれてくるわのよ! /
+  variant3: まずい! あの声のせいで ガケの上の岩がくずれてきます! 早くさけるんです! /
+  variant4: まずい! あの声のせいで ガケの上の岩がくずれてくるぞんじゃ! /
+E Danger! That cry is shaking rocks loose from the cliff! Dodge, quickly! /
+  variant2: Dodge, quickly! => Get out of the way!
+  variant3: Dodge, quickly! => Avoid the falling rocks at once!
+M023_013 M023 dialogue
+J 何だか、風が出てきたな。 /
+  variant2: 何だか、風が出てきたわね。 /
+  variant3: 何だか、風が出てきましたね。 /
+E The wind's picking up. /
+  variant2: It's getting windy. /
+  variant3: The wind appears to be strengthening. /
+M023_014 M023 dialogue
+J うわっ! な、流される! /
+  variant2: きゃっ! な、流されるわ! /
+E Whoa! I'm being swept away! /
+  variant2: Aah! I'm being blown away! /
+  variant3: Ah! The wind is carrying me away! /
+M023_015 M023 dialogue
+J このあたりでは 時々、カミナリが落ちるらしい。 早く通りぬけよう。 /
+  variant2: このあたりでは 時々、カミナリが落ちるらしいわ。 早く通りぬけましょう。 /
+  variant3: 早く通りぬけよう。 => 早く通りぬけましょう。
+E Lightning seems to strike here from time to time. Let's get through quickly. /
+  variant2: Let's get through quickly. => We should hurry past.
+  variant3: Let's get => We should pass; quickly. => as quickly as possible.
+M023_016 M023 dialogue
+J まずい! 早くケリをつけないと...... /
+  variant2: まずい! => まずいわ!
+E This is bad! We have to end this quickly... /
+  variant2: This is bad! => We're in trouble!
+  variant3: bad! => dangerous!
+M023_017 M023 dialogue
+J ヘタをすると、 道からふき落とされてしまう。 風が強くなったら、動かずに 壁にはりついているんだ。 /
+  variant2: ヘタをすると、 道からふき落とされてしまうわ。 風が強くなったら、動かずに 壁にはりついているのよ。 /
+  variant3: 壁にはりついているんだ。 => 壁にはりついていましょう。
+  variant4: 壁にはりついているんだ。 => 壁にはりついているんじゃ。
+E We could be blown right off the path. When the wind strengthens, stop and cling to the wall. /
+  variant2: stop => stay still; cling => hold tight
+  variant3: stop and cling to => remain motionless against
+M023_018 M023 dialogue
+J 動くな! じっとしているんだ。 /
+  variant2: 動くないで! じっとしているのよ。 /
+  variant3: 動くないで! じっとしているんです。 /
+  variant4: 動くな! じっとしているんじゃ。 /
+E Don't move! Stay still! /
+  variant2: Keep still! Don't move! /
+  variant3: Remain still! Do not move! /
+M023_019 M023 dialogue
+J まだ動くんじゃない! / わあああああああっ! /
+  variant2: まだ動かないで! / きゃあああああああっ! /
+  variant3: まだ動くんじゃない! => まだ動かないで!
+E Don't move yet! / Aaaaaaah! /
+  variant2: Stay still a little longer! / Aaaaaaah! /
+  variant3: Don't => Do not
+M023_01A M023 dialogue
+J もう、動いてもいいだろう。 しかし、この道をぬけるまでは ゆだんできないぞ。 /
+  variant2: もう、動いてもいいでしょう。 しかし、この道をぬけるまでは ゆだんできないわ。 /
+  variant3: もう、動いてもいいでしょう。 しかし、この道をぬけるまでは ゆだんできないですよ。 /
+E It should be safe to move now. But stay sharp until we're off this path. /
+  variant2: stay sharp => we must be careful; off this path. => through.
+  variant3: But stay sharp => However, we must remain alert; we're off => we have passed
+M023_01B M023 dialogue
+J また、あの声だ。 さっきよりも近くに聞こえる......... /
+  variant2: また、あの声だ。 => また、あの声よ。
+  variant3: また、あの声だ。 => また、あの声です。
+  variant4: また、あの声だ。 => また、あの声じゃ。
+E That cry again. It sounds closer than before... /
+  variant2: That cry => There's that sound
+  variant3: cry again. => is the same cry.
+M023_01C M023 dialogue
+J どうやら、おれたちの目指す 宮殿の方から聞こえてくるようだ。 /
+  variant2: どうやら、私たちの目指す 宮殿の方から聞こえてくるようよ。 /
+  variant3: どうやら、私たちの目指す 宮殿の方から聞こえてくるようです。 /
+  variant4: どうやら、わしたちの目指す 宮殿の方から聞こえてくるようじゃ。 /
+E Sounds like it's coming from the palace we're headed for. /
+  variant2: It seems to be coming from our destination, the palace. /
+  variant3: It appears to originate from the palace we are approaching. /
+M023_01D M023 dialogue
+J ガケの上の岩がくずれてくるぞ! 早くさけるんだ! /
+  variant2: ガケの上の岩がくずれてくるわ! 早くさけるのよ! /
+  variant3: ガケの上の岩がくずれてきます! 早くさけるんです! /
+  variant4: 早くさけるんだ! => 早くさけるんじゃ!
+E Rocks are falling from the cliff! Get out of the way! /
+  variant2: Get out of the way! => Dodge them, quickly!
+  variant3: Get out of the way! => Avoid them immediately!

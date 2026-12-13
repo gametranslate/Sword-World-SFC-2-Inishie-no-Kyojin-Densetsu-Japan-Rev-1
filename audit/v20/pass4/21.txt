@@ -1,0 +1,356 @@
+M07B_006 M07B dialogue
+You're in a hurry too? I need to get into Zain myself. I've got goods to sell. So, here's a proposal... /
+M07B_007 M07B dialogue
+There's a back road into Zain, a little south of the Freeman's Road. / We should be able to enter that way. That's the route I'm planning to take. / How about it? Want to come along? /
+M07B_008 M07B dialogue
+That's the spirit. Let's make this work, partner. /
+M07B_009 M07B dialogue
+Come on. It's not like you're a knight. Don't be so stiff. /
+M07B_00A M07B dialogue
+Look, it's not as if I enjoy sneaking across borders. / The goods I'm carrying are medicinal herbs that treat the disease. / I'm going to sell them cheap to the people of Zain. / I'm going there to help people, you know. /
+M07B_00B M07B dialogue
+Well, Mr. Upright? Still refusing after hearing that? /
+M07B_00C M07B dialogue
+Tch. Suit yourself. /
+M07B_00D M07B dialogue
+Perfect. If we go through there, we won't have to follow this winding path. /
+M07B_00E M07B dialogue
+Hey, this is bad! I'm sure there's a small village ahead. / If that thing keeps going, it'll be a disaster! /
+M07B_00F M07B dialogue
+Whew. Thought I was a goner. Now, let's hurry to Zain. /
+M07B_010 M07B dialogue
+Whoa, whoa... Are you serious? /
+M07B_011 M07B dialogue
+Right, Zain's just beyond here. / I'll go sell my wares now. Thanks for everything, [c19:00]. /
+M07B_012 M07B dialogue
+See you. Maybe our paths will cross again. /
+M07B_013 M07B dialogue
+Judging by the golem's speed, we should be all right. But can we really find this password? /
+M07B_014 M07B dialogue
+So it worked... /
+M07B_015 M07B dialogue
+All that trouble, and not a single Gamel of profit. / ...Oh well. Time to sell my goods. Thanks for the help, [c19:00]. /
+M07B_016 M07B dialogue
+Palmar? The Palmar who built the Freeman's Road!? /
+M07B_017 M07B dialogue
+Hey, this is bad. There's a small village west of here! /
+M07B_018 M07B dialogue
+Yeah. There should be a path leading north from where that golem was. /
+M07B_019 M07B dialogue
+That golem probably did it. /
+M07C_000 M07C dialogue
+Will you accompany me to Palmar? /
+M07C_001 M07C dialogue
+Thank you. I'm glad to have your company. /
+M07C_002 M07C dialogue
+I see... That's a shame. /
+M07C_004 M07C dialogue
+You're adventurers, aren't you? My name is Parmia. I'm on my way back to Palmar's village. /
+M07C_005 M07C dialogue
+Yes. I'm from Palmar's village... /
+M07C_00B M07C dialogue
+[c19:00], if you wouldn't mind, could I travel with you as far as Palmar? /
+M07C_012 M07C dialogue
+Yes. The villagers of Palmar built that road several decades ago, didn't they? I don't know why, but it should end partway... /
+M07C_013 M07C dialogue
+How could they do such a thing...? /
+M07C_018 M07C dialogue
+Whatever the case, I want to help Earthcleaver somehow. What do you think, [c19:00]? /
+M07C_019 M07C dialogue
+Please wait. I want to return to Palmar as soon as possible. / If you're going to Dudent, I'll have to part with you here... /
+M07C_01A M07C dialogue
+I'm sorry, but this is where we part. I'll be waiting in Palmar's village. /
+M07C_01B M07C dialogue
+Let's hurry to Palmar's village. /
+M07C_01E M07C dialogue
+The freemen's tomb. I've heard of it. / There's a place where Palmar, who died before fulfilling his dream, was buried alongside his companions. But why have they become undead...? /
+M07C_020 M07C dialogue
+Palmar the freeman! I'm Parmia, from Palmar's village. /
+M07C_021 M07C dialogue
+Yes, the village where your descendants live. / We live in a village that bears your name, and we're still proud of what you accomplished... /
+M07C_026 M07C dialogue
+Then let's go to the Village Elder's house and greet him. /
+M07C_027 M07C dialogue
+It's been a while, everyone. You've finally arrived. /
+M07C_028 M07C dialogue
+Yes, well... You wanted to speak to the Village Elder, didn't you? I'll show you the way. Please follow me. /
+M07C_029 M07C dialogue
+The Elder should be in the back room. Let's greet him first. /
+M07C_02A M07C dialogue
+I'm home. /
+M07C_02B M07C dialogue
+...It's true that we love peace. / But the road our ancestors built enabled Romarl to invade Dudent, the land of giants. /
+M07C_02C M07C dialogue
+Please help us. If this continues, the villagers will be forced to live in hardship. /
+M07C_02D M07C dialogue
+...How awful! What happened? /
+M07C_02E M07C dialogue
+What on earth happened!? /
+M07C_02F M07C dialogue
+Where did they go!? /
+M07C_030 M07C dialogue
+Elder! /
+M07C_031 M07C dialogue
+Please, hold on! /
+M07C_032 M07C dialogue
+It seems the giants attacked my village... /
+M07C_033 M07C dialogue
+I had no idea they hated us so much... Was what the freemen accomplished really so terrible? /
+M07C_034 M07C dialogue
+We have to rescue the villagers too. Let's hurry to Dudent! /
+M07C_038 M07C dialogue
+Wait a moment. Shouldn't we hear what Fanz has to say? /
+M07C_039 M07C dialogue
+With the villagers in tow, they can't be moving very quickly. Let's at least hear him out. /
+M07C_03A M07C dialogue
+We've decided to listen after all. /
+M07C_03F M07C dialogue
+[c19:00]! /
+M07C_040 M07C dialogue
+So many villagers were killed... /
+M07C_042 M07C dialogue
+It's over, isn't it? This time, truly... /
+M07C_047 M07C dialogue
+[c19:00], I don't know how to thank you and the others... /
+M07C_048 M07C dialogue
+The road my people built brought sorrow to the people of Dudent... /
+M07C_04A M07C dialogue
+[c19:00], thank you so much... /
+M07C_04B M07C dialogue
+I see... I intend to stay until the village is fully restored. / Take care of yourselves, [c19:00]... /
+M07D_000 M07D dialogue
+Hey. Looking for traveling companions? If you need a fighter, I'll join you. /
+M07D_001 M07D dialogue
+Name's Bart. Good to be working with you. /
+M07D_002 M07D dialogue
+I see... Come talk to me if you change your mind. /
+M07D_003 M07D dialogue
+If I joined, your party would be too large. /
+M07E_000 M07E dialogue
+My name is Rizan. I'm traveling to further my study of magic. / Would you consider letting me join you? /
+M07E_001 M07E dialogue
+Thank you. I'm glad to join you. /
+M07E_002 M07E dialogue
+I see. If you need a sorcerer, come speak to me again. /
+M07E_004 M07E dialogue
+A Thing is hiding among the guests? / But however human a Thing appears, Sense Aura should always reveal a difference. /
+M07F_000 M07F dialogue
+My name is Shiralm. I'm an elven shaman. May I join you? /
+M07F_001 M07F dialogue
+Thank you. Then I shall accompany you. /
+M07F_002 M07F dialogue
+...Well, I suppose it can't be helped. /
+M07F_003 M07F dialogue
+Isn't your party too large already? /
+M080_000 M080 dialogue
+I'm Plum. I'm pretty confident in my skills as a thief. How about taking me along? /
+M080_001 M080 dialogue
+Hooray! Glad to join you! /
+M080_002 M080 dialogue
+Aw, rats... /
+M080_003 M080 dialogue
+Hey, hey! Your party's full already. /
+M081_000 M081 dialogue
+My name is Ramza. I'm a traveling warrior priest in the service of Myrii. / I'm looking for companions to travel with... /
+M081_001 M081 dialogue
+Then let us fight together. /
+M081_002 M081 dialogue
+But I could be useful... /
+M081_003 M081 dialogue
+Your party seems to be full. /
+M082_000 M082 dialogue
+My name is Cynthia. I'm a sorcerer from the Academy of Sages. If you're setting out on an adventure, please let me join you. /
+M083_000 M083 dialogue
+I am Gaius. I travel from place to place spreading the justice of Falis. / I seek companions to join me on my travels... /
+M083_001 M083 dialogue
+You have my thanks. /
+M083_002 M083 dialogue
+I see. Speak to me again if you change your mind. /
+M083_003 M083 dialogue
+Your party appears to have too many members. /
+M084_000 M084 dialogue
+Oh dear, you spotted me. I'm not very good at following people. /
+M084_001 M084 dialogue
+Please don't misunderstand. I'm a proper adventurer. My name is Chit. / Someone hired me to investigate the defective goods being circulated. / You seem to be investigating the same matter, so I was hoping to ask you a few questions. /
+M084_002 M084 dialogue
+Perhaps it's fate that we've met. What do you say to investigating together? / That would allow us to exchange information. /
+M084_003 M084 dialogue
+Have you been to the warehouse district? All the defective goods seem to come from there. I think it's worth investigating. /
+M084_004 M084 dialogue
+That's a shame. I'm sure we'll meet again. Good luck with your investigation. /
+M084_005 M084 dialogue
+Yes, I'm helping with the investigation. /
+M084_006 M084 dialogue
+Surely not... Mine is a very common face, you know. /
+M084_007 M084 dialogue
+And what about you? You don't look like a guild member... /
+M084_008 M084 dialogue
+If you're so confident in your goods, surely you wouldn't mind showing them openly. /
+M084_009 M084 dialogue
+Shall we watch the warehouses at night? It's hard to imagine, but perhaps someone is switching the goods... /
+M084_00A M084 dialogue
+Now things are getting interesting. Let's hope someone comes. /
+M084_00B M084 dialogue
+What are the Carters' Guild's guards doing? Those thieves are entering right through the front. /
+M084_00C M084 dialogue
+Wait. Aren't you curious what the Carters' Guild's guards are doing? / Let's take a look inside their warehouse. /
+M084_00D M084 dialogue
+Let's go to the Carters' Guild and confront its officials! /
+M084_00E M084 dialogue
+For now, going to the Carters' Guild is our first priority. /
+M084_00F M084 dialogue
+That doesn't matter. We must see the Carters' Guild's officials. /
+M084_010 M084 dialogue
+There's no time to waste. Let's catch Gordon together with the Carters' Guild's officials. / That would be the strongest evidence of all. /
+M084_011 M084 dialogue
+Let's hurry to Gordon's mansion. /
+M084_012 M084 dialogue
+I've heard there's a hidden passage in this mansion. /
+M084_013 M084 dialogue
+Well, never mind that. Let's find Laine and Gordon. /
+M084_015 M084 dialogue
+Give up, Gordon. I am Namal Chit, an investigator for the Elemia Quality Improvement Committee. / For violating the committee's regulations, your trading license is revoked! /
+M084_016 M084 dialogue
+I'm sorry I deceived you. I had suspected for some time that Gordon and the Carters' Guild were working together. / However, I had only my suspicions. / I couldn't investigate openly, so I concealed my identity. / Thank you for all your help, [c19:00] and friends. / Now the reputation of Elemia's Artisans' Guild should recover. /
+M085_000 M085 dialogue
+H-help me... The plants... /
+M085_003 M085 dialogue
+That was a mandrake, a plant monster. It's used as an ingredient in various medicines, but... /
+M085_004 M085 dialogue
+Plants suddenly overran my village. / I fled in a panic, but many people are still there. Please, help them. /
+M085_005 M085 dialogue
+The village of Sero. /
+M085_006 M085 dialogue
+Thank you. That's a relief. I'll show you the way. My name is Land. Pleased to meet you. /
+M085_007 M085 dialogue
+Well, that... I have no idea... For now, please just save the villagers. /
+M085_009 M085 dialogue
+...All right. It would be rude to ask for your help without explaining. The truth is... /
+M085_00A M085 dialogue
+What are you doing? Let go! /
+M085_00B M085 dialogue
+That's right. I tried every method I could to produce mandrakes with stronger medicinal properties. / Along the way, I discovered that a special liquid could accelerate their growth. But this was the result. /
+M085_00C M085 dialogue
+One of the improved specimens developed great intelligence. It gathered all the mandrakes I had raised... / and took over the village in no time. /
+M085_00D M085 dialogue
+This happened because I took my research too far. I'm sorry for the trouble I've caused. / Now that their leader is defeated, I can dispose of any remaining mandrakes with chemicals. /
+M085_00E M085 dialogue
+I won't meddle with mandrakes again. But every new medicine can help more people. / For that reason, I will continue researching ordinary medicinal herbs. / If possible, I'll create medicines that don't require harvesting mandrakes at all. / That should prevent anything like this from happening again... Here are some medicinal herbs as thanks. /
+M085_00F M085 dialogue
+Don't worry. These were made from ordinary medicinal herbs. /
+M086_000 M086 dialogue
+In the woods? There should be a woodcutters' settlement nearby. This is bad. I hope the giant hasn't attacked it... /
+M086_001 M086 dialogue
+Hey! Isn't that Arvel? /
+M086_002 M086 dialogue
+Yes, but... What do you want with them? /
+M086_003 M086 dialogue
+Illegal entry? There must be some mistake. These people are my friends. I, Talva, vouch for them. /
+M086_004 M086 dialogue
+There, that should settle it. I'd like to speak with them. /
+M086_005 M086 dialogue
+What happened, Arvel? /
+M086_006 M086 dialogue
+Likewise. But Arvel, is it true you entered the country illegally? /
+M086_007 M086 dialogue
+I see... Well, I'm sure you had your reasons. With a knight like me to vouch for you, you shouldn't face punishment. /
+M086_008 M086 dialogue
+It's all right. It will be at least another month before Zain's blockade is lifted. / If your journey is urgent, it's understandable that you'd want to sneak in. /
+M086_009 M086 dialogue
+I know how you feel, Arvel. You must want to restore your lost honor as soon as possible. /
+M086_00A M086 dialogue
+I see. I'd appreciate that. You see, Arvel... / I came here today hoping to enlist some adventurers to help with my current mission. /
+M086_00B M086 dialogue
+That's right. Recently, a giant has appeared near town and attacked people. / A suspicious man was reportedly giving it orders. My mission... / is to find and slay that giant. /
+M086_00C M086 dialogue
+South of Zain lies the Dudent Peninsula, home to many giants. / It's known as the Kingdom of Giants. That's probably where this one came from. / But we don't know why. Discovering the truth is also part of my mission. /
+M086_00D M086 dialogue
+There's one other thing that worries me. /
+M086_00E M086 dialogue
+The giant began appearing at almost exactly the same time the plague broke out in town. / It may be a coincidence, but perhaps the giant and the plague are connected... /
+M086_00F M086 dialogue
+I don't know about that... What do you say, [c19:00] and friends? Will you accept? Naturally, there will be a reward. / I could also arrange for you to leave town a little sooner... /
+M086_010 M086 dialogue
+Thank you. I'm counting on you. First, let's ask around to see whether anyone has spotted the giant recently. /
+M086_011 M086 dialogue
+Has anyone been attacked lately? / Apparently, tracks believed to belong to a giant were seen nearby. /
+M086_012 M086 dialogue
+A giant was reportedly seen nearby. Do you know anything about it? /
+M086_013 M086 dialogue
+Tracks thought to belong to a giant were found nearby. Do you know anything about them? /
+M086_014 M086 dialogue
+We can't do that. It's our duty to slay the giant. /
+M086_015 M086 dialogue
+This must be the one attacking the people of Zain! /
+M086_016 M086 dialogue
+We've come to slay the giant that has been attacking the people of Zain. / What is your connection to it? /
+M086_017 M086 dialogue
+You used that power to spread the plague in Zain! /
+M086_018 M086 dialogue
+He may have been using some kind of magic. Let's search him. /
+M086_019 M086 dialogue
+Let me see. This is... /
+M086_01A M086 dialogue
+Yes. This is Count Larnos's crest. /
+M086_01B M086 dialogue
+That's right. Count Larnos is a noble of Zain. But why would this man have such a thing...? /
+M086_01C M086 dialogue
+...I don't know. In any case, the giant is dead. Let's return to Zain. /
+M086_01D M086 dialogue
+Thank you for your help. Thanks to you, we defeated the man and the giant. Here is the reward I promised. /
+M086_01E M086 dialogue
+But... the ring he carried belonged to Count Larnos, a noble of Zain. / What could connect the man who brought the plague to this town with Count Larnos...? /
+M086_01F M086 dialogue
+Zain is on the brink of civil war. / Count Larnos descends from the former royal family. He may be plotting rebellion against Zain's current rulers. / A plague would throw the city into chaos and create an opening. And with Zain sealed off, foreign powers couldn't intervene. /
+M086_020 M086 dialogue
+In any case, I'll return to the knights' guardhouse. / Once I've reported the giant's defeat, I intend to investigate Count Larnos. / What will you do? If you're leaving Zain, I'll make the arrangements... /
+M086_021 M086 dialogue
+I see. I'll return to the guardhouse, then. I'll have everything arranged by tomorrow. Please wait at the Fleeting Dream Inn. /
+M086_022 M086 dialogue
+I'd appreciate that. But are you sure? /
+M086_023 M086 dialogue
+Thank you. I'll ask you to help a little longer, then. /
+M086_024 M086 dialogue
+No. We'd better gather more evidence first. / If the count is planning a rebellion, he must be making preparations. Let's start by looking for those. /
+M086_028 M086 dialogue
+A knight? That's odd. A knight's arms and armor should all be provided by His Majesty... /
+M086_029 M086 dialogue
+...With a slightly hoarse voice? /
+M086_02A M086 dialogue
+More or less. That was probably a knight named Sigurd. /
+M086_02C M086 dialogue
+Something bothers me. Shall we follow him? /
+M086_02F M086 dialogue
+Overthrow the royal family!? So Sigurd really was buying weapons to prepare for a rebellion. /
+M086_030 M086 dialogue
+No. We don't have enough evidence yet. Besides, he hinted that someone else was behind it. /
+M086_032 M086 dialogue
+I am Talva, a knight of Zain. I've heard every word of your scheme. /
+M086_035 M086 dialogue
+Yes. For now, let's lock this man up at the guardhouse. /
+M086_036 M086 dialogue
+A little more investigation should bring us to the heart of this affair. Arvel, [c19:00], help me just a little longer. /
+M086_037 M086 dialogue
+I'm returning to the guardhouse. I must report our progress. / I'll see you tomorrow morning. Wait for me at the Fleeting Dream Inn. /
+M086_038 M086 dialogue
+You're plotting something, aren't you? /
+M086_039 M086 dialogue
+At the house on the edge of town, we seized a stockpile of weapons and captured several men. / They were discussing plans for a rebellion. You're plotting to plunge Zain into civil war! /
+M086_03A M086 dialogue
+We've seized the weapons you ordered stockpiled. / We've also captured Sigurd, who was plotting rebellion under your command. / You can't talk your way out of this, Larnos! /
+M086_03B M086 dialogue
+It was dangerous, but we managed to expose the conspiracy. Arvel, [c19:00], we owe it to you. / This is a small token of my gratitude. Please accept it. /
+M086_03C M086 dialogue
+Arvel. Take this for the journey ahead. Put it to good use. /
+M086_03D M086 dialogue
+A spell? Can magic really do that? /
+M086_041 M086 dialogue
+[c19:00]! And Arvel! It's been a long time. Have you completed your mission? /
+M086_043 M086 dialogue
+I see... / But Arvel, even if you don't bring it back, won't war break out anyway? /
+M086_044 M086 dialogue
+...I understand. If that's your decision, Arvel, it's not my place to interfere. / May the gods watch over the path you choose. /
+M087_000 M087 dialogue
+Something seemed wrong, so I came to look. Now I see what happened. I'm sorry for the trouble. Isn't Abby with you? /
+M087_001 M087 dialogue
+Ah! Could the wolves have...!? /

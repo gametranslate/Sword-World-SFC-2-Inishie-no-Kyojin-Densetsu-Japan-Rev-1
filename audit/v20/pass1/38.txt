@@ -1,0 +1,372 @@
+M112_006 M112 dialogue
+J ええっ? そんなはずは...... エレミアの職人ギルドに限って、 そんなことはありえません。 / あなたこそ、 ギルドにうらみでもあるんですか? /
+E What? Impossible... Nothing like that could happen with Elemia's Artisans' Guild. / Do you have some grudge against us? /
+M112_007 M112 dialogue
+J は、はい。 すぐにおとどけします。 /
+E Y-yes. We'll deliver it immediately. /
+M112_008 M112 dialogue
+J ああ、あなたがたですか。 不良品なんか 作っているはずはありません。 ほんとうです。 /
+E Oh, it's you. We would never make defective goods. Really. /
+M112_009 M112 dialogue
+J 皮細工ギルドから来たんですね。 どうにかしてくださいよ。 / 不良品なんか 作っているはずはありません。 ほんとうです。 /
+E You're here from the Leatherworkers' Guild? Please do something. / We would never make defective goods. It's true. /
+M112_00A M112 dialogue
+J 鍛冶ギルドから来たんですね。 どうにかしてくださいよ。 / 不良品なんか 作っているはずはありません。 ほんとうです。 /
+E You're here from the Smiths' Guild? Please do something. / We would never make defective goods. It's true. /
+M112_00B M112 dialogue
+J 何かご用でしょうか? /
+E How may I help you? /
+M112_00C M112 dialogue
+J なんと失礼な。 うちではそのようなことは、 決してありません。 / 鍛冶ギルドや皮細工ギルドが、 手をぬいているのでしょう。 /
+E How insulting. Nothing of the sort happens here. / The Smiths' Guild and Leatherworkers' Guild must be cutting corners. /
+M112_00D M112 dialogue
+J 馬車ギルドのひょうばんは上々です。 妙なウワサをふりまかないでください。 /
+E The Carters' Guild has an excellent reputation. Please don't spread strange rumors. /
+M112_00E M112 dialogue
+J きょかもないのに、 勝手に奥へ入らないでください。 /
+E You may not enter the back without permission. /
+M112_00F M112 dialogue
+J ありがとうございました。 これでエレミアの職人ギルドも あんたいですよ。 /
+E Thank you very much. Elemia's Artisans' Guild is secure once more. /
+M113_000 M113 dialogue
+J 待ってくれ。 /
+E Wait a moment. /
+M113_001 M113 dialogue
+J 私は鍛冶ギルドの幹部、クリンだ。 あんたたち、冒険者だろう? 聞いてほしい話があるんだが。 /
+E I'm Krin, an official of the Smiths' Guild. You're adventurers, aren't you? I'd like you to hear me out. /
+M113_002 M113 dialogue
+J そうなんだ。じつは最近、 あの手の話をよく聞くんだ。 なんでも皮細工ギルドでも、 にたようなウワサがたっているらしい。 / 我々は自分の仕事に 自信とほこりを持っているが、 このままでは信用を失ってしまう。 / しかも近いうちに、 エレミアの品質向上委員会の 手入れがあるかもしれないという話だ。 / どうなっているのか、 調べてみてくれないか? /
+E That's right. We've heard many complaints like that recently. Apparently similar rumors are circulating about the Leatherworkers' Guild. / We're confident in our work and proud of it, but at this rate, we'll lose everyone's trust. / What's more, Elemia's Quality Improvement Committee may inspect us soon. / Could you investigate what's happening? /
+M113_003 M113 dialogue
+J そうか。 すまないが、今の話は 聞かなかったことにしてくれ。 /
+E I see. Then please forget you heard any of this. /
+M113_004 M113 dialogue
+J 何かわかったら知らせに来てくれ。 皮細工ギルドでも話を聞けるよう、 手配しておくから。 /
+E Let me know if you learn anything. I'll arrange for you to ask questions at the Leatherworkers' Guild too. /
+M113_005 M113 dialogue
+J 妙なウワサがたったおかげで、 馬車ギルドの品物のほうが 売れ始めている。 / うちのほうが質は確かなのに...... このままでは客をみんな、 持っていかれてしまうよ。 /
+E Thanks to these rumors, more people are buying from the Carters' Guild. / Our quality is better... At this rate, they'll take all our customers. /
+M113_006 M113 dialogue
+J そう言えば、苦情を言われた品物は どれも、倉庫から直接商人に おろしたものばかりだな。 倉庫でふてぎわがあったんだろうか? /
+E Come to think of it, all the complaints concern goods sent straight from the warehouse to merchants. Did something go wrong there? /
+M113_007 M113 dialogue
+J 私は鍛冶ギルドの幹部、クリンだ。 皮細工ギルドから 依頼を受けたそうだな。 / うちでもほとほと弱ってるんだ。 きっと誰かのいやがらせにちがいない。 犯人を見つけ出してくれ。 /
+E I'm Krin, an official of the Smiths' Guild. I hear the Leatherworkers' Guild hired you. / We're at our wits' end too. Someone must be sabotaging us. Please find the culprit. /
+M113_008 M113 dialogue
+J 不良品と言われた品物はすべて、 海辺の倉庫街から直接、 商人のほうにおろしたものだ。 /
+E All the goods reported as defective were delivered directly to merchants from the waterfront warehouses. /
+M113_009 M113 dialogue
+J おや? 仲間がふえているようだな。 /
+E Oh? It seems you've gained a companion. /
+M113_00A M113 dialogue
+J そりゃどうも。 ......ん? あんたの顔、 どこかで見たような気がするんだが。 /
+E Thank you. ...Hmm? I feel as though I've seen your face somewhere. /
+M113_00B M113 dialogue
+J 気のせいだろう。 調査のほう、よろしく頼んだぞ。 /
+E Probably my imagination. I'm counting on your investigation. /
+M113_00C M113 dialogue
+J う〜ん。どう考えても、 倉庫で何か起こっているとしか 考えられないんだが。 /
+E Hmm. The more I think about it, the more certain I am something is happening at the warehouses. /
+M113_00D M113 dialogue
+J そうかもしれない。 でも誰が......まあいい、 一晩うちの倉庫にかくれて、 様子を見てきてくれないか? /
+E Perhaps. But who...? Never mind. Could you hide in our warehouse overnight and watch what happens? /
+M113_00E M113 dialogue
+J 今夜の見張り当番は、 馬車ギルドのはずだ。 何かあったら、 協力してもらうように。 /
+E The Carters' Guild should be on guard tonight. Ask for their help if anything happens. /
+M113_00F M113 dialogue
+J 馬車ギルドは権力者のゴードンと 手を組んで、馬車道具の売り上げを 1人じめする気だったらしい。 / ゴードンの考えでは、 近いうちに戦争が起こって、 じゅようが高まるとふんでたんだな。 / 馬車ギルドの中には、 事件にかんよしていない職人もいたよ。 / そういった連中は、 それぞれの専門ギルドへ 登録しなおすことになった。 / 職人としての本分をわすれて、 私利私欲に走った 上層部のあやまちだな。 私たちも気をつけることにするよ。 / ほんとうに世話になった。 少ないが、謝礼を受け取ってくれ。 /
+E Apparently, the Carters' Guild joined forces with the influential Gordon to monopolize the wagon equipment trade. / Gordon expected a war soon, which would drive up demand. / Some craftspeople in the Carters' Guild had nothing to do with the scheme. / They'll now register with the guilds for their respective trades. / The leaders forgot their duties as craftspeople and chased personal gain. We must be careful ourselves. / You've been a tremendous help. This isn't much, but please accept it as thanks. /
+M113_010 M113 dialogue
+J これからも仕事にはげむことにしよう。 安くて良い品を 使ってもらえるようにな。 /
+E We'll keep working hard to provide good products at affordable prices. /
+M113_011 M113 dialogue
+J 調査のほう、よろしく頼んだぞ。 /
+E I'm counting on you to investigate. /
+M114_001 M114 dialogue
+J 私は皮細工ギルドの幹部、カザクだ。 あんたたち、冒険者だろう? 聞いてほしい話があるんだが。 /
+E I'm Kazak, an official of the Leatherworkers' Guild. You're adventurers, aren't you? I'd like you to hear me out. /
+M114_002 M114 dialogue
+J そうなんだ。じつは最近、 あの手の話をよく聞くんだ。 なんでも鍛冶ギルドでも、 にたようなウワサがたっているらしい。 / 我々は自分の仕事に 自信とほこりを持っているが、 このままでは信用を失ってしまう。 / しかも近いうちに、 エレミアの品質向上委員会の 手入れがあるかもしれないという話だ。 / どうなっているのか、 調べてみてくれないか? /
+E That's right. We've heard many complaints like that recently. Apparently similar rumors are circulating about the Smiths' Guild. / We're confident in our work and proud of it, but at this rate, we'll lose everyone's trust. / What's more, Elemia's Quality Improvement Committee may inspect us soon. / Could you investigate what's happening? /
+M114_004 M114 dialogue
+J 何かわかったら知らせに来てくれ。 鍛冶ギルドでも話を聞けるよう、 手配しておくから。 /
+E Let me know if you learn anything. I'll arrange for you to ask questions at the Smiths' Guild too. /
+M114_007 M114 dialogue
+J 私は皮細工ギルドの幹部、カザクだ。 鍛冶ギルドから 依頼を受けたそうだな。 / うちでもほとほと弱ってるんだ。 きっと誰かのいやがらせにちがいない。 犯人を見つけ出してくれ。 /
+E I'm Kazak, an official of the Leatherworkers' Guild. I hear the Smiths' Guild hired you. / We're at our wits' end too. Someone must be sabotaging us. Please find the culprit. /
+M115_000 M115 dialogue
+J うちと皮細工ギルドの共通点と言えば、 馬車道具の一部を あつかっていることかな。 / 鍛冶ギルドは車輪、 皮細工ギルドは手綱、 っていうふうにね。 /
+E What we have in common with the Leatherworkers' Guild is that we both make parts for wagons. / The Smiths' Guild makes wheels, and the Leatherworkers' Guild makes reins, for example. /
+M115_001 M115 dialogue
+J うちと鍛冶ギルドの共通点と言えば、 馬車道具の一部を あつかっていることかな。 / 鍛冶ギルドは車輪、 皮細工ギルドは手綱、 っていうふうにね。 /
+E What we have in common with the Smiths' Guild is that we both make parts for wagons. / The Smiths' Guild makes wheels, and the Leatherworkers' Guild makes reins, for example. /
+M115_002 M115 dialogue
+J あらゆる馬車道具をあつかっている、 馬車ギルドなんてのもあるよ。 / でもあそこの品物に 不良品が見つかったというウワサは、 聞いたことがないな。 /
+E There's also the Carters' Guild, which handles all kinds of wagon equipment. / But I've never heard of defective goods turning up there. /
+M115_003 M115 dialogue
+J 馬車ギルドなんかよりは、 うちのほうが 専門職人ばかりだからね。 / 質はよっぽどいいって ひょうばんだけどな。 /
+E Unlike the Carters' Guild, we employ only specialists in our craft. / Our goods are known for being far better quality. /
+M115_004 M115 dialogue
+J おれたち職人は、 人をこまらせるような品物は ぜったい作らんよ。ちかってもいい。 /
+E We craftspeople would never make goods that cause trouble for people. I'd swear to it. /
+M115_005 M115 dialogue
+J 鍛冶ギルドが自信をもって 作った商品が、 この箱におさめられているんだ。 /
+E This crate holds goods the Smiths' Guild is proud to have made. /
+M115_006 M115 dialogue
+J 商品の入った箱なら、 こうしてちゃんと見張ってるよ。 夜だってだいじょうぶ。 / 鍛冶、皮細工、馬車ギルドが 交代で見張りに立ってるからな。 /
+E We keep a proper watch on the crates. They're safe at night too. / The Smiths', Leatherworkers', and Carters' Guilds take turns guarding them. /
+M115_007 M115 dialogue
+J ギルドの職人は誰も、 ほこりを持って仕事をしてるんだ。 自分の名誉にかけて、 不良品を作るようなマネはしないよ。 /
+E Every craftsperson in the guild takes pride in their work. Their honor wouldn't allow them to make defective goods. /
+M115_008 M115 dialogue
+J 倉庫の夜の見張りは、 鍛冶、皮細工、馬車の3つのギルドが 毎日交代でおこなっている。 / 怪しい人物がいたら、 すぐにわかると思うんだが。 /
+E The Smiths', Leatherworkers', and Carters' Guilds take turns guarding the warehouses each night. / I would think we'd notice anyone suspicious. /
+M115_009 M115 dialogue
+J この中には、 大事な商品がおさめてあるんだ。 部外者に見せられるもんか。 /
+E These hold valuable goods. We can't show them to outsiders. /
+M115_00A M115 dialogue
+J ......ふん。うちの商品は、 鍛冶ギルドや皮細工ギルドのような、 安っぽいものじゃないんだよ。 /
+E ...Hmph. Our products aren't cheap rubbish like those of the Smiths' and Leatherworkers' Guilds. /
+M115_00B M115 dialogue
+J 倉庫を見張ってくれることに なったそうだな。 / このままここで、 夜になるのを待ってほしいんだが。 用意はいいかい? /
+E I hear you'll be watching the warehouse. / I'd like you to wait here until nightfall. Are you ready? /
+M115_00C M115 dialogue
+J このままここで、 夜になるのを待ってほしいんだが。 用意はいいかい? /
+E I'd like you to wait here until nightfall. Are you ready? /
+M115_00D M115 dialogue
+J じゃあ、おれは帰るよ。 外から鍵をかけておくからな。 よろしく頼んだよ。 /
+E I'll go home, then. I'll lock the door from outside. I'm counting on you. /
+M115_00E M115 dialogue
+J 何だ? 誰だ、きさまらっ! /
+E What? Who are you!? /
+M115_00F M115 dialogue
+J ......おれは悪くないぞ。すべて、 幹部のライーネがたくらんだんだ。 /
+E ...It's not my fault. Laine, one of the officials, planned it all. /
+M115_010 M115 dialogue
+J 奴なら今ごろ、ここにいる男の...... /
+E He should be with this man's... /
+M115_011 M115 dialogue
+J 幹部のライーネなら、 ゴードンのやしきにいるよ。 /
+E Laine, the official, is at Gordon's mansion. /
+M115_012 M115 dialogue
+J あわわ、人殺し...... /
+E Aah! Murder...! /
+M115_013 M115 dialogue
+J こいつはエレミアの 大商人ゴードンの部下だ。 / 馬車ギルドはゴードンと きょうぼうして、 馬車道具の売り上げを 1人じめしようとしてたんだ。 / 幹部のライーネなら、 ゴードンのやしきにいるよ。 /
+E This fellow works for Gordon, the wealthy merchant of Elemia. / The Carters' Guild was conspiring with Gordon to monopolize the wagon equipment trade. / Laine, the official, is at Gordon's mansion. /
+M115_014 M115 dialogue
+J これからもがんばって いい品物を作るよ。 /
+E I'll keep working hard to make good products. /
+M115_015 M115 dialogue
+J さあ、仕事に精を出すとするか。 信用を取りもどさなくっちゃね。 /
+E Time to get back to work. We have to regain people's trust. /
+M115_016 M115 dialogue
+J 部外者は近づくんじゃない。 /
+E No outsiders. Stay away. /
+M116_000 M116 dialogue
+J 馬車ギルドに関係のない奴は、 近づくんじゃない。 /
+E If you've no business with the Carters' Guild, stay away. /
+M116_001 M116 dialogue
+J うるさい! おれは頼まれて ここを見張ってるんだ。 つべこべ言われるすじあいはねえ。 /
+E Shut up! I was hired to guard this place. You've no right to tell me what to do. /
+M117_000 M117 dialogue
+J おい、誰かいるぞ! /
+E Hey, someone's here! /
+M117_001 M117 dialogue
+J 話がちがうじゃないか! /
+E This wasn't part of the deal! /
+M117_002 M117 dialogue
+J シーフ技能を持つ者がいないと、 盗賊ギルドに入れることはできねぇな。 さっさと帰んな。 / 冒険者の店でシーフ技能を 上げてもらうか、シーフ技能を持った 奴をパーティに入れることだな。 /
+E You can't enter the Thieves' Guild without someone who has the Thief skill. Go on, leave. / Raise your Thief skill at an adventurers' tavern, or recruit someone who has it. /
+M117_003 M117 dialogue
+J よう相棒、調子はどうだい? /
+E Hey, partner. How's it going? /
+M118_000 M118 dialogue
+J 命は助けてくれよ。 おれはエレミアの 大商人ゴードンの部下なんだ。 / うちの主人は 馬車ギルドときょうぼうして、 馬車道具の売り上げを 1人じめしようとしてた。 / おれはただの使い走りだよ。 /
+E Spare my life! I work for Gordon, Elemia's wealthy merchant. / My master conspired with the Carters' Guild to monopolize the wagon equipment trade. / I'm just an errand boy. /
+M118_001 M118 dialogue
+J やしきに行くんなら、 げんかんから入って 左手奥の扉へ進めばいいよ。 / その部屋の先にある通路から、 かくし通路がのびているんだ。 /
+E If you're going to the mansion, enter through the front and take the door at the back left. / A hidden passage branches off the corridor beyond that room. /
+M119_000 M119 dialogue
+J ......いよいよ品質向上委員会が、 鍛冶ギルドと皮細工ギルドの倉庫を 調べることになったぞ。 /
+E ...At last, the Quality Improvement Committee is going to inspect the Smiths' and Leatherworkers' warehouses. /
+M119_001 M119 dialogue
+J うむ。不良品が見つかれば、 2つのギルドが信用を取りもどすまで、 かなりの時間がかかるだろう。 /
+E Yes. Once they find the defective goods, those two guilds will need a long time to regain their reputation. /
+M119_002 M119 dialogue
+J これで戦争でも起きてくれれば、 わしらはますますもうかるのにのう。 /
+E Now if only a war broke out, we'd make even more money. /
+M119_003 M119 dialogue
+J ええい、やってしまえ! /
+E Enough! Get them! /
+M119_004 M119 dialogue
+J ああ、 我が野望もこれまでか...... /
+E Ah... So this is the end of my ambitions... /
+M11A_000 M11A dialogue
+J それはありがたい。 倉庫のほうも、今夜のうちにまた、 やとった盗賊どもが 品物を入れかえているはず。 /
+E Excellent. The thieves we hired should be switching the warehouse goods again tonight. /
+M11A_001 M11A dialogue
+J いやはや、ありがとうございます。 これからもうちの品物は、 すべてゴードンさんにお流ししますよ。 /
+E Thank you very much. We'll keep sending all our goods through you, Gordon. /
+M11A_002 M11A dialogue
+J はははは...... /
+E Hahahaha... /
+M11A_003 M11A dialogue
+J 何だ、おまえたち! /
+E Who are you!? /
+M11A_004 M11A dialogue
+J なんてことだ...... /
+E How could this happen...? /
+M11B_000 M11B dialogue
+J ザインじゃ疫病がはやっていて、 国境が封鎖されてるらしいぜ。 /
+E Apparently there's a plague in Zain, and its borders are closed. /
+M11C_000 M11C dialogue
+J ザインに行く道の途中に、 セロの村っていう、 薬草の産地があるらしいよ。 行ってみたらどうだい? /
+E There's a village called Sero on the way to Zain where they grow medicinal herbs. Why not visit? /
+M11C_001 M11C dialogue
+J セロの村に行ったんじゃないのか? /
+E Didn't you go to Sero? /
+M11D_000 M11D dialogue
+J この先のザインは疫病がはやっていて、 国境の手前で封鎖されているんだ。 今から行ってもムダになるだけだ。 /
+E There's a plague in Zain, and the road is blocked just before the border. Going there now would be a waste of time. /
+M11D_001 M11D dialogue
+J まあ、気をつけて行ってくれ。 /
+E Well, take care on your way. /
+M11D_002 M11D dialogue
+J あれ? ザインに行ったんじゃないのか? /
+E Huh? Didn't you go to Zain? /
+M11E_000 M11E dialogue
+J ありがとうございます。 おかげで命びろいをしました。 /
+E Thank you. You saved my life. /
+M11E_001 M11E dialogue
+J いや、それが...... 私にも、何が何だか...... /
+E Well, that's... I don't really understand either... /
+M11F_000 M11F dialogue
+J 生きた心地がしませんでした。 助けてくれてありがとうございます。 /
+E I thought I was going to die. Thank you for saving me. /
+M11F_001 M11F dialogue
+J でも、それは...... /
+E But that's... /
+M11F_002 M11F dialogue
+J もう行ってしまうのですか? せっかく、おもてなししようと 思ったのに。 /
+E You're leaving already? I was hoping to offer you some hospitality. /
+M120_000 M120 dialogue
+J ありがとう、おじさん! /
+E Thank you, mister! /
+M120_001 M120 dialogue
+J おじさん、 また助けにきてね。 /
+E Come save us again, mister. /
+M121_000 M121 dialogue
+J あんたたち、冒険者か? なら、助けてくれ。 助けてくれたなら いくらでも礼は出すぞ! /
+E You're adventurers? Then help me! I'll pay whatever you want if you save me! /
+M121_001 M121 dialogue
+J そう言えば、 礼金を出すとか言ったかもしれんな。 ほら、礼金だ。 /
+E I suppose I did say something about a reward. Here you are. /
+M121_002 M121 dialogue
+J さすがは冒険者、たいしたもんだ。 /
+E That's adventurers for you. Impressive work. /
+M122_000 M122 dialogue
+J この村は、もう終わりだ! 助けてくれ! /
+E This village is finished! Help me! /
+M122_001 M122 dialogue
+J 誰だい、 この村がもう終わりだなんて 言ったのは? /
+E Who said this village was finished? /
+M123_000 M123 dialogue
+J そこにいるのはランドか? あんたが、変な実験をしたりするから、 村がこうなったんだ! どうしてくれる! /
+E Is that Land? Your strange experiments did this to the village! What are you going to do about it!? /
+M123_002 M123 dialogue
+J 本当に終わったのか? 二度とこんなことが 起こらないようにしてもらいたいな。 /
+E Is it really over? Make sure this never happens again. /
+M124_000 M124 dialogue
+J やめないか。 ランドさんに頼りきりだった おれたちも悪いんだ。 /
+E Stop that. We're at fault too, for relying entirely on Land. /
+M124_001 M124 dialogue
+J いや......それは...... /
+E Well... That's... /
+M124_002 M124 dialogue
+J おれたちが悪いんです。 /
+E It's our fault. /
+M124_003 M124 dialogue
+J それは、ランドさんに...... /
+E You should ask Land about that... /
+M124_004 M124 dialogue
+J たぶん、 ランドさんのやしきだと...... /
+E Probably Land's mansion... /
+M124_005 M124 dialogue
+J あの人は、 マンドレイクの研究をしていたんだ。 だから...... /
+E He was researching mandrakes. So... /
+M124_006 M124 dialogue
+J た、たぶん。 /
+E P-probably. /
+M124_007 M124 dialogue
+J うちの裏口を使って下さい。 そうすれば、ランドさんの家まで 行けると思います。 /
+E Use our back door. You should be able to reach Land's house that way. /
+M124_008 M124 dialogue
+J これからは、 地道に薬草をとってきて 薬をつくっていきます。 /
+E From now on, we'll gather medicinal herbs and make our remedies through honest work. /
+M125_000 M125 dialogue
+J 我々ノ仲間ハ、イママデ人間ニ サンザン苦シメラレテキタ。 / アマツサエ、コノヨウナモノデ、 死ヌタメダケニ生マレテコサセラレル。 今度ハ我々ガ ソノ、オカエシヲスル番ダ! /
+E OUR KIND HAVE SUFFERED TERRIBLY AT HUMAN HANDS. / WORSE, YOU USE THESE THINGS TO BRING US INTO THE WORLD ONLY TO DIE. NOW IT IS OUR TURN TO REPAY YOU! /
+M125_001 M125 dialogue
+J 人間タチニモ同族ガ、 目ノ前デ無抵抗ノママ 死ンデイク苦シミヲ 味アワセルタメダ! /
+E TO MAKE HUMANS KNOW THE AGONY OF WATCHING THEIR OWN KIND DIE HELPLESSLY BEFORE THEIR EYES! /
+M126_000 M126 dialogue
+J ザインで疫病がはやってるのを 知らんのか? ここは、封鎖されてるんだ。 さあ、もどったもどった。 /
+E Don't you know there's a plague in Zain? This road is closed. Turn back. Go on. /
+M126_001 M126 dialogue
+J だめだ、だめだ。 おれたちのいちぞんで 通すことはできん。 おとなしくもどるんだ。 /
+E No, absolutely not. We can't let you through on our own authority. Turn back quietly. /
+M127_000 M127 dialogue
+J おい。街を出てはいかんぞ。 疫病がはやっているので ザインの街は今、 封鎖されているのだ。 /
+E Hey. You may not leave town. Zain is sealed off because of the plague. /
+M127_001 M127 dialogue
+J さあな。 とにかく、今は出てはいかん。 / 神殿の司祭たちも キュアー・ディジーズの呪文で 病人たちをいやしているが、 とても追いつかんのだ。 /
+E Who knows? All that matters is that you can't leave now. / The temple priests are treating the sick with Cure Disease, but they can't keep up. /
+M127_002 M127 dialogue
+J 先日、エレミア方面から 密入国した者がいたという通報が あってな。 /
+E We received a report that someone recently entered illegally from the direction of Elemia. /
+M127_003 M127 dialogue
+J そいつらの人相、風体が 君たちににているのだ。 まさかとは思うが、 いちおう、話を聞かせてもらおうか。 /
+E Their descriptions match yours. I'm sure it's nothing, but we'd like to ask you some questions. /
+M127_004 M127 dialogue
+J 話は詰所で聞こう。 ついてきてくれ。 /
+E We'll talk at the guardhouse. Follow me. /
+M127_005 M127 dialogue
+J さあ。来るんだ。 /
+E Come along. /
+M127_006 M127 dialogue
+J タルヴァ卿。 あなたのお知り合いですか? /
+E Sir Talva. Are these acquaintances of yours? /
+M127_007 M127 dialogue
+J この者たちには、 密入国のうたがいが かかっているのです。 /
+E They are suspected of entering the country illegally. /
+M127_009 M127 dialogue
+J わかりました。 ......では。 /
+E Understood. ...We'll take our leave. /
+M128_000 M128 dialogue
+J そうさなあ。やっぱり、 いつ内乱が起こっても ふしぎはないからかな。 / 武器屋のおやじが、 商売はんじょうだとよろこんでいたよ。 /
+E Well, probably because civil war could break out at any time. / The weapons dealer was delighted that business was booming. /
+M128_001 M128 dialogue
+J いいや。 来てないよ。 /
+E No. He hasn't come. /
+M128_005 M128 dialogue
+J おお、ちょうど頼みたい仕事が あったんだ。 /
+E Ah, I have just the job for you. /
+M128_006 M128 dialogue
+J いや。 病み上がりの旅人を1人 エア湖の近くにあるシアの村まで 送って行ってもらいたいだけだ。 /
+E No. I just need you to escort a traveler recovering from an illness to Sia, a village near Lake Ea. /
+M128_007 M128 dialogue
+J そうか。 じゃあ、仕方がないな。 他の奴に頼むとしよう。 /
+E I see. Can't be helped. I'll ask someone else. /
+M128_008 M128 dialogue
+J 引き受けてくれるのか? じゃあ、 しばらくそこで待っててくれ。 /
+E You'll accept? Then wait here a moment. /
+M128_009 M128 dialogue
+J この若者だ。 /
+E This young man. /
+M128_00A M128 dialogue
+J そろそろ出発しないと、 夜までにシアの村に到着しないぞ。 /
+E If you don't leave soon, you won't reach Sia by nightfall. /
+M128_00B M128 dialogue
+J ほらほら、はやく出発しろ。 /
+E Come on, off you go. /

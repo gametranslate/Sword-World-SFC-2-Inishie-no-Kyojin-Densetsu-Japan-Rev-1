@@ -1,0 +1,2599 @@
+{
+  "method": "Whole-corpus Japanese, placeholder, normalized glossary, control/pixel and duplicate checks with manual adjudication.",
+  "rows": 5881,
+  "japanese": [
+    {
+      "id": "G01ADA9",
+      "excluded": true,
+      "status": "keep",
+      "reason": "Beyond nine-entry bard-name table; accidental pointer."
+    },
+    {
+      "id": "G01B487",
+      "excluded": true,
+      "status": "keep",
+      "reason": "Beyond 41-entry sorcery-name table; accidental pointer."
+    },
+    {
+      "id": "G01B494",
+      "excluded": true,
+      "status": "keep",
+      "reason": "Beyond 29-entry spirit-name table; accidental pointer."
+    },
+    {
+      "id": "G01BAB1",
+      "excluded": true,
+      "status": "keep",
+      "reason": "Beyond 41-entry sorcery-name table; accidental pointer."
+    },
+    {
+      "id": "G01BC8D",
+      "excluded": true,
+      "status": "keep",
+      "reason": "Beyond 26-entry divine-name table; accidental pointer."
+    },
+    {
+      "id": "G01DBDE",
+      "excluded": true,
+      "status": "keep",
+      "reason": "Starts one byte before equipment text; correct entry is G01DBDF."
+    },
+    {
+      "id": "U019A13",
+      "excluded": true,
+      "status": "keep",
+      "reason": "SJIS false positive inside glyph record G019A11."
+    },
+    {
+      "id": "U01B764",
+      "excluded": true,
+      "status": "keep",
+      "reason": "SJIS false positive inside glyph record G01B75D."
+    },
+    {
+      "id": "U01B7DA",
+      "excluded": true,
+      "status": "keep",
+      "reason": "SJIS false positive inside glyph record G01B7D8."
+    },
+    {
+      "id": "U01BC67",
+      "excluded": true,
+      "status": "keep",
+      "reason": "SJIS false positive inside glyph record G01BC64."
+    },
+    {
+      "id": "U01DBFC",
+      "excluded": true,
+      "status": "keep",
+      "reason": "SJIS false positive inside glyph record G01DBF8."
+    },
+    {
+      "id": "U01DC08",
+      "excluded": true,
+      "status": "keep",
+      "reason": "SJIS false positive inside glyph record G01DC03."
+    },
+    {
+      "id": "U01DD48",
+      "excluded": true,
+      "status": "keep",
+      "reason": "SJIS false positive inside glyph record G01DD43."
+    },
+    {
+      "id": "U0206B4",
+      "excluded": true,
+      "status": "keep",
+      "reason": "SJIS false positive inside glyph record G0206B1."
+    },
+    {
+      "id": "U0207F1",
+      "excluded": true,
+      "status": "keep",
+      "reason": "SJIS false positive inside glyph record G0207EE."
+    },
+    {
+      "id": "U0208A5",
+      "excluded": true,
+      "status": "keep",
+      "reason": "SJIS false positive inside glyph record G0208A2."
+    },
+    {
+      "id": "U0389E7",
+      "excluded": true,
+      "status": "keep",
+      "reason": "Map/event structure falsely decoded as SJIS; impossible text positioning/window arguments."
+    }
+  ],
+  "active_japanese": 0,
+  "placeholders": [
+    {
+      "id": "M01A_011",
+      "jp": "？？？[n]村長、何もいないよう[c15][c18][c16]た゛けと゛[c17]て゛すか゛[c14]？[wait]",
+      "en": "??? Elder, [c15][c18]I don't see anything.[c16]there doesn't seem to be anything[n]there.[c17]there appears to be nothing there.[c14][wait]",
+      "record": {
+        "id": "M01A_011",
+        "scene": "M01A",
+        "speaker": "",
+        "kind": "dialogue",
+        "jp": "？？？[n]村長、何もいないよう[c15][c18][c16]た゛けと゛[c17]て゛すか゛[c14]？[wait]",
+        "en": "",
+        "status": "todo",
+        "note": "",
+        "offset": 569934,
+        "end": 569966,
+        "encoding": "glyph"
+      }
+    },
+    {
+      "id": "M138_008",
+      "jp": "ありか゛とうこ゛さ゛います。[n]今のところ？？頭、[n]助けていたた゛きました。[wait][n]？？頭は残念て゛したか゛……[n]あと？？頭、と゛こかにいるはす゛て゛す。[n]ほ゛くもか゛んは゛りますからお願いします。[wait]",
+      "en": "Thank you. You've rescued ?? sheep so far.[wait][n]Sadly, ?? were lost... There should still be ??[n]out there. I'll keep trying too, so please help.[wait]",
+      "record": {
+        "id": "M138_008",
+        "scene": "M138",
+        "speaker": "",
+        "kind": "dialogue",
+        "jp": "ありか゛とうこ゛さ゛います。[n]今のところ？？頭、[n]助けていたた゛きました。[wait][n]？？頭は残念て゛したか゛……[n]あと？？頭、と゛こかにいるはす゛て゛す。[n]ほ゛くもか゛んは゛りますからお願いします。[wait]",
+        "en": "",
+        "status": "todo",
+        "note": "",
+        "offset": 679685,
+        "end": 679791,
+        "encoding": "glyph"
+      }
+    },
+    {
+      "id": "M149_00F",
+      "jp": "ふむ、？？？（品物名）て゛すか。[wait]",
+      "en": "Hmm, ??? (item name).[wait]",
+      "record": {
+        "id": "M149_00F",
+        "scene": "M149",
+        "speaker": "",
+        "kind": "dialogue",
+        "jp": "ふむ、？？？（品物名）て゛すか。[wait]",
+        "en": "",
+        "status": "todo",
+        "note": "",
+        "offset": 686027,
+        "end": 686047,
+        "encoding": "glyph"
+      }
+    },
+    {
+      "id": "M16B_000",
+      "jp": "あんたたち、[n]賭けをするのかい？[wait][n]次の戦いは、[n]（モンスターＡ）と、[n]（モンスターＢ）の[n]組み合せた゛。配当は、[wait][n]（モンスターＡ）か゛勝ては゛[n]（？？）倍、[n]（モンスターＢ）か゛勝ては゛[n]（？？）倍た゛。[wait]",
+      "en": "Want to place a bet?[wait][n]The next match is Monster A against Monster B.[n]The payouts are...[wait][n]?? times your stake if Monster A wins, and ??[n]times your stake if Monster B wins.[wait]",
+      "record": {
+        "id": "M16B_000",
+        "scene": "M16B",
+        "speaker": "",
+        "kind": "dialogue",
+        "jp": "あんたたち、[n]賭けをするのかい？[wait][n]次の戦いは、[n]（モンスターＡ）と、[n]（モンスターＢ）の[n]組み合せた゛。配当は、[wait][n]（モンスターＡ）か゛勝ては゛[n]（？？）倍、[n]（モンスターＢ）か゛勝ては゛[n]（？？）倍た゛。[wait]",
+        "en": "",
+        "status": "todo",
+        "note": "",
+        "offset": 696437,
+        "end": 696554,
+        "encoding": "glyph"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "G019968",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "傭兵 → Mercenary"
+    },
+    {
+      "id": "G019EDC",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "G01AD88",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "G01B22B",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "トロール → Troll"
+    },
+    {
+      "id": "G01B9A2",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "G01BB94",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "信者 → Worshipper"
+    },
+    {
+      "id": "G01DD5B",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "モール → Maul"
+    },
+    {
+      "id": "G020520",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 7"
+    },
+    {
+      "id": "G02079F",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "ラック → Luck"
+    },
+    {
+      "id": "U00A2F7",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "U00A3AA",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "傭兵 → Mercenary"
+    },
+    {
+      "id": "U00A3DB",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "U00E83D",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "傭兵 → Mercenary"
+    },
+    {
+      "id": "U00EBF1",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U00EDD0",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "信者 → Worshipper"
+    },
+    {
+      "id": "U00F0A0",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "U01333B",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神抵抗 → Mental Resist"
+    },
+    {
+      "id": "U01333B",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命抵抗 → Physical Resist"
+    },
+    {
+      "id": "U01405E",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "器用度 → Dexterity"
+    },
+    {
+      "id": "U01405E",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神抵抗 → Mental Resist"
+    },
+    {
+      "id": "U01405E",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U01405E",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命抵抗 → Physical Resist"
+    },
+    {
+      "id": "U01405E",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "敏捷度 → Agility"
+    },
+    {
+      "id": "U01405E",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命力 → Vitality"
+    },
+    {
+      "id": "U01C10E",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U01C84C",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U0230F2",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "トロール → Troll"
+    },
+    {
+      "id": "U02322F",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "トロール → Troll"
+    },
+    {
+      "id": "U023449",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "U02378E",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "トロール → Troll"
+    },
+    {
+      "id": "U024596",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "器用度 → Dexterity"
+    },
+    {
+      "id": "U024596",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U024596",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "敏捷度 → Agility"
+    },
+    {
+      "id": "U024596",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命力 → Vitality"
+    },
+    {
+      "id": "U026075",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U026075",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命力 → Vitality"
+    },
+    {
+      "id": "U0260A8",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U0260A8",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命力 → Vitality"
+    },
+    {
+      "id": "U0260D9",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U0260D9",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命力 → Vitality"
+    },
+    {
+      "id": "U031FF6",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命抵抗 → Physical Resist"
+    },
+    {
+      "id": "U06DF35",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U06DF35",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命力 → Vitality"
+    },
+    {
+      "id": "U06DF6B",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命力 → Vitality"
+    },
+    {
+      "id": "U06DFAE",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命力 → Vitality"
+    },
+    {
+      "id": "U06DFFC",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命力 → Vitality"
+    },
+    {
+      "id": "U06E03C",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U06E07F",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U06E0C8",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U06E4DC",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "信者 → Worshipper"
+    },
+    {
+      "id": "U06FCEB",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "傭兵 → Mercenary"
+    },
+    {
+      "id": "U06FD70",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "傭兵 → Mercenary"
+    },
+    {
+      "id": "U07EF30",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M000_018",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M000_019",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M003_017",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M004_012",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M004_016",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M004_027",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M005_014",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M005_016",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "老人 → Elder"
+    },
+    {
+      "id": "M006_00D",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "死体 → Corpse"
+    },
+    {
+      "id": "M008_001",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "傭兵 → Mercenary"
+    },
+    {
+      "id": "M008_003",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "傭兵 → Mercenary"
+    },
+    {
+      "id": "M008_010",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "傭兵 → Mercenary"
+    },
+    {
+      "id": "M008_011",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "傭兵 → Mercenary"
+    },
+    {
+      "id": "M008_013",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "巨人像 → Giant Statue"
+    },
+    {
+      "id": "M009_004",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 3"
+    },
+    {
+      "id": "M009_011",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "オラン → Oran"
+    },
+    {
+      "id": "M009_014",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 7"
+    },
+    {
+      "id": "M00A_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M00A_01C",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M00C_009",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M00D_012",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M00D_013",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M00E_00A",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M00E_01E",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "亡霊 → Apparition"
+    },
+    {
+      "id": "M00E_01F",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M00E_027",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M00F_02B",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M011_011",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M011_017",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "商人 → Merchant"
+    },
+    {
+      "id": "M011_01C",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "商人 → Merchant"
+    },
+    {
+      "id": "M012_00D",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 5"
+    },
+    {
+      "id": "M012_00E",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 3"
+    },
+    {
+      "id": "M012_011",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 100"
+    },
+    {
+      "id": "M014_015",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M015_004",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M015_014",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "主人 → Proprietor"
+    },
+    {
+      "id": "M016_00B",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M018_00B",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 4000"
+    },
+    {
+      "id": "M018_015",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1000"
+    },
+    {
+      "id": "M018_019",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 4000"
+    },
+    {
+      "id": "M018_030",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M018_04B",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 20"
+    },
+    {
+      "id": "M018_04F",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 20"
+    },
+    {
+      "id": "M018_05B",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M01A_002",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M01A_00E",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M01A_00F",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M01A_010",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M01A_011",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M01A_015",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M01A_016",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M01A_018",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M01A_01C",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M01A_01D",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M01A_01E",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M01A_026",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M01A_02A",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M01B_008",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 3"
+    },
+    {
+      "id": "M01C_004",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "主人 → Proprietor"
+    },
+    {
+      "id": "M01C_015",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M01C_037",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1,2"
+    },
+    {
+      "id": "M01D_011",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M01D_021",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "つけない → None"
+    },
+    {
+      "id": "M01E_025",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "契約書 → Contract"
+    },
+    {
+      "id": "M01E_026",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村人 → Villager"
+    },
+    {
+      "id": "M01F_000",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M01F_01F",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M01F_031",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M021_00E",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "よこしまな土 → Tainted Earth"
+    },
+    {
+      "id": "M021_00E",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命力 → Vitality"
+    },
+    {
+      "id": "M022_005",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "傭兵 → Mercenary"
+    },
+    {
+      "id": "M023_007",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 7"
+    },
+    {
+      "id": "M023_009",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "つけない → None"
+    },
+    {
+      "id": "M023_016",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "つけない → None"
+    },
+    {
+      "id": "M024_00C",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1,2"
+    },
+    {
+      "id": "M024_028",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 4"
+    },
+    {
+      "id": "M026_002",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "巨人 → Giant"
+    },
+    {
+      "id": "M027_002",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 7"
+    },
+    {
+      "id": "M027_002",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "騎士 → Knight"
+    },
+    {
+      "id": "M064_008",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "主人 → Proprietor"
+    },
+    {
+      "id": "M064_00C",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M065_012",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "馬車の荷物 → Wagon Cargo"
+    },
+    {
+      "id": "M065_016",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M067_013",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M067_025",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "亡霊 → Apparition"
+    },
+    {
+      "id": "M06C_004",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M06C_007",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M06E_015",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "司祭 → High Priest"
+    },
+    {
+      "id": "M06F_010",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 3"
+    },
+    {
+      "id": "M06F_014",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M06F_016",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M072_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M073_014",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M074_00D",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M074_017",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M075_002",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "傭兵 → Mercenary"
+    },
+    {
+      "id": "M076_00F",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M077_009",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M077_00C",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M077_011",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M077_02D",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M077_02F",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M078_002",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M078_004",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M078_005",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M078_006",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "ノルン卿 → Lord Norn"
+    },
+    {
+      "id": "M078_00B",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "主人 → Proprietor"
+    },
+    {
+      "id": "M078_054",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M078_08D",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M078_0A5",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "死体 → Corpse"
+    },
+    {
+      "id": "M078_0CA",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村人 → Villager"
+    },
+    {
+      "id": "M078_0E1",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M078_0E5",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M07B_015",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M07C_028",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M07C_029",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M07C_030",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M084_00B",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M085_00C",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M086_008",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M088_01A",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 7"
+    },
+    {
+      "id": "M088_021",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M08A_009",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 3"
+    },
+    {
+      "id": "M08A_00A",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M08C_000",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "魔法使い → Mage"
+    },
+    {
+      "id": "M08C_005",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "魔法使い → Mage"
+    },
+    {
+      "id": "M08E_003",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M08E_007",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M08F_004",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M0C9_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M0C9_003",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1,2"
+    },
+    {
+      "id": "M0C9_007",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M0C9_008",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M0CA_000",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M0CB_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M0CD_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M0CE_006",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M0D0_00A",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M0D7_000",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M0DB_000",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M0DB_004",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "契約の聖壇 → Altar of the Pact"
+    },
+    {
+      "id": "M0DE_001",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "聖別の魔晶石 → Hallowed Mana Crystal"
+    },
+    {
+      "id": "M0DE_001",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "シリール川 → Siril River"
+    },
+    {
+      "id": "M0DE_002",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "魔晶石 → Mana Crystal"
+    },
+    {
+      "id": "M0E3_003",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "団長 → Ringmaster"
+    },
+    {
+      "id": "M0F3_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M0F3_007",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "亡霊 → Apparition"
+    },
+    {
+      "id": "M0F9_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M0F9_003",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "亡霊 → Apparition"
+    },
+    {
+      "id": "M0FA_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M100_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M103_002",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M103_003",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M103_004",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M103_008",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M103_00A",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M103_00C",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M105_003",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M108_006",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M109_003",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "魔法使い → Mage"
+    },
+    {
+      "id": "M109_005",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M109_006",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 3"
+    },
+    {
+      "id": "M109_006",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M10A_005",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M10A_008",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "主人 → Proprietor"
+    },
+    {
+      "id": "M10C_002",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M10C_003",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "魔法使い → Mage"
+    },
+    {
+      "id": "M10E_00F",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M10E_00F",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "主人 → Proprietor"
+    },
+    {
+      "id": "M10E_00F",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "死体 → Corpse"
+    },
+    {
+      "id": "M10F_004",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "主人 → Proprietor"
+    },
+    {
+      "id": "M10F_008",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M10F_009",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "主人 → Proprietor"
+    },
+    {
+      "id": "M110_001",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "主人 → Proprietor"
+    },
+    {
+      "id": "M113_00F",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M114_00F",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M115_008",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 3"
+    },
+    {
+      "id": "M115_013",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M118_000",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M118_000",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "主人 → Proprietor"
+    },
+    {
+      "id": "M119_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M11A_000",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M127_001",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "司祭 → High Priest"
+    },
+    {
+      "id": "M128_006",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M136_014",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "ねこ → Cat"
+    },
+    {
+      "id": "M137_00D",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 5"
+    },
+    {
+      "id": "M138_004",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "主人 → Proprietor"
+    },
+    {
+      "id": "M138_007",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "つけない → None"
+    },
+    {
+      "id": "M138_00D",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M13E_000",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M144_001",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村人 → Villager"
+    },
+    {
+      "id": "M148_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M149_007",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 10000,5"
+    },
+    {
+      "id": "M149_009",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1,30"
+    },
+    {
+      "id": "M149_00C",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "ネコ → Cat"
+    },
+    {
+      "id": "M149_015",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 5"
+    },
+    {
+      "id": "M149_019",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "主人 → Proprietor"
+    },
+    {
+      "id": "M158_000",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "宝石 → Gem"
+    },
+    {
+      "id": "M15A_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 20"
+    },
+    {
+      "id": "M15A_002",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1000"
+    },
+    {
+      "id": "M15A_004",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1000"
+    },
+    {
+      "id": "M15D_005",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1,50"
+    },
+    {
+      "id": "M15D_006",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 10000"
+    },
+    {
+      "id": "M15D_009",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M15D_00B",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M15D_00C",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M15D_00E",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M15F_000",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "傭兵 → Mercenary"
+    },
+    {
+      "id": "M160_001",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "傭兵 → Mercenary"
+    },
+    {
+      "id": "M168_002",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M169_003",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "司祭 → High Priest"
+    },
+    {
+      "id": "M16B_003",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M16B_004",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M16B_005",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 50"
+    },
+    {
+      "id": "M16D_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M16D_001",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "ほりょの兵士 → Captive Soldier"
+    },
+    {
+      "id": "M16D_004",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M16D_00A",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 10000"
+    },
+    {
+      "id": "M16D_00C",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M170_004",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M170_009",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "優しき巨人 → Gentle Giant"
+    },
+    {
+      "id": "M172_006",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M173_000",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M173_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 3"
+    },
+    {
+      "id": "M173_003",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 3"
+    },
+    {
+      "id": "M174_002",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M174_006",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 3"
+    },
+    {
+      "id": "M174_006",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M174_00A",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 3"
+    },
+    {
+      "id": "M174_00A",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "巨人殺しの魔剣 → Giant-Slaying Sword"
+    },
+    {
+      "id": "M174_00C",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M175_003",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "村長 → Village Elder"
+    },
+    {
+      "id": "M177_014",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M179_001",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "死体 → Corpse"
+    },
+    {
+      "id": "M179_002",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 2"
+    },
+    {
+      "id": "M17B_001",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M17B_002",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "盗賊 → Thief"
+    },
+    {
+      "id": "M17F_000",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M183_003",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "死体 → Corpse"
+    },
+    {
+      "id": "M187_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M187_009",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M18D_001",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M193_015",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M1A0_006",
+      "severity": "WARN",
+      "code": "NUMBER",
+      "detail": "số trong JP không thấy trong EN: 1"
+    },
+    {
+      "id": "M1A6_000",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "傭兵 → Mercenary"
+    },
+    {
+      "id": "M1A6_001",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "傭兵 → Mercenary"
+    },
+    {
+      "id": "M1AA_006",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "巨人 → Giant"
+    },
+    {
+      "id": "M1AD_005",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "墜とされし巨人 → Fallen Giant"
+    },
+    {
+      "id": "M1AD_008",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "主人 → Proprietor"
+    },
+    {
+      "id": "M1AF_002",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "信者 → Worshipper"
+    },
+    {
+      "id": "M1AF_004",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "信者 → Worshipper"
+    },
+    {
+      "id": "M1AF_006",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "信者 → Worshipper"
+    },
+    {
+      "id": "M1AF_008",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "信者 → Worshipper"
+    },
+    {
+      "id": "M1B1_000",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "墜とされし巨人 → Fallen Giant"
+    },
+    {
+      "id": "U01C10B",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U0257A0",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "筋力 → Strength"
+    },
+    {
+      "id": "U026072",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U026072",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命力 → Vitality"
+    },
+    {
+      "id": "U0260A5",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U0260A5",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命力 → Vitality"
+    },
+    {
+      "id": "U0260D6",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "精神力 → Spirit"
+    },
+    {
+      "id": "U0260D6",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "生命力 → Vitality"
+    },
+    {
+      "id": "U06E4D7",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "信者 → Worshipper"
+    },
+    {
+      "id": "D01EBA5",
+      "severity": "WARN",
+      "code": "GLOSSARY",
+      "detail": "つけない → None"
+    },
+    {
+      "id": "U06E8C6",
+      "severity": "WARN",
+      "code": "INCONSISTENT",
+      "detail": "cùng JP, bản phổ biến: Warding Rune"
+    },
+    {
+      "id": "M086_025",
+      "severity": "WARN",
+      "code": "INCONSISTENT",
+      "detail": "cùng JP, bản phổ biến: Weapons...[n]If Count Larnos is planning a rebellion,[n]he m"
+    },
+    {
+      "id": "M086_027",
+      "severity": "WARN",
+      "code": "INCONSISTENT",
+      "detail": "cùng JP, bản phổ biến: If anything unusual has happened[n]lately, I'd like to hear "
+    },
+    {
+      "id": "D019BEB",
+      "severity": "WARN",
+      "code": "INCONSISTENT",
+      "detail": "cùng JP, bản phổ biến:  pcs"
+    },
+    {
+      "id": "U06F89A",
+      "severity": "WARN",
+      "code": "INCONSISTENT",
+      "detail": "cùng JP, bản phổ biến:  ea."
+    },
+    {
+      "id": "D019BFB",
+      "severity": "WARN",
+      "code": "INCONSISTENT",
+      "detail": "cùng JP, bản phổ biến:  sets"
+    }
+  ],
+  "normalized_terms": [
+    {
+      "id": "G019EDC",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": "A stone that stores MP."
+    },
+    {
+      "id": "G01B22B",
+      "jp": "トロール",
+      "expected": "Troll",
+      "en": "Control Sound"
+    },
+    {
+      "id": "G01B9A2",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": "Transfers some of your MP."
+    },
+    {
+      "id": "G020520",
+      "jp": "カイアルタード7世",
+      "expected": "King Kaialtard VII",
+      "en": "Kaialtard VII"
+    },
+    {
+      "id": "U00EBF1",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": "Mana Crystals supply the MP you[n]spend on magic. Be sure to carry some.[wait]"
+    },
+    {
+      "id": "U012D2C",
+      "jp": "セージ",
+      "expected": "Sage",
+      "en": "Movement Speed[c03:0307]Dialogue Speed[c03:030C]Battle Text Speed[c09:002011042001][c03:0020][c05:01]Wait for Button: On[n]Show Window: Off[c05:00][c03:0304]Slow[c03:1204]Fast[c0E:0100][c0E:0200][c03:0A04][gED][gEE][gEE][gEE][gEF][c0E:0180][c03:0309]Slow[c03:1209]Fast[c0E:0100][c0E:0200][c03:0A09][gED][gEE][gEE][gEE][gEF][c0E:0180][c03:030E]Slow[c03:120E]Fast[c0E:0100][c0E:0200][c03:0A0E][gED][gEE][gEE][gEE][gEF][c0E:0180]"
+    },
+    {
+      "id": "U01333B",
+      "jp": "精神抵抗",
+      "expected": "Mental Resist",
+      "en": "Accuracy[n]Power[n]Critical[n]Bonus Dmg[n]Evasion[n]Armor[n]Dmg Reduct[n]XP[c03:0C0A]Dexterity[n]Agility[n]Intelligence[n]Strength[n]Vitality[n]Spirit[n]Phys. Res.[n]Mental Res.[c00:000302120601000000][c01:00][c02][c08:01011508]"
+    },
+    {
+      "id": "U01333B",
+      "jp": "生命抵抗",
+      "expected": "Physical Resist",
+      "en": "Accuracy[n]Power[n]Critical[n]Bonus Dmg[n]Evasion[n]Armor[n]Dmg Reduct[n]XP[c03:0C0A]Dexterity[n]Agility[n]Intelligence[n]Strength[n]Vitality[n]Spirit[n]Phys. Res.[n]Mental Res.[c00:000302120601000000][c01:00][c02][c08:01011508]"
+    },
+    {
+      "id": "U01405E",
+      "jp": "器用度",
+      "expected": "Dexterity",
+      "en": "Level[n]Accuracy[n]Power[n]Critical[n]Bonus Dmg[n]Evasion[n]Armor[n]Dmg Reduc.[n]G[n][c00:030C08091201002000][c01:03][c02][c00:020C2809120300A400][c01:02][c02]Dex[n]Agi[n]Int[n]Str[n]Vit HP[n]Spr MP[n][icon:physical] P. Resist[n][icon:mental] M. Resist[n]XP[n]No Skills"
+    },
+    {
+      "id": "U01405E",
+      "jp": "精神抵抗",
+      "expected": "Mental Resist",
+      "en": "Level[n]Accuracy[n]Power[n]Critical[n]Bonus Dmg[n]Evasion[n]Armor[n]Dmg Reduc.[n]G[n][c00:030C08091201002000][c01:03][c02][c00:020C2809120300A400][c01:02][c02]Dex[n]Agi[n]Int[n]Str[n]Vit HP[n]Spr MP[n][icon:physical] P. Resist[n][icon:mental] M. Resist[n]XP[n]No Skills"
+    },
+    {
+      "id": "U01405E",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": "Level[n]Accuracy[n]Power[n]Critical[n]Bonus Dmg[n]Evasion[n]Armor[n]Dmg Reduc.[n]G[n][c00:030C08091201002000][c01:03][c02][c00:020C2809120300A400][c01:02][c02]Dex[n]Agi[n]Int[n]Str[n]Vit HP[n]Spr MP[n][icon:physical] P. Resist[n][icon:mental] M. Resist[n]XP[n]No Skills"
+    },
+    {
+      "id": "U01405E",
+      "jp": "生命抵抗",
+      "expected": "Physical Resist",
+      "en": "Level[n]Accuracy[n]Power[n]Critical[n]Bonus Dmg[n]Evasion[n]Armor[n]Dmg Reduc.[n]G[n][c00:030C08091201002000][c01:03][c02][c00:020C2809120300A400][c01:02][c02]Dex[n]Agi[n]Int[n]Str[n]Vit HP[n]Spr MP[n][icon:physical] P. Resist[n][icon:mental] M. Resist[n]XP[n]No Skills"
+    },
+    {
+      "id": "U01405E",
+      "jp": "敏捷度",
+      "expected": "Agility",
+      "en": "Level[n]Accuracy[n]Power[n]Critical[n]Bonus Dmg[n]Evasion[n]Armor[n]Dmg Reduc.[n]G[n][c00:030C08091201002000][c01:03][c02][c00:020C2809120300A400][c01:02][c02]Dex[n]Agi[n]Int[n]Str[n]Vit HP[n]Spr MP[n][icon:physical] P. Resist[n][icon:mental] M. Resist[n]XP[n]No Skills"
+    },
+    {
+      "id": "U01405E",
+      "jp": "生命力",
+      "expected": "Vitality",
+      "en": "Level[n]Accuracy[n]Power[n]Critical[n]Bonus Dmg[n]Evasion[n]Armor[n]Dmg Reduc.[n]G[n][c00:030C08091201002000][c01:03][c02][c00:020C2809120300A400][c01:02][c02]Dex[n]Agi[n]Int[n]Str[n]Vit HP[n]Spr MP[n][icon:physical] P. Resist[n][icon:mental] M. Resist[n]XP[n]No Skills"
+    },
+    {
+      "id": "U01C10E",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": "Not enough MP![c05:00]"
+    },
+    {
+      "id": "U01C84C",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": "MP to Transfer[n]"
+    },
+    {
+      "id": "U0230F2",
+      "jp": "トロール",
+      "expected": "Troll",
+      "en": "Map Control[n]Scenario Control[n]Sprite Viewer[n]Dialogue Test[n]Music Select"
+    },
+    {
+      "id": "U02322F",
+      "jp": "トロール",
+      "expected": "Troll",
+      "en": "Map Control[c0E:0100][c03:0504]MAP=[c06:A407000203][c03:0505]X =[c06:E605000103]  Y =[c06:E805000103][c03:0506]CHR[c03:0507]X =[c06:9006000103]  Y =[c06:9206000103][c03:0509]BG1    OFF  ON[c03:050A]BG2    OFF  ON[c03:050B]SUB1   OFF  ON[c03:050C]SUB2   OFF  ON[n][c0E:0180][c05:02]Help[c05:00][c0E:0100]"
+    },
+    {
+      "id": "U02378E",
+      "jp": "トロール",
+      "expected": "Troll",
+      "en": "Scenario Control[c0E:0100][c03:0504]Scenario No.     [c06:4E06000104][n]Scenario Flags[n][n][n]Completion Flags"
+    },
+    {
+      "id": "U024596",
+      "jp": "器用度",
+      "expected": "Dexterity",
+      "en": "Dex[c0E:0100][c06:E605000103][c06:EC05000200][n][c0E:0180]Agi[c0E:0100][c06:E705000103][c06:EC05000200][n][c0E:0180]Int[c0E:0100][c06:E805000103][c06:EC05000200][n][c0E:0180]Str[c0E:0100][c06:E905000103][c06:EC05000200][n][c0E:0180]Vit[c0E:0100][c06:EA05000103][c06:EE05000200][n][c0E:0180]Spr[c0E:0100][c06:EB05000103][c06:EE05000200][c0E:0180][c03:0918]XP"
+    },
+    {
+      "id": "U024596",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": "Dex[c0E:0100][c06:E605000103][c06:EC05000200][n][c0E:0180]Agi[c0E:0100][c06:E705000103][c06:EC05000200][n][c0E:0180]Int[c0E:0100][c06:E805000103][c06:EC05000200][n][c0E:0180]Str[c0E:0100][c06:E905000103][c06:EC05000200][n][c0E:0180]Vit[c0E:0100][c06:EA05000103][c06:EE05000200][n][c0E:0180]Spr[c0E:0100][c06:EB05000103][c06:EE05000200][c0E:0180][c03:0918]XP"
+    },
+    {
+      "id": "U024596",
+      "jp": "敏捷度",
+      "expected": "Agility",
+      "en": "Dex[c0E:0100][c06:E605000103][c06:EC05000200][n][c0E:0180]Agi[c0E:0100][c06:E705000103][c06:EC05000200][n][c0E:0180]Int[c0E:0100][c06:E805000103][c06:EC05000200][n][c0E:0180]Str[c0E:0100][c06:E905000103][c06:EC05000200][n][c0E:0180]Vit[c0E:0100][c06:EA05000103][c06:EE05000200][n][c0E:0180]Spr[c0E:0100][c06:EB05000103][c06:EE05000200][c0E:0180][c03:0918]XP"
+    },
+    {
+      "id": "U024596",
+      "jp": "生命力",
+      "expected": "Vitality",
+      "en": "Dex[c0E:0100][c06:E605000103][c06:EC05000200][n][c0E:0180]Agi[c0E:0100][c06:E705000103][c06:EC05000200][n][c0E:0180]Int[c0E:0100][c06:E805000103][c06:EC05000200][n][c0E:0180]Str[c0E:0100][c06:E905000103][c06:EC05000200][n][c0E:0180]Vit[c0E:0100][c06:EA05000103][c06:EE05000200][n][c0E:0180]Spr[c0E:0100][c06:EB05000103][c06:EE05000200][c0E:0180][c03:0918]XP"
+    },
+    {
+      "id": "U026075",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": "Recovered [c06:A71E000140] HP.[n]MP fully restored."
+    },
+    {
+      "id": "U026075",
+      "jp": "生命力",
+      "expected": "Vitality",
+      "en": "Recovered [c06:A71E000140] HP.[n]MP fully restored."
+    },
+    {
+      "id": "U0260A8",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": "HP fully restored.[n]MP fully restored."
+    },
+    {
+      "id": "U0260A8",
+      "jp": "生命力",
+      "expected": "Vitality",
+      "en": "HP fully restored.[n]MP fully restored."
+    },
+    {
+      "id": "U0260D9",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": "No HP recovered.[n]MP fully restored."
+    },
+    {
+      "id": "U0260D9",
+      "jp": "生命力",
+      "expected": "Vitality",
+      "en": "No HP recovered.[n]MP fully restored."
+    },
+    {
+      "id": "U031FF6",
+      "jp": "生命抵抗",
+      "expected": "Physical Resist",
+      "en": "Level[n]Agility[n]Attacks[n]Accuracy[n]Damage[n]Evasion[n]Armor[n]HP[n]MP[n]Phys. Resist[n]Mental Resist[n][c0E:0100][c03:0802]"
+    },
+    {
+      "id": "U06DF35",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": "Restore HP[n]Restore MP[c09:010717100001]"
+    },
+    {
+      "id": "U06DF35",
+      "jp": "生命力",
+      "expected": "Vitality",
+      "en": "Restore HP[n]Restore MP[c09:010717100001]"
+    },
+    {
+      "id": "U06DF6B",
+      "jp": "生命力",
+      "expected": "Vitality",
+      "en": "Restore whose HP?[c09:010717100001]"
+    },
+    {
+      "id": "U06DFAE",
+      "jp": "生命力",
+      "expected": "Vitality",
+      "en": " needs no HP restored![c09:010717100001][c05:00]"
+    },
+    {
+      "id": "U06DFFC",
+      "jp": "生命力",
+      "expected": "Vitality",
+      "en": ": restore HP?[c09:0109170E0001]"
+    },
+    {
+      "id": "U06E03C",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": "Restore whose MP?[c09:010715100001]"
+    },
+    {
+      "id": "U06E07F",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": " needs no MP restored![c09:010715100001][c05:00]"
+    },
+    {
+      "id": "U06E0C8",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": ": restore MP?[c09:0109150E0001]"
+    },
+    {
+      "id": "M008_003",
+      "jp": "傭兵ギルド",
+      "expected": "Mercenaries' Guild",
+      "en": "[c19:00]'s party returned the mercenaries to[n]their guild in exchange for money.[wait]"
+    },
+    {
+      "id": "M008_013",
+      "jp": "巨人像",
+      "expected": "Giant Statue",
+      "en": "The statue closed its mouth, as if awaiting an[n]answer.[wait]"
+    },
+    {
+      "id": "M009_011",
+      "jp": "オラン",
+      "expected": "Oran",
+      "en": "[n][n]Kingdoms rose and fell,[n]until the present day. Their strength"
+    },
+    {
+      "id": "M009_014",
+      "jp": "カイアルタード7世",
+      "expected": "King Kaialtard VII",
+      "en": "The year is 520 of the New Kingdom Calendar.[n][n]In Oran, Alecrast's greatest kingdom,[n]a handful of young adventurers"
+    },
+    {
+      "id": "M018_021",
+      "jp": "ドワーフ",
+      "expected": "Dwarf",
+      "en": "[c15][c18]Dwarven work.[c16]It was made by dwarves.[c17]This is the work of dwarves.[c14] The colors are[n]wonderful![wait]"
+    },
+    {
+      "id": "M01E_00D",
+      "jp": "ドワーフ",
+      "expected": "Dwarf",
+      "en": "[c15][c18]H-hey! There are dwarves with the demons...![c16]L-look! Dwarves and demons are together...![c17]Look! Dwarves are in the company of demons...![c14][wait]"
+    },
+    {
+      "id": "M01E_014",
+      "jp": "ドワーフ",
+      "expected": "Dwarf",
+      "en": "Even so, to let them order the dwarves[n]around...[wait]"
+    },
+    {
+      "id": "M020_001",
+      "jp": "リザードマン",
+      "expected": "Lizardman",
+      "en": "Then you want us to get rid of the lizardmen?[wait]"
+    },
+    {
+      "id": "M020_002",
+      "jp": "リザードマン",
+      "expected": "Lizardman",
+      "en": "[c15][c18]That's odd.[c16]How strange.[c17]That is unusual.[c14] The only lizardmen here are the[n]elderly, women, and children.[wait]"
+    },
+    {
+      "id": "M020_005",
+      "jp": "リザードマン",
+      "expected": "Lizardman",
+      "en": "Now that you mention it, the village did seem[n]strange. [c15][c18]Where did the men go?[c16]Where have the male lizardmen gone?[c17]Where are the adult male lizardmen?[c14][wait]"
+    },
+    {
+      "id": "M021_00E",
+      "jp": "生命力",
+      "expected": "Vitality",
+      "en": "No. It turned to mist and escaped.[wait][n][c15][c18]This is trouble.[c16]This could be difficult.[c17]This is a serious problem.[c14] Vampires can recover[n]their strength by resting on soil called \"tainted[n]earth.\"[wait][n]However often we defeat it, it will soon return.[wait]"
+    },
+    {
+      "id": "M026_003",
+      "jp": "アーヴェル",
+      "expected": "Arvel",
+      "en": "alongside [c19:00] and the companions[n]who saved the continent[n]of Alecrast[n]from the giants."
+    },
+    {
+      "id": "M064_000",
+      "jp": "おやじ",
+      "expected": "Old Man",
+      "en": "[c15][c18]Hey, barkeep. Got any good jobs?[c16]Any good jobs for us, barkeep?[c17]Do you have any promising work for us,[n]barkeep?[c14][wait]"
+    },
+    {
+      "id": "M077_035",
+      "jp": "おやじ",
+      "expected": "Old Man",
+      "en": "[c15][c18]Barkeep, got any good work?[c16]Barkeep, is there any good work for us?[c17]Barkeep, do you have any promising work?[c14][wait]"
+    },
+    {
+      "id": "M078_05E",
+      "jp": "おやじ",
+      "expected": "Old Man",
+      "en": "Perhaps he's already left. Barkeep! Has Talva[n]been here?[wait]"
+    },
+    {
+      "id": "M087_003",
+      "jp": "ヒツジ",
+      "expected": "Sheep",
+      "en": "I'm worried about Abby. Let's go back toward[n]the bleating we heard.[wait]"
+    },
+    {
+      "id": "M08A_019",
+      "jp": "おやじ",
+      "expected": "Old Man",
+      "en": "Don't worry about it. The town paid us for[n]dealing with the undead.[wait][n]You should speak to the innkeeper too. He[n]should be holding your money.[wait]"
+    },
+    {
+      "id": "M08C_000",
+      "jp": "魔法使い",
+      "expected": "Mage",
+      "en": "I'm a sorcerer. I can even cast Lightning! Hey,[n]can I come along?[wait]"
+    },
+    {
+      "id": "M08C_005",
+      "jp": "魔法使い",
+      "expected": "Mage",
+      "en": "I'm Ketcha. This cat is my familiar, Zaza. Believe[n]it or not, I'm a proper sorcerer.[wait]"
+    },
+    {
+      "id": "M0DE_001",
+      "jp": "シリール川",
+      "expected": "Siril River",
+      "en": "In the valley upstream lies the Hallowed Mana[n]Crystal Palmar used for the rite.[wait][n]It should restore the altar's power.[wait][n]Would you borrow the crystal from the water[n]spirits who dwell in the valley?[wait][n]Carry the Water Talisman enshrined in the[n]riverside village, and you should not incur the[n]spirits' anger.[wait]"
+    },
+    {
+      "id": "M0DE_002",
+      "jp": "魔晶石",
+      "expected": "Mana Crystal",
+      "en": "Place the crystal in the altar. That will restore[n]the barrier.[wait]"
+    },
+    {
+      "id": "M109_003",
+      "jp": "魔法使い",
+      "expected": "Mage",
+      "en": "Kelvin and Jake were both killed with Fireball,[n]right? Then the killer must be a sorcerer.[wait]"
+    },
+    {
+      "id": "M10C_003",
+      "jp": "魔法使い",
+      "expected": "Mage",
+      "en": "Another victim... That sorcerer was killed. I[n]thought he was suspicious...[wait][n]Keeping us locked in here... Does that guard[n]want us dead!?[wait]"
+    },
+    {
+      "id": "M115_00A",
+      "jp": "鍛冶ギルド",
+      "expected": "Smiths' Guild",
+      "en": "...Hmph. Our products aren't cheap rubbish like[n]those of the Smiths' and Leatherworkers' Guilds.[wait]"
+    },
+    {
+      "id": "M119_000",
+      "jp": "鍛冶ギルド",
+      "expected": "Smiths' Guild",
+      "en": "...At last, the Quality Improvement Committee is[n]going to inspect the Smiths' and Leatherworkers'[n]warehouses.[wait]"
+    },
+    {
+      "id": "M119_000",
+      "jp": "皮細工ギルド",
+      "expected": "Leatherworkers' Guild",
+      "en": "...At last, the Quality Improvement Committee is[n]going to inspect the Smiths' and Leatherworkers'[n]warehouses.[wait]"
+    },
+    {
+      "id": "M128_000",
+      "jp": "おやじ",
+      "expected": "Old Man",
+      "en": "Well, probably because civil war could break out[n]at any time.[wait][n]The weapons dealer was delighted that business[n]was booming.[wait]"
+    },
+    {
+      "id": "M13B_004",
+      "jp": "おやじ",
+      "expected": "Old Man",
+      "en": "Y-you scratched my face! I'll get my father to[n]make sure you can't live in this village anymore![wait][n]Y-you'll pay for this![wait]"
+    },
+    {
+      "id": "M16D_001",
+      "jp": "ほりょの兵士",
+      "expected": "Captive Soldier",
+      "en": "At last, the tournament sponsored by Lord[n]Dynas begins![wait][n]Our first-round match: adventurers from the[n]east against captured soldiers![wait]"
+    },
+    {
+      "id": "M187_007",
+      "jp": "ドワーフ",
+      "expected": "Dwarf",
+      "en": "Why did demons come from underground?[wait][n]The only underground dwellers I've heard about[n]are dwarves.[wait]"
+    },
+    {
+      "id": "M1A0_008",
+      "jp": "リザードマン",
+      "expected": "Lizardman",
+      "en": "About 10 days ago, lizardmen moved into the[n]western marsh. That area is an important[n]hunting ground for our village.[wait][n]If they continue occupying it, Palmar will run[n]short of food.[wait]"
+    },
+    {
+      "id": "M1A0_009",
+      "jp": "リザードマン",
+      "expected": "Lizardman",
+      "en": "No, that's not what I mean. I want you to[n]persuade them to return to their former home in[n]the western wilderness.[wait][n]There are several dozen of them. We could drive[n]them out by force, but as descendants of the[n]freemen, we wish to avoid needless conflict...[wait]"
+    },
+    {
+      "id": "M1A0_00B",
+      "jp": "リザードマン",
+      "expected": "Lizardman",
+      "en": "Go to the western marsh and speak with the[n]lizardmen.[wait][n]Afterward, I promise to entrust Palmar's[n]treasure to you.[wait]"
+    },
+    {
+      "id": "M1A2_000",
+      "jp": "リザードマン",
+      "expected": "Lizardman",
+      "en": "We and the lizardmen have lived without harming[n]one another. Why have they suddenly come so[n]close...?[wait]"
+    },
+    {
+      "id": "U01C10B",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": ":[n]Not enough MP![c05:00]"
+    },
+    {
+      "id": "U026072",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": ":[n]Recovered [c06:A71E000140] HP.[n]MP fully restored."
+    },
+    {
+      "id": "U026072",
+      "jp": "生命力",
+      "expected": "Vitality",
+      "en": ":[n]Recovered [c06:A71E000140] HP.[n]MP fully restored."
+    },
+    {
+      "id": "U0260A5",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": ":[n]HP fully restored.[n]MP fully restored."
+    },
+    {
+      "id": "U0260A5",
+      "jp": "生命力",
+      "expected": "Vitality",
+      "en": ":[n]HP fully restored.[n]MP fully restored."
+    },
+    {
+      "id": "U0260D6",
+      "jp": "精神力",
+      "expected": "Spirit",
+      "en": ":[n]No HP recovered.[n]MP fully restored."
+    },
+    {
+      "id": "U0260D6",
+      "jp": "生命力",
+      "expected": "Vitality",
+      "en": ":[n]No HP recovered.[n]MP fully restored."
+    }
+  ]
+}

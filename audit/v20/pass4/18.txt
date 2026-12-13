@@ -1,0 +1,372 @@
+M06E_026 M06E dialogue
+Hold on. Before we continue our journey, how about a visit to Dudent? /
+  variant2: Wait a moment. Shall we stop at Dudent before continuing our journey? /
+  variant3: Please wait. Might we visit Dudent before resuming our journey? /
+M06E_027 M06E dialogue
+I think we know far too little about Dudent. They might keep getting in our way. /
+  variant2: We don't know enough about Dudent. They could still try to hinder us. /
+  variant3: I believe we know too little about Dudent. They may continue to obstruct our journey. /
+M06E_028 M06E dialogue
+If that happens, knowing more about them could help us deal with it. Don't you think? /
+  variant2: If they do, understanding them might give us a way to respond. Wouldn't it? /
+  variant3: Should that occur, greater knowledge of them may offer a solution. Would you not agree? /
+M06E_029 M06E dialogue
+We couldn't save Earthcleaver... /
+  variant2: couldn't => failed to
+  variant3: couldn't => were unable to
+M06E_02A M06E dialogue
+(What's with this guy...?) /
+M06F_000 M06F dialogue
+Hey! Stop that! /
+  variant2: Stop it! /
+  variant3: Stop this at once! /
+M06F_001 M06F dialogue
+That's a nasty wound. Let's treat it, then carry you to the nearest village. / From your clothes, I'd say you're from Dudent, right? /
+  variant2: You're badly wounded. Let's give you first aid and take you to a nearby village. / Judging by your clothing, you're from Dudent, aren't you? /
+  variant3: Those are severe wounds. Let us treat them before taking you to a nearby village. / Your clothing suggests you are from Dudent. Is that correct? /
+M06F_002 M06F dialogue
+We can't leave you here. We'll have to go to Dudent. /
+  variant2: leave => abandon; go to => visit
+  variant3: can't => cannot; We'll => We;  => no choice but
+M06F_003 M06F dialogue
+We didn't come to fight. We just saved this person from robbers. / The wounds were bad, so we brought them here. /
+  variant2: We're not here to fight. We only helped someone who was being attacked by robbers. / The injuries were serious, so we carried them here. /
+  variant3: didn't => have not; just saved => merely rescued;  => highway; wounds => injuries; bad, => severe,; them => the victim
+M06F_004 M06F dialogue
+Don't people in Dudent have any manners? / I'm not asking for a reward, but they could at least show some gratitude. /
+  variant2: Do the people of Dudent know nothing of courtesy? / I don't expect payment, but a little gratitude wouldn't hurt. /
+  variant3: Do the people of Dudent have no sense of courtesy? / I ask for no reward, but some sign of gratitude would be appropriate. /
+M06F_005 M06F dialogue
+I suppose so... /
+  variant2: Yes, you're right... /
+  variant3: Indeed... /
+M06F_007 M06F dialogue
+Any idea where they're holed up? /
+  variant2: Do you know where they've made their hideout? /
+  variant3: Do you know the whereabouts of their hideout? /
+M06F_008 M06F dialogue
+But what? /
+M06F_009 M06F dialogue
+A song? /
+M06F_00A M06F dialogue
+Why would they want to know some song's lyrics? /
+  variant2: I wonder why they care about those lyrics. /
+  variant3: Why would they be interested in those lyrics? /
+M06F_00B M06F dialogue
+We're here to rescue the Village Elder! /
+  variant2: We've come to bring the Village Elder back! /
+  variant3: We're here => We have come
+M06F_00C M06F dialogue
+All right, let's talk. /
+  variant2: Then let's try speaking. /
+  variant3: Very well. Let us try talking. /
+M06F_00D M06F dialogue
+Still, why did they kidnap you? /
+M06F_00E M06F dialogue
+...I see. Explaining it like that takes all the poetry out of it, though. /
+  variant2: ...I see. But that explanation rather spoils the romance. /
+  variant3: ...I understand. However, that explanation leaves little room for poetic feeling. /
+M06F_00F M06F dialogue
+But why did those bandits want to know what the lyrics meant? /
+  variant2: Still, why were those bandits so interested in the lyrics? /
+  variant3: But why did those bandits wish to learn the contents of those lyrics? /
+M06F_010 M06F dialogue
+Shall we ask about the lyrics in all three villages? Though they might not tell us... /
+  variant2: Shall => Why don't; about => for; all => the
+  variant3: ask => inquire; all => the
+M06F_011 M06F dialogue
+They'll tell us? Then maybe we should go. /
+  variant2: They'll share them with us? Then let's consider going. /
+  variant3: They will tell us? In that case, perhaps we should go. /
+M06F_012 M06F dialogue
+We defeated them. /
+M06F_013 M06F dialogue
+That's right. /
+M06F_014 M06F dialogue
+We'd like to know the words of the song passed down through generations of this village's elders. /
+M06F_015 M06F dialogue
+What are these "dreadful powers gained in battles long ago"? /
+M06F_016 M06F dialogue
+I see. And they're "beyond the blood-red waterfall"... / Elder, is there a waterfall like that nearby? /
+M06F_017 M06F dialogue
+Please wait! We mean you no harm. / My name is [c19:00]. We know Earthcleaver, and we've come to ask you something! /
+M06F_018 M06F dialogue
+A valley where the sun sets... Is there a valley like that near here? /
+M06F_019 M06F dialogue
+Did you come from the outside world too? /
+M06F_01A M06F dialogue
+We came from Oran. Where are you from? /
+M070_000 M070 dialogue
+Let's keep going. /
+  variant2: We'll go straight on. /
+  variant3: Let us continue onward. /
+M070_001 M070 dialogue
+...No, hold on. Could this be the "waterfall as red as blood" from the song? /
+  variant2: ...No, hold on. => ...Wait a moment.
+  variant3: hold on. => please wait.
+M070_002 M070 dialogue
+Let's stand back and throw a lit torch at it. That should burn it away. /
+  variant2: We can throw a burning torch from a safe distance and burn it down. /
+  variant3: Let us burn it by throwing a lit torch from a distance. /
+M070_003 M070 dialogue
+Look! There was an entrance after all! /
+  variant2: Look! There really is a way in! /
+  variant3: Look! There was indeed an entrance! /
+M070_006 M070 dialogue
+Oh no! The web... I can't move! /
+M070_007 M070 dialogue
+That was close... /
+M070_008 M070 dialogue
+Good, we're free! Let's get out of this room. /
+  variant2: There, it's off! Shall we leave the room? /
+  variant3: Good, it is off. Now let us leave this room. /
+M070_009 M070 dialogue
+Watch out, everyone! /
+  variant2: Everyone, be careful! /
+  variant3: Please be careful, everyone! /
+M070_00A M070 dialogue
+This is no time to relax. Here it comes! /
+  variant2: Don't stand there! It's coming! /
+  variant3: We cannot afford to relax. It is approaching! /
+M070_00B M070 dialogue
+No, this isn't a magic sword. Look at the rust. It's a fake. /
+  variant2: No, this isn't magical. See the patches of rust? It's a fake. /
+  variant3: No, this is not a magic sword. Notice the rust. It is an imitation. /
+M070_00C M070 dialogue
+Zombies? This'll be easy! /
+  variant2: Just zombies? What an easy fight! /
+  variant3: Zombies? This should be a simple victory! /
+M070_00D M070 dialogue
+Let's search the room quickly and get out. /
+  variant2: Let's hurry and search the room, then leave. /
+  variant3: Let's => Let us; get out. => depart.
+M070_00E M070 dialogue
+That's it! That must be the Giant-Slaying Sword. /
+  variant2: That's it! That => There it is! It
+  variant3: That's => That is; That => It
+M070_00F M070 dialogue
+No good! We can't win this! /
+  variant2: It's hopeless! We can't beat it! /
+  variant3: It is no use. Victory seems impossible! /
+M070_010 M070 dialogue
+If we enter that room and draw the sword, the giant mummy wakes up and attacks. / But we don't stand a chance against it. What can we do...? /
+  variant2: If => When; enter => go into; draw => pull out; giant => giant's; wakes up => awakens
+  variant3: If we enter => Entering; draw => drawing; sword, => sword awakens; mummy wakes up and attacks. => mummy, which then attacks us.
+M070_011 M070 dialogue
+That's it! This way, no one draws a sword inside the room. Maybe the giant mummy won't wake up! /
+  variant2: Of course! If nobody draws a sword in the room, perhaps the giant mummy won't move! /
+  variant3: That's => That is; a => the; Maybe => Perhaps; won't wake up! => will remain inactive.
+M070_012 M070 dialogue
+A bit sneaky, but it can't be helped. Let's go in. /
+  variant2: It's a little underhanded, but we have no choice. Shall we enter? /
+  variant3: It is somewhat underhanded, but unavoidable. Shall we enter the room? /
+M070_013 M070 dialogue
+Now we can pull out the magic sword. It should be back in its place by now. /
+  variant2: We can draw the magic sword now. It should already be back where it was. /
+  variant3: We can now draw the magic sword. It should have returned to its original position. /
+M070_014 M070 dialogue
+Hmm... The people of the ancient kingdom must have carried this sword when they invaded Dudent. /
+  variant2: I see... They must have armed their forces with this sword when the ancient kingdom invaded Dudent. /
+  variant3: must have carried => presumably equipped their forces with; when they invaded => for the invasion of
+M071_000 M071 dialogue
+Stop it! Don't you possess me! /
+  variant2: Stop! Stay out of my body! /
+  variant3: Stop! Do not possess me! /
+M071_001 M071 dialogue
+Specters possessed all my friends deep in the catacombs. /
+  variant2: All my companions were possessed by specters in the depths of the catacombs. /
+  variant3: All my companions have been possessed by specters deep within the catacombs. /
+M071_002 M071 dialogue
+Huh? This rock wasn't here before... /
+  variant2: Oh? There wasn't a rock here earlier... /
+  variant3: Huh? => How strange.; wasn't => was not
+M071_003 M071 dialogue
+No good. It won't budge. Let's try another route. /
+  variant2: It won't move at all. Let's find another way. /
+  variant3: It is immovable. Let us take another route. /
+M071_004 M071 dialogue
+My friends were possessed. You'd better be careful too. /
+  variant2: My companions were possessed, so please be careful. /
+  variant3: My companions have been possessed. Please exercise caution yourselves. /
+M071_005 M071 dialogue
+Could it be those specters? Let's have a look. /
+  variant2: Perhaps it's the specters from earlier. Let's go see. /
+  variant3: Could those be the specters from before? Let us investigate. /
+M071_006 M071 dialogue
+No, the road's finished. All the way to the continent's western edge, just as you hoped. /
+  variant2: No, the road was completed. It reaches the western end of the continent, just as you wished. /
+  variant3: No. The road has been completed, all the way to the continent's western edge, as you desired. /
+M071_007 M071 dialogue
+It's thanks to you. People in the west can buy eastern goods, and those in the east can hear western songs. / And as long as travelers stay on the road, they hardly ever meet monsters. /
+  variant2: We owe that to you. Eastern goods can be bought in the west, and western songs heard in the east. / Travelers almost never encounter monsters if they keep to the road. /
+  variant3: It is thanks to you. Eastern goods are sold in the west, and western songs can be heard in the east. / Furthermore, travelers encounter monsters only rarely if they remain on the road. /
+M071_008 M071 dialogue
+We call it the Freeman's Road. / We gave it a name that carries your dream. /
+  variant2: We know it as the Freeman's Road. / Its name reflects your wish. /
+  variant3: We call the road the Freeman's Road. / We named it to embody your hopes. /
+M071_009 M071 dialogue
+No, you'd better stand back. This one's tough. / Besides, we're the ones he's after. We'll settle this ourselves! /
+  variant2: No, you should stay back. This is a dangerous opponent. / And it's us he has a grudge against. We'll finish this! /
+  variant3: No, please withdraw. This is a formidable opponent. / Besides, his grievance is with us. We shall settle the matter ourselves! /
+M071_00A M071 dialogue
+You're... Gesena, the one who led the giants! /
+M072_000 M072 dialogue
+What? How did that happen...? /
+  variant2: What did you say? Why on earth...? /
+  variant3: What? => Pardon?; did => could
+M072_001 M072 dialogue
+No need to walk straight into danger. Let's take a day to relax. /
+  variant2: Why risk danger needlessly? Let's rest for a day. /
+  variant3: There is no need to invite danger. Let us take a day of rest. /
+M072_002 M072 dialogue
+Let's meet back here after our baths. /
+  variant2: We'll meet in this room once we're done bathing. /
+  variant3: Let us meet in this room after bathing. /
+M072_004 M072 dialogue
+What are these things!? Why are they here? /
+  variant2: What are they!? How did they get here? /
+  variant3: things!? => creatures!?
+M072_006 M072 dialogue
+Demons appeared in the baths. We managed to beat them, though. /
+  variant2: There were demons in the bathhouse. Somehow we defeated them. /
+  variant3: baths. => bathing area.; beat them, though. => defeat them.
+M072_007 M072 dialogue
+You'd better seal that hole in the baths quickly. /
+  variant2: The hole in the bathhouse should be closed right away. /
+  variant3: The hole in the bathing area should be sealed as soon as possible. /
+M072_008 M072 dialogue
+All right, let's light it... Huh? Strange. It won't burn at all. /
+  variant2: I'll set it alight... Oh? That's odd. It won't catch fire. /
+  variant3: Very well, I shall light it... Hmm? How peculiar. It will not burn. /
+M072_009 M072 dialogue
+All right. We'll leave. But promise us one thing: no demons will ever attack Zarn. /
+  variant2: Very well. We'll go back. But you must promise that the demons will never attack Zarn. /
+  variant3: Very well. We shall return. But please promise that the demons will never attack the town of Zarn. /
+M072_00A M072 dialogue
+Sorry, we couldn't get rid of the demons. But instead... /
+  variant2: I'm sorry, we couldn't defeat the demons. However... /
+  variant3: I am sorry, but we were unable to eliminate the demons. In exchange, however... /
+M072_00B M072 dialogue
+Demons appeared in the baths. We've got to do something... /
+  variant2:  => have; baths. We've got to => bathhouse. We must
+  variant3: Demons appeared in the bathing area. Something must be done... /
+M073_000 M073 dialogue
+What was stolen? /
+  variant2: What did they steal? /
+  variant3: What was taken from you? /
+M073_001 M073 dialogue
+What!? That grassrunner? After them! / You there! Grassrunner! Stop! /
+  variant2: That => Was it that; After them! => Let's give chase!
+  variant3: That grassrunner? After => Was it the grassrunner who just passed? Let us pursue
+M073_002 M073 dialogue
+What a fast runner... /
+  variant2: How can anyone run so fast...? /
+  variant3: What remarkable speed... /
+M073_004 M073 dialogue
+Found you! /
+  variant2: There you are! /
+  variant3: We have found you! /
+M073_005 M073 dialogue
+Now give back what you stole! /
+  variant2: Come on, return what you took! /
+  variant3: Now return the stolen property! /
+M073_006 M073 dialogue
+What!? /
+  variant2: Whaaat!? /
+  variant3: What did you say!? /
+M073_007 M073 dialogue
+What do we do...? /
+  variant2: do => should
+  variant3: As for what to do... /
+M073_008 M073 dialogue
+Let's take a look... /
+  variant2: Shall we investigate...? /
+  variant3: Let us investigate... /
+M073_009 M073 dialogue
+That'd be pointless. /
+  variant2: I doubt that would help. /
+  variant3: That would likely be futile. /
+M073_00A M073 dialogue
+Hey, that cat's carrying something in its mouth. /
+  variant2: Look, the cat has something in its mouth. /
+  variant3: Hey, that cat's => Look. The cat is
+M073_00B M073 dialogue
+Yeah, it might be the letter. Let's catch it. /
+  variant2: Yeah, => Yes,; might => could; it. => the cat.
+  variant3: Yeah, => Indeed,; might => may; Let's => Let us
+M073_00C M073 dialogue
+Did it wander in here? /
+  variant2: Perhaps it got lost in here? /
+  variant3: Might it have wandered in? /
+M073_00D M073 dialogue
+With this cat along, we won't have to worry about rats. Let's take it with us. /
+  variant2: The rats won't frighten us with this little one here. Let's bring it along. /
+  variant3: With this cat, we need not fear the rats. Let us take it with us. /
+M073_00E M073 dialogue
+There are too many to drive off. We'll have to find another way. /
+  variant2: We can't chase away so many. Let's take another route. /
+  variant3: There are too many to disperse. We must find an alternative route. /
+M073_00F M073 dialogue
+No choice. Let's go another way. /
+  variant2: We can't help it. Let's try another route. /
+  variant3: We have no choice. Let us take another route. /
+M073_010 M073 dialogue
+Anyway! We've got to fight. /
+  variant2: Whatever the case, we have to fight! /
+  variant3: In any event, we have no choice but to fight! /
+M073_011 M073 dialogue
+No choice. Let's find Limp and ask again. /
+  variant2: We'll have to find Limp and ask once more. /
+  variant3: No => We have no; Let's => Let us; ask => inquire
+M073_012 M073 dialogue
+Probably still in that tavern. /
+  variant2: Probably => I imagine they're; in => at
+  variant3: They are likely still at the tavern. /
+M073_013 M073 dialogue
+No choice. Let's find that grassrunner and ask again. /
+  variant2: We'll have to look for that grassrunner and ask once more. /
+  variant3: No => We have no; Let's => Let us; that => the; ask => inquire
+M073_014 M073 dialogue
+The Thieves' Guild should have some information. /
+  variant2: We should learn something at the Thieves' Guild. /
+  variant3: We may obtain information by visiting the Thieves' Guild. /
+M073_015 M073 dialogue
+I see... So that's it! /
+  variant2: Oh... Now I understand! /
+  variant3: So that's => That explains
+M073_016 M073 dialogue
+Looks like nobody's here. /
+  variant2: There doesn't seem to be anyone here. /
+  variant3: There appears to be no one here. /
+M073_017 M073 dialogue
+I see!! Let's go after them now. /
+  variant2: That's it!! Let's follow at once. /
+  variant3: Understood! Let us pursue them immediately. /
+M073_018 M073 dialogue
+We've come for the letter you're holding. /
+  variant2: We're here to take back that letter. /
+  variant3: We have come to recover the letter in your possession. /
+M074_000 M074 dialogue
+You're... that fence we met before. /
+  variant2: You... Aren't you the fence from the other day? /
+  variant3: Are you not... the fence we encountered earlier? /
+M074_001 M074 dialogue
+...Sorry, but we're in a hurry. We can't stop to listen. /
+  variant2: ...I'm sorry, we're in a hurry. We can't stay to hear you out. /
+  variant3: ...I am sorry, but we are in haste. Regrettably, we cannot stop to hear you out. /
+M074_002 M074 dialogue
+Tell us. Which way did they go? /
+  variant2: Please tell us which direction they went. /
+  variant3: Please tell us. In which direction did they go? /
+M074_003 M074 dialogue
+We've got to chase them. /
+  variant2: We have to follow them. /
+  variant3: We must pursue them. /
+M074_004 M074 dialogue
+All right, we'll hear you out after all. /
+  variant2: We've decided to listen after all. /
+  variant3: We have decided to hear your account after all. /
+M074_005 M074 dialogue
+...All right. /
+  variant2: ...I understand. /
+  variant3: ...Understood. /

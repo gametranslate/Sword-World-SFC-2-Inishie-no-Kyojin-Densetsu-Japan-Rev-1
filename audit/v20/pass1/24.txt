@@ -1,0 +1,464 @@
+M024_03C M024 dialogue
+J こらっ。 バレン師に向かって、 何てことを言うんだ。 /
+  variant2: 何てことを言うんだ。 => 何てことを言うの。
+  variant3: 何てことを言うんだ。 => 何てことを言うんです。
+  variant4: 何てことを言うんだ。 => 何てことを言うんじゃ。
+E Hey! Don't talk to Master Balen like that! /
+  variant2: How can you say that to Master Balen?! /
+  variant3: You must not address Master Balen in that manner! /
+M024_03D M024 dialogue
+J こいつは、もはや 精神だけのそんざいになっている! / もういちど滅ぼせば、 再びよみがえることは ないはずだ! /
+  variant2: 精神だけのそんざいになっている! => 精神だけのそんざいになっているわ!; ないはずだ! => ないはずよ!
+  variant3: 精神だけのそんざいになっている! => 精神だけのそんざいになっています!; ないはずだ! => ないはずです!
+  variant4: ないはずだ! => ないはずじゃ!
+E It's nothing but a spirit now! / Destroy it once more, and it should never return! /
+  variant2: nothing but => become; spirit now! => being of pure spirit!
+  variant3: It's nothing but => It now exists solely as; spirit now! => spiritual entity!
+M024_03E M024 dialogue
+J こ、これは...... /
+E Th-this is... /
+M024_03F M024 dialogue
+J その剣から、 すさまじい魔力を感じる。 その剣なら、 あいつを倒すことができるぞ! /
+  variant2: その剣から、 すさまじい魔力を感じるわ。 その剣なら、 あいつを倒すことができるわ! /
+  variant3: その剣から、 すさまじい魔力を感じます。 その剣なら、 あいつを倒すことができます! /
+E I sense tremendous magic in that sword. You can beat it with that! /
+  variant2: You => That sword; beat it with that! => defeat it!
+  variant3: You => With that sword, we; beat it with that! => destroy it!
+M024_040 M024 dialogue
+J 消え失せろ...... 邪悪な魂め! /
+  variant2: 消え失せなさい...... 邪悪な魂め! /
+E Begone... Evil spirit! /
+  variant2: Begone... => Vanish...
+  variant3: Begone... => Begone from this world...
+M024_041 M024 dialogue
+J すごい風が吹いているぞ! /
+  variant2: すごい風が吹いているわ! /
+  variant3: すごい風が吹いています! /
+E The wind's fierce! /
+  variant2: What a powerful wind! /
+  variant3: The wind is extremely strong! /
+M024_042 M024 dialogue
+J すごい風が吹いているぞ! 嵐のようだ! /
+  variant2: すごい風が吹いているわ! 嵐のようよ! /
+  variant3: すごい風が吹いています! 嵐のようです! /
+  variant4: 嵐のようだ! => 嵐のようじゃ!
+E The wind's fierce! It's like a storm! /
+  variant2: What a powerful wind! It's a storm! /
+  variant3: The wind is extremely strong! Like a tempest! /
+M025_001 M025 dialogue
+J そうか...... /
+  variant2: そう...... /
+  variant3: そうですか...... /
+E I see... /
+  variant2:  => Oh,
+  variant3: I understand... /
+M025_002 M025 dialogue
+J そんな言い方はないだろう。 アーヴェルの使命には、 騎士の名誉がかかってるんだ。 /
+  variant2: そんな言い方はないでしょう。 アーヴェルの使命には、 騎士の名誉がかかってるのよ。 /
+  variant3: そんな言い方はないでしょう。 アーヴェルの使命には、 騎士の名誉がかかってるんですよ。 /
+  variant4: 騎士の名誉がかかってるんだ。 => 騎士の名誉がかかってるんじゃ。
+E That's no way to put it. Arvel's honor as a knight is at stake in this mission. /
+  variant2: That's no way to put it. => You shouldn't say that.
+  variant3: That's no way to put it. => That is hardly fair.
+M025_003 M025 dialogue
+J だが、アーヴェル。 これを持ち帰らないと、 騎士の資格が...... /
+  variant2: だが、アーヴェル。 => でも、アーヴェル。
+E But Arvel, if you don't take this back, you won't become a knight... /
+  variant2: But Arvel, if you don't bring this back, what about your knighthood...? /
+  variant3: But Arvel, without this, your qualification for knighthood... /
+M025_004 M025 dialogue
+J それに、 アーヴェルがパルマーの手記を 持ち帰らなくても、 どのみち戦争になるかもしれない。 /
+  variant2: どのみち戦争になるかもしれない。 => どのみち戦争になるかもしれないわ。
+E Besides, even if Arvel doesn't take Palmar's journal back, war could break out anyway. /
+  variant2: Besides, war might break out anyway, even if Arvel leaves Palmar's journal behind. /
+  variant3: Besides, war may come regardless of whether Arvel brings back Palmar's journal. /
+M025_005 M025 dialogue
+J これからも、 よろしく頼むよ。 /
+  variant2: これからも、 よろしくおねがいします。 /
+E Here's to more adventures together. /
+  variant2: I look forward to traveling with you. /
+  variant3: I hope we can continue to rely on each other. /
+M025_006 M025 dialogue
+J 本当に、たまにだけどね。 /
+  variant2: 本当に、たまにですけどね。 /
+E Only once in a very great while, though. /
+  variant2: Only very occasionally, mind you. /
+  variant3: Very occasionally, of course. /
+M025_007 M025 dialogue
+J お宝も手に入ったし、 冒険者の店でイッパイやろうぜ! /
+  variant2: お宝も手に入ったし、 冒険者の店でイッパイやりましょう! /
+E We've got our treasure. Let's have a drink at the adventurers' tavern! /
+  variant2: got our treasure. => found treasure, too.; have => celebrate with
+  variant3: Now that we have the treasure, shall we have a drink at the adventurers' tavern? /
+M025_008 M025 dialogue
+J オランにもどったら、 どれほどの報酬をもらえることか! /
+E Just imagine the reward we'll get when we return to Oran! /
+M026_000 M026 choice
+J こうして、 人間たちへの復讐をくわだてた 「墜とされし巨人」は倒され、 自由人たちの街道は、
+E And so the Fallen Giant, who had plotted revenge against humankind, was defeated. The Freeman's Road once again
+M026_001 M026 choice
+J 再び人々の活気と笑顔を 取りもどした。 オランの騎士アーヴェルは
+E welcomed bustling crowds and smiling faces. Arvel, the knight of Oran,
+M026_002 M026 choice
+J 使命を果たさず、 冒険者として生きる道を選んだ。 巨人たちから
+E chose to abandon his mission and live as an adventurer. He still travels somewhere today,
+M026_003 M026 choice
+J アレクラスト大陸を救った [c19:00]たちと共に、 アーヴェルは 今もどこかを旅し続けている。
+E alongside [c19:00] and the companions who saved the continent of Alecrast from the giants.
+M026_004 M026 choice
+J 彼らの冒険は、 伝説とも呼ぶべき物語のひとつとして 後世に語りつがれてゆくのである......
+E Their adventures would be told for generations to come, as a tale worthy of legend...
+M027_001 M027 choice
+J 再び人々の活気と笑顔を 取りもどした。 オランの騎士アーヴェルは、
+E welcomed bustling crowds and smiling faces. Arvel, the knight of Oran,
+M027_002 M027 choice
+J みごと使命を果たし 「車輪の騎士団」の一員として カイアルタード7世に むかえられる事となった。
+E fulfilled his mission and was welcomed by King Kaialtard VII as a member of the Order of the Wheel.
+M027_003 M027 choice
+J そして、彼の使命に協力した [c19:00]たちは 知られざる英雄として、
+E Meanwhile, [c19:00] and the companions who helped him on his mission continued their journeys,
+M027_004 M027 choice
+J 今日もどこかを旅し続けている。 彼らの冒険は、 伝説とも呼ぶべき物語のひとつとして
+E unsung heroes somewhere in the world. Their adventures would be told as a tale worthy of legend,
+M027_005 M027 choice
+J 後世に語りつがれてゆくのである......
+E for generations to come...
+M028_000 M028 choice
+J [c05:01] ORIGINAL WORK [c05:00] HITOSHI YASUDA
+E [c05:01]ORIGINAL WORK [c05:00]HITOSHI YASUDA
+M028_001 M028 choice
+J RYO MIZUNO
+E RYO MIZUNO
+M028_002 M028 choice
+J [c05:01] SCENARIO [c05:00] HIDETAKA SHIRAI
+E [c05:01]SCENARIO [c05:00]HIDETAKA SHIRAI
+M028_003 M028 choice
+J [c05:01] DIRECTOR [c05:00]TADASHI NAKATSUJI
+E [c05:01]DIRECTOR [c05:00]TADASHI NAKATSUJI
+M028_004 M028 choice
+J [c05:01] MAIN PROGRAM [c05:00]MITSUTO NAGASHIMA
+E [c05:01]MAIN PROGRAM [c05:00]MITSUTO NAGASHIMA
+M028_005 M028 choice
+J [c05:01] PROGRAM
+E [c05:01]PROGRAM
+M028_006 M028 choice
+J [c05:00] DAISUKE EMURA HIDEO SUGIYAMA ATSUSHI HORIKAWA
+E [c05:00]DAISUKE EMURA HIDEO SUGIYAMA ATSUSHI HORIKAWA
+M028_007 M028 choice
+J [c05:01] GRAPHICS [c05:00] TATSUHIKO ISHIDA
+E [c05:01]GRAPHICS [c05:00]TATSUHIKO ISHIDA
+M028_008 M028 choice
+J MICHIAKI TAKAHASHI SHINICHI NISHIMURA OSAMU KOYANAGI YOSHIKAZU HIRAKI
+E MICHIAKI TAKAHASHI SHINICHI NISHIMURA OSAMU KOYANAGI YOSHIKAZU HIRAKI
+M028_009 M028 choice
+J [c05:01] MUSIC
+E [c05:01]MUSIC
+M028_00A M028 choice
+J [c05:00] DAISUKE EMURA
+E [c05:00]DAISUKE EMURA
+M028_00B M028 choice
+J ソード・ワールドSFC2 [c05:01] 「いにしえの巨人伝説」
+E Sword World SFC 2 [c05:01]Legend of the Ancient Giant
+M028_00C M028 choice
+J [c05:00] THE END
+E [c05:00]THE END
+M064_000 M064 dialogue
+J おやじさん。 何か、いい仕事はないかい? /
+  variant2: おやじさん。 何か、いい仕事はない? /
+  variant3: おやじさん。 何か、いい仕事はないですか? /
+E Hey, barkeep. Got any good jobs? /
+  variant2: Any good jobs for us, barkeep? /
+  variant3: Do you have any promising work for us, barkeep? /
+M064_001 M064 dialogue
+J まあ、 もう少しだけ待とう。 /
+  variant2: まあ、 もう少しだけ待ちましょう。 /
+E Well, let's wait a little longer. /
+  variant2: Let's give it a little more time. /
+  variant3: Well, let's => Let us;  => just
+M064_002 M064 dialogue
+J だが、こわされてるぞ。 /
+  variant2: でも、こわされてるわ。 /
+  variant3: でも、こわされていますよ。 /
+E But it's been broken. /
+  variant2: been => 
+  variant3: it's been => it appears to be
+M064_003 M064 dialogue
+J かなり古い遺跡らしいな。 ホコリがつもっている。 /
+  variant2: かなり古い遺跡らしいわね。 ホコリがつもっているわ。 /
+  variant3: かなり古い遺跡らしいですね。 ホコリがつもっています。 /
+E These ruins must be pretty old. Look at all this dust. /
+  variant2: These ruins seem very old. They're covered in dust. /
+  variant3: These ruins appear quite ancient. The dust has accumulated everywhere. /
+M064_004 M064 dialogue
+J おい、見ろよ! 壁がくずれて、 ぬけ道が続いているぞ。 /
+  variant2: ねぇ、見て! 壁がくずれて、 ぬけ道が続いているわ。 /
+  variant3: ほら、見てください! 壁がくずれて、 ぬけ道が続いていますよ。 /
+E Hey, look! The wall's collapsed, and there's a passage beyond it. /
+  variant2: Look! The wall's crumbled away. There's a passage through it. /
+  variant3: Please look! The wall has collapsed, revealing a passage. /
+M064_005 M064 dialogue
+J 上にのびる、たて穴があるぞ。 出口じゃないか? /
+  variant2: 上にのびる、たて穴があるわ。 出口じゃない? /
+  variant3: 上にのびる、たて穴があります。 出口じゃないですか? /
+E There's a shaft leading up. Could it be a way out? /
+  variant2: There's a shaft going up. Perhaps it's an exit? /
+  variant3: A shaft leads upward. Could that be an exit? /
+M064_006 M064 dialogue
+J ずいぶん広いな。 貴族のやしきじゃないか? /
+  variant2: ずいぶん広いわね。 貴族のやしきじゃない? /
+  variant3: ずいぶん広いですね。 貴族のやしきじゃないですか? /
+E This place is huge. A noble's mansion, maybe? /
+  variant2: It's so spacious. Could it be a noble's mansion? /
+  variant3: It is quite spacious. Might this be a noble's mansion? /
+M064_007 M064 dialogue
+J さあな。 とにかく、少し調べてみるか。 /
+  variant2: さあ。 とにかく、少し調べてみましょうか。 /
+E Who knows? Let's have a look around. /
+  variant2: I'm not sure. Shall we look around? /
+  variant3: I cannot say. Shall we investigate a little? /
+M064_008 M064 dialogue
+J この館のご主人ですか? おれたちは古代王国の遺跡を 調べていた冒険者です。 /
+  variant2: おれたちは古代王国の遺跡を => 私たちは古代王国の遺跡を
+  variant3: おれたちは古代王国の遺跡を => わしたちは古代王国の遺跡を
+E Are you the owner of this mansion? We're adventurers who were exploring some ancient kingdom ruins. /
+M064_009 M064 dialogue
+J その遺跡には、この館へと続く ぬけ穴がほられていたんだ。 そこを通ってきたら、 この館の井戸に出たというわけさ。 /
+  variant2: その遺跡には、この館へと続く ぬけ穴がほられていたの。 そこを通ってきたら、 この館の井戸に出たというわけ。 /
+  variant3: その遺跡には、この館へと続く ぬけ穴がほられていたんです。 そこを通ってきたら、 この館の井戸に出たというわけです。 /
+  variant4: その遺跡には、この館へと続く ぬけ穴がほられていたんじゃ。 そこを通ってきたら、 この館の井戸に出たというわけじゃ。 /
+E There was a tunnel from those ruins to this mansion. We followed it and came out in your well. /
+  variant2: A tunnel led from the ruins to this mansion. When we followed it, we emerged from your well. /
+  variant3: There was => We found; from those => connecting the; came out in your => emerged through the
+M064_00A M064 dialogue
+J ということは...... 港か! /
+  variant2: 港か! => 港ね!
+  variant3: 港か! => 港ですね!
+E Which means... the harbor! /
+  variant2: Then it must be... the harbor! /
+  variant3: In that case... the harbor! /
+M064_00B M064 dialogue
+J ワンウェイ・チケットだね? /
+  variant2: ワンウェイ・チケットね? /
+  variant3: ワンウェイ・チケットですね? /
+E A One-Way Ticket, right? /
+  variant2: You mean a One-Way Ticket? /
+  variant3: right? => is that correct?
+M064_00C M064 dialogue
+J 貴族を殺した奴らなんだ。 そんな奴らをかばえば 盗賊ギルドが つぶされるかもしれないぞ。 /
+  variant2: 貴族を殺した奴らなのよ。 そんな奴らをかばえば 盗賊ギルドが つぶされるかもしれないわよ。 /
+  variant3: 貴族を殺した奴らなんですよ。 そんな奴らをかばえば 盗賊ギルドが つぶされるかもしれないですよ。 /
+  variant4: 貴族を殺した奴らなんだ。 => 貴族を殺した奴らなんじゃ。
+E They killed a noble. Protect them, and the Thieves' Guild could be shut down. /
+  variant2: killed => murdered; Protect => Shelter; could => might; shut down. => crushed.
+  variant3: They have killed a noble. Harboring them could mean the destruction of the Thieves' Guild. /
+M064_00D M064 dialogue
+J しばらく、 ここで見張ってみたらどうかな? /
+  variant2: しばらく、 ここで見張ってみたらどうかしら? /
+  variant3: しばらく、 ここで見張ってみたらどうでしょう? /
+E How about keeping watch here for a while? /
+  variant2: Why don't we watch this place for a while? /
+  variant3: Shall we keep watch here for a time? /
+M064_00E M064 dialogue
+J 来た! /
+  variant2: 来たわ! /
+E Here they come! /
+M065_000 M065 dialogue
+J おれたちに? /
+  variant2: 私たちに? /
+  variant3: わしたちに? /
+E For us? /
+  variant2: For us, you mean? /
+M065_001 M065 dialogue
+J もちろんだとも。 /
+  variant2: もちろんですとも。 /
+E Of course! /
+  variant2: Of course we will. /
+  variant3: Certainly. /
+M065_002 M065 dialogue
+J まあ、無理に聞こうとは思わないさ。 / じゃあ、王城に行こうか。 /
+  variant2: まあ、無理に聞こうとは思わないわ。 / じゃあ、王城に行きましょうか。 /
+  variant3: まあ、無理に聞こうとは思いません。 / じゃあ、王城に行きましょうか。 /
+E Well, I won't force you to tell us. / Let's head for the royal castle, then. /
+  variant2: Well, we won't pry. / Shall we go to the royal castle, then? /
+  variant3: I have no intention of forcing an explanation. / Then let us proceed to the royal castle. /
+M065_003 M065 dialogue
+J (騎士っていうのも大変だな......) /
+  variant2: (騎士っていうのも大変ね......) /
+  variant3: (騎士っていうのも大変ですね......) /
+E (Being a knight isn't easy...) /
+  variant2: (A knight's life is hard...) /
+  variant3: (Being a knight must be quite difficult...) /
+M065_004 M065 dialogue
+J あ、はい。 [c19:00]といいます。 /
+E Ah, yes. My name is [c19:00]. /
+M065_005 M065 dialogue
+J (どういうことだ?) /
+  variant2: (どういうこと?) /
+  variant3: (どういうことです?) /
+  variant4: (どういうことじゃ?) /
+E (What's going on?) /
+  variant2: (What does that mean?) /
+  variant3: (What is this about?) /
+M065_006 M065 dialogue
+J ......はい。 /
+E ...Yes. /
+M065_007 M065 dialogue
+J あ、はい。 /
+E Ah, yes. /
+M065_008 M065 dialogue
+J パルマーの村まで......ですか? /
+E All the way to Palmar's village...? /
+M065_009 M065 dialogue
+J わかりました。 引き受けましょう。 /
+E Understood. We accept. /
+M065_00A M065 dialogue
+J はい。 /
+E Yes. /
+M065_00B M065 dialogue
+J おい、しっかりしろ! /
+  variant2: ねぇ、しっかりして! /
+  variant3: しっかりしてください! /
+E Hey, hang in there! /
+  variant2: Come on, stay with us! /
+  variant3: Please, hold on! /
+M065_00C M065 dialogue
+J まかせてくれ。 じゃあ、 足跡をたどっていこう。 /
+  variant2: まかせてよ。 じゃあ、 足跡をたどっていきましょう。 /
+  variant3: まかせてください。 じゃあ、 足跡をたどっていきましょう。 /
+E Leave it to us. Let's follow the tracks. /
+  variant2: Leave it to => You can count on; the => those
+  variant3: Leave => Please leave; Let's => Let us
+M065_00D M065 dialogue
+J やっぱり、 山賊どものアジトに 向かうことにしたよ。 /
+  variant2: 向かうことにしたよ。 => 向かうことにしたわ。
+  variant3: 向かうことにしたよ。 => 向かうことにしました。
+E We've decided to go to the bandits' hideout after all. /
+  variant2: go to => head for
+  variant3: We've => We have; go => proceed
+M065_010 M065 dialogue
+J こいつらのボスは倒したけど...... 荷物はどこにあるんだろう? /
+  variant2: 荷物はどこにあるんだろう? => 荷物はどこにあるんでしょう?
+E We've beaten their boss, but... where's the cargo? /
+  variant2: We've defeated their leader, but... where is the cargo? /
+  variant3: Their leader is defeated, but... where might the cargo be? /
+M065_011 M065 dialogue
+J そうだ。 もう、だいじょうぶだよ。 /
+  variant2: そうよ。 もう、だいじょうぶよ。 /
+  variant3: そうです。 もう、だいじょうぶですよ。 /
+  variant4: そうだ。 => そうじゃ。
+E That's right. You're safe now. /
+  variant2: Yes. Everything's all right now. /
+  variant3: That is correct. You are safe now. /
+M065_012 M065 dialogue
+J あったぞ。 これが馬車の荷物だろう。 /
+  variant2: あったわ。 これが馬車の荷物でしょう。 /
+  variant3: ありました。 これが馬車の荷物でしょう。 /
+E Found it! This must be the wagon's cargo. /
+  variant2: Found it! => Here it is!
+  variant3: I have found it. This must be the cargo from the wagon. /
+M065_013 M065 dialogue
+J 人間がいるぞ! /
+  variant2: 人間がいるわ! /
+  variant3: 人間がいます! /
+E There's a human here! /
+  variant2: a human => someone
+  variant3: There's => There is
+M065_014 M065 dialogue
+J この男が、 トロールたちに 命令をしていたのか? /
+  variant2: 命令をしていたのか? => 命令をしていたの?
+  variant3: 命令をしていたのか? => 命令をしていたのでしょうか?
+E Was this man giving the trolls their orders? /
+  variant2: Was this the man ordering the trolls around? /
+  variant3: Could this man have been commanding the trolls? /
+M065_015 M065 dialogue
+J ほら。 これが荷物だろう? /
+  variant2: ほら。 これが荷物でしょう? /
+E Look. This is the cargo, right? /
+  variant2: Look. => Here.; right? => isn't it?
+  variant3: Here it is. Is this the cargo you were seeking? /
+M065_016 M065 dialogue
+J 道が2つに分かれていただろう。 別の場所にも荷物が かくされているんじゃないか? /
+  variant2: 道が2つに分かれていたでしょう。 別の場所にも荷物が かくされているんじゃない? /
+  variant3: 道が2つに分かれていたでしょう。 別の場所にも荷物が かくされているんじゃないですか? /
+E Remember where the path split? Maybe there's more cargo hidden the other way. /
+  variant2: The path split in two, remember? Could more cargo be hidden elsewhere? /
+  variant3: The path divided in two, did it not? Perhaps more cargo is hidden elsewhere. /
+M066_000 M066 dialogue
+J ......何だって? /
+  variant2: ......何ですって? /
+E ...What was that? /
+  variant2: ...What did you say? /
+  variant3: ...Pardon? /
+M066_001 M066 dialogue
+J 空耳かなあ。誰か耳元で ささやいたような気がしたんだ。 「帰れ」って。 /
+  variant2: 空耳かしら。誰か耳元で ささやいたような気がしたの。 「帰れ」って。 /
+  variant3: 空耳でしょうか。誰か耳元で ささやいたような気がしたんです。 「帰れ」って。 /
+  variant4: ささやいたような気がしたんだ。 => ささやいたような気がしたんじゃ。
+E Maybe I'm hearing things. I thought someone whispered in my ear. "Go back." /
+  variant2: Am I hearing things? It felt like someone whispered "Go back" in my ear. /
+  variant3: Perhaps I imagined it. I thought someone whispered "Go back" into my ear. /
+M066_002 M066 dialogue
+J ひゃっひゃっ、やめてくれ! /
+  variant2: きゃーっ、やめて! /
+  variant3: ひゃっひゃっ、やめてください! /
+E Hee hee! Stop it! /
+  variant2: Eek! Stop that! /
+  variant3: Hee hee! Please stop! /
+M066_003 M066 dialogue
+J 今、おれをくすぐっただろう? /
+  variant2: 今、私をくすぐったでしょう? /
+  variant3: 今、わしをくすぐっただろう? /
+E You just tickled me, didn't you? /
+  variant2: You were tickling me just now, weren't you? /
+  variant3: Did you just tickle me? /
+M067_000 M067 dialogue
+J こんなところで 霧が発生するなんて おかしいな。 /
+  variant2: おかしいな。 => おかしいわね。
+  variant3: おかしいな。 => おかしいですね。
+E It's strange to find fog in a place like this. /
+  variant2: How strange for fog to appear here. /
+  variant3: It is odd for fog to develop in such a place. /
+M067_001 M067 dialogue
+J 行って、 調べた方がいいだろう。 /
+  variant2: 行って、 調べた方がいいでしょう。 /
+E We'd better go and investigate. /
+  variant2: We should go and take a look. /
+  variant3: We ought to investigate. /
+M067_002 M067 dialogue
+J かといって、 この事態を見すごすわけにも いかないだろう。 /
+  variant2: いかないだろう。 => いかないでしょう。
+E Even so, we can't just ignore this. /
+  variant2: Still, we can't simply overlook this. /
+  variant3: Even so, we cannot allow this to go unexamined. /
+M067_003 M067 dialogue
+J やめておこう。 おれたちは先を急がなくちゃ ならないんだ。 / 今なら霧にまきこまれずに 国境をこえることができる。 放っておけば、 霧もそのうち消えるだろう。 /
+  variant2: やめておきましょう。 私たちは先を急がなくちゃ ならないのよ。 / 今なら霧にまきこまれずに 国境をこえることができるわ。 放っておけば、 霧もそのうち消えるでしょう。 /
+  variant3: やめておきましょう。 私たちは先を急がなくちゃ ならないんです。 / 今なら霧にまきこまれずに 国境をこえることができます。 放っておけば、 霧もそのうち消えるでしょう。 /
+  variant4: おれたちは先を急がなくちゃ ならないんだ。 => わしたちは先を急がなくちゃ ならないんじゃ。
+E Let's leave it. We need to hurry on. / We can still cross the border without getting caught in the fog. It'll probably clear if we leave it alone. /
+  variant2: Let's not. We have to keep moving. / We can cross the border now without getting lost in the fog. I'm sure it'll fade in time. /
+  variant3: Let us leave it alone. We must make haste. / We can still cross the border before the fog reaches us. Left alone, it will likely disperse in time. /
+M067_005 M067 dialogue
+J 何かに ぶつかったみたいだ。 /
+  variant2: 何かに ぶつかったみたいだわ。 /
+  variant3: 何かに ぶつかったみたいです。 /
+  variant4: 何かに ぶつかったみたいじゃ。 /
+E Looks like I bumped into something. /
+  variant2: I think I ran into something. /
+  variant3: I seem to have collided with something. /
+M067_006 M067 dialogue
+J ごめん。 だが、こんなに霧がこいと、 前も後ろもわからなくって...... /
+  variant2: だが、こんなに霧がこいと、 => けど、こんなに霧がこいと、
+E Sorry. But this fog's so thick, I can't tell which way I'm facing... /
+  variant2: this => the; which way I'm facing... => front from back...
+  variant3: Sorry. The fog is so dense that I cannot tell which way is forward... /
+M067_007 M067 dialogue
+J ここは、一体? /
+E Where on earth are we? /
+M067_008 M067 dialogue
+J そこら辺の人に 聞いてみればわかるさ。 /
+  variant2: そこら辺の人に 聞いてみればわかるわよ。 /
+  variant3: そこら辺の人に 聞いてみればわかりますよ。 /
+E Let's ask someone around here. /
+  variant2: I'm sure someone here can tell us. /
+  variant3: We can find out by asking someone nearby. /

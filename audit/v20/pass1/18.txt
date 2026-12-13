@@ -1,0 +1,508 @@
+M01B_028 M01B dialogue
+J この部屋は、 魔力の流れがみょうだ。 ゆだんするな! /
+  variant2: この部屋は、 魔力の流れがみょうだわ。 ゆだんしないで! /
+  variant3: この部屋は、 魔力の流れがみょうです。 ゆだんしないで! /
+  variant4: 魔力の流れがみょうだ。 => 魔力の流れがみょうじゃ。
+E The flow of magic in this room is strange. Stay sharp! /
+  variant2: Stay sharp! => Be careful!
+  variant3: Stay sharp! => Remain on your guard!
+M01B_029 M01B dialogue
+J ちょっと待った。 先に進むのは、 毒を受けている者の 毒を消してからにしよう。 /
+  variant2: ちょっと待って。 先に進むのは、 毒を受けている者の 毒を消してからにしましょう。 /
+E Hold on. Before we go on, let's cure everyone who's poisoned. /
+  variant2: Hold on. => Wait a moment.
+  variant3: Hold on. => One moment, please.
+M01B_02A M01B dialogue
+J 何でもない。 ただの巨人のミイラだ。 /
+  variant2: 何でもないわ。 ただの巨人のミイラよ。 /
+  variant3: 何でもない。 ただの巨人のミイラです。 /
+  variant4: 何でもない。 ただの巨人のミイラじゃ。 /
+E Nothing to worry about. Just a giant's mummy. /
+  variant2: It's nothing. Only a mummified giant. /
+  variant3: There is nothing unusual. It is merely a giant's mummy. /
+M01B_02B M01B dialogue
+J おい、この死体、 魔力がはたらいているぞ!? /
+  variant2: ねぇ、この死体、 魔力がはたらいているわ!? /
+  variant3: ねぇ、この死体、 魔力がはたらいています!? /
+E Hey, there's magic at work in this corpse! /
+  variant2: Listen, this body has magic acting on it! /
+  variant3: There is magical power at work within this corpse! /
+M01B_02C M01B dialogue
+J 何だって! じゃあ、こいつはアンデッドか? /
+  variant2: 何ですって! じゃあ、こいつはアンデッド? /
+E What?! Then it's undead? /
+  variant2: Then => Does that mean
+  variant3: it's => is this creature
+M01B_02D M01B dialogue
+J それはわからないけど...... /
+E I can't tell, but... /
+M01B_02E M01B dialogue
+J うわっ! 巨人のミイラが動き出したぞ! /
+  variant2: きゃあっ! 巨人のミイラが動き出したわ! /
+  variant3: うわっ! 巨人のミイラが動き出しました! /
+E Whoa! The giant's mummy is moving! /
+  variant2: Aah! The mummified giant started moving! /
+  variant3: Ah! The giant's mummy has begun to move! /
+M01B_02F M01B dialogue
+J 剣はどうした? /
+  variant2: 剣はどうしたの? /
+  variant3: 剣はどうしました? /
+E What about the sword? /
+  variant2: Where's the sword? /
+  variant3: about => happened to
+M01B_030 M01B dialogue
+J 置いてきたよ! 逃げるのがやっとだった...... /
+  variant2: 置いてきたわ! 逃げるのがやっとだったわ...... /
+  variant3: 置いてきました! 逃げるのがやっとでした...... /
+E I left it! I barely got away... /
+  variant2: I left it behind! I could only just escape... /
+  variant3: I had to leave it! Escaping was all I could manage... /
+M01B_031 M01B dialogue
+J たぶん、あの巨人のミイラは この部屋に入ってきて、 台座から剣をぬいた者を、 攻撃するように命令されているんだ。 /
+  variant2: 攻撃するように命令されているんだ。 => 攻撃するように命令されているのよ。
+  variant3: 攻撃するように命令されているんだ。 => 攻撃するように命令されているんです。
+  variant4: 攻撃するように命令されているんだ。 => 攻撃するように命令されているんじゃ。
+E The giant's mummy was probably ordered to attack anyone who enters this room and pulls the sword from its pedestal. /
+  variant2: pulls => takes; its => the
+  variant3: pulls => removes; its => the
+M01B_032 M01B dialogue
+J じゃあ、 どうすればいいんだ? /
+  variant2: じゃあ、 どうすればいいの? /
+  variant3: じゃあ、 どうすればいいんです? /
+  variant4: じゃあ、 どうすればいいんじゃ? /
+E Then what do we do? /
+  variant2: do => should
+  variant3: Then how should we proceed? /
+M01B_033 M01B dialogue
+J くそっ。 魔法とかアイテムで、 何とかならないのか? /
+  variant2: もうっ。 魔法とかアイテムで、 何とかならないの? /
+  variant3: 何とかならないのか? => 何とかならないのですか?
+E Blast! Can't we use magic or an item? /
+  variant2: Honestly! Isn't there a spell or item that could help? /
+  variant3: Confound it! Could magic or an item provide a solution? /
+M01B_034 M01B dialogue
+J 魔法で? そうだな...... /
+  variant2: 魔法で? そうね...... /
+  variant3: 魔法で? そうですね...... /
+E Magic? Let's see... /
+  variant2: Magic? Hmm, perhaps... /
+  variant3: Magic? Let me consider... /
+M01B_035 M01B dialogue
+J アイテムで? 何かあったかな...... /
+E An item? Did we have anything suitable...? /
+M01B_036 M01B dialogue
+J なるほど! /
+E I see! /
+M01B_037 M01B dialogue
+J でも、剣を引き寄せておけるのは、 しばらくの時間だけだ。 /
+  variant2: しばらくの時間だけだ。 => しばらくの時間だけよ。
+  variant3: しばらくの時間だけだ。 => しばらくの時間だけです。
+  variant4: しばらくの時間だけだ。 => しばらくの時間だけじゃ。
+E But we can only keep the sword drawn toward us for a little while. /
+  variant2: But we can only draw the sword to us for a short time. /
+  variant3: But we can only maintain the pull on the sword briefly. /
+M01B_038 M01B dialogue
+J なーに、 もしあいつが動いてないんなら、 その間にぶっつぶせばいいのさ。 /
+  variant2: だいじょうぶ、 もしあいつが動いてないんなら、 その間にぶっつぶせばいいのよ。 /
+  variant3: その間にぶっつぶせばいいのさ。 => その間にぶっつぶせばいいんです。
+E No problem. If that thing stays still, we can smash it while we have the chance. /
+  variant2: No problem. => It'll be fine.
+  variant3: No problem. => That should suffice.
+M01B_039 M01B dialogue
+J この剣は置いていかないとな。 /
+  variant2: この剣は置いていかないとね。 /
+E We'll have to leave this sword here. /
+  variant2: We'll => We; here. => behind.
+  variant3: We'll have to => We must
+M01B_03A M01B dialogue
+J やった! 巨人のミイラがくずれてゆくぞ! /
+  variant2: やった! 巨人のミイラがくずれてゆくわ! /
+  variant3: やった! 巨人のミイラがくずれてゆきます! /
+E We did it! The giant's mummy is crumbling! /
+  variant2: We did it! The mummy is falling apart! /
+  variant3: crumbling! => collapsing!
+M01B_03B M01B dialogue
+J この剣のえには、古代語で レイガルという名が きざまれているな。 / レイガルというのは 古代王国の魔術師で、すぐれた エンチャンターだったらしい。 /
+  variant2: きざまれているな。 => きざまれているわね。; エンチャンターだったらしい。 => エンチャンターだったらしいわ。
+  variant3: きざまれているな。 => きざまれていますね。; エンチャンターだったらしい。 => エンチャンターだったらしいですよ。
+E The name Regal is inscribed on this sword's hilt in the ancient language. / He was a mage of the ancient kingdom, and a brilliant enchanter, apparently. /
+  variant2: He => Regal;  => apparently; mage of => gifted enchanter from; kingdom, and a brilliant enchanter, apparently. => kingdom.
+  variant3: He => Regal; and a brilliant enchanter, apparently. => reputed to be an outstanding enchanter.
+M01B_03C M01B dialogue
+J ああ...... たぶん、この剣は 巨人に対して すさまじい力をはっきするはずだ。 /
+  variant2: ええ...... たぶん、この剣は 巨人に対して すさまじい力をはっきするはずよ。 /
+  variant3: ええ...... たぶん、この剣は 巨人に対して すさまじい力をはっきするはずです。 /
+  variant4: すさまじい力をはっきするはずだ。 => すさまじい力をはっきするはずじゃ。
+E Yeah... This sword probably has tremendous power against giants. /
+  variant2: Yes... It should be incredibly powerful against giants. /
+  variant3: Indeed... This sword should prove exceptionally powerful against giants. /
+M01B_03D M01B dialogue
+J どんな魔力だ? /
+  variant2: どんな魔力? /
+  variant3: どんな魔力です? /
+  variant4: どんな魔力じゃ? /
+E What kind of magic? /
+  variant2: What sort of power? /
+  variant3: What are its magical properties? /
+M01B_03E M01B dialogue
+J また、 ドアイミテーターじゃないのか? /
+  variant2: また、 ドアイミテーターじゃない? /
+  variant3: また、 ドアイミテーターじゃないですか? /
+E Isn't it another Door Imitator? /
+  variant2: Isn't => Could;  => be
+  variant3: Isn't it => Might this be yet
+M01C_000 M01C dialogue
+J こんな夜ふけに、誰だろう? /
+  variant2: こんな夜ふけに、誰でしょう? /
+E Who could that be at this hour? /
+  variant2: Who would come so late at night? /
+  variant3: Who might be calling at this late hour? /
+M01C_001 M01C dialogue
+J いいよ、入ってくれ。 /
+  variant2: どうぞ、入ってもいいわよ。 /
+  variant3: どうぞ、入ってください。 /
+E Sure, come in. /
+  variant2: Sure, => Of course,
+  variant3: Sure, => Please, do
+M01C_002 M01C dialogue
+J ああ、かまわないよ。 何か込み入った事情が ありそうだし...... /
+  variant2: ああ、かまわないよ。 => ええ、かまわないわよ。
+  variant3: ええ、かまいませんよ。 何か込み入った事情が ありそうですし...... /
+E Yeah, that's fine. It sounds as though there's more to this... /
+  variant2: Yeah, that's fine. => Yes, I don't mind.
+  variant3: Yeah, that's fine. => Yes, that is quite all right.
+M01C_003 M01C dialogue
+J で、要件は? /
+E So, what is it you need? /
+M01C_004 M01C dialogue
+J そのようだな。 宿の主人から、聞いたが...... /
+  variant2: そのようね。 宿の主人から、聞いたけど...... /
+  variant3: そのようですね。 宿の主人から、聞きましたが...... /
+E So it seems. We heard about it from the innkeeper... /
+  variant2: So it seems. => That seems to be the case.
+  variant3: seems. => would appear.
+M01C_005 M01C dialogue
+J キュア・ディジーズじゃあ、 治らないのか? /
+  variant2: 治らないのか? => 治らないの?
+  variant3: 治らないのか? => 治らないのですか?
+E Can't Cure Disease fix it? /
+  variant2: Can't => Wouldn't; fix => cure
+  variant3: Can it not be treated with Cure Disease? /
+M01C_006 M01C dialogue
+J ......体内の精霊力のバランスが、 乱れてしまっているのだろう。 /
+  variant2: 乱れてしまっているのだろう。 => 乱れてしまっているのでしょうね。
+E ...The spiritual forces inside the body must be out of balance. /
+  variant2: ...Perhaps the body's spiritual energies are out of balance. /
+  variant3: ...The balance of spiritual forces within the body is likely disturbed. /
+M01C_007 M01C dialogue
+J わかった。 で、おれたちに何をしろと? /
+  variant2: わかったわ。 で、私たちに何をしろと? /
+  variant3: わかりました。 で、私たちに何をしろと? /
+  variant4: わかった。 で、わしたちに何をしろと? /
+E All right. So what do you want us to do? /
+  variant2: All right. => I understand.
+  variant3: All right. => Understood.
+M01C_008 M01C dialogue
+J わかった。 /
+  variant2: わかったわ。 /
+  variant3: わかりました。 /
+E Got it. /
+  variant2: All right. /
+  variant3: Understood. /
+M01C_009 M01C dialogue
+J イヌサフラン、ウマゴヤシ、 コウオウソウ、ベラドンナ......? /
+E Autumn Crocus, Medick, Kouou Herb, Belladonna...? /
+M01C_00A M01C dialogue
+J なんだ? それ、薬草か? /
+  variant2: なに? それ、薬草? /
+  variant3: なんです? それ、薬草ですか? /
+  variant4: なんだ? => なんじゃ?
+E What's all that? Medicinal herbs? /
+  variant2: What are those? Herbs for medicine? /
+  variant3: What are those plants? Medicinal herbs? /
+M01C_00B M01C dialogue
+J ......何か 引っかかるんだけどな...... /
+  variant2: ......何か 引っかかるんだけど...... /
+  variant3: ......何か 引っかかるんですが...... /
+E ...Something's bothering me about this... /
+  variant2: ...Something doesn't seem quite right... /
+  variant3: ...There is something about this that troubles me... /
+M01C_00C M01C dialogue
+J 何か、起きたんですか? /
+E Has something happened? /
+M01C_00D M01C dialogue
+J え? ライオンですか? /
+E What? A lion? /
+M01C_00E M01C dialogue
+J へぇぇ。 /
+  variant2: ふーん。 /
+  variant3: ほぉー。 /
+E Well, well... /
+  variant2: Hmm... /
+  variant3: Indeed... /
+M01C_00F M01C dialogue
+J おいおい! 話がちがうじゃないか。 /
+  variant2: 何よ! 話がちがうじゃないの。 /
+  variant3: まったく! 話がちがうじゃないですか。 /
+E Hey! That's not what we were told! /
+  variant2: What?! This isn't what we agreed to! /
+  variant3: Hey! That's => Really! This is
+M01C_010 M01C dialogue
+J ライオンじゃなくて、 マンティコアだったのかぁ。 /
+  variant2: ライオンじゃなくて、 マンティコアだったのですかぁ。 /
+E So it was a manticore, not a lion. /
+  variant2: manticore, not => manticore instead of
+  variant3: manticore, not => manticore rather than
+M01C_011 M01C dialogue
+J なあ。これ全部、 毒薬の原料ばかりだぞ。 /
+  variant2: ねぇ。これ全部、 毒薬の原料ばかりよ。 /
+  variant3: ねぇ。これ全部、 毒薬の原料ばかりですよ。 /
+E Hey, every one of these is used to make poison. /
+  variant2: Listen, all these plants are poison ingredients. /
+  variant3: These are all ingredients used in making poisons. /
+M01C_012 M01C dialogue
+J 本当に、 これで発作が治まるのか? /
+  variant2: 本当に、 これで発作が治まるの? /
+  variant3: 本当に、 これで発作が治まるのですか? /
+E Will this really stop the attacks? /
+  variant2: Can these really ease the attacks? /
+  variant3: Will these truly alleviate the attacks? /
+M01C_013 M01C dialogue
+J 当人に聞いてみれば、 いいんじゃないか? /
+  variant2: 当人に聞いてみれば、 いいんじゃない? /
+  variant3: 当人に聞いてみれば、 いいんじゃないですか? /
+E Why not ask directly? /
+  variant2: Couldn't we ask them ourselves? /
+  variant3: Perhaps we should ask the person concerned. /
+M01C_014 M01C dialogue
+J ひとつ聞きたいんだが、 これらの植物は、 ち死性の毒をふくんでいる 危険な毒草だが、 / これで 何をするつもりなんだ? /
+  variant2: ひとつ聞きたいんだけど、 これらの植物は、 ち死性の毒をふくんでいる 危険な毒草だけど、 / これで 何をするつもりなの? /
+  variant3: ひとつ聞きたいんですが、 これらの植物は、 ち死性の毒をふくんでいる 危険な毒草だけど、 / これで 何をするつもりなんです? /
+  variant4: 何をするつもりなんだ? => 何をするつもりなんじゃ?
+E There's something I want to ask. These plants are dangerous: they contain deadly poisons. / What are you planning to do with them? /
+  variant2: are => do; planning => intend; do with them? => use them for?
+  variant3: are => purpose do; planning to do with => have in mind for
+M01C_015 M01C dialogue
+J なあ。階下の連中に、 あの2人のことを 聞いてみようか? /
+  variant2: ねぇ。階下の連中に、 あの2人のことを 聞いてみましょうか? /
+E Hey, shall we ask the people downstairs about those two? /
+  variant2: Let's ask downstairs about the two of them. /
+  variant3: Hey, shall => Should
+M01C_016 M01C dialogue
+J 何か裏があるらしいな。 /
+  variant2: 何か裏があるらしいわね。 /
+  variant3: 何か裏があるらしいですね。 /
+E Seems there's more to this. /
+  variant2: It looks as though something is being hidden. /
+  variant3: There appears to be more beneath the surface. /
+M01C_018 M01C dialogue
+J 助けてやろう。 /
+  variant2: 助けてあげましょう。 /
+E Let's help them. /
+  variant2: Let's => We should
+  variant3: Let us offer our assistance. /
+M01C_019 M01C dialogue
+J こうかいするよ。 /
+  variant2: こうかいするわよ。 /
+  variant3: こうかいしますよ。 /
+E You'll regret it. /
+  variant2: You're going to regret this. /
+  variant3: You will come to regret that. /
+M01C_01A M01C dialogue
+J レアンって、誰だ? /
+  variant2: レアンって、誰? /
+  variant3: レアンって、誰です? /
+  variant4: レアンって、誰じゃ? /
+E Who's Lean? /
+  variant2: Who is this Lean? /
+  variant3: Who might Lean be? /
+M01C_01B M01C dialogue
+J げっ、あの娘が? /
+  variant2: えっ、あの娘が? /
+  variant3: げっ、あの小娘が? /
+E What?! That girl? /
+  variant2: What? That young woman? /
+  variant3: What? That girl is Lean? /
+  variant4:  => little
+M01C_01C M01C dialogue
+J 西部諸国じゃ広く知られている、 すごうでの暗殺者だ。 ......よもや、あんな娘だったとは。 /
+  variant2: すごうでの暗殺者だ。 => すごうでの暗殺者よ。
+  variant3: すごうでの暗殺者だ。 => すごうでの暗殺者です。
+  variant4: 西部諸国じゃ広く知られている、 すごうでの暗殺者じゃ。 ......よもや、あんな小娘だったとは。 /
+E A deadly assassin, famous throughout the western countries. ...Who'd have thought it was that girl? /
+  variant2: ...Who'd have thought it => ...I never imagined she; that girl? => so young.
+  variant3: ...Who'd => ...I would never; thought it was => expected; girl? => girl.
+  variant4:  => little
+M01C_01D M01C dialogue
+J そうしよう。 /
+  variant2: そうしましょう。 /
+E Let's do that. /
+  variant2: Yes, let's. /
+  variant3: Let us do so. /
+M01C_01E M01C dialogue
+J やめた方が いいような予感がするが...... /
+  variant2: やめた方が いいような予感がするけど...... /
+  variant3: やめた方が いいような予感がしますが...... /
+E I've got a feeling we should leave this alone... /
+  variant2: Something tells me we'd better not... /
+  variant3: I have a feeling it would be wiser to refrain... /
+M01C_01F M01C dialogue
+J おおい! シャドーニードルのレアン! 追っ手が、 おまえたちをねらっているぞ! /
+  variant2: ねぇーっ! シャドーニードルのレアン! 追っ手が、 あなたたちをねらっているわよ! /
+  variant3: おまえたちをねらっているぞ! => あなたたちをねらっていますよ!
+E Hey! Lean, the Shadow Needle! Your pursuers are after you! /
+  variant2: Hey! => Listen!
+  variant3: Hey! => Over here!
+M01C_020 M01C dialogue
+J くそ〜、なんだ、あのワナは? /
+  variant2: もぉ〜、なによ、あのワナは? /
+  variant3: もぉ〜、なんです、あのワナは? /
+  variant4: くそ〜、なんじゃ、あのワナは? /
+E Blast! What was that trap?! /
+  variant2: Blast! => Honestly!
+  variant3: Blast! => ;  => on earth
+M01C_021 M01C dialogue
+J 対同業者用のようだな。 手がこんでるぜ。 /
+  variant2: 対同業者用のようね。 手がこんでるわね。 /
+  variant3: 対同業者用のようですね。 手がこんでますね。 /
+E Looks designed to stop fellow professionals. Quite elaborate. /
+  variant2: It seems meant to deal with other assassins. Quite elaborate. /
+  variant3: It appears intended as a defense against fellow assassins. Quite elaborate. /
+M01C_022 M01C dialogue
+J ワナがなければ、 もう少し早くこれたけどね。 /
+  variant2: ワナがなければ、 もう少し早くこれたんですがね。 /
+E We'd have got here sooner without those traps. /
+  variant2: We could have arrived sooner if not for the traps. /
+  variant3: We would have arrived earlier had it not been for those traps. /
+M01C_023 M01C dialogue
+J うわぁ! 暗殺者が、精霊をあやつるなんて! /
+  variant2: うわぁ! => えーっ!
+  variant3: うわぁ! => なんと!
+E Whoa! An assassin who controls spirits! /
+  variant2: Whoa! => What?!
+  variant3: Whoa! => Incredible!
+M01C_024 M01C dialogue
+J これから、どこへ? /
+E Where will you go now? /
+M01C_025 M01C dialogue
+J おれたちは、 オランから来たんだ。 帰ったら、また会おう。 /
+  variant2: 私たちは、 オランから来たのよ。 帰ったら、また会いましょう。 /
+  variant3: 私たちは、 オランから来たんです。 帰ったら、また会いましょう。 /
+  variant4: わしたちは、 オランから来たんじゃ。 帰ったら、また会おう。 /
+E We're from Oran. Let's meet again when we get back. /
+  variant2: We're from Oran. I hope we'll see you when we return. /
+  variant3: We're from Oran. Let us meet again upon our return. /
+M01C_026 M01C dialogue
+J おまえ。よっぽどの世間知らずか、 とんでもないアホウか、 どっちかだな...... /
+  variant2: あなた。よっぽどの世間知らずか、 とんでもないバカか、 どっちかね...... /
+  variant3: あなた。よっぽどの世間知らずか、 とんでもないバカか、 どっちかですね...... /
+E You're either completely sheltered or a total fool... /
+  variant2: You're either terribly naive or incredibly foolish... /
+  variant3: You are either wholly ignorant of the world or remarkably foolish... /
+M01C_027 M01C dialogue
+J シャドーブレイドが、 風の精霊石を持っていたぞ。 /
+  variant2: シャドーブレイドが、 風の精霊石を持っていたわ。 /
+  variant3: シャドーブレイドが、 風の精霊石を持っていましたよ。 /
+E Shadow Blade had a Wind Spirit Stone. /
+  variant2: had => was carrying
+  variant3: We found a Wind Spirit Stone on Shadow Blade. /
+M01C_028 M01C dialogue
+J つかれたから、 今日はさっさと宿にもどって ねちまおうぜ。 /
+  variant2: ねちまおうぜ。 => ねてしまいましょう。
+E I'm tired. Let's head straight back to the inn and sleep. /
+  variant2: head straight => go; sleep. => turn in.
+  variant3: I'm tired. We should return to the inn and retire for the night. /
+M01C_029 M01C dialogue
+J おかしいな? ここで待っているはずなのに? /
+  variant2: おかしいな? => おかしいわね?
+  variant3: おかしいな? => おかしいですね?
+E That's odd. They were supposed to be waiting here. /
+  variant2: That's odd. => How strange.
+  variant3: That's odd. => That is unusual.
+M01C_02A M01C dialogue
+J ともかく、廃屋へ急ごう。 /
+  variant2: ともかく、廃屋へ急ぎましょう。 /
+E Anyway, let's hurry to the abandoned house. /
+  variant2: let's hurry => we should get; house. => house quickly.
+  variant3: let's => let us
+M01C_02B M01C dialogue
+J 何だったんだ、いまのは? /
+  variant2: 何だったの、いまのは? /
+  variant3: 何だったんです、いまのは? /
+  variant4: 何だったんじゃ、いまのは? /
+E What was that just now? /
+  variant2: What on earth was that? /
+  variant3: What exactly just happened? /
+M01C_02C M01C dialogue
+J おれたちを倒すための ワナみたいだな。 /
+  variant2: 私たちを倒すための ワナみたいね。 /
+  variant3: 私たちを倒すための ワナみたいですね。 /
+  variant4: わしたちを倒すための ワナみたいだな。 /
+E Looks like a trap meant to kill us. /
+  variant2: It seems to be a trap for us. /
+  variant3: It appears to be a trap intended to defeat us. /
+M01C_02D M01C dialogue
+J だまされたんだろうか? /
+  variant2: だまされたのかしら? /
+  variant3: だまされたんでしょうか? /
+E Were we tricked? /
+  variant2: Have we been deceived? /
+  variant3: Could we have been deceived? /
+M01C_02E M01C dialogue
+J 中に入ってみればわかるさ。 /
+  variant2: 中に入ってみればわかるわよ。 /
+  variant3: 中に入ってみればわかりますよ。 /
+E We'll find out inside. /
+  variant2: Let's go in and find out. /
+  variant3: We will know once we enter. /
+M01C_02F M01C dialogue
+J なんだ? /
+  variant2: なんなの? /
+  variant3: なんです? /
+  variant4: なんじゃ? /
+E What is it? /
+  variant2: What's going on? /
+  variant3: it? => the matter?
+M01C_030 M01C dialogue
+J おまえたち?! /
+  variant2: あなたたち?! /
+E You two?! /
+  variant2: It's you?! /
+  variant3: The two of you?! /
+M01C_031 M01C dialogue
+J ちがう! おれたちは、 ドレックノールの 追っ手なんかじゃないぞ! /
+  variant2: ちがう! 私たちは、 ドレックノールの 追っ手なんかじゃないわ! /
+  variant3: ちがう! 私たちは、 ドレックノールの 追っ手なんかじゃないです! /
+  variant4: おれたちは、 => わしたちは、
+E No! We're not pursuers from Drecknoor! /
+  variant2: No! We weren't sent after you from Drecknoor! /
+  variant3: We're => We are; pursuers => agents pursuing you
+M01C_032 M01C dialogue
+J どこの世界に、 プリーストの暗殺者がいるか。 /
+  variant2: どこの世界に、 プリーストの暗殺者がいるの。 /
+  variant3: どこの世界に、 プリーストの暗殺者がいますか。 /
+E Who ever heard of a priest being an assassin? /
+  variant2: What sort of priest would be an assassin? /
+  variant3: Where would you find a priest who works as an assassin? /
+M01C_033 M01C dialogue
+J うわ! なんだ? /
+  variant2: きゃ! なに? /
+  variant3: うわ! なんです? /
+  variant4: うわ! なんじゃ? /
+E Whoa! What is it?! /
+  variant2: Eek! What was that?! /
+  variant3: Ah! What is happening?! /
+M01C_034 M01C dialogue
+J 何だ? そいつは? /
+  variant2: 何だ? => 何なの?
+  variant3: 何だ? => 何です?
+  variant4: 何だ? => 何じゃ?
+E What's that thing? /
+  variant2: What is that? /
+  variant3: What might that creature be? /
+M01C_035 M01C dialogue
+J おい。 これは、一体...... /
+  variant2: おい。 => ねぇ。
+E Hey... What in the world...? /
+  variant2: Hey... => Listen...
+  variant3: Hey... => Excuse me...

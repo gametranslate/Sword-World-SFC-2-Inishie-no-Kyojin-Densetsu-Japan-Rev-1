@@ -1,0 +1,459 @@
+M012_021 M012 dialogue
+J これは...... 周囲のマナが、 どんどんうすくなっていく。 これでは、魔法は使えないぞ。 /
+  variant2: これは...... 周囲のマナが、 どんどんうすくなっていくわ。 これでは、魔法は使えないわ。 /
+  variant3: これは...... 周囲のマナが、 どんどんうすくなっていきます。 これでは、魔法は使えません。 /
+E This... The mana around us is getting thinner and thinner. We won't be able to use magic like this. /
+  variant2: getting thinner and thinner. => fading away.
+  variant3: getting thinner and thinner. => steadily diminishing.
+M012_022 M012 dialogue
+J あれ? 扉が開いているぞ。 /
+  variant2: あら? 扉が開いているわ。 /
+  variant3: あれ? 扉が開いていますよ。 /
+E Huh? The door is open! /
+  variant2: Huh? => Oh?
+  variant3: Huh? => What's this?
+M012_023 M012 dialogue
+J ガーゴイルだ! だが、すでにこわされているぞ。 /
+  variant2: ガーゴイルよ! でも、すでにこわされているわ。 /
+  variant3: ガーゴイルです! でも、すでにこわされています。 /
+  variant4: ガーゴイルだ! => ガーゴイルじゃ!
+E A gargoyle! But it's already been destroyed. /
+  variant2: A => It's a
+  variant3: A => That is a
+M012_024 M012 dialogue
+J スケルトン・ウォリアーだ! でも、おかしいな。 ぴくりとも動かないぞ。 /
+  variant2: スケルトン・ウォリアーよ! でも、おかしいわね。 ぴくりとも動かないわ。 /
+  variant3: スケルトン・ウォリアーだ! でも、おかしいですね。 ぴくりとも動きませんよ。 /
+  variant4: スケルトン・ウォリアーだ! => スケルトン・ウォリアーじゃ!
+E A Skeleton Warrior! But that's odd. It isn't moving at all. /
+  variant2: A => It's a
+  variant3: A => That is a
+M012_025 M012 dialogue
+J 消魔の宝珠を台座におさめたので、 魔力が消されて動けないみたいだ。 だが、おれたちも 魔法が使えないってことか...... /
+  variant2: 消魔の宝珠を台座におさめたので、 魔力が消されて動けないみたいよ。 でも、私たちも 魔法が使えないってことね...... /
+  variant3: 魔力が消されて動けないみたいだ。 だが、おれたちも => 魔力が消されて動けないみたいです。 でも、私たちも
+  variant4: 魔力が消されて動けないみたいだ。 だが、おれたちも => 魔力が消されて動けないみたいじゃ。 だが、わしたちも
+E Putting the Null-Magic Orb on the pedestal seems to have drained its magic, leaving it unable to move. But that means we can't use magic either... /
+  variant2: But that means => Then
+  variant3: But => However,; can't => too are unable to; magic either... => magic...
+M013_000 M013 dialogue
+J 見ろ、誰かおそわれてるぞ! /
+  variant2: 見て、誰かおそわれてるわ! /
+  variant3: 見て、誰かおそわれています! /
+E Look! Someone's being attacked! /
+  variant2: Look, someone's under attack! /
+  variant3: Someone's => Someone is
+M013_001 M013 dialogue
+J なんだ、あの変な奴らは? /
+  variant2: なに、あの変な奴らは? /
+  variant3: なんです、あの変な奴らは? /
+E What are those strange creatures? /
+  variant2: What are those odd things? /
+  variant3: What could those strange creatures be? /
+M013_003 M013 dialogue
+J あんたの村って、まさか。 /
+  variant2: あなたの村って、まさか。 /
+E Your village? Don't tell me... /
+  variant2: Your village? It couldn't be... /
+  variant3: Your village? Surely you don't mean... /
+M013_004 M013 dialogue
+J えー! それじゃあ、薬が 手に入らないじゃないか。 /
+  variant2: えー! それじゃあ、薬が 手に入らないじゃないの。 /
+  variant3: えー! それじゃあ、薬が 手に入らないじゃないですか。 /
+E What?! Then we can't get the medicine! /
+  variant2: we can't => there's no way to
+  variant3: Then => That means; can't get => cannot obtain
+M013_005 M013 dialogue
+J このまま あの男を置いて行くのか? /
+  variant2: このまま あの男を置いて行くの? /
+  variant3: このまま あの男を置いて行くのですか? /
+E Are we just leaving that man here? /
+  variant2: Are we going to leave him like this? /
+  variant3: Do you intend to leave that man here? /
+M013_006 M013 dialogue
+J それに、あっちは確か、 セロの村だったんじゃないかな? もしかして、 村に何かあったのかもしれない。 /
+  variant2: それに、あっちは確か、 セロの村だったんじゃない? もしかして、 村に何かあったのかもしれないわ。 /
+  variant3: それに、あっちは確か、 セロの村だったんじゃないですか? もしかして、 村に何かあったのかもしれません。 /
+E Besides, isn't Sero Village that way? Maybe something's happened there. /
+  variant2: Maybe something's => Something may have; there. => to the village.
+  variant3: Maybe something's => Perhaps something has; there. => in the village.
+M013_007 M013 dialogue
+J これは......すごい...... /
+E This is... incredible... /
+M013_008 M013 dialogue
+J これはキラー・クリーパーだ。 /
+  variant2: これはキラー・クリーパーよ。 /
+  variant3: これはキラー・クリーパーです。 /
+  variant4: これはキラー・クリーパーじゃ。 /
+E That's a Killer Creeper. /
+  variant2: That's => It's
+  variant3: That's => This is
+M013_009 M013 dialogue
+J 話したくないみたいだね。 /
+  variant2: 話したくないみたいね。 /
+  variant3: 話したくないみたいじゃな。 /
+E Doesn't seem to want to talk. /
+  variant2: Doesn't => They don't
+  variant3: They seem unwilling to speak. /
+M013_00A M013 dialogue
+J お、おじさん...... /
+E S-sir... /
+M013_00B M013 dialogue
+J ランドさんのせい? どういう意味だ? /
+  variant2: ランドさんのせい? どういう意味? /
+  variant3: ランドさんのせい? どういう意味です? /
+  variant4: ランドさんのせい? どういう意味じゃ? /
+E It's Land's fault? What do you mean? /
+  variant2: do you => does that
+  variant3: mean? => mean by that?
+M013_00D M013 dialogue
+J すぐ追いかけよう! /
+  variant2: すぐ追いかけましょう! /
+E Let's go after them now! /
+  variant2: Let's hurry after them! /
+  variant3: We must pursue them at once! /
+M013_00E M013 dialogue
+J そこへ行くための 道を教えてくれ! /
+  variant2: そこへ行くための 道を教えて! /
+  variant3: そこへ行くための 道を教えてください! /
+E Tell us how to get there! /
+  variant2: Show us the way there! /
+  variant3: Tell => Please tell
+M013_00F M013 dialogue
+J 実験室みたいだな。 ここでマンドレイクの 研究をしていたのか? /
+  variant2: 実験室みたいね。 ここでマンドレイクの 研究をしていたの? /
+  variant3: 実験室みたいですね。 ここでマンドレイクの 研究をしていたのでしょうか? /
+E Looks like a laboratory. Were they researching mandrakes here? /
+  variant2: Looks like => It seems to be
+  variant3: Looks like => This appears to be
+M013_010 M013 dialogue
+J あのフラスコの中にいるの、 マンドレイクじゃないか? /
+  variant2: あのフラスコの中にいるの、 マンドレイクじゃない? /
+  variant3: あのフラスコの中にいるの、 マンドレイクじゃないですか? /
+E Isn't that a mandrake in the flask? /
+  variant2: Isn't => Is; in => inside
+  variant3: Is the creature in that flask a mandrake? /
+M013_011 M013 dialogue
+J まさか、マンドレイクを 人工的に育ててるんじゃ...... /
+E Could they be growing mandrakes artificially...? /
+M013_012 M013 dialogue
+J マンドレイクが何か、 さけんでるみたいだが...... /
+  variant2: マンドレイクが何か、 さけんでるみたいだけど...... /
+  variant3: マンドレイクが何か、 さけんでるみたいですが...... /
+E The mandrake seems to be shouting something... /
+  variant2: shouting something... => crying something out...
+  variant3: shouting => trying to shout
+M013_013 M013 dialogue
+J お兄さんって、呼んでくれたら 助けにきてあげるよ。 /
+E Call me "big brother," and I'll come to your rescue. /
+M013_014 M013 dialogue
+J しかたないな。 間道を通って、こっそりと ザインに入ろう。 /
+  variant2: しかたないわね。 間道を通って、こっそりと ザインに入りましょう。 /
+  variant3: しかたありませんね。 間道を通って、こっそりと ザインに入りましょう。 /
+E No choice, then. Let's take the back road and slip into Zain. /
+  variant2: No choice, then. => It can't be helped.
+  variant3: No choice, then. => We have no alternative.
+M013_015 M013 dialogue
+J エレミアにもどっている ヒマはないぞ。 /
+  variant2: ヒマはないぞ。 => ヒマはないわ。
+  variant3: ヒマはないぞ。 => ヒマはありません。
+E We haven't got time to return to Elemia. /
+  variant2: There's no time to go back to Elemia. /
+  variant3: haven't got => cannot spare the
+M013_016 M013 dialogue
+J オランにもどっている ヒマはないぞ。 /
+  variant2: ヒマはないぞ。 => ヒマはないわ。
+  variant3: ヒマはないぞ。 => ヒマはありません。
+E We haven't got time to return to Oran. /
+  variant2: There's no time to go back to Oran. /
+  variant3: haven't got => cannot spare the
+M014_000 M014 dialogue
+J おいおい。 何かのまちがいじゃないのか? /
+  variant2: ねぇねぇ。 何かのまちがいじゃないの? /
+  variant3: おいおい。 何かのまちがいじゃないのですか? /
+E Hey, hold on. Isn't there some mistake? /
+  variant2: Hey, hold on. => Wait a moment.
+  variant3: Hey, hold on. => Just a moment, please.
+M014_001 M014 dialogue
+J よろしく。 /
+E Pleased to meet you. /
+M014_002 M014 dialogue
+J 任務? /
+E A mission? /
+M014_003 M014 dialogue
+J それは? /
+E What is it? /
+M014_004 M014 dialogue
+J そうだな。その巨人が、 この街の疫病と関係があるとすれば、 疫病をおさめる手がかりが つかめるかもしれない。 /
+  variant2: そうだな。その巨人が、 => そうね。その巨人が、; つかめるかもしれない。 => つかめるかもしれないわね。
+  variant3: そうだな。その巨人が、 => そうですね。その巨人が、; つかめるかもしれない。 => つかめるかもしれないですね。
+E Right. If that giant is connected to the epidemic here, we might find a clue to stopping it. /
+  variant2: Right. => Yes.
+  variant3: Right. => Indeed.
+M014_005 M014 dialogue
+J ふーん。 その旅人が 病気をもっていたのか? /
+  variant2: ふーん。 その旅人が 病気をもっていたのね? /
+  variant3: ふーん。 その旅人が 病気をもっていたのですね? /
+E Hmm. So that traveler was carrying the disease? /
+  variant2: Hmm. Then the traveler was infected? /
+  variant3: that => the; carrying => a carrier of
+M014_006 M014 dialogue
+J あの木こりの奥さんを 病気にかからせたという...... /
+E The one who made the woodcutter's wife ill... /
+M014_007 M014 dialogue
+J それにしても、どうして、 この男は巨人におそわれずに いられたんだろう。 /
+  variant2: いられたんだろう。 => いられたんでしょう。
+E Even so, why didn't the giant attack this man? /
+  variant2: Even so, I wonder why the giant left this man alone. /
+  variant3: Even so, how did this man escape being attacked by the giant? /
+M014_008 M014 dialogue
+J この指輪は何だろう? /
+  variant2: この指輪は何でしょう? /
+E What's this ring? /
+  variant2: I wonder what this ring is. /
+  variant3: What could this ring be? /
+M014_009 M014 dialogue
+J 病をあやつる男と巨人、 そしてザインの貴族...... 彼らの間には、 どんな関係があるのだろう。 /
+  variant2: どんな関係があるのだろう。 => どんな関係があるのでしょう。
+E A man who controls disease, a giant, and a noble of Zain... How are they connected? /
+  variant2: How are they connected? => What could connect them?
+  variant3: How are they connected? => What connection could there be between them?
+M014_00A M014 dialogue
+J おかしいな。 朝には来るって言ってたのに。 /
+  variant2: おかしいな。 => おかしいわね。
+  variant3: おかしいな。 => おかしいですね。
+E That's odd. He said he'd come in the morning. /
+  variant2: That's odd. => How strange.
+  variant3: That's odd. => That is unusual.
+M014_00B M014 dialogue
+J タルヴァが殺されたのは、 やっぱり...... /
+E So Talva was murdered because... /
+M014_00C M014 dialogue
+J ということは、 やっぱりラーノス伯爵は、 反乱をくわだてているに ちがいない。 / 伯爵のことを、 報告しておいた方が いいかな? /
+  variant2: ちがいない。 => ちがいないわ。; いいかな? => いいかしら?
+  variant3: ちがいない。 => ちがいありません。; いいかな? => いいでしょうか?
+E Then Count Larnos must be plotting a rebellion after all. / Should we report what we know about him? /
+  variant2: plotting a rebellion => planning to rebel
+  variant3: plotting a rebellion => preparing an insurrection
+M014_00D M014 dialogue
+J あれ? シグルドが出て行くぞ。 みょうに思いつめた表情だな。 /
+  variant2: あら? シグルドが出て行くわ。 みょうに思いつめた表情ね。 /
+  variant3: あれ? シグルドが出て行きますよ。 みょうに思いつめた表情ですね。 /
+E Huh? Sigurd's leaving. He looks terribly troubled. /
+  variant2: Huh? => Oh?; leaving. => going out.
+  variant3: Huh? Sigurd's => Look, Sigurd is
+M014_00E M014 dialogue
+J おや? おれたちと入れかわりに 誰かが入って行ったぞ。 /
+  variant2: あら? 私たちと入れかわりに 誰かが入って行ったわ。 /
+  variant3: おや? 私たちと入れかわりに 誰かが入って行きましたね。 /
+  variant4: おれたちと入れかわりに => わしたちと入れかわりに
+E Oh? Someone went inside just as we came out. /
+  variant2: Oh? => What's this?
+  variant3: Oh? => Hmm?
+M014_00F M014 dialogue
+J 何だか怪しげな奴だったな。 騎士とつながりのあるようには 見えなかったが...... /
+  variant2: 何だか怪しげな奴だったわね。 騎士とつながりのあるようには 見えなかったけど...... /
+  variant3: 何だか怪しげな奴だったな。 => 何だか怪しげな奴でしたね。
+E What a shady character. Hardly someone you'd expect to have dealings with a knight... /
+  variant2: What a shady character. => That person looked suspicious.
+  variant3: What => That was; shady character. => rather suspicious individual.
+M014_010 M014 dialogue
+J シグルドが手紙を持っていたぞ。 読んでみよう。 / 「ザインの街に疫病をはやらせ、 街を混乱させる計画は成功した。 / 決起の時にそなえて、 準備を進めておくように。 シグルドへ......」 差出人は、ラーノス伯爵だ。 /
+  variant2: シグルドが手紙を持っていたぞ。 読んでみよう。 => シグルドが手紙を持っていたわ。 読んでみましょう。; 差出人は、ラーノス伯爵だ。 => 差出人は、ラーノス伯爵だわ。
+  variant3: シグルドが手紙を持っていたぞ。 読んでみよう。 => シグルドが手紙を持っていました。 読んでみましょう。; 差出人は、ラーノス伯爵だ。 => 差出人は、ラーノス伯爵です。
+  variant4: 差出人は、ラーノス伯爵だ。 => 差出人は、ラーノス伯爵じゃ。
+E Sigurd was carrying a letter. Let's read it. / "Our plan to spread disease and throw Zain into chaos has succeeded. / Continue preparations for the uprising. To Sigurd..." It was sent by Count Larnos. /
+  variant2: Let's => Shall we; it. => it?
+  variant3: Let's => We should
+M014_012 M014 dialogue
+J ......しっ。 話し声が聞こえる。 /
+  variant2: ......しっ。 話し声が聞こえるわ。 /
+  variant3: ......しっ。 話し声が聞こえます。 /
+E ...Shh. I can hear voices. /
+  variant2: ...Shh. There are voices inside. /
+  variant3: voices. => people talking.
+M014_013 M014 dialogue
+J まずい。かくれろ! /
+  variant2: まずい。かくれましょう! /
+E Trouble! Hide! /
+  variant2: Hide! => Let's hide!
+  variant3: Hide! => We must hide!
+M014_014 M014 dialogue
+J おっと。 また誰か出てくるぞ。 /
+  variant2: あら。 また誰か出てくるわ。 /
+  variant3: おっと。 また誰か出てきます。 /
+E Whoa. Someone else is coming out. /
+  variant2: Whoa. => Oh.
+  variant3: Whoa. => Wait.
+M014_015 M014 dialogue
+J 話し声は、2人だけだった。 ということは、 今は家の中には 誰もいないはずだ。 /
+  variant2: 話し声は、2人だけだったわ。 ということは、 今は家の中には 誰もいないはずよ。 /
+  variant3: 話し声は、2人だけでした。 ということは、 今は家の中には 誰もいないはずです。 /
+  variant4: 誰もいないはずだ。 => 誰もいないはずじゃ。
+E We only heard two voices. That means the house should be empty now. /
+  variant2: We => There were; heard => ; voices. => people talking.
+  variant3:  => heard; heard => ; voices. => people speaking.
+M014_016 M014 dialogue
+J かまうことはないさ。 しょうこを見つけるためには、 ふみこんで調べるしかない。 /
+  variant2: かまうことはないわ。 しょうこを見つけるためには、 ふみこんで調べるしかないわ。 /
+  variant3: かまうことはありません。 しょうこを見つけるためには、 ふみこんで調べるしかありません。 /
+E Don't worry about that. If we're going to find evidence, we have to go inside and search. /
+  variant2: Don't worry about that. => That doesn't matter.
+  variant3: Don't worry about that. => That need not concern us.
+M014_017 M014 dialogue
+J すごい。 これだけあれば 数十人は武装できるぞ。 /
+  variant2: すごい。 これだけあれば 数十人は武装できるわ。 /
+  variant3: すごい。 これだけあれば 数十人は武装できますよ。 /
+E Amazing! There's enough here to arm dozens of people. /
+  variant2: Amazing! You could arm dozens with all this. /
+  variant3: Amazing! These supplies could equip several dozen people. /
+M014_018 M014 dialogue
+J このショートソードと ハードレザーは 魔法の品だ。 /
+  variant2: 魔法の品だ。 => 魔法の品よ。
+  variant3: 魔法の品だ。 => 魔法の品です。
+  variant4: 魔法の品だ。 => 魔法の品じゃ。
+E This Short Sword and Hard Leather are magical. /
+  variant2: This => The; magical. => magic items.
+  variant3:  => this; magical. => enchanted.
+M014_019 M014 dialogue
+J おお、 ちょうどぴったりだ。 もらっておこう。 /
+  variant2: まぁ、 ちょうどぴったりだわ。 もらっておくわ。 /
+  variant3: おお、 ちょうどぴったりです。 もらっておきましょう。 /
+  variant4: ちょうどぴったりだ。 => ちょうどぴったりじゃ。
+E Oh, a perfect fit! I'll take it. /
+  variant2: My, it fits perfectly! I'll keep it. /
+  variant3: Oh, it fits perfectly. I shall take it. /
+M014_01A M014 dialogue
+J まあね。 /
+E More or less. /
+M014_01B M014 dialogue
+J りくつではね。 精霊使いたちは、 人の体内の精霊にはたらきかけて、 病気をなおすことができる。 / そいつが使ったのは、 そのぎゃくの力なのかもしれない。 /
+  variant2: 病気をなおすことができる。 => 病気をなおすことができるの。; そのぎゃくの力なのかもしれない。 => そのぎゃくの力なのかもしれないわ。
+  variant3: 病気をなおすことができる。 => 病気をなおすことができます。; そのぎゃくの力なのかもしれない。 => そのぎゃくの力なのかもしれません。
+E In theory. Shamans can cure diseases by influencing the spirits within a person's body. / Perhaps he used the reverse of that power. /
+  variant2: influencing => working on
+  variant3: influencing => acting upon
+M014_01C M014 dialogue
+J あれは、 フォレスト・ジャイアント! きょうぼうな巨人だ。 /
+  variant2: きょうぼうな巨人だ。 => きょうぼうな巨人よ。
+  variant3: きょうぼうな巨人だ。 => きょうぼうな巨人です。
+  variant4: きょうぼうな巨人だ。 => きょうぼうな巨人じゃ。
+E That's a Forest Giant! A vicious one! /
+  variant2: A => They're; one! => giants!
+  variant3: A => They are a; one! => race of giants!
+M015_000 M015 dialogue
+J ......な、なんだ? /
+  variant2: ......な、なに? /
+  variant3: ......な、なんじゃ? /
+E ...W-what is it? /
+  variant2: ...W-what? /
+  variant3: it? => happening?
+M015_001 M015 dialogue
+J えらく、 あわてていたようだな。 /
+  variant2: えらく、 あわてていたようね。 /
+  variant3: えらく、 あわてていたようですね。 /
+E Seemed to be in quite a hurry. /
+  variant2: They looked awfully flustered. /
+  variant3: They appeared to be in a great hurry. /
+M015_002 M015 dialogue
+J 一体、 どうしたんだ? /
+  variant2: 一体、 どうしたの? /
+  variant3: 一体、 どうしたんです? /
+  variant4: 一体、 どうしたんじゃ? /
+E What in the world happened? /
+  variant2: Whatever is the matter? /
+  variant3: in the world => on earth has
+M015_003 M015 dialogue
+J おいおい、 しっかり仕事しないと ダメじゃないか。 /
+  variant2: こらこら、 しっかり仕事しないと ダメじゃない。 /
+  variant3: こらこら、 しっかり仕事しないと ダメじゃないですか。 /
+E Hey, now. You need to do your job properly. /
+  variant2: Hey, => Come on,
+  variant3: Hey, => Now,
+M015_004 M015 dialogue
+J おい、 オオカミがいるんだろう? 1人でウロウロすると危ないぞ。 /
+  variant2: ねぇ、 オオカミがいるんでしょう? 1人でウロウロすると危ないわよ。 /
+  variant3: 君、 オオカミがいるんう? 1人でウロウロすると危ないですよ。 /
+E Hey, there are wolves around, aren't there? It's dangerous to wander off alone. /
+  variant2: Hey, => Listen,; around, aren't there? => here, right?
+  variant3: Hey, there => There; around, aren't there? => in the area, are there not?
+M015_005 M015 dialogue
+J なあ、みんな、 手を貸してやらないか? /
+  variant2: ねぇ、みんな、 手を貸してやらない? /
+  variant3: ねぇ、みんな、 手を貸してやりませんか? /
+E Hey, everyone, why don't we help? /
+  variant2: Everyone, shall we lend a hand? /
+  variant3: Everyone, could we offer some assistance? /
+M015_006 M015 dialogue
+J 何言ってるんだ。 こんなところで より道していられるか。 /
+  variant2: 何言ってるの。 こんなところで より道していられないわ。 /
+  variant3: 何言ってるんです。 こんなところで より道していられませんよ。 /
+  variant4: 何言ってるんだ。 => 何言ってるんじゃ。
+E What are you talking about? We can't afford to stop here. /
+  variant2: talking about? => saying?
+  variant3: are => do; talking about? => mean?
+M015_007 M015 dialogue
+J すると、オオカミとヒツジの 両方がいる場所では、 攻撃魔法を使う時、 注意しなくちゃな。 /
+  variant2: 注意しなくちゃな。 => 注意しないとね。
+  variant3: 注意しなくちゃな。 => 注意しないといけませんね。
+E Then we'd better be careful with attack spells wherever there are both wolves and sheep. /
+  variant2: we'd better => we'll have to
+  variant3: we'd better be careful => we must exercise caution
+M015_008 M015 dialogue
+J そんなことはいいって。 おまえも気をつけろよ! /
+  variant2: そんなことはいいわよ。 君も気をつけてね! /
+  variant3: そんなことはいいです。 君も気をつけてください! /
+E Never mind that. You be careful too! /
+  variant2: Never mind => Don't worry about
+  variant3: Never mind that. => That is quite all right.
+M015_009 M015 dialogue
+J アビィ! アビィ! これでヒツジは全部だぞ。 むかえに来てくれよ。 /
+  variant2: アビィ! アビィ! これでヒツジは全部よ。 むかえに来てよ。 /
+  variant3: アビィ! アビィ! これでヒツジは全部ですよ。 むかえに来てください。 /
+E Abby! Abby! That's all the sheep! Come and get them! /
+  variant2: get => collect
+  variant3: Come => Please come; get => collect
+M015_00A M015 dialogue
+J ......おかしいな。 あの子、どこへ行ったんだ? /
+  variant2: ......おかしいわね。 あの子、どこへ行ったのかしら? /
+  variant3: ......おかしいですね。 あの子、どこへ行ったんでしょう? /
+  variant4: ......おかしいな。 あの子、どこへ行ったんじゃ? /
+E ...That's odd. Where did that child go? /
+  variant2: ...That's odd. => ...How strange.
+  variant3: ...That's odd. => ...That is unusual.
+M015_00B M015 dialogue
+J もどってないのか? さっきから 姿が見えないんだが...... /
+  variant2: もどってないの? さっきから 姿が見えないんだけど...... /
+  variant3: もどってないのですか? さっきから 姿が見えないんですが...... /
+E Not back yet? We haven't seen any sign of Abby for a while... /
+  variant2: Not back yet? => Still not back?
+  variant3: Not back yet? => Has the child not returned?
+M015_00C M015 dialogue
+J まだ、ヒツジが残ってたのか! /
+  variant2: まだ、ヒツジが残ってたのね! /
+  variant3: まだ、ヒツジが残っていますよ! /
+E There were still sheep out here! /
+  variant2: So there were more sheep left! /
+  variant3: There are still sheep remaining! /
+M015_00D M015 dialogue
+J こいつ、 ワーウルフだぞ。 /
+  variant2: こいつ、 ワーウルフよ。 /
+  variant3: こいつ、 ワーウルフですよ。 /
+E That's a werewolf! /
+  variant2: That's => It's
+  variant3: That's => That creature is
+M015_00E M015 dialogue
+J 何を言ってるんだ。 こっちだってヒツジは大事なんだぞ。 それを守って何が悪い。 /
+  variant2: 何を言ってるの。 こっちだってヒツジは大事なのよ。 それを守って何が悪いの。 /
+  variant3: こっちだってヒツジは大事なんだぞ。 => こっちだってヒツジは大事なんだ。
+  variant4: 何を言ってるんだ。 => 何を言ってるんじゃ。
+E What are you talking about? Those sheep matter to us too. What's wrong with protecting them? /
+  variant2: talking about? => saying?
+  variant3: are => do; talking about? => mean?
+M015_00F M015 dialogue
+J 確かに様子が変だな。 このオオカミといい、 牧草地で倒したオオカミといい、 ひどくやせていないか? /
+  variant2: 確かに様子が変ね。 このオオカミといい、 牧草地で倒したオオカミといい、 ひどくやせていない? /
+  variant3: 確かに様子が変ですね。 このオオカミといい、 牧草地で倒したオオカミといい、 ひどくやせていませんか? /
+E Something is strange, all right. Both this wolf and the ones we killed in the pasture are terribly thin, aren't they? /
+  variant2: Something is strange, all right. => Yes, something's wrong.
+  variant3: Something => There; strange, all right. => certainly something unusual.

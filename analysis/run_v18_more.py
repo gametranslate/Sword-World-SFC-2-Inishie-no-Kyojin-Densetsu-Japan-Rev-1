@@ -1,0 +1,8 @@
+exec((__import__('pathlib').Path(__file__).with_name('run_v17_shops.py')).read_text().split("base=[(100,")[0].replace("'analysis/v17_baseline/live.srm'","'analysis/v18_baseline/live.srm'"))
+run('thief',3400,dict(load_state=state,input=ev([(100,'x'),(300,'a'),(650,'down'),(950,'a'),(1450,'a'),(1950,'down'),(2250,'a'),(2700,'b'),(3050,'b')])),invoke(0x8DEC1E)+obs)
+run('thiefbuy',3400,dict(load_state=state,input=ev([(100,'x'),(300,'a'),(650,'down'),(950,'a'),(1450,'a'),(1950,'a'),(2500,'a'),(2800,'b'),(3100,'b')])),invoke(0x8DEC1E)+obs)
+run('goodsall',4000,dict(load_state=state,input=ev([(100,'x'),(300,'a'),(650,'right'),(950,'a'),(1300,'right'),(1650,'right'),(2000,'right'),(2350,'right'),(2700,'right'),(3100,'a'),(3500,'b'),(3800,'b')])),invoke(0x8DEE2C)+obs)
+run('goodsedge',5000,dict(load_state=state,input=ev([(100,'x'),(300,'a'),(650,'right'),(950,'a'),(1600,'right'),(2100,'right'),(2600,'right'),(3100,'right'),(3600,'right'),(4100,'a'),(4500,'b'),(4800,'b')])),invoke(0x8DEE2C)+obs)
+run('magicpriest',3800,dict(load_state=state,input=ev([(100,'x'),(300,'down'),(500,'a'),(800,'down'),(1000,'down'),(1200,'down'),(1450,'a'),(1950,'a'),(2350,'down'),(2600,'down'),(3100,'b'),(3450,'b')])),obs)
+run('guildfield',2500,dict(input=[],save_at=2300),text('analysis/v11f_field_controller.lua'),'analysis/v16_baseline/live.srm')
+run('guildtalk',5000,dict(load_state=f'analysis/{PREFIX}_guildfield/checkpoint.mss',input=[[100,180,1,'up']]+ev([(400,'a'),(850,'a'),(1200,'a'),(1600,'a'),(2000,'a'),(2400,'b'),(2700,'b'),(3000,'b'),(3300,'x'),(3500,'right'),(3700,'down'),(3900,'a'),(4150,'down'),(4350,'down'),(4600,'a')]),save_at=4900),obs)

@@ -1,0 +1,2 @@
+id	en_old	en_new	reason
+U01E0A0	[c03:0202]Accuracy[c03:0B02]Power[c03:0204]Critical[c03:0B04]Bonus Dmg[c03:0206]Evasion[c03:0B06]Armor	[c03:0202]Accuracy[c03:0C02]Power[c03:0204]Critical[c03:0C04]Bonus Dmg[c03:0206]Evasion[c03:0C06]Armor	FIELD-005: reserve a full tile gap after the left numeric column; keep right numeric sources intact. ok:tokens

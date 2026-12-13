@@ -1,0 +1,442 @@
+M007_00E M007 dialogue
+The manticore's eyes began to shine with an eerie light! /
+M007_010 M007 dialogue
+Parmia staggered toward the manticore. /
+M007_011 M007 dialogue
+The manticore's form began to fade like mist. /
+M007_012 M007 dialogue
+The manticore dissolved into mist and soon vanished without a trace. /
+M007_013 M007 dialogue
+For an instant, a sparkling light enveloped the earth. /
+M007_014 M007 dialogue
+Obtained Tainted Earth. /
+M007_015 M007 dialogue
+When you took out the Tainted Earth, sunlight struck it, and it crumbled into fine dust. /
+M008_000 M008 choice
+Keep Scouting Finish Scouting
+M008_001 M008 choice
+Use Mercenaries Don't
+M008_002 M008 dialogue
+[c19:00]'s party wrote a letter to Balen and handed it to the receptionist. /
+M008_003 M008 dialogue
+[c19:00]'s party returned the mercenaries to their guild in exchange for money. /
+M008_007 M008 dialogue
+Earthcleaver handed his enormous sword to [c19:00]'s party. /
+M008_008 M008 choice
+Ask Them to Stop the Ritual Say It Isn't Necessary
+M008_009 M008 choice
+Say You'll Fight Alone Say You Won't Fight
+M008_00A M008 choice
+Say You Understand Dudent Say You Know Nothing of That
+M008_00B M008 dialogue
+The Gentle Giant chanted something in High Ancient. / Earthcleaver's sword, carried by [c19:00]'s party, began to glow and shrank before your eyes. /
+M008_00C M008 dialogue
+[c19:00]'s party obtained the Regal Blade. /
+M008_010 M008 dialogue
+Balen had 20 mercenaries with him. /
+M008_011 M008 dialogue
+Balen placed 20 mercenaries under [c19:00]'s command. /
+M008_012 M008 dialogue
+The giant statue's mouth slowly moved as it spoke to [c19:00]'s party. /
+M008_013 M008 dialogue
+The statue closed its mouth, as if awaiting an answer. /
+M008_014 M008 choice
+Offer Life Offer Spirit Offer Your Eyes Offer Nothing
+M008_015 M008 dialogue
+A voice came from nowhere. /
+M008_016 M008 choice
+Take the Water Orb Leave It
+M008_017 M008 choice
+Put Down the Water Orb Don't
+M008_018 M008 choice
+Take the Round Object Leave It
+M008_019 M008 dialogue
+[c19:00]'s party obtained the Darkness Orb. /
+M008_01A M008 dialogue
+[c19:00]'s party explained everything that had happened. /
+M008_01B M008 dialogue
+After concentrating, Balen began to chant in the ancient tongue. /
+M008_01C M008 dialogue
+Several bound villagers from Palmar lay at the Fallen Giant's feet. / Chanting something, the Fallen Giant picked up one of the villagers. /
+M008_01F M008 dialogue
+Like a great felled tree, the Fallen Giant slowly toppled. /
+M008_020 M008 dialogue
+Then the magic sword shone with a dazzling light! /
+M008_021 M008 dialogue
+With a great sweep of the magic sword, you struck down the giant's spirit. /
+M009_000 M009 choice
+From the death of the primordial giant, the Great One, all things were born.
+M009_001 M009 choice
+Its flesh became the earth, its breath the wind, and its blood the sea. Its heart, burning with grief and rage, became the fire that formed the world.
+M009_002 M009 choice
+Thus was born our world: Forcelia.
+M009_003 M009 choice
+From the primordial giant's body, countless gods arose. They divided the newborn world
+M009_004 M009 choice
+into three realms: Spirit, Material, and Fairy. They brought order to chaos.
+M009_005 M009 choice
+But... Divided into Light and Darkness, the gods turned against one another.
+M009_006 M009 choice
+Their dream of a perfect world would never be fulfilled. After a long and bitter war,
+M009_007 M009 choice
+many gods lost their physical forms, and still more living beings perished. After the dark age that followed,
+M009_008 M009 choice
+a kingdom arose: the magical kingdom of Kastul. Its people raised cities into the sky
+M009_009 M009 choice
+and mastered the powers of spirits. The people of Kastul built a paradise.
+M009_00A M009 choice
+Yet even that great kingdom had to meet its end. The magic sustaining it ran wild.
+M009_00B M009 choice
+The barbarians who had lived under its rule as slaves seized their chance and rose up.
+M009_00C M009 choice
+Stripped of its magic, Kastul fell to the barbarians within a few short years.
+M009_00D M009 choice
+The year its final city was destroyed became Year One of the New Kingdom Calendar...
+M009_00E M009 choice
+Without great magical power,
+M009_00F M009 choice
+they had been despised as lowly barbarians in the age of magic. But they possessed the power of swords.
+M009_010 M009 choice
+By the sword, they built new kingdoms: Ramliearth, Fahn, Romarl, and Oran...
+M009_011 M009 choice
+Kingdoms rose and fell, until the present day. Their strength
+M009_012 M009 choice
+still rests upon the sword. Thus ours is called the Age of Swords. This world, upheld by the sword,
+M009_013 M009 choice
+is known as Sword World. And now...
+M009_014 M009 choice
+The year is 520 of the New Kingdom Era. In Oran, Alecrast's greatest kingdom, a handful of young adventurers
+M009_015 M009 choice
+received a mission from King Kaialtard VII himself. They set out along the Freeman's Road, which crosses the continent,
+M009_016 M009 choice
+bound for Palmar, a village at its far western end. Though the journey would take months,
+M009_017 M009 choice
+travelling the road should not have been especially dangerous.
+M009_018 M009 choice
+But they would soon face hardships they had never imagined.
+M009_019 M009 choice
+A terrible foe stood in their path. It was...
+M00A_000 M00A dialogue
+By the way, you saw 2 men lurking around those ruins, right? /
+  variant2: By the way, => Come to think of it,; right? => didn't you?
+M00A_001 M00A dialogue
+What about those two men, then? /
+  variant2: men, then? => men?
+  variant3: then? => may I ask?
+M00A_002 M00A dialogue
+What for? /
+M00A_003 M00A dialogue
+Assassination...! /
+M00A_004 M00A dialogue
+They escaped? /
+M00A_005 M00A dialogue
+But Arvel, do you have any leads at all? /
+  variant2: leads at all? => leads?
+  variant3: at all? => to follow?
+M00A_006 M00A dialogue
+They're taking a while. /
+  variant2: a while. => so long.
+  variant3: a while. => quite some time.
+M00A_007 M00A dialogue
+Something may have happened. /
+  variant2: Something => Oh, something
+M00A_008 M00A dialogue
+Skeleton Warriors! /
+  variant2: Skeleton Warriors, eh! /
+M00A_009 M00A dialogue
+I wonder if someone entered these ruins ahead of us? /
+  variant2: ahead of us? => before we arrived?
+  variant3: ahead of us? => before we did?
+M00A_00A M00A dialogue
+Huh? Footprints. They lead west... /
+  variant2: Oh my? There are footprints. They lead west... /
+  variant3: Footprints. => I see footprints.
+  variant4: Huh? => Oh?
+M00A_00B M00A dialogue
+The tracks head north. /
+  variant2: These tracks go north. /
+  variant3: The footprints lead north. /
+M00A_00C M00A dialogue
+The tracks keep going north. /
+  variant2: They're still heading north. /
+  variant3: The footprints continue north. /
+M00A_00D M00A dialogue
+The tracks turn east here. /
+  variant2: The tracks => They
+  variant3: tracks => footprints
+M00A_00E M00A dialogue
+This... I think someone made it quite recently. /
+  variant2: This... Someone made this quite recently, I think. /
+  variant3: think => believe; it => this
+M00A_00F M00A dialogue
+Where does this lead? /
+  variant2: I wonder where this leads? /
+M00A_010 M00A dialogue
+This path just keeps going down. /
+  variant2: We're heading farther and farther down. /
+  variant3: The path continues to descend. /
+M00A_011 M00A dialogue
+A dead end. /
+  variant2: A => It's a
+  variant3: The path ends here. /
+  variant4: end. => end, eh.
+M00A_012 M00A dialogue
+Where are we? /
+  variant2: Where could we be? /
+M00A_013 M00A dialogue
+A noble's mansion? Why is it connected to ancient ruins? /
+  variant2: is => does; connected => connect
+  variant3: connected => linked;  => the
+  variant4: is => would; connected => connect
+M00A_014 M00A dialogue
+Hmm... How do I explain this? /
+  variant2: do => can; this? => it?
+  variant3: do => should
+  variant4: do => shall
+M00A_015 M00A dialogue
+It's true. Want us to show you the way? /
+  variant2: It's the truth. Shall we take you there now? /
+  variant3: That is correct. Shall we take you there now? /
+M00A_016 M00A dialogue
+See? We told you, didn't we? /
+  variant2: you, => you so,
+  variant3: You see? We told you so, did we not? /
+M00A_017 M00A dialogue
+Murdered? /
+M00A_018 M00A dialogue
+Was there a reason to kill this Lord Norn? /
+  variant2: Why would anyone murder Lord Norn? /
+  variant3: to => someone might; this => 
+M00A_019 M00A dialogue
+Tell me, did you kill that noble, Lord Norn yourselves? /
+  variant2: me, => us,; yourselves? => after all?
+  variant3: me, => us,; Norn yourselves? => Norn, by any chance?
+M00A_01A M00A dialogue
+We are tracking those men down. If you know anything, tell us, will you? /
+  variant2: down. => right now.;  => won't you; us, will you? => us?
+  variant3: down. => at the moment.;  => would you please; us, will you? => us?
+  variant4: down. => at present.
+M00A_01B M00A dialogue
+The slums... That's trouble. /
+  variant2: The slums... That makes things difficult. /
+  variant3: The slums... That will be difficult. /
+  variant4: The slums... That is troublesome. /
+M00A_01C M00A dialogue
+The slums are Thieves' Guild territory. Don't you have any leads at all? /
+  variant2: The slums belong to the Thieves' Guild. Don't you have any leads? /
+  variant3: are => belong to the; Guild territory. => Guild.; at all? => to follow?
+M00A_01D M00A dialogue
+What now? /
+  variant2: What should we do? /
+  variant3: What shall we do? /
+M00A_01E M00A dialogue
+Hold on. You're turning down a job like this? You'll give adventurers a bad name! /
+  variant2: Wait a moment. You're turning down a job? What will people think of us as adventurers! /
+  variant3: Please wait. You're turning down a job after all this? It will tarnish our reputation as adventurers! /
+M00A_01F M00A dialogue
+First, let's find work in Oran. /
+  variant2: let's find => we should look for
+M00A_020 M00A dialogue
+We're in the middle of a job. We shouldn't leave town. /
+  variant2: We shouldn't leave => Let's stay in
+  variant3: We shouldn't leave => It would be best to remain in
+M00A_021 M00A dialogue
+Let's look for more work in Oran. /
+  variant2: Let's look for => We should seek a little
+M00A_022 M00A dialogue
+We're in a hurry, but let's rest in this town a while. /
+  variant2: We may be in a hurry, but we should rest here for a while. /
+M00A_023 M00A dialogue
+We don't have time to turn back. /
+  variant2: We don't have => There's no
+  variant3: We cannot afford to turn back now. /
+M00B_000 M00B dialogue
+The king? That's incredible, isn't it, [c19:00]? /
+  variant2: That's => Isn't that; isn't it, => 
+  variant3: isn't it, => wouldn't you say,
+M00B_001 M00B dialogue
+Is something wrong here? /
+  variant2: Is something wrong? /
+  variant3: Is something wrong, may I ask? /
+M00B_002 M00B dialogue
+A scolding? You solved that case perfectly! /
+  variant2: A reprimand? You solved that case beautifully! /
+  variant3: A reprimand? You solved that case admirably! /
+M00B_003 M00B dialogue
+Bandits? /
+M00B_004 M00B dialogue
+A lot of tracks lead south. They should take us to the bandits' hideout. /
+  variant2: A lot => There are lots; lead => heading; take => lead
+  variant3: Numerous footprints lead south. Following them should reveal the bandits' hideout. /
+  variant4: They => Following them; take us => lead; hideout. => den.
+M00B_006 M00B dialogue
+Why is there a troll here? It shouldn't be able to live alongside humans... /
+  variant2: Why => What; there => ;  => doing
+M00B_008 M00B dialogue
+Still... Why was a troll living with humans? It bothers me quite a bit... /
+  variant2: was => would;  => be; quite a bit... => somehow...
+  variant3: was => would;  => be
+M00B_009 M00B dialogue
+That's Giant! He said, "Get them!" /
+  variant2: It's Giant! He's saying, "Get them!" /
+  variant3: That is the language of giants! He is saying, "Get them!" /
+  variant4: That's Giant! => The giant tongue!
+M00B_00D M00B dialogue
+Hmm? There's something odd about this wall. /
+  variant2: Hmm? This wall seems suspicious. /
+  variant3: Hmm? This wall looks rather suspicious. /
+M00B_00E M00B dialogue
+What's this room for? There's a Cyclops Statuette on what looks like an altar. /
+  variant2: What could this room be? A Cyclops Statuette is sitting on something like an altar. /
+  variant3: What could this room be? A Cyclops Statuette rests on what appears to be an altar. /
+M00B_00F M00B dialogue
+Is that the stolen cargo? /
+  variant2: Is => Could;  => be
+  variant3: Might that be the cargo the bandits stole? /
+M00B_010 M00B dialogue
+Yes. This has to be it. /
+  variant2: Yes. This must be what we're looking for. /
+M00B_011 M00B dialogue
+Is something the matter? /
+M00B_012 M00B dialogue
+What is it? /
+M00B_013 M00B dialogue
+I don't think it was in that cave... /
+  variant2: that => the
+  variant3: think => believe; that => the
+M00B_014 M00B dialogue
+Other cargo? A girl? No, we didn't find anything like that. /
+  variant2: No, we => We; find => see
+  variant3: Other cargo? A girl? I'm afraid we found nothing of the sort. /
+M00B_015 M00B dialogue
+It's no use. Already dead. /
+  variant2: Oh, it's no use. Already dead, I'm afraid. /
+  variant3: It's no use. Life has already left the body. /
+M00B_016 M00B dialogue
+Aren't we going to look for the stolen cargo then? /
+  variant2: cargo then? => cargo?
+  variant3: then? => first?
+M00C_000 M00C dialogue
+Has something happened? /
+M00C_001 M00C dialogue
+Yes. We're in a hurry to travel west, but this has left us at a loss. /
+  variant2: We're => We are
+M00C_002 M00C dialogue
+Quite right. /
+M00C_003 M00C dialogue
+Oh, really... /
+M00C_004 M00C dialogue
+The flooding affects us all. We'll accept the job. /
+M00C_005 M00C dialogue
+Understood. We'll deal with it as soon as we can. /
+M00C_006 M00C dialogue
+Sorry to trouble you, but we need you to take us across. We're in a hurry. /
+  variant2: I'm sorry, but we'd like you to take us across. We need to hurry across the river. /
+  variant3: I'm sorry, but please take us across. We need to cross the river urgently. /
+  variant4: We're in a hurry. => We must cross without delay.
+M00C_007 M00C dialogue
+How much is it, then? /
+  variant2: Just how much will it cost? /
+  variant3: What is the total fare? /
+  variant4: How much would that be? /
+M00C_008 M00C dialogue
+That's a bit steep. /
+  variant2: That's rather expensive. /
+  variant3: That's a little expensive. /
+M00C_009 M00C dialogue
+Wouldn't it be better to accept the elder's request instead? /
+  variant2: request instead? => request?
+  variant3: instead? => in that case?
+M00C_00A M00C dialogue
+There's no choice, then. Let's pay. /
+  variant2: then. Let's pay. => is there. We should pay the fare.
+  variant3: There's no choice. We should pay the fare. /
+M00C_00B M00C dialogue
+Look! A young woman out there! She's being swept away! /
+  variant2: She's being swept away! => The current's carrying her off!
+  variant3: swept away! => carried away by the current!
+  variant4: woman out there! => woman!
+M00C_00C M00C dialogue
+Let's save her! Boatman, get us closer! /
+  variant2: Let's save => We must help; get => please take
+M00C_00D M00C dialogue
+Yeah! We'll save you! /
+  variant2: Yes! We'll help you! /
+  variant3: Yes! We will rescue you! /
+M00C_00E M00C dialogue
+Whew... I thought I was going to die. /
+  variant2:  => really; going to die. => done for.
+  variant3: Whew... I feared for my life. /
+M00C_00F M00C dialogue
+Women really are frightening, aren't they. /
+  variant2: Women really are frightening. /
+  variant3: aren't they. => I must say.
+M00C_010 M00C dialogue
+...What did you say? /
+M00C_011 M00C dialogue
+No, well, I mean... You know, er... /
+M00C_012 M00C dialogue
+Hmph! /
+M00C_013 M00C dialogue
+Urgh... What a rotten boat trip. I'm seasick. /
+  variant2: Whew... That was a dreadful trip. I feel seasick. /
+  variant3: Whew... That was a rather unpleasant crossing. I'm afraid I feel seasick. /
+M00C_014 M00C dialogue
+...I feel sick. /
+M00C_015 M00C dialogue
+Well, let's carry on west. /
+  variant2: Well, we should continue our journey west. /
+M00C_016 M00C dialogue
+This island may lie between the world of the living and the world of the dead. /
+  variant2: This => Perhaps this; may lie => lies; the => our; of the living => 
+  variant3: the => our mortal; of the living => ; world => realm
+M00C_017 M00C dialogue
+What should we do? /
+M00C_018 M00C dialogue
+Understood. Let's head to the gorge right away. /
+M00C_01A M00C dialogue
+We can't reach Elemia without crossing the Siril River. /
+  variant2: We have to cross the Siril River to get to Elemia. /
+  variant3: can't => cannot; without crossing => unless we cross
+M00C_01C M00C dialogue
+We can see the spirits without casting Sense Aura... It's probably because this is the special place where the Hallowed Mana Crystal lies. / Spirits of water, we ask to borrow the Hallowed Mana Crystal said to be here. / We need it to restore the altar that Palmar built... /
+  variant2: It's probably => Perhaps it is; is the special => sacred; where => holds; Crystal lies. => Crystal.; we ask to borrow => please lend us
+M00C_01D M00C dialogue
+Shall we go back to the spirit of the Siril River? /
+  variant2: go back => return
+M00C_01E M00C dialogue
+We need a Water Talisman to meet the water spirit in Siril Gorge. /
+M00C_01F M00C dialogue
+We can climb this cliff if we're careful. /
+  variant2: This cliff looks climbable if we're careful. /
+  variant3: We should be able to climb this cliff carefully. /
+  variant4: With care, we should be able to scale this cliff. /
+M00C_020 M00C dialogue
+We've got to climb more slowly. /
+  variant2: We need to slow down while climbing. /
+  variant3: We've got => We need
+  variant4: We've got to => We must take the
+M00D_000 M00D dialogue
+Oh, there's a village in the hills. Those tents... Maybe there's a circus in town? /
+  variant2: Look, a village up in the hills. Those tents... Could a circus be visiting? /
+  variant3: there's => there is; Maybe there's => Might; in town? => be visiting the village?
+M00D_001 M00D dialogue
+No time to stop. We're in a hurry, remember. /
+  variant2: We don't have time to stop. We are in a hurry, you know. /
+  variant3: We have no time for a detour. We are in a hurry, after all. /
+M00D_002 M00D dialogue
+Elemia's only 2 days away. We can rest properly there. /
+  variant2: Just 2 more days to Elemia. Let us take a good rest there. /
+  variant3: We are only 2 days from Elemia. Let us take a good rest there. /
+  variant4: Elemia's only 2 => Two; away. => more to Elemia.
+M00D_003 M00D dialogue
+Too bad we missed the circus. /
+  variant2: It's a shame we couldn't see the circus. /
+  variant3: Too bad => It is a pity
+M00D_004 M00D dialogue
+The ringmaster wants to see us, doesn't he? Are we leaving anyway, then? /
+  variant2: doesn't he? => right?; anyway, then? => anyway?
+  variant3: doesn't he? => does he not?; then? => despite that?
+M00D_005 M00D dialogue
+We took the ringmaster's job, remember. Let's hurry into the hills and bring back the animals. /
+  variant2: took => accepted; job, remember. Let's => request. We should; back => ; animals. => animals back.

@@ -1,0 +1,8 @@
+{
+  "bug": "SOURCE-002",
+  "added": 47,
+  "scope": "Exact direct pointer candidates plus observed no-magic and accessory sources; female follows male in a proven two-entry table.",
+  "excluded": {
+    "024255": "Malformed/debug candidate: decoder runs into code. Not accepted as a valid text record."
+  }
+}

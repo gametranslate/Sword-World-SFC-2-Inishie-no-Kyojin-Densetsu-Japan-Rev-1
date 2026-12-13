@@ -1,0 +1,456 @@
+M017_010 M017 dialogue
+J この植物はマンドレイクのようだ。 へたにさわらない方がいい。 /
+  variant2: この植物はマンドレイクのようよ。 へたにさわらない方がいいわ。 /
+  variant3: この植物はマンドレイクのようです。 へたにさわらない方がいいでしょう。 /
+  variant4: この植物はマンドレイクのようじゃ。 へたにさわらない方がいい。 /
+E This plant looks like a mandrake. Best not to touch it. /
+  variant2: Best not to => We shouldn't; it. => it carelessly.
+  variant3: Best => We would be wise; touch => disturb
+M017_011 M017 dialogue
+J 落とし穴だ! そこのゆかをふまなければ だいじょうぶだ。 /
+  variant2: 落とし穴よ! そこのゆかをふまなければ だいじょうぶだわ。 /
+  variant3: 落とし穴です! そこのゆかをふまなければ だいじょうぶです。 /
+  variant4: 落とし穴じゃ! そこのゆかをふまなければ だいじょうぶじゃ。 /
+E A pit trap! We'll be fine if we don't step there. /
+  variant2: A pit trap! Just avoid that part of the floor. /
+  variant3: A pit trap! We will be safe if we avoid that section of floor. /
+M017_012 M017 dialogue
+J うわっ! 落とし穴だ! /
+  variant2: きゃーっ! 落とし穴だわ! /
+E Whoa! A pit trap! /
+  variant2: Whoa! A => Aah! It's a
+  variant3: Whoa! => Ah!
+M017_013 M017 dialogue
+J いてて...... /
+E Ow, ow... /
+M017_014 M017 dialogue
+J あつい! ヨロイがとけてしまう...... /
+E It's hot! My armor's melting... /
+M017_015 M017 dialogue
+J おれたちは あやしいものじゃない。 この上の洞窟を ひなん所に使いたいだけだ。 /
+  variant2: 私たちは あやしいものじゃないわ。 この上の洞窟を ひなん所に使いたいだけよ。 /
+  variant3: 私たちは あやしいものじゃない。 この上の洞窟を ひなん所に使いたいだけです。 /
+  variant4: わしたちは あやしいものじゃない。 この上の洞窟を ひなん所に使いたいだけじゃ。 /
+E We're not up to anything. We only want to use the cave above as a shelter. /
+  variant2: up to anything. => suspicious people.
+  variant3: We're not up to anything. => We mean no harm.
+M017_016 M017 dialogue
+J 実は...... /
+E Well, you see... /
+M017_017 M017 dialogue
+J 古代の遺産? /
+E An ancient legacy? /
+M017_018 M017 dialogue
+J そんなことはしないから、 村人にきがいは 加えないでくれるか? /
+  variant2: 加えないでくれるか? => 加えないでくれる?
+  variant3: 加えないでくれるか? => 加えないでくれますか?
+E We won't do that, so will you leave the villagers alone? /
+  variant2: We won't do that, so please don't hurt the villagers. /
+  variant3: We won't do that, so could you refrain from harming the villagers? /
+M017_019 M017 dialogue
+J 奴らが来る前に、 洞窟にワナをしかけてやれば 数をへらすことができるぞ。 /
+  variant2: 数をへらすことができるぞ。 => 数をへらすことができるわ。
+  variant3: 数をへらすことができるぞ。 => 数をへらすことができます。
+E If we set traps in the cave before they arrive, we can thin them out. /
+  variant2: thin them out. => reduce their numbers.
+  variant3: can thin them out. => should be able to reduce their numbers.
+M017_01A M017 dialogue
+J オーガーどもに 街道を封鎖させるわけには いかない。 何とかやってみよう。 /
+  variant2: いかない。 何とかやってみよう。 => いかないわ。 何とかやってみましょう。
+  variant3: いかない。 何とかやってみよう。 => いきません。 何とかやってみましょう。
+E We can't let the ogres block the road. Let's do what we can. /
+  variant2: Let's do what we can. => We have to try something.
+  variant3: Let's => We must
+M017_01B M017 dialogue
+J そうと決まれば、 まずは洞窟の入口まで 引き返そう。 /
+  variant2: 引き返そう。 => 引き返しましょう。
+E That's settled, then. Let's head back to the cave entrance first. /
+  variant2: head back => return; cave => 
+  variant3: That's settled, then. We should first return to the cave entrance. /
+M017_01C M017 dialogue
+J まずは洞窟の入口まで 引き返そう。 /
+  variant2: 引き返そう。 => 引き返しましょう。
+E First, let's head back to the cave entrance. /
+  variant2: Let's return to the cave entrance first. /
+  variant3: We should first return to the cave entrance. /
+M017_01D M017 dialogue
+J いったん、洞窟の入口まで 引き返そう。 /
+  variant2: 引き返そう。 => 引き返しましょう。
+E Let's go back to the cave entrance for now. /
+  variant2: Let's return to the entrance for the moment. /
+  variant3: For now, we should return to the cave entrance. /
+M017_01E M017 dialogue
+J ここに ワナがしかけられそうだ。 /
+  variant2: ここに ワナがしかけられそうよ。 /
+  variant3: ここに ワナがしかけられそうです。 /
+  variant4: ここに ワナがしかけられそうじゃ。 /
+E Looks like we can set a trap here. /
+  variant2: We should be able to set a trap here. /
+  variant3: This seems a suitable place for a trap. /
+M017_01F M017 dialogue
+J 奴らはもうそこまで 来ているぞ。 ワナをしかけながら 後退していこう。 /
+  variant2: 奴らはもうそこまで 来ているわ。 ワナをしかけながら 後退していきましょう。 /
+  variant3: 奴らはもうそこまで 来ていますよ。 ワナをしかけながら 後退していきましょう。 /
+E They're almost here. Let's fall back, setting traps as we go. /
+  variant2: They're almost here. We'll set traps as we retreat. /
+  variant3: They're almost here. We should retreat while laying traps behind us. /
+M017_020 M017 dialogue
+J 重量がかかったら落ちるように 細工することができそうだ。 ただし、ワナをしかけたら、 おれたちも渡ることはできないぞ。 /
+  variant2: 重量がかかったら落ちるように 細工することができそうよ。 ただし、ワナをしかけたら、 私たちも渡ることはできないわ。 /
+  variant3: 重量がかかったら落ちるように 細工することができそうです。 ただし、ワナをしかけたら、 私たちも渡ることはできません。 /
+  variant4: 重量がかかったら落ちるように 細工することができそうじゃ。 ただし、ワナをしかけたら、 わしたちも渡ることはできないぞ。 /
+E We could rig this to collapse under their weight. But once it's set, we won't be able to cross either. /
+  variant2: won't be able => can't use it; either. => anymore.
+  variant3: we won't be able to cross either. => it will also prevent us from crossing.
+M017_021 M017 dialogue
+J 渡るな! 落ちてしまうぞ。 /
+  variant2: 渡らないで! 落ちてしまうわよ。 /
+  variant3: 渡らないで! 落ちてしまいますよ。 /
+E Don't cross! You'll fall! /
+  variant2: cross! => go across!
+  variant3: Do not attempt to cross! You will fall! /
+M017_022 M017 dialogue
+J やった! 次の場所に ワナをしかけに行こう。 /
+  variant2: やった! 次の場所に ワナをしかけに行きましょう。 /
+E We did it! Let's set a trap at the next spot. /
+  variant2:  => move on and; a trap at => ; spot. => trap.
+  variant3: We did it! We should proceed to the next trap site. /
+M017_023 M017 dialogue
+J あれだけのたいぐんには とてもかなわない。 ワナをしかけながら 後退していこう。 /
+  variant2: あれだけのたいぐんには とてもかなわないわ。 ワナをしかけながら 後退していきましょう。 /
+  variant3: あれだけのたいぐんには とてもかないません。 ワナをしかけながら 後退していきましょう。 /
+E We can't take on an army that size. Let's fall back, setting traps as we go. /
+  variant2: Let's fall back, setting => We'll set; go. => retreat.
+  variant3: Let's fall back, setting => We should retreat while laying; as we go. => behind us.
+M017_024 M017 dialogue
+J 早くしかけないと 奴らが来てしまうぞ。 /
+  variant2: 早くしかけないと 奴らが来てしまうわ。 /
+  variant3: 早くしかけないと 奴らが来てしまいます。 /
+E Set it quickly, or they'll be here! /
+  variant2: Hurry and set it before they arrive! /
+  variant3: We must set the trap before they reach us! /
+M017_025 M017 dialogue
+J しまった! 奥へ後退しよう。 /
+  variant2: しまった! 奥へ後退しましょう。 /
+E Blast! Let's retreat farther inside! /
+  variant2: Blast! Let's fall back deeper into the cave! /
+  variant3: Let's => We must; inside! => into the cave!
+M017_026 M017 dialogue
+J ここの通路はもろそうだ。 強いしょうげきをあたえれば くずすことができそうだ。 / オーガーが下を通る時に 生きうめにしてやれるぞ。 /
+  variant2: ここの通路はもろそうだわ。 強いしょうげきをあたえれば くずすことができそうよ。 / オーガーが下を通る時に 生きうめにしてやれるわ。 /
+  variant3: ここの通路はもろそうですね。 強いしょうげきをあたえれば くずすことができそうです。 / オーガーが下を通る時に 生きうめにしてやれます。 /
+  variant4: ここの通路はもろそうだ。 => ここの通路はもろそうじゃ。; くずすことができそうだ。 => くずすことができそうじゃ。
+E This passage looks unstable. A hard blow should bring it down. / We can bury the ogres as they pass underneath. /
+  variant2: A hard blow should bring => We could collapse; down. => with a strong impact.
+  variant3: hard blow => sufficiently strong impact; bring it down. => collapse it.
+M017_027 M017 dialogue
+J 今だ! みんなで通路をくずすんだ! /
+  variant2: 今よ! みんなで通路をくずすのよ! /
+  variant3: 今だ! みんなで通路をくずすんです! /
+  variant4: 今じゃ! みんなで通路をくずすんじゃ! /
+E Now! Everyone, bring the passage down! /
+  variant2: Now! Everyone, collapse the passage! /
+  variant3: Now! We must all collapse the passage together! /
+M017_028 M017 dialogue
+J ここで待ちぶせして 岩を落としてやれば、 オーガーどもを下じきに することができるぞ。 /
+  variant2: することができるぞ。 => することができるわ。
+  variant3: することができるぞ。 => することができます。
+E We can wait here and drop rocks on the ogres. /
+  variant2: If we ambush them here, we can crush them with rocks. /
+  variant3: By waiting here and dropping rocks, we could crush the ogres below. /
+M017_029 M017 dialogue
+J 今だ! みんなで、この岩を落とすんだ! /
+  variant2: 今よ! みんなで、この岩を落とすのよ! /
+  variant3: 今だ! みんなで、この岩を落とすんです! /
+  variant4: 今じゃ! みんなで、この岩を落とすんじゃ! /
+E Now! Everyone, push this rock down! /
+  variant2: Now! Let's all drop this rock! /
+  variant3:  => we must; down! => over!
+M017_02A M017 dialogue
+J 向こう岸で待ちぶせして オーガーを滝から落とすことが できそうだ。 /
+  variant2: できそうだ。 => できそうよ。
+  variant3: できそうだ。 => できそうです。
+  variant4: できそうだ。 => できそうじゃ。
+E We could wait on the far bank and send the ogres over the falls. /
+  variant2: If we ambush them from the far bank, we can send them over the falls. /
+  variant3: We should be able to send the ogres over the waterfall from the far bank. /
+M017_02B M017 dialogue
+J あの、こわれたイカダをつかうんだ。 /
+  variant2: あの、こわれたイカダをつかうのよ。 /
+  variant3: あの、こわれたイカダをつかうんです。 /
+  variant4: あの、こわれたイカダをつかうんじゃ。 /
+E We'll use that broken raft. /
+  variant2: We'll => We can
+  variant3: We should use the remains of that raft. /
+M017_02C M017 dialogue
+J 奴らが来たら、 このイカダのざんがいを 川の上流から流すんだ。 /
+  variant2: 川の上流から流すんだ。 => 川の上流から流すのよ。
+  variant3: 川の上流から流すんだ。 => 川の上流から流すんです。
+  variant4: 川の上流から流すんだ。 => 川の上流から流すんじゃ。
+E When they arrive, we'll float this wrecked raft downstream. /
+  variant2: When they arrive, we'll send the raft's remains down from upstream. /
+  variant3: When they arrive, we should release the broken raft into the river upstream. /
+M017_02D M017 dialogue
+J 今だ! ほうりこめ! /
+  variant2: 今よ! ほうりこんで! /
+  variant3: 今だ! ほうりこんで! /
+  variant4: 今だ! => 今じゃ!
+E Now! Throw it in! /
+  variant2: Throw => Toss
+  variant3: Now! Cast it into the river! /
+M017_02E M017 dialogue
+J 奴らの進路を限定しないと、 ワナをしかけるのがやっかいだ。 / 南東と南西のテレポーターの、 どちらか一方は ふさいでしまおう。 / 像があったはずだから、 それでふさぐんだ。 /
+  variant2: ワナをしかけるのがやっかいだ。 => ワナをしかけるのがやっかいだわ。; ふさいでしまおう。 => ふさいでしまいましょう。; それでふさぐんだ。 => それでふさぐのよ。
+  variant3: ワナをしかけるのがやっかいだ。 => ワナをしかけるのがやっかいです。; ふさいでしまおう。 => ふさいでしまいましょう。; それでふさぐんだ。 => それでふさぐんです。
+  variant4: ワナをしかけるのがやっかいだ。 => ワナをしかけるのがやっかいじゃ。; それでふさぐんだ。 => それでふさぐんじゃ。
+E Unless we limit their route, setting traps will be a pain. / Let's block either the southeast or the southwest teleporter. / There should be a statue we can use to block it. /
+  variant2: setting traps will => it'll; a pain. => difficult to lay traps.
+  variant3: setting traps => it; a pain. => difficult to position the traps.
+M017_02F M017 dialogue
+J 奴らはもうそこまで 来ているぞ。 もどっているヒマはないぞ。 /
+  variant2: 奴らはもうそこまで 来ているわ。 もどっているヒマはないわ。 /
+  variant3: 奴らはもうそこまで 来ていますよ。 もどっているヒマはありません。 /
+E They're nearly here. We haven't got time to go back. /
+  variant2: We haven't got => There's no; go => turn
+  variant3: haven't got => cannot spare the; go back. => return.
+M017_030 M017 dialogue
+J こっちのテレポーターをふさぐか? /
+  variant2: こっちのテレポーターをふさぐ? /
+  variant3: こっちのテレポーターをふさぎますか? /
+E Shall we block this teleporter? /
+  variant2: Should we block this one? /
+  variant3: Shall => Do;  => want to
+M017_031 M017 dialogue
+J よし、あっちのテレポーターから 後退するぞ。 /
+  variant2: いいわ、あっちのテレポーターから 後退しましょう。 /
+  variant3: 後退するぞ。 => 後退しましょう。
+E All right, let's retreat through the other teleporter. /
+  variant2: All right, let's retreat => Fine. Let's fall back
+  variant3: All right, let's => Very well. We should
+M017_032 M017 dialogue
+J この部屋にも ワナをしかけられそうだ。 /
+  variant2: この部屋にも ワナをしかけられそうよ。 /
+  variant3: この部屋にも ワナをしかけられそうです。 /
+  variant4: この部屋にも ワナをしかけられそうじゃ。 /
+E We can probably set a trap in this room too. /
+  variant2: This room looks suitable for a trap too. /
+  variant3: We should be able to lay a trap in this room as well. /
+M017_033 M017 dialogue
+J これは利用できそうだ。 このマンドレイクをひっこぬくから、 みんな、耳をふさぐんだ。 /
+  variant2: これは利用できそうよ。 このマンドレイクをひっこぬくから、 みんな、耳をふさぐのよ。 /
+  variant3: これは利用できそうです。 このマンドレイクをひっこぬくから、 みんな、耳をふさいでください。 /
+  variant4: これは利用できそうじゃ。 このマンドレイクをひっこぬくから、 みんな、耳をふさぐんじゃ。 /
+E This could be useful. I'll pull up this mandrake, so cover your ears! /
+  variant2:  => everyone,
+  variant3:  => please
+M017_034 M017 dialogue
+J えいっ! /
+E Heave! /
+M017_035 M017 dialogue
+J やった! それじゃあ、 次の部屋へ行こう。 /
+  variant2: 次の部屋へ行こう。 => 次の部屋へ行きましょう。
+E We did it! Let's go to the next room. /
+  variant2: Let's go => Now, let's move
+  variant3: Let's go => Let us proceed
+M017_036 M017 dialogue
+J ここにスケルトン・ウォリアーの像を 運ぼう。 /
+  variant2: 運ぼう。 => 運びましょう。
+E Let's bring the Skeleton Warrior statue here. /
+  variant2: Let's bring => We should carry
+  variant3: Let's bring => Let us move; here. => to this spot.
+M017_037 M017 dialogue
+J よし、 像を落とすんだ。 /
+  variant2: いいわ、 像を落とすのよ。 /
+  variant3: よし、 像を落とすんです。 /
+  variant4: よし、 像を落とすんじゃ。 /
+E All right, drop the statue! /
+  variant2: All right, => Right, let's
+  variant3: Very well. Release the statue! /
+M017_038 M017 dialogue
+J 落とし穴の北側に カガミを立てるんだ。 /
+  variant2: 落とし穴の北側に カガミを立てるのよ。 /
+  variant3: 落とし穴の北側に カガミを立てるんです。 /
+  variant4: 落とし穴の北側に カガミを立てるんじゃ。 /
+E Stand a mirror north of the pit. /
+  variant2: Stand => Let's put;  => on the;  => side
+  variant3: Stand => We should place; pit. => pitfall.
+M017_039 M017 dialogue
+J いくらオーガーでも 見えてる穴には 落ちないだろうな。 /
+  variant2: 落ちないだろうな。 => 落ちないでしょうね。
+E Even ogres won't fall into a hole they can see. /
+  variant2: Even an ogre would notice a hole in plain sight. /
+  variant3: Even ogres would avoid a clearly visible pit. /
+M017_03A M017 dialogue
+J それじゃあ、 次の部屋へ行こう。 /
+  variant2: それじゃあ、 次の部屋へ行きましょう。 /
+E Let's go to the next room, then. /
+  variant2: Then let's move to the next room. /
+  variant3: Let us proceed to the next room. /
+M017_03B M017 dialogue
+J そうだ! 魔法で部屋を暗くするんだ。 /
+  variant2: そうだ! 魔法で部屋を暗くするのよ。 /
+  variant3: そうだ! 魔法で部屋を暗くするんです。 /
+  variant4: そうだ! 魔法で部屋を暗くするじゃ。 /
+E That's it! We'll darken the room with magic. /
+  variant2: That's it! Let's use magic to darken the room. /
+  variant3: That's it! We should use magic to conceal the room in darkness. /
+M017_03C M017 dialogue
+J おれが闇の精霊を呼ぼうか? /
+  variant2: 私が闇の精霊を呼びましょうか? /
+  variant3: わしが闇の精霊を呼ぼうか? /
+E Want me to call a spirit of darkness? /
+  variant2: Want me to call => Shall I summon
+  variant3: Want => Would you like; call => summon
+M017_03D M017 dialogue
+J おれのマナで 部屋を闇にとざそうか? /
+  variant2: 私のマナで 部屋を闇にとざしましょうか? /
+  variant3: おれのマナで => わしのマナで
+E Want me to use my mana to darken the room? /
+  variant2: Shall I shroud the room in darkness with my mana? /
+  variant3: Should I use my mana to envelop the room in darkness? /
+M017_03E M017 dialogue
+J 本当にこの部屋には ワナをしかけなくていいんだな? /
+  variant2: 本当にこの部屋には ワナをしかけなくていいのね? /
+  variant3: 本当にこの部屋には ワナをしかけなくていいんですね? /
+E Are you sure we don't need a trap here? /
+  variant2: We really aren't setting a trap in this room? /
+  variant3: Are you certain we need no trap in this room? /
+M017_03F M017 dialogue
+J おおい、こっちだ! /
+  variant2: おおい、こっちよ! /
+  variant3: おおい、こっちじゃ! /
+E Hey! Over here! /
+  variant2: Hey! => This way!
+  variant3: Over here! This way! /
+M017_040 M017 dialogue
+J 階段の上のフロアから あの明りをひっぱるんだ。 /
+  variant2: 階段の上のフロアから あの明りをひっぱるのよ。 /
+  variant3: 階段の上のフロアから あの明りをひっぱるんです。 /
+  variant4: 階段の上のフロアから あの明りをひっぱるんじゃ。 /
+E Pull that light from the floor above the stairs. /
+  variant2: We should pull on that light from upstairs. /
+  variant3: Pull that => We must pull the; above => at the top of
+M017_041 M017 dialogue
+J 石像をそこに乗せて...... /
+E Put the stone statue there... /
+M017_042 M017 dialogue
+J 今だ! 手をはなせ! /
+  variant2: 今よ! 手をはなして! /
+  variant3: 今だ! 手をはなして! /
+  variant4: 今だ! => 今じゃ!
+E Now! Let go! /
+  variant2: Now! Release it! /
+  variant3: Let => Please let
+M017_043 M017 dialogue
+J おまえたちこそ、 何の目的で人間の村をおそったり 街道を封鎖したりするんだ! /
+  variant2: あなたたちこそ、 何の目的で人間の村をおそったり 街道を封鎖したりするの! /
+  variant3: おまえたちこそ、 => あなたたちこそ、
+  variant4: 街道を封鎖したりするんだ! => 街道を封鎖したりするんじゃ!
+E What about you? Why attack human villages and block the road?! /
+  variant2: Why are you attacking villages and cutting off the road?! /
+  variant3: about you? Why attack => is your purpose in attacking; block => blocking
+M017_044 M017 dialogue
+J だからといって、 罪もない人々を苦しめるのは ゆるさない! /
+E That doesn't give you the right to make innocent people suffer! /
+M017_045 M017 dialogue
+J あれは、 レイスフォームの呪文だ。 /
+  variant2: あれは、 レイスフォームの呪文だわ。 /
+  variant3: あれは、 レイスフォームの呪文ですね。 /
+  variant4: あれは、 レイスフォームの呪文じゃ。 /
+E That was Wraith Form. /
+  variant2: That's the Wraith Form spell. /
+  variant3: That appears to be the Wraith Form spell. /
+M017_046 M017 dialogue
+J 何にせよ無事でよかった。 魔法の武具も うばわれずにすんだようだし。 /
+  variant2: 何にせよ無事でよかった。 => 何にせよ無事でよかったわ。
+E Anyway, I'm glad you're safe. It seems they didn't steal the magic arms, either. /
+  variant2: Anyway, I'm glad => In any case, it's a relief
+  variant3: Anyway, I'm => At any rate, I am; you're safe. => you are unharmed.
+M017_047 M017 dialogue
+J 村をみすてて行くのか? /
+  variant2: 村をみすてて行くの? /
+  variant3: 村をみすてて行くのですか? /
+E Are we abandoning the village? /
+  variant2: Are we leaving the village to its fate? /
+  variant3: Do you intend to abandon the village? /
+M017_048 M017 dialogue
+J うがうが! /
+E Ugga ugga! /
+M017_049 M017 dialogue
+J はやく、 となりの村に行こう! /
+  variant2: はやく、 となりの村に行きましょう! /
+E Let's hurry to the next village! /
+  variant2: Let's get to the neighboring village quickly! /
+  variant3: Let's => We must; next => neighboring
+M017_04A M017 dialogue
+J よし、まかせてくれ。 /
+  variant2: いいわ、まかせて。 /
+  variant3: よし、まかせてください。 /
+E All right, leave it to me. /
+  variant2: Fine, I'll handle it. /
+  variant3: All right, => Very well. Please
+M017_04B M017 dialogue
+J あの男と約束したじゃないか。 となりの村に行こう! /
+  variant2: あの男と約束したじゃない。 となりの村に行きましょう! /
+  variant3: あの男と約束したじゃないですか。 となりの村に行きましょう! /
+E We promised that man, didn't we? Let's go to the next village! /
+  variant2: Let's go => We should head; next => neighboring
+  variant3: Let's => Let us; next => neighboring
+M017_04C M017 dialogue
+J この川は、 あさい場所を見つければ 渡れそうだ /
+  variant2: 渡れそうだ => 渡れそうよ
+  variant3: 渡れそうだ => 渡れそうです
+  variant4: 渡れそうだ => 渡れそうじゃ
+E We could cross this river if we find a shallow spot. /
+  variant2: We should be able to cross where the river is shallow. /
+  variant3: We should be able to ford the river if we find shallow water. /
+M018_000 M018 dialogue
+J おれたち、 ゆっくりしてるヒマはないんだが。 /
+  variant2: 私たち、 ゆっくりしてるヒマはないんだけど。 /
+  variant3: 私たち、 ゆっくりしてるヒマはないんですが。 /
+  variant4: おれたち、 => わしたち、
+E We haven't got time to take it easy. /
+  variant2: We don't have time to linger. /
+  variant3: We cannot afford to spend much time here. /
+M018_001 M018 dialogue
+J まだ引き受けると言ったわけじゃ...... /
+E We haven't said we'll take the job yet... /
+M018_002 M018 dialogue
+J 高貴な、お方って? /
+E A person of noble birth? /
+M018_003 M018 dialogue
+J ラムリアース? それはまた、 遠くから来たんだな。 /
+  variant2: 遠くから来たんだな。 => 遠くから来たのね。
+  variant3: 遠くから来たんだな。 => 遠くから来たんですね。
+E Ramurias? You've come a long way. /
+  variant2: Ramurias? That's quite a long journey. /
+  variant3: Ramurias? You have traveled a considerable distance. /
+M018_004 M018 dialogue
+J かんたんそうな仕事だな。 それなら...... /
+  variant2: かんたんそうな仕事ね。 それなら...... /
+  variant3: かんたんそうな仕事ですね。 それなら...... /
+E Sounds easy enough. In that case... /
+  variant2: It sounds like a simple job. In that case... /
+  variant3: The task seems straightforward. In that case... /
+M018_005 M018 dialogue
+J 仕事を引き受けていただろう? 闇市へ行かなくては...... /
+  variant2: 仕事を引き受けていたでしょう? 闇市へ行かなくては...... /
+E We took the job, didn't we? We have to go to the black market... /
+  variant2: took => did accept; didn't we? => remember?
+  variant3: We took => Have we not already accepted; job, didn't we? => task?
+M018_006 M018 dialogue
+J どんなものがいいんだ? /
+  variant2: どんなものがいいの? /
+  variant3: どんなものがいいんです? /
+  variant4: どんなものがいいんじゃ? /
+E What sort of things do you want? /
+  variant2: What kind of things would be suitable? /
+  variant3: What sort of items would you prefer? /
+M018_007 M018 dialogue
+J これだけは聞かせてくれ。 貴族のダンナって、 どんな人なんだ? /
+  variant2: これだけは聞かせて。 貴族のダンナって、 どんな人なの? /
+  variant3: これだけは聞かせてください。 貴族のダンナって、 どんな人なんです? /
+  variant4: どんな人なんだ? => どんな人なんじゃ?
+E Just tell us one thing. What sort of person is this nobleman? /
+  variant2: Just tell us => There's; thing. => thing I'd like to know.
+  variant3: Just => Please

@@ -1,0 +1,2 @@
+id	en_old	en_new	reason
+U012B4A	Speed[c03:0405]Battle Mode[c03:040A]Display / Sound[c03:0020][c05:01]Dice Battle[n]Text Battle[n]Action Battle[c05:00]	Speed[c03:0405]Battle Mode[c03:040A]Display / Sound[c09:00200A0620][c03:0020][c05:01]Dice Battle[n]Text Battle[n]Action Battle[c05:00]	Clear the complete offscreen English mode copy strip, including padding; preserve aliases and mode selection. ok:tokens

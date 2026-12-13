@@ -1,0 +1,431 @@
+M077_028 M077 dialogue
+J 「地を裂く剣」...... /
+E Earthcleaver... /
+M077_029 M077 dialogue
+J 村人たちを救うことができて、 良かったよ。 /
+  variant2: 良かったよ。 => 良かったわ。
+  variant3: 良かったよ。 => 良かったです。
+E I'm glad we could save the villagers. /
+  variant2: It's such a relief that we rescued the villagers. /
+  variant3: I am glad that we were able to rescue the villagers. /
+M077_02A M077 dialogue
+J でも、パルマーたち自由人が 「自由人たちの街道」を 造ったからこそ、 / アレクラスト大陸は こんなにも、はんえいしたんだ。 気を落とさないことさ。 /
+  variant2: こんなにも、はんえいしたんだ。 気を落とさないことさ。 => こんなにも、はんえいしたのよ。 気を落とさないことね。
+  variant3: こんなにも、はんえいしたんだ。 気を落とさないことさ。 => こんなにも、はんえいしたんです。 気を落とさないことです。
+  variant4: こんなにも、はんえいしたんだ。 => こんなにも、はんえいしたんじゃ。
+E But Palmar and the other freemen built the Freeman's Road. / It's thanks to them that Alecrast has prospered so much. Don't lose heart. /
+  variant2: It's thanks to them that => That's why; prospered => become; much. Don't lose heart. => prosperous. Please don't be discouraged.
+  variant3: It's thanks => It is their achievement that brought such prosperity; them that Alecrast has prospered so much. Don't => Alecrast. Please do not
+M077_02B M077 dialogue
+J アーヴェル...... それでいいのか? /
+  variant2: それでいいのか? => それでいいの?
+  variant3: それでいいのか? => それでいいのですか?
+E Arvel... Are you sure? /
+  variant2: Arvel... Is that what you want? /
+  variant3: sure? => certain of this?
+M077_02C M077 dialogue
+J よろこんで。 かんげいするよ、アーヴェル。 /
+  variant2: よろこんで。 かんげいするわ、アーヴェル。 /
+  variant3: よろこんで。 かんげいしますよ、アーヴェル。 /
+E Gladly. You're welcome to join us, Arvel. /
+  variant2: Gladly. We'd be happy to have you, Arvel. /
+  variant3: Gladly. We welcome you, Arvel. /
+M077_02D M077 dialogue
+J 村長さん。村が巨人たちにおそわれて、 立て直すのに大変でしょう。 おれたちで良かったら お手伝いしますよ。 /
+  variant2: おれたちで良かったら => 私たちで良かったら
+  variant3: おれたちで良かったら => わしたちで良かったら
+E Elder, rebuilding after the giants' attack must be difficult. If you'll have us, we'd be happy to help. /
+M077_02E M077 dialogue
+J お礼のことは気にしないで。 冒険者だって、 たまにはタダばたらきもするんです。 /
+E Don't worry about a reward. Even adventurers work for free once in a while. /
+M077_02F M077 dialogue
+J じゃあ、村長さん。 行きましょうか。 /
+E Shall we go, then, Elder? /
+M077_030 M077 dialogue
+J ......わかった。 さよなら、「地を裂く剣」。 /
+  variant2: ......わかった。 => ......わかったわ。
+  variant3: ......わかった。 => ......わかりました。
+E ...All right. Farewell, Earthcleaver. /
+  variant2: ...All right. => ...I understand.
+  variant3: ...All right. => ...Understood.
+M077_031 M077 dialogue
+J 村もだいぶん元にもどったみたいだし、 おれたちはそろそろ行くよ。 /
+  variant2: おれたちはそろそろ行くよ。 => 私たちはそろそろ行くわ。
+  variant3: おれたちはそろそろ行くよ。 => 私たちはそろそろ行きます。
+  variant4: おれたちはそろそろ行くよ。 => わしたちはそろそろ行くよ。
+E The village looks mostly back to normal. It's about time we left. /
+  variant2: The village seems to have recovered quite a bit. We should be on our way. /
+  variant3: The village appears largely restored. It is time for us to depart. /
+M077_032 M077 dialogue
+J さよなら、パーミア。 いつかまた、会えるといいな。 /
+  variant2: さよなら、パーミア。 いつかまた、会えるといいわね。 /
+  variant3: さよなら、パーミア。 いつかまた、会えるといいですね。 /
+E Goodbye, Parmia. I hope we'll meet again someday. /
+  variant2: we'll meet => we can see each other; someday. => one day.
+  variant3: we'll => we shall
+M077_033 M077 dialogue
+J もしも戦いが起こったら、 おれたちが力になれることが あるかもしれない。 / でも、それまでは冒険者として 気楽にやろうぜ。 /
+  variant2: もしも戦いが起こったら、 私たちが力になれることが あるかもしれないわ。 / でも、それまでは冒険者として 気楽にやりましょう。 /
+  variant3: もしも戦いが起こったら、 私たちが力になれることが あるかもしれません。 / でも、それまでは冒険者として 気楽にやりましょう。 /
+  variant4: おれたちが力になれることが => わしたちが力になれることが
+E If war breaks out, maybe there's something we can do to help. / But until then, let's enjoy the adventurer's life. /
+  variant2: If fighting starts, we might be able to lend a hand. / Until then, let's take life as adventurers as it comes. /
+  variant3: Should war break out, we may be able to offer assistance. / Until then, let us enjoy our freedom as adventurers. /
+M077_034 M077 dialogue
+J 冒険者ぐらしっていうのも、 なかなかいいもんだぜ! /
+  variant2: なかなかいいもんだぜ! => なかなかいいものよ!
+  variant3: なかなかいいもんだぜ! => なかなかいいもんですよ!
+E Being an adventurer is a pretty good life! /
+  variant2: Life as an adventurer isn't bad at all! /
+  variant3: An adventurer's life is quite rewarding! /
+M077_035 M077 dialogue
+J おやじさん。 何かいい仕事はないかい? /
+  variant2: おやじさん。 何かいい仕事はない? /
+  variant3: おやじさん。 何かいい仕事はないですか? /
+E Barkeep, got any good work? /
+  variant2: got => is there; work? => work for us?
+  variant3: got => do you have; good => promising
+M077_036 M077 dialogue
+J それはいい。 どっさり宝物を持って帰ってくるよ。 /
+  variant2: それはいいわ。 どっさり宝物を持って帰ってくるわ。 /
+  variant3: それはいい。 どっさり宝物を持って帰ってきますよ。 /
+E Sounds good. We'll bring back heaps of treasure. /
+  variant2: Wonderful. We'll return with plenty of treasure. /
+  variant3: Excellent. We shall return with a great deal of treasure. /
+M077_037 M077 dialogue
+J おお、これはすごい。 /
+  variant2: まぁ、これはすごい。 /
+  variant3: おや、これはすごい。 /
+E Whoa, this is amazing. /
+  variant2: Oh my, how wonderful. /
+  variant3: Oh, this is remarkable. /
+M077_038 M077 dialogue
+J とうとうやったな、アーヴェル。 あとはこれを、 オランまで持って帰るだけだ。 /
+  variant2: とうとうやったわね、アーヴェル。 あとはこれを、 オランまで持って帰るだけよ。 /
+  variant3: とうとうやりましたね、アーヴェル。 あとはこれを、 オランまで持って帰るだけです。 /
+  variant4: オランまで持って帰るだけだ。 => オランまで持って帰るだけじゃ。
+E You finally did it, Arvel. Now all that's left is to take it back to Oran. /
+  variant2: You did it at last, Arvel. We only need to bring this back to Oran now. /
+  variant3: You have succeeded at last, Arvel. All that remains is to return this to Oran. /
+M077_039 M077 dialogue
+J おめでとう、アーヴェル。 /
+E Congratulations, Arvel. /
+M077_03A M077 dialogue
+J さて、おれたちも手伝うか。 /
+  variant2: さて、私たちも手伝いましょうか。 /
+  variant3: さて、わしたちも手伝うか。 /
+E Well, shall we lend a hand too? /
+  variant2: Shall we help as well? /
+  variant3: Now, let us offer our assistance as well. /
+M078_000 M078 dialogue
+J 君が見たという男たちのことを、 ぜひとも聞かせてほしいんだ。 / そいつらの人相などを 覚えていたら、教えてくれないか? /
+E I'd like to hear about the men you saw. / If you remember what they looked like, could you describe them? /
+M078_001 M078 dialogue
+J そうか! ありがとう、さんこうになった。 /
+E I see! Thank you. That helps. /
+M078_002 M078 dialogue
+J ああ。 きみたちが入る前に あの遺跡のまわりをうろついていた 2人組の男というのが、 / たぶん、あの遺跡にあった ぬけ穴をほったんだろう。 /
+E Yes. Those two men seen around the ruins before you entered... / They probably dug the tunnel we found there. /
+M078_003 M078 dialogue
+J おそらく、ノルン卿の館に 侵入するためだろう。 そして、そいつらが ノルン卿を暗殺したにちがいない。 /
+E Most likely to enter Lord Norn's mansion. They must be the ones who assassinated him. /
+M078_004 M078 dialogue
+J そうだ。 今のところ手がかりはないが、 その2人組が怪しい。 / もし、そいつらが暗殺者なら オランから逃げだそうと するかもしれない。 / 隊長に報告して、 街の主要な出入口を 警備してもらわねば...... では、私はこれで失礼する。 / もしかしたら 協力を頼むかもしれないので、 しばらくここで待っていてくれないか。 すぐにもどるよ。 /
+E Yes. We have no leads yet, but those two are suspicious. / If they are the assassins, they may try to flee Oran. / I must report to my captain and have the main entrances to the city guarded... Excuse me for a moment. / I may need your help. Would you wait here a while? I'll be back soon. /
+M078_005 M078 dialogue
+J 待たせてすまなかった。 実は、警備を指示した直後に その2人組らしき奴らが 見つかったそうだ。 / 問いただそうとすると、 逃げ出したらしい。 /
+E Sorry to keep you waiting. Apparently, two men matching the description were spotted just after I ordered the guards into position. / They fled when someone tried to question them. /
+M078_006 M078 dialogue
+J そうなんだ。 追いかけたんだが、 見失ってしまったそうだ。 / きっと、このオランの街に ひそんでいることだろう。 いきなり逃げ出したということは、 奴らがノルン卿を殺したにちがいない。 /
+E That's right. The guards gave chase, but lost them. / They must be hiding here in Oran. Fleeing at once like that... They must have killed Lord Norn. /
+M078_007 M078 dialogue
+J あいにくだが...... 奴らの人相をのぞけば 何もつかめていない。 / とにかく、 色々な場所で情報を集めて回ろう。 /
+E Unfortunately... all we have is their description. / For now, let's ask around in different places and gather information. /
+M078_008 M078 dialogue
+J きさまたち! そこで何をしている! /
+E You there! What are you doing here!? /
+M078_009 M078 dialogue
+J じょうだんはよせ。 どうやって、 この館に入ってきたんだ? /
+E Enough nonsense. How did you get into this mansion? /
+M078_00A M078 dialogue
+J 何......? 本当か、それは? /
+E What...? Is that true? /
+M078_00B M078 dialogue
+J 信じられん...... 実はな、諸君。 私は、あの館に住む者ではない。 / あの館の主人、ノルン卿は、 つい最近、何者かに殺されたのだ。 /
+E Incredible... Actually, I don't live in that mansion. / Its owner, Lord Norn, was recently murdered. /
+M078_00C M078 dialogue
+J そうだ。 私は、この事件の調査に来ている 騎士、アーヴェルという。 / 調べた結果、 内部の者のしわざでないことは わかったのだが...... / 犯人がどうやって侵入したのか、 それがわからなかった。 まさか、 こんな所にぬけ穴があったとは...... /
+E That's right. I am Arvel, the knight investigating the case. / My inquiries established that it wasn't an inside job... / But I couldn't discover how the murderer entered. I never imagined there was a tunnel here... /
+M078_00D M078 dialogue
+J ああ。 君たちには言えないが、 重要な任務に着いておられた。 ......ところで、諸君。 / 君たちよりも前に、 犯人はこの遺跡に入っているはずだ。 奴らについて調べたいのだが、 / 冒険者である君たちは そういった情報には詳しいだろう。 どうだろう、私に手を貸して もらえないだろうか? / もちろん、 報酬は用意させてもらうが...... /
+E Yes. I cannot tell you the details, but he was carrying out an important mission. Now, then... / The murderer must have entered these ruins before you. I'd like to learn more about them. / As adventurers, you must know how to obtain such information. Would you be willing to help me? / Naturally, there would be a reward... /
+M078_00E M078 dialogue
+J ありがとう。 協力を感謝する。 /
+E Thank you. I'm grateful for your help. /
+M078_00F M078 dialogue
+J そうか...... それなら仕方ない。 /
+E I see... Then it can't be helped. /
+M078_010 M078 dialogue
+J 聞きたいことがあるんだ。 実は...... /
+E There's something I want to ask. You see... /
+M078_011 M078 dialogue
+J そうか! で、奴らは今、どこに? /
+E I see! Where are they now? /
+M078_012 M078 dialogue
+J 何だと! /
+E What did you say!? /
+M078_013 M078 dialogue
+J うでづくでも聞き出してやるぞ! 騎士団の詰所まで来てもらおうか。 /
+E I'll get it out of you by force if I must! You're coming to the knights' guardhouse. /
+M078_014 M078 dialogue
+J ありがとう。 わかればよろしい。 /
+E Thank you. I'm glad you understand. /
+M078_015 M078 dialogue
+J まったくだ。 ゆるしておけんな。 /
+E Exactly. We can't let them get away with it. /
+M078_016 M078 dialogue
+J 話は、詰所で聞かせてもらおうか。 冒険者諸君、どうもありがとう。 君たちのおかげで、 犯人を捕まえることができた。 / これは報酬だ。 ぜひとも受け取ってくれ。 /
+E We'll hear your story at the guardhouse. Thank you, adventurers. Your help made it possible to capture the culprits. / Here is your reward. Please accept it. /
+M078_017 M078 dialogue
+J では、私はこれから こいつらを連れて詰所にもどるよ。 協力してくれて、本当に感謝する。 /
+E I'll take these men back to the guardhouse now. You have my sincere thanks for your help. /
+M078_019 M078 dialogue
+J 何だって! /
+E What!? /
+M078_01A M078 dialogue
+J そうか...... /
+E I see... /
+M078_01B M078 dialogue
+J うむ...... だが、何日見張ればいいのか...... /
+E Hmm... But how many days would we have to keep watch...? /
+M078_01C M078 dialogue
+J 暗殺者どもめ! おとなしくしろ! /
+E You assassins! Surrender quietly! /
+M078_01D M078 dialogue
+J 館の調査はもう十分やった。 他をあたろう。 /
+E We've examined the mansion thoroughly. Let's look elsewhere. /
+M078_020 M078 dialogue
+J [c19:00]たち、ここにいたのか。 ちょうど用があったんだ。 /
+E There you are, [c19:00]. I was looking for you and your companions. /
+M078_021 M078 dialogue
+J この前の、 ノルン卿が殺された事件のことさ。 / 君たちのことを報告したら、 リーダーである[c19:00]に ぜひとも会ってみたいと 国王陛下がおっしゃってな...... /
+E It's about Lord Norn's murder. / When I reported your involvement, His Majesty said he wished to meet your leader, [c19:00]... /
+M078_022 M078 dialogue
+J 来てくれるか、[c19:00]? /
+E Will you come, [c19:00]? /
+M078_023 M078 dialogue
+J では、案内するよ。 ちょうど、私もこれから 王城に行くところなんだ...... /
+E Then I'll show you the way. I was just heading for the royal castle myself... /
+M078_024 M078 dialogue
+J 私も陛下に呼ばれているんだ。 この前の、 ノルン卿が殺された事件のことで おしかりを受けるためにね...... /
+E His Majesty has summoned me as well. I'm to be reprimanded over Lord Norn's murder... /
+M078_025 M078 dialogue
+J ......事情があってな。 私は、陛下のお考えに そむいてしまったんだ...... / 国の機密なので、 くわしいことは話せないんだが...... /
+E ...It's complicated. I acted against His Majesty's wishes... / It's a matter of state secrecy, so I can't explain the details... /
+M078_026 M078 dialogue
+J ははっ。 騎士アーヴェル、 国王陛下の命により さんじょういたしました。 /
+E Your Majesty! Arvel, knight of Oran, appears before you as commanded. /
+M078_028 M078 dialogue
+J ......はっ。 /
+E ...Yes, Your Majesty. /
+M078_029 M078 dialogue
+J ......ございませぬ。 /
+E ...None, Your Majesty. /
+M078_02A M078 dialogue
+J ......お引き受けいたします。 /
+E ...I accept the task. /
+M078_02B M078 dialogue
+J [c19:00]、頼む。 協力してくれないか。 /
+E [c19:00], please. Will you help me? /
+M078_02C M078 dialogue
+J ありがとう、[c19:00]。 /
+E Thank you, [c19:00]. /
+M078_02D M078 dialogue
+J では、行ってまいります。 /
+E Then we shall depart. /
+M078_02F M078 dialogue
+J 急ぐ旅だが、このままあの男を 見すてるわけにはいかない。 やはり、山賊のアジトに向かおう。 /
+E Our journey is urgent, but we can't abandon that man. Let's go to the bandits' hideout after all. /
+M078_030 M078 dialogue
+J 急ぐ旅だが、 まだエレミアへは行けない。 /
+E We must hurry, but we can't go to Elemia yet. /
+M078_033 M078 dialogue
+J しかし我々は 先を急がなきゃならない...... /
+E But we need to press on... /
+M078_034 M078 dialogue
+J ......わかった。 /
+E ...All right. /
+M078_035 M078 dialogue
+J パルマーだって!? /
+E Palmar, did you say!? /
+M078_036 M078 dialogue
+J この村は本当に パルマーの村なんですか? あの自由人たちの街道をきずいた パルマーの? /
+E Is this really Palmar's village? The Palmar who built the Freeman's Road? /
+M078_037 M078 dialogue
+J やっぱり、 パルマーの村じゃなかったのか。 /
+E So it wasn't Palmar's village after all. /
+M078_03B M078 dialogue
+J パルマーにもどる? ということは、あなたは...... /
+E Return to Palmar? Then you are... /
+M078_03C M078 dialogue
+J そうなのか! おれたちも、これから パルマーの村に向かうところでね。 /
+E Really! We're on our way to Palmar's village ourselves. /
+M078_03D M078 dialogue
+J [c19:00]、 パーミアもいっしょに連れて行こう。 村にくわしい者がいたほうが心強い。 /
+E [c19:00], let's take Parmia along. It would be reassuring to have someone who knows the village. /
+M078_040 M078 dialogue
+J 数ヶ月も......それではおそすぎる。 おれはいっこくも早く パルマーの村に 行かねばならないというのに...... /
+E Several months... That would be too late. I need to reach Palmar's village as soon as possible... /
+M078_041 M078 dialogue
+J しかし...... それでは、密入国じゃないか。 /
+E But... that would mean entering the country illegally. /
+M078_042 M078 dialogue
+J すまんが、ことわるよ。 密入国というのは、 やはり気が進まない。 /
+E I'm sorry, but I must refuse. I can't bring myself to cross the border illegally. /
+M078_043 M078 dialogue
+J (騎士なんだよ!) /
+E (I'm a knight!) /
+M078_044 M078 dialogue
+J 何だと......? /
+E What...? /
+M078_045 M078 dialogue
+J 他に手段がないんだ。 それにかけるしかない。 /
+E We have no other option. We'll have to take the chance. /
+M078_046 M078 dialogue
+J [c19:00]! 合言葉だ! /
+E [c19:00]! The password! /
+M078_047 M078 dialogue
+J ああ。 これで、西の村も救われたな。 /
+E Yes. The village to the west is safe now. /
+M078_048 M078 dialogue
+J 古代王国の遺跡に 共通語のプレートがあるだって? で、何と書かれてあるんだ。 /
+E A plaque in Common, in ruins of the ancient kingdom? What does it say? /
+M078_049 M078 dialogue
+J 見たところ冒険者のようだが...... この遺跡を調べに来たのか? /
+E You look like adventurers... Did you come to explore these ruins? /
+M078_04A M078 dialogue
+J どれどれ...... 「あらゆる魔力を打ち消す 消魔の宝珠」と書かれている。 /
+E Let's see... It says, "The Null-Magic Orb, which negates all magic." /
+M078_04E M078 dialogue
+J タルヴァ? ひさしぶりだな。 /
+E Talva? It's been a long time. /
+M078_04F M078 dialogue
+J ああ。 彼はザインの騎士で、 タルヴァというんだ。 /
+E Yes. This is Talva, a knight of Zain. /
+M078_050 M078 dialogue
+J わけがあって、 騎士の資格をはくだつされたんだ。 今は、名誉を回復させるための 使命の途中だ。 / こちらは、 私に協力してくれている 冒険者たちだ。 /
+E Circumstances led to my being stripped of my knighthood. I'm now on a mission to restore my honor. / These are the adventurers helping me. /
+M078_051 M078 dialogue
+J ああ、急ぎの旅なのでな。 他に手段がなかった。 /
+E Yes. My journey is urgent. I had no other choice. /
+M078_052 M078 dialogue
+J ......すまん。 /
+E ...I'm sorry. /
+M078_054 M078 dialogue
+J ......まあ、仕方ないさ。 さすがに、 こんどは密出国するわけに いかないしな。 / 1ヶ月ほど この街にたいざいすることにするよ。 /
+E ...Well, it can't be helped. I can't very well sneak out of the country this time. / We'll stay in town for about a month. /
+M078_055 M078 dialogue
+J なるほど...... /
+E I understand... /
+M078_056 M078 dialogue
+J ......それはありがたいが...... どうする、[c19:00]? /
+E ...That would be appreciated, but... What do you think, [c19:00]? /
+M078_057 M078 dialogue
+J 何か紋章のようなものが 彫りこまれているな。 /
+E Something like a crest is engraved on it. /
+M078_058 M078 dialogue
+J 貴族の紋章だって? /
+E A noble's crest? /
+M078_05A M078 dialogue
+J そうだな。早く出発したいのは やまやまなんだが、 どうも今回の巨人さわぎには 裏があるような気もするしな。 / どうする、[c19:00]? /
+E True. I'm eager to leave as soon as possible, but I feel there's more to this affair with the giant than we know. / What do you think, [c19:00]? /
+M078_05B M078 dialogue
+J そういうことだ。 世話になったこともあるしな。 /
+E That's right. He's helped me in the past, too. /
+M078_05C M078 dialogue
+J ラーノス伯爵の館に行くのか? /
+E Are we going to Count Larnos's mansion? /
+M078_05D M078 dialogue
+J おい。 よく寝たなんてものじゃないぞ。 もう昼すぎじゃないか。 / タルヴァが待ってるにちがいない。 /
+E Hey. "Slept well" is an understatement. It's already past noon! / Talva must be waiting for us. /
+M078_05E M078 dialogue
+J もう帰ったのかもしれん。 おやじさん! タルヴァが来なかったかい? /
+E Perhaps he's already left. Barkeep! Has Talva been here? /
+M078_05F M078 dialogue
+J いそがしいのかもしれん。 ちょっと、 騎士団の詰所に行ってみよう。 /
+E He may be busy. Let's go to the knights' guardhouse. /
+M078_060 M078 dialogue
+J タルヴァの友人です。 /
+E We're friends of Talva. /
+M078_061 M078 dialogue
+J 何ですって! /
+E What did you say!? /
+M078_062 M078 dialogue
+J いや...... あいつのかたきは、 このおれに取らせてくれ。 /
+E No... Let me be the one to avenge him. /
+M078_063 M078 dialogue
+J [c19:00]...... /
+E [c19:00]... /
+M078_064 M078 dialogue
+J ああ。ラーノス伯爵...... もしも、 タルヴァを殺させたのだとしたら、 ゆるしはしない...... /
+E Yes. Count Larnos... If you ordered Talva's death, I'll never forgive you... /
+M078_065 M078 dialogue
+J さあ...... どうだろうな。 調べてみる価値はありそうだが...... /
+E Well... Who knows? It seems worth investigating... /
+M078_066 M078 dialogue
+J いちおうオランの生まれですが、 今は冒険者をやっています。 /
+E I was born in Oran, but I'm an adventurer now. /
+M078_067 M078 dialogue
+J 武器について聞かれた後で、 どこかに出かけようとしている、 ということは...... / 何か手がかりがつかめるかもしれん。 [c19:00]、どうする? /
+E He's leaving just after we asked about the weapons. That means... / We might find a lead. What do you say, [c19:00]? /
+M078_068 M078 dialogue
+J 何か気になるな。 尾けてみよう。 /
+E Something bothers me. Let's follow him. /
+M078_069 M078 dialogue
+J シグルド! 私たちは街はずれの家に ふみこんだ。 / そして、おまえが 反乱を起こそうとするたくらみに かたんしている、しょうこをつかんだ! /
+E Sigurd! We entered the house on the edge of town. / We found proof that you're involved in a plot to rebel! /
+M078_06A M078 dialogue
+J 何...... きさまがタルヴァを...... ゆるさんっ! /
+E What... You killed Talva...? You won't get away with this! /
+M078_06B M078 dialogue
+J やはり、そうか...... よし、 これで真相がわかったぞ。 /
+E I knew it... Good. Now we know the truth. /
+M078_06C M078 dialogue
+J どうする、タルヴァ。 シグルドを捕まえるか? /
+E What do you say, Talva? Shall we arrest Sigurd? /
+M078_06D M078 dialogue
+J どうする、[c19:00]。 シグルドを捕まえるか? /
+E What do you say, [c19:00]? Shall we arrest Sigurd? /
+M078_06E M078 dialogue
+J うーむ...... それもまずいような気もするが...... /
+E Hmm... That seems questionable too... /
+M078_06F M078 dialogue
+J それもそうだが...... 君たち冒険者というのは、 いつもそんな荒っぽいことを やっているのか? /
+E That's true, but... Do you adventurers always use such rough methods? /
+M078_070 M078 dialogue
+J まちがいない。 これは、 反乱を起こそうとしているしょうこだ。 /
+E There's no doubt. This proves they're planning a rebellion. /
+M078_071 M078 dialogue
+J 冒険者というものは、 いつもこうなのか? /
+E Is this how adventurers always behave? /
+M078_072 M078 dialogue
+J きさまたちのたくらみ、 しっかり聞かせてもらったぞ。 /
+E We've heard every word of your scheme. /
+M078_073 M078 dialogue
+J かんねんしろ。 きさまの知っていることを、 残らず白状してもらおうか。 /
+E Give up. You'll tell us everything you know. /
+M078_074 M078 dialogue
+J とぼけると、 身のためにならんぞ。 /
+E Pretending ignorance won't do you any good. /
+M078_075 M078 dialogue
+J どうやら、 こいつは下っぱのようだ。 本当に何も 知らされてないんだろう。 /
+E He seems to be a mere underling. They probably haven't told him anything. /
+M078_076 M078 dialogue
+J そうだな。 とりあえず、この男は 騎士団の詰所にあずかってもらおう。 /
+E True. For now, let's leave him in custody at the knights' guardhouse. /
+M078_077 M078 dialogue
+J どうした! [c19:00]! /
+E What's wrong, [c19:00]!? /
+M078_078 M078 dialogue
+J あんたがタルヴァを殺したんだ! /
+E You killed Talva! /

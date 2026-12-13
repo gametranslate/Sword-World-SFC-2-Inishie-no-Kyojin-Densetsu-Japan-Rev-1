@@ -1,0 +1,69 @@
+{
+  "release_sha1": "ff2c46f4d33d758890e8a43a387ab476b08de5b3",
+  "emulator": "Mesen 2.2.1",
+  "routes": {
+    "field": {
+      "sha1": "ff2c46f4d33d758890e8a43a387ab476b08de5b3",
+      "frame": 2300,
+      "frames_completed": 2500,
+      "checkpoint": false,
+      "lua_sha256": "3ab5523a03f0e2eadbdc3e0f677d5624c4fd5af28e266f205f092767233f21a4"
+    },
+    "places": {
+      "sha1": "ff2c46f4d33d758890e8a43a387ab476b08de5b3",
+      "frame": 1200,
+      "frames_completed": 1250,
+      "checkpoint": true,
+      "lua_sha256": "deaa97c2af902c88110034de2f4b20e57d42af00e837fd9e3ccdb1cbf753f7cf"
+    },
+    "temples": {
+      "sha1": "ff2c46f4d33d758890e8a43a387ab476b08de5b3",
+      "frame": 1200,
+      "frames_completed": 1250,
+      "checkpoint": true,
+      "lua_sha256": "dbd8563f43536ecd68ab8b5346436efc6ea6ecacdad0d28a0ad0d097e7adc387"
+    },
+    "lake": {
+      "sha1": "ff2c46f4d33d758890e8a43a387ab476b08de5b3",
+      "frame": 1200,
+      "frames_completed": 1250,
+      "checkpoint": true,
+      "lua_sha256": "ec7c58963531f3a30e402287161a1cc43c9efa928b25d9971faa885537797ed3"
+    },
+    "prisis": {
+      "sha1": "ff2c46f4d33d758890e8a43a387ab476b08de5b3",
+      "frame": 1200,
+      "frames_completed": 1250,
+      "checkpoint": true,
+      "lua_sha256": "ad81f492df7ab495e0a8a975a76a87ec05b1b0e7724d054de5948704ba9011ad"
+    },
+    "faith": {
+      "sha1": "ff2c46f4d33d758890e8a43a387ab476b08de5b3",
+      "frame": 1200,
+      "frames_completed": 1250,
+      "checkpoint": true,
+      "lua_sha256": "17d9bbaef12dd0299ec0f096bf36545591ce19a15c10b0d0b554146b4399a7d8"
+    },
+    "skills": {
+      "sha1": "ff2c46f4d33d758890e8a43a387ab476b08de5b3",
+      "frame": 1900,
+      "frames_completed": 3900,
+      "checkpoint": true,
+      "lua_sha256": "8c176e31d994db7fd0d7a96a43a94437f5fc6ba9f90041b77e8e3582ee4f3362"
+    }
+  },
+  "scope": "Cold boot with an isolated SRAM copy, Help/Skills menu navigation, five History fixtures displaying catalog readback. Full playthrough not run.",
+  "evidence_files": [
+    "audit/glossary_v24.tsv",
+    "reports/DOI_CHIEU_GLOSSARY_LODOSS_v0.23.md",
+    "reports/v24_glossary/faith.png",
+    "reports/v24_glossary/field-phases.tsv",
+    "reports/v24_glossary/field.png",
+    "reports/v24_glossary/lake.png",
+    "reports/v24_glossary/places.png",
+    "reports/v24_glossary/prisis.png",
+    "reports/v24_glossary/skills-selection.tsv",
+    "reports/v24_glossary/skills.png",
+    "reports/v24_glossary/temples.png"
+  ]
+}

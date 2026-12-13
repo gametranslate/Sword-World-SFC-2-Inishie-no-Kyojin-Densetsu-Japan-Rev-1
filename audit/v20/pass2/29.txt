@@ -1,0 +1,386 @@
+M1A4_002 M1A4 dialogue
+Went to kill monster. Western forest. But not come back. /
+M1A4_003 M1A4 dialogue
+We fled monster. But here, human village close. Want go home. / Leader's son, monster killed. Leader angry. Men went to kill monster. /
+M1A4_004 M1A4 dialogue
+Monster dies, we go home. But men late. None come back. /
+M1A4_005 M1A4 dialogue
+I worry. Want you kill monster. Then we go west. Far from humans. /
+M1A4_006 M1A4 dialogue
+One eye. One leg. Big body. Shaggy mane. Monster attacked friends. Friends became stone. /
+M1A4_007 M1A4 dialogue
+Mirror? /
+M1A4_008 M1A4 dialogue
+...Ah, mirror! Have one. Shed behind us. / Long ago, went human house. Pretty, took it. But not need. Give you. Take it. /
+M1A4_009 M1A4 dialogue
+You hurt? Sleep here? /
+M1A4_00A M1A4 dialogue
+Kill monster. Then we go home. /
+M1A4_00B M1A4 dialogue
+I see... All men became stone. But you killed monster. We promise. We go west. /
+M1A4_00C M1A4 dialogue
+Thank you. Now we can go home. /
+M1A5_000 M1A5 dialogue
+...Ah. Welcome. /
+M1A5_001 M1A5 dialogue
+An insect caught in a spider's web never realizes it was prepared especially for it. /
+M1A5_002 M1A5 dialogue
+Better to remain ignorant than to learn you have been deceived. /
+M1A5_003 M1A5 dialogue
+Come, girl. Come to me. /
+M1A5_004 M1A5 dialogue
+A hunter who exhausts all his prey is not wise. Farewell. /
+M1A5_005 M1A5 dialogue
+To one with eternal life, death has no meaning... /
+M1A5_006 M1A5 dialogue
+When you obtain something you do not desire, give it to one who does. She is no longer here. I handed her to an envoy from the land of giants. /
+M1A6_000 M1A6 dialogue
+Welcome. Looking to hire mercenaries? /
+M1A6_001 M1A6 dialogue
+Mercenaries vary in strength. Naturally, stronger ones cost more to hire. What will you do? /
+M1A7_000 M1A7 dialogue
+Aaaah! T-terrible news! /
+M1A7_001 M1A7 dialogue
+I saw a huge army of giants outside town! /
+M1A7_002 M1A7 dialogue
+There must have been about 150 of them. They were leading lots of humans along like prisoners. /
+M1A7_003 M1A7 dialogue
+I have to warn the townspeople. They were heading for the southeastern mountains, so I don't think they'll come to Reid. / ...See you! /
+M1A8_001 M1A8 dialogue
+Understood. We'll transport this letter using Teleport. Now, about the fee... /
+M1A8_003 M1A8 dialogue
+Then rest assured, the letter will be delivered. /
+M1A9_000 M1A9 dialogue
+Outsiders. Leave this place. /
+M1A9_001 M1A9 dialogue
+I know nothing of that. Whoever you are, you cannot enter our sacred ground. /
+M1A9_002 M1A9 dialogue
+The Fallen Giant... A sacrificial ritual? Surely he wouldn't... /
+M1A9_003 M1A9 dialogue
+Earthcleaver! I object. Bringing outsiders into our village... /
+M1A9_004 M1A9 dialogue
+...Very well. If you insist, it cannot be helped. /
+M1A9_005 M1A9 dialogue
+Nonsense... Do you think we'll believe such a lie? /
+M1AA_000 M1AA dialogue
+You who visit my palace. If you intend me harm, leave at once. /
+M1AA_001 M1AA dialogue
+That is indeed Earthcleaver's sword... Outsiders, what do you seek from me? /
+M1AA_002 M1AA dialogue
+The villagers of Palmar... The Fallen Giant must hate them for building the road that brought invasion to Dudent. / That is surely why he chose them as sacrifices. / Whatever the case, the Fallen Giant seeks to protect Dudent from invaders. / You ask me to stop the ritual by which he hopes to obtain that power? /
+M1AA_003 M1AA dialogue
+Regrettably, we have our own circumstances. Neither I nor my followers can aid you. / We cannot fight the Fallen Giant directly. In that case, will you fight him yourselves? /
+M1AA_004 M1AA dialogue
+I see... You too have people you must protect. I will not stop you. / But will you spare a thought for the people of Dudent, who have endured invasion, grief, and pain? /
+M1AA_005 M1AA dialogue
+I see... I trust you are different from the invaders of the northern city. / In recognition of the faith my servant Earthcleaver places in you, I shall offer one small aid. /
+M1AA_006 M1AA dialogue
+That sword once belonged to the invaders. It is devastatingly effective against our kind. / Take it with you. /
+M1AA_007 M1AA dialogue
+This is all I can do. Outsiders, I shall send you to Denderga, where your friend awaits. /
+M1AA_008 M1AA dialogue
+...So you too are merely people of the outside world... / Very well. I will not hinder you. Leave at once. /
+M1AA_009 M1AA dialogue
+If you depend on the strength of others, you can never hope to save anyone. / Very well. I will not hinder you. Leave at once. /
+M1AA_00A M1AA dialogue
+You say I need not intervene in the battle against the Fallen Giant? / Does that mean you intend to fight him with your own strength? /
+M1AB_000 M1AB dialogue
+Dudent has long remained a closed world, cut off from contact with outsiders. / And now people like you come here... How Dudent has changed. /
+M1AC_000 M1AC dialogue
+Let me be clear. I won't forget that humans from the outside world invaded us. /
+M1AD_001 M1AD dialogue
+I'm glad I arrived in time. You're finally heading for this Fallen Giant's palace, aren't you? /
+M1AD_002 M1AD dialogue
+Then take them with you. /
+M1AD_003 M1AD dialogue
+I intend to approach the Fallen Giant's palace by a different route. / Good luck, [c19:00]. /
+M1AD_004 M1AD dialogue
+Oh, [c19:00] and friends! What happened? /
+M1AD_005 M1AD dialogue
+I see... The magic circle that transported you probably has the ability to recognize the Fallen Giant's followers. / If you serve him, it should send you to the intended destination. /
+M1AD_006 M1AD dialogue
+No, there should be a way. That circle is still powered by magic. / I can't say until I see it, but I should be able to do something. [c19:00], will you guide me there? /
+M1AD_007 M1AD dialogue
+While searching for another route, I was spotted by enemy giants. ...It was a difficult battle. Never mind that. Will you show me the way? /
+M1AD_008 M1AD dialogue
+You're badly wounded. Fortunately, the Miracle Shop's owner entrusted me with an item. Let's use it. /
+M1AD_00B M1AD dialogue
+I've worked it out! /
+M1AD_00C M1AD dialogue
+Yes. [c19:00], everyone, step onto the magic circle when I give the signal. /
+M1AD_00D M1AD dialogue
+Here we go. /
+M1AD_00E M1AD dialogue
+Now! Step onto the circle! /
+M1AD_00F M1AD dialogue
+Good luck, [c19:00]. /
+M1AE_000 M1AE dialogue
+You who seek my lord's palace. What do you bring him? Your life, your soul, or your eye? /
+M1AE_001 M1AE dialogue
+What will you offer? /
+M1AE_002 M1AE dialogue
+Very well. Your life has been offered to my lord. /
+M1AE_003 M1AE dialogue
+Very well. Your spirit has been offered to my lord. /
+M1AE_004 M1AE dialogue
+Very well. Go before my lord and offer him one of your eyes. /
+M1AE_005 M1AE dialogue
+You who would harm my lord. Fall into the labyrinth of ruin! /
+M1AF_000 M1AF dialogue
+Invaders from outside. Die! /
+M1AF_001 M1AF dialogue
+Soon, my lord the Fallen Giant will regain his power through the ritual. / Vermin who have entered this sacred palace, begone! /
+M1AF_002 M1AF dialogue
+You may not enter this temple without a follower of Falis. Please leave. /
+M1AF_003 M1AF dialogue
+Great is Falis. /
+M1AF_004 M1AF dialogue
+You may not enter this temple without a follower of Myrii. Please leave. /
+M1AF_006 M1AF dialogue
+You may not enter this temple without a follower of Rada. Please leave. /
+M1AF_008 M1AF dialogue
+You may not enter this temple without a follower of Cha Za. Please leave. /
+M1AF_00A M1AF dialogue
+Marfa refuses no one entry to her temple. / May Marfa bless you. /
+M1B0_000 M1B0 dialogue
+Welcome to the labyrinth guarded by the giants of the four great elements. /
+M1B0_001 M1B0 dialogue
+I am the free and raging Wind Giant. No one binds me. I serve him entirely of my own will! /
+M1B1_000 M1B1 dialogue
+So you are the fools who would defy the Fallen Giant. /
+M1B1_001 M1B1 dialogue
+I am the Fire Giant, who burns and destroys all. You are no match for me! /
+M1B2_000 M1B2 dialogue
+I am the Earth Giant, master of the kindly earth that nurtures all things. /
+M1B2_001 M1B2 dialogue
+But for you intruders, I have no mercy! /
+M1B3_000 M1B3 dialogue
+I am the Water Giant, master of the gently flowing waters. Yet mine is also the power of raging waves. / Prepare yourselves, intruders! /
+M1B4_000 M1B4 dialogue
+You intend to interfere with my ritual? /
+M1B4_001 M1B4 dialogue
+...Don't make me laugh. What can mere humans accomplish? No matter. / An interruption will not change the ritual's effect. Once I dispose of you, I shall continue at my leisure. /
+M1B4_002 M1B4 dialogue
+Foolish humans. Learn your own helplessness firsthand! /
+M1B5_000 M1B5 dialogue
+Grrr... /
+M1B6_000 M1B6 dialogue
+Cock-a-doodle-doo! /
+M1B7_000 M1B7 dialogue
+Ook, ook! /
+M1B8_000 M1B8 dialogue
+Fools... Do you think you can destroy one whose power approaches that of a god!? /
+M1B8_001 M1B8 dialogue
+Impossible. Defeated by... mere humans... /
+G0139BD DATA_menu_desc menu_desc
+Equip arms and armor up to your Strength. No other restrictions.
+G0139E4 DATA_menu_desc menu_desc
+Picks locks and disarms traps. Cannot equip heavy arms or armor.
+G013A15 DATA_menu_desc menu_desc
+Outdoor skills and ranged weapons. Heavy gear is limited to ranged weapons.
+G013ABB DATA_menu_desc menu_desc
+Uses ancient-language magic. Requires an equipped Mage Staff to cast spells.
+G013AF1 DATA_menu_desc menu_desc
+Uses spirit magic. Cannot cast with both hands occupied.
+G013B1A DATA_menu_desc menu_desc
+Uses divine magic. No restrictions.
+G013B90 DATA_menu_desc menu_desc
+God of knowledge. Rejects barbarity; teaches an intellectual way of life.
+G01EF1A DATA_item_desc item_desc
+Plays Morale.
+G01EF24 DATA_item_desc item_desc
+Plays Dance.
+U00CEC8 UI_01 menu
+: View status?
+U012724 UI_02 menu
+: Discard this?
+U0136BD UI_02 menu
+Human Elf Dwarf Grassrunner Half-elf (human-raised) Half-elf (elf-raised)[c00:000302120601000000][c01:00] / [c08:01011508]
+U014A2B UI_02 menu
+Cannot save to slot [c06:151C000140]![c05:00]
+U014ABF UI_02 menu
+Cannot load slot [c06:151C000140]![c05:00]
+U018292 UI_03 menu
+: Cannot use in the field!
+U0182AD UI_03 menu
+: Cannot use in battle!
+U0182C8 UI_03 menu
+: Cannot use this item!
+U0182E7 UI_03 menu
+: Cannot use here!
+U01A1DF UI_03 menu
+: Cannot carry any more![c05:00]
+U01A28C UI_03 menu
+: Found!
+U01A29E UI_03 menu
+: Obtained!
+U01A2AE UI_03 menu
+: Left behind.
+U01C10B UI_03 menu
+: Not enough MP![c05:00]
+U01D00F UI_03 menu
+: No arrows equipped!
+U01E319 UI_03 menu
+Both Hands
+U01E32B UI_03 menu
+Right Hand
+U01E33D UI_03 menu
+Left Hand
+U01E34F UI_03 menu
+Body
+U024045 UI_04 menu
+: Cannot level up![c05:00]
+U024AEE UI_04 menu
+: Already at maximum![c05:00]
+U024B87 UI_04 menu
+: Raise to [c06:E605000140]?
+U024BCF UI_04 menu
+Intelligence
+U025253 UI_04 menu
+/ Dagger / 1H Sword / 2H Sword / Axe / Spear / Blunt / Bow / Arrows
+U02544C UI_04 menu
+Axe
+U025476 UI_04 menu
+Spear
+U0254CE UI_04 menu
+Bow
+U0254F6 UI_04 menu
+Arrows
+U02551B UI_04 menu
+Shield
+U0257A0 UI_04 menu
+Str / Required Str
+U0258DA UI_04 menu
+: Buy this?
+U025939 UI_04 menu
+: Equip this?
+U025ADD UI_04 menu
+: Sell this?
+U026072 UI_04 menu
+: Recovered [c06:A71E000140] HP. MP fully restored.
+U0260A5 UI_04 menu
+: HP fully restored. MP fully restored.
+U0260D6 UI_04 menu
+: No HP recovered. MP fully restored.
+U031F93 UI_06 menu
+Power
+U031F98 UI_06 menu
+Evasion
+U031FC6 UI_06 menu
+Success
+U03B4D2 UI_07 menu
+Barbarian
+U03B4E0 UI_07 menu
+Rogue
+U03B4EA UI_07 menu
+Hunter
+U04B44A UI_09 menu
+There should be [c06:E605000140] sheep left. I'll keep trying too. Please help. / [c0E:0001]
+U06CD0F UI_0D battle
+Wait / Items / Attack / Equip / Magic / Status
+U06E144 UI_0D battle
+: Not petrified![c09:010715100001][c05:00]
+U06E240 UI_0D battle
+: Resurrect?[c09:0109150E0001]
+U06E319 UI_0D battle
+: Buy this?[c09:0109150E0001]
+U06E42E UI_0D battle
+: Grant your blessing and the strength to fulfill this mission![c09:0109150E0001]
+U06E4D7 UI_0D battle
+: Not a follower of Falis.[c09:010715100001][c05:00]
+U06F87C UI_0D battle
+MP
+U06F88B UI_0D battle
+pcs
+U06F8A9 UI_0D battle
+sets
+U07CBF8 UI_0F battle
+:
+U07CC43 UI_0F battle
+'s
+U07EBA1 UI_0F battle
+Used.
+U07FDB1 UI_0F battle
+: Dispelled.
+U07FDF2 UI_0F battle
+: Not present.
+U03AF84 UI_07 menu
+/ Money / Create / [c05:02]Help[c05:00]
+D0011E3 DIRECT_00 menu
+HP [c06:E605000204][c05:00]
+D0011F0 DIRECT_00 menu
+MP [c06:E805000204][c05:00]
+D014281 DIRECT_02 menu
+Normal
+D014657 DIRECT_02 menu
+Fighter [c06:E605000140]
+D014664 DIRECT_02 menu
+Thief [c06:E605000140]
+D014671 DIRECT_02 menu
+Ranger [c06:E605000140]
+D01467F DIRECT_02 menu
+Sage [c06:E605000140]
+D01468D DIRECT_02 menu
+Bard [c06:E605000140]
+D01469C DIRECT_02 menu
+Sorcerer [c06:E605000140]
+D0146A9 DIRECT_02 menu
+Shaman [c06:E605000140]
+D0146B6 DIRECT_02 menu
+Priest [c06:E605000140]
+D019749 DIRECT_03 menu
+([c06:E605000140]
+D019751 DIRECT_03 menu
+)
+D01C3AA DIRECT_03 menu
+knows no magic!
+D01C3B6 DIRECT_03 menu
+is unconscious!
+D01C3CD DIRECT_03 menu
+Sorcery
+D01C3D6 DIRECT_03 menu
+Spirit Magic
+D01C3DC DIRECT_03 menu
+Divine Magic
+D01C3E2 DIRECT_03 menu
+Bard Songs
+D01E434 DIRECT_03 menu
+([c06:E605000140])
+D01E443 DIRECT_03 menu
+-[c06:E705000104]
+D01EBA5 DIRECT_03 menu
+Unequip
+D01EC45 DIRECT_03 menu
+/ [c0E:0180][c0E:0200]Accuracy / 1H / 2H / Power / 1H / 2H / Critical / -- / -- / -- / -- / [c06:E605000123]
+D01ECC0 DIRECT_03 menu
+Throwable
+D01ECE9 DIRECT_03 menu
+/ [c0E:0180][c0E:0200]Accuracy Evasion / [c06:E6050001A3] / [c06:E8050001A3]
+D01ED37 DIRECT_03 menu
+/ [c0E:0180][c0E:0200]Evasion Armor Dmg. Reduction / [c06:E6050001A3] / [c06:E8050001A3] / [c06:EA050001A3]
+D0113C7 DIRECT_02 menu
+THIS GAME PAK IS NOT / DESIGNED FOR YOUR / SUPER FAMICOM / OR / SUPER NES. / T&E SOFT
+D01E361 DIRECT_03 menu
+Accessory
+D02353A DIRECT_04 menu
+MAP=[c06:0000000103][c05:00]
+D023689 DIRECT_04 menu
+X=[c06:0000000103] Y=[c06:0200000103][c05:00] / X=[c06:9006000103] Y=[c06:9206000103][c05:00]
+D032055 DIRECT_06 menu
+-
+D03AEE0 DIRECT_07 menu
+/ A / B / C / D / E / F / G / H / Dexterity: A+B / Agility: C+B / Intelligence: C+D / Strength: E+F / Vitality: G+F / Spirit: G+H[c0E:0180] /
+D03B3CF DIRECT_07 menu
+/ [c06:701E000122]/+[c06:711E000140] / [c06:721E000122]/+[c06:731E000140] / [c06:741E000122]/+[c06:751E000140] / [c06:761E000122]/+[c06:771E000140] / [c06:781E000122]/+[c06:791E000140] / [c06:7A1E000122]/+[c06:7B1E000140] / [c06:7C1E000225] / [c06:7E1E000225][c0E:0180] / Dexterity Agility Intelligence Strength Vitality Spirit / Money XP / Skills / Is this all right? / Yes / No /
+D03B9FF DIRECT_07 menu
+- ----
+D01EE5E DIRECT_03 item_desc
+Arrows for bows.
+D01EE68 DIRECT_03 item_desc
+Bolts for crossbows.
+D01EE75 DIRECT_03 item_desc
+Lets you perform magical songs.
+D019BEB DIRECT_03 menu
+ea.
+D019BFB DIRECT_03 menu
+set(s)

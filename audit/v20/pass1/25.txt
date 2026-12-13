@@ -1,0 +1,427 @@
+M067_009 M067 dialogue
+J そんなバカな。パルマーの村は、 もっとずっと西の方にある。 おれたちはオランの 国境近くにいたはずだ! /
+  variant2: そんなバカな。パルマーの村は、 もっとずっと西の方にあるわ。 私たちはオランの 国境近くにいたはずよ! /
+  variant3: そんなバカな。パルマーの村は、 もっとずっと西の方にあります。 私たちはオランの 国境近くにいたはずです! /
+  variant4: おれたちはオランの 国境近くにいたはずだ! => わしたちはオランの 国境近くにいたはずじゃ!
+E That's impossible. Palmar's village is much farther west. We were near Oran's border! /
+  variant2: That can't be. Palmar's village is far to the west. We should be near the border of Oran! /
+  variant3: That's impossible. => Impossible.; is => lies;  => supposed to be
+M067_00A M067 dialogue
+J まさか...... そんな話は聞いたことがない。 /
+  variant2: まさか...... そんな話は聞いたことがないわ。 /
+  variant3: まさか...... そんな話は聞いたことがありません。 /
+E No way... I've never heard anything like that. /
+  variant2: Surely not... I've never heard of that. /
+  variant3: That cannot be... I have never heard of such a thing. /
+M067_00B M067 dialogue
+J 最近、おれたちのような 旅人が迷いこんできたり しませんでしたか? /
+  variant2: 最近、おれたちのような => 最近、私たちのような
+  variant3: 最近、おれたちのような => 最近、わしたちのような
+E Have any other travelers like us wandered into the village lately? /
+M067_00C M067 dialogue
+J ハーピィだ! /
+  variant2: ハーピィだわ! /
+  variant3: ハーピィです! /
+  variant4: ハーピィじゃ! /
+E A harpy! /
+  variant2: A => It's a
+  variant3: A => That is a
+M067_00D M067 dialogue
+J あんたは? /
+  variant2: あなたは? /
+E Who are you? /
+  variant2: And who might you be? /
+  variant3: Who might you be? /
+M067_00E M067 dialogue
+J ありがとうございます。 一晩だけ泊めていただきます。 /
+E Thank you. We'll stay for just one night. /
+M067_00F M067 dialogue
+J いえ、 えんりょしておきます。 /
+E No, thank you. We'll decline. /
+M067_010 M067 dialogue
+J いや、 少し気になることがあるんだ。 /
+  variant2: いや、 少し気になることがあるの。 /
+  variant3: いや、 少し気になることがあるんです。 /
+  variant4: いや、 少し気になることがあるんじゃ。 /
+E No, there's something bothering me. /
+  variant2: No, something's been on my mind. /
+  variant3: No, there is something that concerns me. /
+M067_011 M067 dialogue
+J この村、 変だと思わないか? /
+  variant2: この村、 変だと思わない? /
+  variant3: この村、 変だと思わないですか? /
+E Don't you think there's something odd about this village? /
+  variant2: Doesn't this village seem strange to you? /
+  variant3: Do you not find this village rather strange? /
+M067_012 M067 dialogue
+J この村で、 子供の姿を見たか? /
+  variant2: この村で、 子供の姿を見た? /
+  variant3: この村で、 子供の姿を見ました? /
+E Have you seen any children in this village? /
+  variant2: Have you noticed any children here? /
+  variant3: any children => a single child
+M067_013 M067 dialogue
+J ふうふ者らしい人たちもいるのに、 ひとつの村に子供の姿が 1人も見当たらないなんて 変だろう? /
+  variant2: 変だろう? => 変でしょう?
+E Some of these people look like married couples. Isn't it odd that there's not a single child in the whole village? /
+  variant2: There seem to be married couples here. Isn't it strange that we haven't seen even one child in the village? /
+  variant3: Some residents appear to be married, yet there is not a single child in the village. Is that not peculiar? /
+M067_014 M067 dialogue
+J きのうと同じところに傷がある。 これは同じハーピィだ。 /
+  variant2: きのうと同じところに傷があるわ。 これは同じハーピィだわ。 /
+  variant3: これは同じハーピィだ。 => これは同じハーピィです。
+  variant4: これは同じハーピィだ。 => これは同じハーピィじゃ。
+E It's wounded in the same place as yesterday. It's the same harpy. /
+  variant2: It's wounded => That wound's; It's => This is
+  variant3: It's wounded => The wound is; It's => This must be
+M067_015 M067 dialogue
+J 村が! /
+E The village! /
+M067_016 M067 dialogue
+J あのアンデッドたちは 一体...... /
+E Those undead... What were they...? /
+M067_017 M067 dialogue
+J 何て書いてあるんだ? /
+  variant2: 何て書いてあるの? /
+  variant3: 何て書いてあるんです? /
+  variant4: 何て書いてあるんじゃ? /
+E What does it say? /
+  variant2: What's written there? /
+  variant3: What is written there? /
+M067_018 M067 dialogue
+J 何だって!? /
+  variant2: 何ですって!? /
+E What!? /
+  variant2: What did you say!? /
+  variant3: Pardon me!? /
+M067_019 M067 dialogue
+J 今となっては、 何もわからないよ。 先を急ごう...... /
+  variant2: 今となっては、 何もわからないわ。 先を急ぎましょう...... /
+  variant3: 今となっては、 何もわかりません。 先を急ぎましょう...... /
+E There's no way to know now. Let's move on... /
+  variant2: We can't know now. Let's hurry on... /
+  variant3: There is no way to know at this point. Let us make haste... /
+M067_01A M067 dialogue
+J 今までのは、 全部幻覚だったのか? /
+  variant2: 今までのは、 全部幻覚だったの? /
+  variant3: 今までのは、 全部幻覚だったのですか? /
+E Was all of that an illusion? /
+  variant2: all of that => everything we saw
+  variant3: all of that => everything until now
+M067_01B M067 dialogue
+J どういうことだ? /
+  variant2: どういうこと? /
+  variant3: どういうことです? /
+  variant4: どういうことじゃ? /
+E What do you mean? /
+  variant2: do you => does that
+  variant3: mean? => mean by that?
+M067_01C M067 dialogue
+J それじゃあ、この人たちは? /
+E Then who are these people? /
+M067_01D M067 dialogue
+J そうか。 それで、あの幻影の村には 子供がいなかったのか。 /
+  variant2: 子供がいなかったのか。 => 子供がいなかったのね。
+  variant3: 子供がいなかったのか。 => 子供がいなかったのですね。
+E I see. So that's why there were no children in the phantom village. /
+  variant2: Oh, I see. That's why the village illusion had no children. /
+  variant3: see. So that's => understand. That explains; phantom => illusory
+M067_01E M067 dialogue
+J 好奇心、ネコを殺すと言うだろう。 おれたちは先を 急がなきゃいけないんだ。 行くぞ。 /
+  variant2: 好奇心、ネコを殺すと言うでしょう。 私たちは先を 急がなきゃいけないのよ。 行くわよ。 /
+  variant3: 好奇心、ネコを殺すと言うでしょう。 私たちは先を 急がなきゃいけないんです。 行きましょう。 /
+  variant4: 好奇心、ネコを殺すと言うだろう。 わしたちは先を 急がなきゃいけないじゃ。 行くぞ。 /
+E Curiosity killed the cat, remember? We've got to keep moving. Let's go. /
+  variant2: They say curiosity killed the cat. We need to hurry on. Come along. /
+  variant3: As they say, curiosity killed the cat. We must press onward. Let us go. /
+M067_01F M067 dialogue
+J そうだな。 最後までつきあってみるか。 /
+  variant2: そうね。 最後までつきあってみましょうか。 /
+  variant3: そうですね。 最後までつきあってみましょうか。 /
+E All right. Let's see this through. /
+  variant2: You're right. Shall we see it through to the end? /
+  variant3: Very well. Shall we see this matter through? /
+M067_021 M067 dialogue
+J あんたが村の幻覚をつくって 旅人を迷わせている張本人か! /
+  variant2: あなたが村の幻覚をつくって 旅人を迷わせている張本人なの! /
+  variant3: あなたが村の幻覚をつくって 旅人を迷わせている張本人ですか! /
+E So you're the one creating the village illusion and leading travelers astray! /
+  variant2: You're the one making that illusory village and luring travelers into it! /
+  variant3: So you are responsible for the village illusion that misleads travelers! /
+M067_023 M067 dialogue
+J それじゃあ、 あれはウソなのか? /
+  variant2: それじゃあ、 あれはウソなの? /
+  variant3: それじゃあ、 あれはウソなのですか? /
+E Then was that a lie? /
+  variant2: So that wasn't true? /
+  variant3: a lie? => claim false?
+M067_024 M067 dialogue
+J あ、あんたは、 村でハーピィをかばった...... /
+  variant2: あ、あんたは、 => あ、あなたは、
+E Y-you're the one who protected the harpy in the village... /
+  variant2: Y-you're => You're...; protected => shielded
+  variant3: Y-you're => Y-you are; one => person; protected => defended
+M067_025 M067 dialogue
+J 村の幻影をつくっていたのは あんただと、 さっきの亡霊は言ってたが? /
+  variant2: 村の幻影をつくっていたのは あなただと、 さっきの亡霊は言ってたけど? /
+  variant3: あんただと、 => あなただと、
+E That ghost said you were the one creating the village illusion. /
+  variant2: The ghost we met said you were creating that illusory village. /
+  variant3: The ghost we just met claimed that you created the illusion of the village. /
+M067_026 M067 dialogue
+J しかし、なぜ、今ごろになって こんなことを? /
+E But why do this now, after all this time? /
+M067_027 M067 dialogue
+J おれたちに頼みたいことって、 塚を直すことなのか? /
+  variant2: 私たちに頼みたいことって、 塚を直すことなの? /
+  variant3: 私たちに頼みたいことって、 塚を直すことなのですか? /
+  variant4: わしたちに頼みたいことって、 塚を直すことなのか? /
+E Do you want us to repair the burial mound? /
+  variant2: Is repairing the burial mound the favor you wanted to ask? /
+  variant3: Is your request that we restore the burial mound? /
+M067_028 M067 dialogue
+J じゃあ、 おれたちにどうしろと? /
+  variant2: じゃあ、 私たちにどうしろと? /
+  variant3: じゃあ、 わしたちにどうしろと? /
+E Then what do you want us to do? /
+  variant2: What would you have us do, then? /
+  variant3: do => would; want => like
+M067_029 M067 dialogue
+J しかし、あんたはともかく 彼を説得するのは...... /
+  variant2: しかし、あんたはともかく => しかし、あなたはともかく
+E But convincing you is one thing. Convincing him... /
+  variant2: But even if you agree, persuading him... /
+  variant3: But while you may be willing, persuading him would be... /
+M067_02A M067 dialogue
+J わかった。 やってみよう。 /
+  variant2: わかったわ。 やってみましょう。 /
+  variant3: わかった。 やってみましょう。 /
+E All right. We'll give it a try. /
+  variant2: I understand. Let's try. /
+  variant3: Understood. We will try. /
+M067_02B M067 dialogue
+J いや。おれたちは あんたを説得しにきたんだ。 /
+  variant2: いえ。私たちは あなたを説得しにきたのよ。 /
+  variant3: いえ。私たちは あなたを説得しにきたんです。 /
+  variant4: いや。わしたちは あんたを説得しにきたんじゃ。 /
+E No. We've come to talk you around. /
+  variant2: No, we came to persuade you. /
+  variant3: No. We have come to reason with you. /
+M067_02C M067 dialogue
+J 待ってくれ! あんたたちが死んでから、 もう何百年もたってるんだ。 / 街道はすでに完成している。 あんたたちが、 先に進む必要はもうないんだ! /
+  variant2: 待って! あなたたちが死んでから、 もう何百年もたってるのよ。 / 街道はすでに完成しているわ。 あなたたちが、 先に進む必要はもうないのよ! /
+  variant3: 待ってください! あなたたちが死んでから、 もう何百年もたってるんです。 / 街道はすでに完成しています。 あなたたちが、 先に進む必要はもうないんです! /
+  variant4: もう何百年もたってるんだ。 => もう何百年もたってるんじゃ。; 先に進む必要はもうないんだ! => 先に進む必要はもうないんじゃ!
+E Wait! It's been hundreds of years since you died! / The road is already finished. You don't need to go any farther! /
+  variant2: Wait! Hundreds of years have passed since your deaths! / The road's been completed. You don't have to keep going! /
+  variant3: Please wait! It has been centuries since you died! / The road has already been completed. There is no need for you to continue onward! /
+M067_02D M067 dialogue
+J 街道は完成してると言ったんだ。 /
+  variant2: 街道は完成してると言ったのよ。 /
+  variant3: 街道は完成してると言ったんです。 /
+  variant4: 街道は完成してると言ったんじゃ。 /
+E I said the road's already finished. /
+  variant2: I said the road has been completed. /
+  variant3: I said that the road is already complete. /
+M067_02E M067 dialogue
+J この丘からなら、 霧がはれれば、 街道が見えるはずだ。 / パルマーもそう思って、 ここにあんたたちの塚を 立てたんじゃないのか! /
+  variant2: この丘からなら、 霧がはれれば、 街道が見えるはずだわ。 / パルマーもそう思って、 ここにあなたたちの塚を 立てたんじゃないの! /
+  variant3: この丘からなら、 霧がはれれば、 街道が見えるはずです。 / パルマーもそう思って、 ここにあなたたちの塚を 立てたんじゃないんですか! /
+  variant4: 街道が見えるはずだ。 => 街道が見えるはずじゃ。
+E You should be able to see the road from this hill once the fog clears. / Isn't that why Palmar built your burial mound here? /
+  variant2: When the fog lifts, you should be able to see the road from this hill. / Surely that's why Palmar chose this place for your burial mound! /
+  variant3: Once the fog has cleared, the road should be visible from this hill. / Surely Palmar had that in mind when he built your burial mound here! /
+M067_02F M067 dialogue
+J エランに頼まれてきたんだ。 /
+  variant2: エランに頼まれてきたの。 /
+  variant3: エランに頼まれてきました。 /
+  variant4: エランに頼まれてきたんじゃ。 /
+E Elan asked us to come. /
+  variant2: We came at Elan's request. /
+  variant3: Elan sent us here. /
+M067_030 M067 dialogue
+J そうじゃない。 あんたたちが死んでから、 もう何百年もたってるんだ。 / 街道はすでに完成している。 あんたたちが、 先に進む必要はもうないんだ! /
+  variant2: そうじゃないわ。 あなたたちが死んでから、 もう何百年もたってるのよ。 / 街道はすでに完成しているわ。 あなたたちが、 先に進む必要はもうないのよ! /
+  variant3: そうじゃない。 あなたたちが死んでから、 もう何百年もたってるんです。 / 街道はすでに完成しています。 あなたたちが、 先に進む必要はもうないんです! /
+  variant4: もう何百年もたってるんだ。 => もう何百年もたってるんじゃ。; 先に進む必要はもうないんだ! => 先に進む必要はもうないんじゃ!
+E That's not it. It's been hundreds of years since you died. / The road is already finished. You don't need to go any farther! /
+  variant2: No, that's not what we mean. You died hundreds of years ago. / The road's been completed. You don't have to keep going! /
+  variant3: That is not what I mean. Centuries have passed since your deaths. / The road has already been completed. There is no need for you to continue onward! /
+M067_031 M067 dialogue
+J ああ、望郷の歌だ。 /
+  variant2: ええ、望郷の歌ね。 /
+  variant3: ええ、望郷の歌ですね。 /
+  variant4: ああ、望郷の歌じゃ。 /
+E Yeah, it's a song of longing for home. /
+  variant2: Yes, it's a song of homesickness. /
+  variant3: Yes. It is a song of yearning for home. /
+M067_032 M067 dialogue
+J パルマーの村なら、 おれたちが代わりに 行くことができるさ。 さあ、出発しよう。 /
+  variant2: パルマーの村なら、 私たちが代わりに 行くことができるわ。 さあ、出発しましょう。 /
+  variant3: パルマーの村なら、 私たちが代わりに 行くことができます。 さあ、出発しましょう。 /
+  variant4: おれたちが代わりに => わしたちが代わりに
+E We can go to Palmar's village in their place. Come on, let's go. /
+  variant2: We can visit Palmar's village for them. Let's set out. /
+  variant3: in => on; place. Come on, let's go. => behalf. Let us depart.
+M067_033 M067 dialogue
+J いや、待て。 あっちの方から、 霧がうすくなっていってるぞ。 行ってみよう! /
+  variant2: いえ、待って。 あっちの方から、 霧がうすくなっていってるわ。 行ってみましょう! /
+  variant3: いえ、待って。 あっちの方から、 霧がうすくなっていってますよ。 行ってみましょう! /
+E No, wait. The fog's thinning over there. Let's take a look! /
+  variant2: Wait a moment. The fog's beginning to clear over there. Let's go and see! /
+  variant3: No, please wait. The fog is dispersing in that direction. Let us investigate! /
+M068_001 M068 dialogue
+J あんたたちは? /
+  variant2: あなたたちは? /
+E Who are you people? /
+  variant2: Who might you be? /
+  variant3: May I ask who you are? /
+M068_002 M068 dialogue
+J 鉱山の怪物は、退治しました。 これで、エレミアに帰れますよ。 /
+E We've defeated the monsters in the mine. You can return to Elemia now. /
+M068_003 M068 dialogue
+J すぐ、エレミアにもどろう! /
+  variant2: すぐ、エレミアにもどりましょう! /
+E Let's get back to Elemia right away! /
+  variant2: Let's return to Elemia at once! /
+  variant3: Let us return to Elemia immediately! /
+M069_000 M069 dialogue
+J ああ、一晩たのむよ。 /
+  variant2: ええ、一晩たのむわ。 /
+  variant3: ええ、一晩たのみます。 /
+E Yeah, a room for the night. /
+  variant2: Yes, one night, please. /
+  variant3: Yes, we would like to stay one night. /
+M069_001 M069 dialogue
+J おまえが ケルヴィンを殺したのか! /
+  variant2: おまえが ケルヴィンを殺したの! /
+E You killed Kelvin! /
+M069_002 M069 dialogue
+J おまえが みんなを殺したのか! /
+  variant2: おまえが みんなを殺したの! /
+E You killed them all! /
+M069_003 M069 dialogue
+J そうだな。 しかし、誰かをパーティから はずさなければならないな。 /
+  variant2: そうね。 しかし、誰かをパーティから はずさなければならないわね。 /
+  variant3: そうですね。 しかし、誰かをパーティから はずさなければなりませんね。 /
+E That's true. But we'll have to leave someone out of the party. /
+  variant2: Yes, but someone will have to leave the party. /
+  variant3: Indeed. However, we will have to remove someone from the party. /
+M06A_000 M06A dialogue
+J 本当かなあ...... /
+E I wonder if that's true... /
+M06A_001 M06A dialogue
+J あれは何だ? 木が何本もなぎ倒されてるぞ。 /
+  variant2: あれは何? 木が何本もなぎ倒されてるわ。 /
+  variant3: あれは何です? 木が何本もなぎ倒されてますよ。 /
+  variant4: あれは何だ? => あれは何じゃ?
+E What's that? Look at all those fallen trees. /
+  variant2: What is that? So many trees have been knocked down. /
+  variant3: What is that? Numerous trees have been felled. /
+M06A_002 M06A dialogue
+J この道は、 ゴーレムが造ったもの だったのか! /
+  variant2: だったのか! => だったのね!
+  variant3: だったのか! => だったのですね!
+E So the golem made this road! /
+  variant2: So => The golem was; golem => one that
+  variant3: So this road was built by the golem! /
+M06A_003 M06A dialogue
+J ここでおれたちが くいとめなければ...... 行くぞ、みんな! /
+  variant2: ここで私たちが くいとめなければ...... 行くわよ、みんな! /
+  variant3: ここで私たちが くいとめなければ...... 行きましょう、みんな! /
+  variant4: ここでおれたちが => ここでわしたちが
+E We've got to stop it here... Come on, everyone! /
+  variant2: We have to hold it back here... Let's go, everyone! /
+  variant3: We must stop it here... Come, everyone! /
+M06A_004 M06A dialogue
+J ちょっと待った。 どうも気になるんだ。 / このゴーレムは 東の方から来たはずだ。 そこには一体、何があるのか...... /
+  variant2: ちょっと待って。 どうも気になるわ。 / このゴーレムは 東の方から来たはずだわ。 そこには一体、何があるのか...... /
+  variant3: ちょっと待ってください。 どうも気になります。 / このゴーレムは 東の方から来たはずです。 そこには一体、何があるのか...... /
+  variant4: どうも気になるんだ。 => どうも気になるんじゃ。; 東の方から来たはずだ。 => 東の方から来たはずじゃ。
+E Hold on. Something's bothering me. / The golem must have come from the east. What could be over there...? /
+  variant2: Hold on. Something's bothering me. => Wait a moment. Something seems strange.
+  variant3: Hold on. Something's bothering => Please wait. Something troubles
+M06A_005 M06A dialogue
+J 本当だ。 このゴーレムは、 あそこから来たのにちがいない。 / おれたちが倒したのが 最後とはかぎらない。 ちょっとより道して、 調べていこう。 /
+  variant2: 本当だわ。 このゴーレムは、 あそこから来たのにちがいないわ。 / 私たちが倒したのが 最後とはかぎらないわ。 ちょっとより道して、 調べていきましょう。 /
+  variant3: おれたちが倒したのが => 私たちが倒したのが; 調べていこう。 => 調べていきましょう。
+  variant4: 本当だ。 => 本当じゃ。; おれたちが倒したのが => わしたちが倒したのが
+E You're right. That golem must have come from there. / The one we beat might not be the last. Let's make a detour and investigate. /
+  variant2: It's true. The golem must have come from there. / There might be more than the one we defeated. Let's take a detour and look. /
+  variant3: You're right. That => Indeed. The; come from => originated; beat might => defeated may; Let's => Let us; and => to
+M06A_006 M06A dialogue
+J こちらこそ。 時間をムダにしないですんだよ。 /
+  variant2: こちらこそ。 時間をムダにしないですんだわ。 /
+  variant3: こちらこそ。 時間をムダにしないですみました。 /
+E Same to you. You've saved us some time. /
+  variant2: Likewise. You've spared us a wasted trip. /
+  variant3: Likewise. Thanks to you, we have avoided wasting time. /
+M06A_007 M06A dialogue
+J 仕方がない。 いったん逃げよう! /
+  variant2: 仕方がないわ。 いったん逃げましょう! /
+  variant3: 仕方がない。 いったん逃げましょう! /
+E No choice. Let's retreat for now! /
+  variant2: We can't help it. Let's get away for now! /
+  variant3: We have no choice. Let us withdraw for now! /
+M06A_008 M06A dialogue
+J 本当だ。 このゴーレムは、 あそこから来たのにちがいない。 / あの遺跡に行けば、 合言葉が見つかるかもしれない。 /
+  variant2: 本当だわ。 このゴーレムは、 あそこから来たのにちがいないわ。 / あの遺跡に行けば、 合言葉が見つかるかもしれないわ。 /
+  variant3: 合言葉が見つかるかもしれない。 => 合言葉が見つかるかもしれません。
+  variant4: 本当だ。 => 本当じゃ。
+E You're right. The golem must have come from there. / Maybe we'll find the password in those ruins. /
+  variant2: You're right. => That's true.; Maybe we'll => We might
+  variant3: Indeed. That golem must have originated there. / Perhaps the ruins hold the password. /
+M06A_009 M06A dialogue
+J よし、 東の方の遺跡に行ってみよう! /
+  variant2: いいわ、 東の方の遺跡に行ってみましょう! /
+  variant3: よし、 東の方の遺跡に行ってみましょう! /
+E All right, let's head for the ruins to the east! /
+  variant2: Then let's visit the eastern ruins! /
+  variant3: Very well. Let us investigate the ruins to the east! /
+M06A_00A M06A dialogue
+J だめだ。 まともに戦っても あいつには勝てない。 /
+  variant2: だめだわ。 まともに戦っても あいつには勝てないわ。 /
+  variant3: だめです。 まともに戦っても あいつには勝てません。 /
+  variant4: だめだ。 => だめじゃ。
+E It's no use. We can't beat it in a straight fight. /
+  variant2: This won't work. We can't defeat it head-on. /
+  variant3: It is futile. We cannot defeat it in direct combat. /
+M06A_00B M06A dialogue
+J 「街道は、 我ら自由人の手で」! /
+E "Let the road be built by our own free hands!" /
+M06A_00C M06A dialogue
+J 見ろ。 ぴくりとも動かなくなったぞ! /
+  variant2: 見て。 ぴくりとも動かなくなったわ! /
+  variant3: 見てください。 ぴくりとも動かなくなりました! /
+E Look! It isn't moving at all! /
+  variant2: Look! It's completely stopped! /
+  variant3: Please look. It has ceased moving entirely! /
+M06A_00D M06A dialogue
+J うわっ、竜のキバが! /
+  variant2: きゃあっ、竜のキバが! /
+E Whoa! The dragon's fang! /
+  variant2: Whoa! => Aah!
+  variant3: Whoa! => Ah!
+M06A_00E M06A dialogue
+J 何か書いてあるぞ。 /
+  variant2: 何か書いてあるわ。 /
+  variant3: 何か書いてあります。 /
+E There's something written here. /
+  variant2: Something's written on it. /
+  variant3: There is an inscription here. /
+M06A_00F M06A dialogue
+J いや、その必要はない。 共通語で書かれてある。 /
+  variant2: いえ、その必要はないわ。 共通語で書かれてあるもの。 /
+  variant3: いえ、その必要はありません。 共通語で書かれてあります。 /
+E No need. It's written in Common. /
+  variant2: No => No, there's no; written => 
+  variant3: No need. It's => No, that will not be necessary. It is
+M06A_010 M06A dialogue
+J 「この遺跡をおとずれた者へ 私はパルマー・ローリー」 /
+E "To whoever visits these ruins: I am Palmar Lawrie." /
+M06A_011 M06A dialogue
+J 「私は街道を造るさいに、 この遺跡で見つけたゴーレムを 利用した。西へといたる道を造れ、 そう命令したのだ」 /
+E "While building the road, I made use of a golem I found in these ruins. I ordered it to build a road leading west." /
+M06A_012 M06A dialogue
+J 「ゴーレムはよくはたらいてくれた。 しかし、知能を持たぬあれは、 とても危険なものだった。 / 私は、ゴーレムを再び 遺跡に封じることにした」 /
+E "The golem served me well. But the mindless creature was terribly dangerous. / I decided to seal it away in the ruins once more." /

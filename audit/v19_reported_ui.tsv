@@ -1,0 +1,26 @@
+id	en_new	reason
+U06E03C	Restore whose MP?[c09:010715100001]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E07F	 needs no MP restored![c09:010715100001][c05:00]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E0C8	: restore MP?[c09:0109150E0001]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E108	Cure whose petrification?[c09:010715100001]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E147	Not petrified![c09:010715100001][c05:00]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E184	: cure petrification?[c09:0109150E0001]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E1BE	Revive whom?[c09:010715100001]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E1F8	 does not need reviving![c09:010715100001][c05:00]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E243	Revive?[c09:0109150E0001]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E2DB	Buy Holy Water?[c09:0109150E0001]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E31C	Buy it?[c09:0109150E0001]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E3A3	Bless whom?[c09:010715100001]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E3DF	Cast Saint?[c09:0109150E0001]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E431	: grant your blessing and the strength[n]to fulfill this sacred duty![c09:0109150E0001]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E48A	 has received[n]the god's blessing.[c09:010715100001][c05:00]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E4DC	Not a follower of Falis.[c09:010715100001][c05:00]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U07CD25	 attacked 	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E144	:[n]Not petrified![c09:010715100001][c05:00]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E240	:[n]Resurrect?[c09:0109150E0001]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E319	:[n]Buy this?[c09:0109150E0001]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E42E	:[n]Grant your blessing[n]and the strength to fulfill this mission![c09:0109150E0001]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+U06E4D7	:[n]Not a follower of Falis.[c09:010715100001][c05:00]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+D01EC45	[c03:0302][c0E:0180][c0E:0200]Accuracy[c03:0802]1H[c03:0E02]2H[c03:0304]Power[c03:0804]1H[c03:0E04]2H[c03:0306]Critical[c03:0A02]--[c03:0A04]--[c03:1002]--[c03:1004]--[c03:0806][c06:E605000123]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+D01ECE9	[c03:0302][c0E:0180][c0E:0200]Accuracy[n]Evasion[c03:0D02][c06:E6050001A3][c03:0D04][c06:E8050001A3]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens
+D01ED37	[c03:0302][c0E:0180][c0E:0200]Evasion[n]Armor[n]Dmg. Reduction[c03:0D02][c06:E6050001A3][c03:0D04][c06:E8050001A3][c03:0D06][c06:EA050001A3]	v19 reported UI: aligned origins, bounded temple clears, complete attack sentence. ok:tokens

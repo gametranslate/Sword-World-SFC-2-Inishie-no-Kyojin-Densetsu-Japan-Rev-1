@@ -1,0 +1,444 @@
+M018_008 M018 dialogue
+J あんたは誰だ? /
+  variant2: あなたは誰なの? /
+  variant3: あなたは誰です? /
+  variant4: あんたは誰じゃ? /
+E Who are you? /
+  variant2: And who might you be? /
+  variant3: May I ask who you are? /
+M018_009 M018 dialogue
+J そっちの冒険者たちとおれたちと、 どちらが集めた品物がよろこばれるか、 勝負ってことだな。 /
+  variant2: そっちの冒険者たちと私たちと、 どちらが集めた品物がよろこばれるか、 勝負ってことね。 /
+  variant3: そっちの冒険者たちと私たちと、 どちらが集めた品物がよろこばれるか、 勝負ってことですね。 /
+  variant4: そっちの冒険者たちとおれたちと、 => そっちの冒険者たちとわしたちと、
+E So it's a contest between us and those adventurers to see whose gifts he likes best. /
+  variant2: whose => which collection of; likes best. => prefers.
+  variant3:  => chosen; he likes best. => are best received.
+M018_00A M018 dialogue
+J あんたの出世がかかってたのか。 まあ、事情はどうであれ、 報酬はきっちりもらうからな。 /
+  variant2: あなたの出世がかかってたのね。 まあ、事情はどうであれ、 報酬はきっちりもらうわよ。 /
+  variant3: あなたの出世がかかってたのですね。 まあ、事情はどうであれ、 報酬はきっちりもらいますよ。 /
+E So your career was at stake. Whatever the reason, we expect to be paid in full. /
+  variant2: we expect to be paid in full. => we'll still want our full payment.
+  variant3:  => shall; to be paid in full. => our agreed payment.
+M018_00B M018 dialogue
+J おい、これのどこが 4000ガメルなんだ。 まじり物が多すぎるぞ。 /
+  variant2: ねぇ、これのどこが 4000ガメルなの。 まじり物が多すぎるわ。 /
+  variant3: ねぇ、これのどこが 4000ガメルなんです。 まじり物が多すぎます。 /
+  variant4: 4000ガメルなんだ。 => 4000ガメルなんじゃ。
+E Hey, how is this worth 4,000 Gamel? There are far too many impurities. /
+  variant2: Hey, how is => How can;  => possibly be
+  variant3: Hey, how is this worth => How do you justify a price of
+M018_00C M018 dialogue
+J 値段どおりの品物みたいだな。 /
+  variant2: 値段どおりの品物みたいね。 /
+  variant3: 値段どおりの品物みたいですね。 /
+E Looks worth the asking price. /
+  variant2: It seems to be worth its price. /
+  variant3: Its quality appears to justify the price. /
+M018_00D M018 dialogue
+J おっ、えの部分に ユニコーンが彫られている。 /
+  variant2: あらっ、えの部分に ユニコーンが彫られているわ。 /
+  variant3: おっ、えの部分に ユニコーンが彫られています。 /
+E Oh, there's a unicorn carved into the handle. /
+  variant2: Oh, there's => Look,;  => is; into => on
+  variant3: Oh, there's => There is
+M018_00E M018 dialogue
+J ラムリアースには、 ユニコーンの森があって、 国をあげて 保護してるらしいな。 /
+  variant2: 保護してるらしいな。 => 保護してるらしいわね。
+  variant3: 保護してるらしいな。 => 保護してるらしいですね。
+E Ramurias has a forest of unicorns. I hear the whole country protects them. /
+  variant2: Ramurias has a forest of unicorns. Apparently they're protected throughout the country. /
+  variant3: hear => understand they enjoy; whole country protects them. => nation's protection.
+M018_00F M018 dialogue
+J なら、ユニコーンの彫り物は よろこばれるんじゃないか? /
+  variant2: なら、ユニコーンの彫り物は よろこばれるんじゃない? /
+  variant3: なら、ユニコーンの彫り物は よろこばれるんじゃないですか? /
+E Then wouldn't a unicorn carving go down well? /
+  variant2: Then he might appreciate a unicorn carving. /
+  variant3: Then would a unicorn carving not make a suitable gift? /
+M018_010 M018 dialogue
+J そうは言っても...... 金を払ってしまったからなあ。 /
+  variant2: そうは言っても...... 金を払ってしまったものねぇ。 /
+  variant3: そうは言っても...... 金を払ってしまいましたものね。 /
+E Even so... We've already paid. /
+  variant2: We've => The money's; paid. => spent.
+  variant3: We've => We have; paid. => paid for it.
+M018_011 M018 dialogue
+J あ〜あ、 お金がへってしまった。 残りでどうにかするか。 /
+  variant2: あ〜あ、 お金がへってしまったわ。 残りでどうにかしなくては。 /
+  variant3: あ〜あ、 お金がへってしまいました。 残りでどうにかしなくては。 /
+E Oh, well. We've got less money now. We'll make do. /
+  variant2: Oh, well. Now we have less to spend. We'll have to manage. /
+  variant3: Oh, well. Our funds have diminished. We must manage with the remainder. /
+M018_012 M018 dialogue
+J ゲネツ作用のある草だ。 ただ、ほぞんがきかないのが けってんでね。 /
+  variant2: ゲネツ作用のある草だ。 => ゲネツ作用のある草よ。
+  variant3: ゲネツ作用のある草だ。 => ゲネツ作用のある草です。
+  variant4: ゲネツ作用のある草だ。 => ゲネツ作用のある草じゃ。
+E This herb lowers fever. Its drawback is that it doesn't keep well. /
+  variant2: This herb lowers fever. => It's a fever-reducing herb.
+  variant3:  => is an; lowers => used to reduce
+M018_013 M018 dialogue
+J いわゆる「ホレ薬」だな。 結婚が決まっている奴に、 こんなものが必要とは思えないが。 /
+  variant2: いわゆる「ホレ薬」ね。 結婚が決まっている人に、 こんなものが必要とは思えないけど。 /
+  variant3: いわゆる「ホレ薬」ですね。 結婚が決まっている人に、 こんなものが必要とは思えませんが。 /
+E A love potion, in other words. I doubt someone who's already getting married needs that. /
+  variant2: A => So it's a; potion, in other words. => potion.
+  variant3: A => In other words, it is a; potion, in other words. => potion.
+M018_014 M018 dialogue
+J おい、 これのどこが750ガメルなんだ。 宝石の質がぜんぜんよくないぞ。 /
+  variant2: ねぇ、 これのどこが750ガメルなの。 宝石の質がぜんぜんよくないわ。 /
+  variant3: ねぇ、 これのどこが750ガメルなんです。 宝石の質がぜんぜんよくないです。 /
+  variant4: これのどこが750ガメルなんだ。 => これのどこが750ガメルなんじゃ。
+E Hey, how is this worth 750 Gamel? These gems are poor quality. /
+  variant2: Hey, how is => How can;  => be
+  variant3: Hey, how is this worth => How do you justify a price of
+M018_015 M018 dialogue
+J これはいい品だ。 1000ガメル以上していても おかしくないぞ。 /
+  variant2: これはいい品よ。 1000ガメル以上していても おかしくないわ。 /
+  variant3: これはいい品です。 1000ガメル以上していても おかしくないです。 /
+  variant4: これはいい品だ。 => これはいい品じゃ。
+E This is good stuff. It could easily cost over 1,000 Gamel. /
+  variant2: good stuff. => a fine piece.
+  variant3: good stuff. => an item of excellent quality.
+M018_016 M018 dialogue
+J それに真じゅって、 あたたかい海で育つものだろう? さむいラムリアースでは、 貴重品のはずだ。 /
+  variant2: それに真じゅって、 あたたかい海で育つものでしょう? さむいラムリアースでは、 貴重品のはずよ。 /
+  variant3: それに真じゅって、 あたたかい海で育つものでしょう? さむいラムリアースでは、 貴重品のはずです。 /
+  variant4: 貴重品のはずだ。 => 貴重品のはずじゃ。
+E Besides, pearls grow in warm seas, don't they? They must be rare in cold Ramurias. /
+  variant2: must => should; rare => precious;  => a;  => place like
+  variant3: must => would; rare => valuable;  => Ramurias's; Ramurias. => climate.
+M018_017 M018 dialogue
+J おいおい、ブタなんか買って、 どうするつもりだ? /
+  variant2: ねぇ、ブタなんか買って、 どうするつもり? /
+  variant3: ねぇ、ブタなんか買って、 どうするつもりです? /
+  variant4: どうするつもりだ? => どうするつもりじゃ?
+E Hey, what are you going to do with a pig? /
+  variant2: Why would you buy a pig? /
+  variant3: What do you intend to do with a pig? /
+M018_018 M018 dialogue
+J ニワトリなんか、 どこにでもいるじゃないか。 /
+  variant2: ニワトリなんか、 どこにでもいるじゃない。 /
+  variant3: ニワトリなんか、 どこにでもいるじゃないですか。 /
+E Chickens are everywhere! /
+  variant2: You can find chickens anywhere. /
+  variant3: Surely chickens are common everywhere. /
+M018_019 M018 dialogue
+J これは、なかなかいい馬だぞ。 乗用馬として4000なら安い。 /
+  variant2: これは、なかなかいい馬よ。 乗用馬として4000なら安いわ。 /
+  variant3: これは、なかなかいい馬です。 乗用馬として4000なら安い。 /
+E That's a fine horse. At 4,000, it's cheap for a riding horse. /
+  variant2: That's => It's; fine => very good
+  variant3: That's => This is quite; horse. => animal.
+M018_01A M018 dialogue
+J でも、確かラムリアースって、 馬の生産で有名だったろう? いい馬がいくらでもいるはずだ。 /
+  variant2: でも、確かラムリアースって、 馬の生産で有名だったでしょう? いい馬がいくらでもいるはずよ。 /
+  variant3: でも、確かラムリアースって、 馬の生産で有名だったでしょう? いい馬がいくらでもいるはずです。 /
+  variant4: いい馬がいくらでもいるはずだ。 => いい馬がいくらでもいるはずじゃ。
+E But isn't Ramurias famous for breeding horses? They must have plenty of good ones. /
+  variant2: They must have plenty => There should be lots; good ones. => fine horses there.
+  variant3: must => should; plenty => no shortage; good ones. => fine horses.
+M018_01B M018 dialogue
+J とりたてて言うことのない 馬だなあ。 /
+  variant2: 馬だなあ。 => 馬ね。
+  variant3: 馬だなあ。 => 馬ですね。
+E Nothing special about this horse. /
+  variant2: It's a fairly ordinary horse. /
+  variant3: Nothing special => There is nothing remarkable
+M018_01C M018 dialogue
+J なかなか、りっぱな絵だな。 /
+  variant2: なかなか、りっぱな絵ね。 /
+  variant3: なかなか、りっぱな絵ですね。 /
+E That's a pretty fine painting. /
+  variant2: It's a rather impressive painting. /
+  variant3: This is quite an accomplished painting. /
+M018_01D M018 dialogue
+J でも、ラムリアースって、 古代王国のまつえいが 治める国だろう? / 「王国の終り」って題材は、 あんまりよくないんじゃ...... /
+  variant2: 治める国だろう? => 治める国でしょう?
+E But isn't Ramurias ruled by descendants of the ancient kingdom? / "The Fall of the Kingdom" might not be the best subject... /
+  variant2:  => A painting called; not => ; the best subject... => a poor choice...
+  variant3: might not => may; the best => an unfortunate choice of
+M018_01E M018 dialogue
+J ごくふつうの絵だな。 /
+  variant2: ごくふつうの絵ね。 /
+  variant3: ごくふつうの絵ですね。 /
+E An ordinary painting. /
+  variant2: An => It's quite an
+  variant3: An => This is a perfectly
+M018_01F M018 dialogue
+J 一見よくできた像だが...... 芸術的価値は少なそうだな。 /
+  variant2: 一見よくできた像だけど...... 芸術的価値は少なそうね。 /
+  variant3: 芸術的価値は少なそうだな。 => 芸術的価値は少なそうですね。
+E The statue looks well made at first, but it doesn't seem worth much as art. /
+  variant2: doesn't seem worth much as art. => seems to have little artistic value.
+  variant3: it doesn't seem worth much as art. => its artistic merit appears limited.
+M018_020 M018 dialogue
+J ごくふつうの彫像だな。 /
+  variant2: ごくふつうの彫像ね。 /
+  variant3: ごくふつうの彫像ですね。 /
+E An ordinary statue. /
+  variant2: An => It's quite an
+  variant3: This is a perfectly ordinary sculpture. /
+M018_021 M018 dialogue
+J ドワーフの手によるものだな。 色もすばらしい! /
+  variant2: ドワーフの手によるものね。 色もすばらしい! /
+  variant3: ドワーフの手によるものですね。 色もすばらしい! /
+E Dwarven work. The colors are wonderful! /
+  variant2: Dwarven work. => It was made by dwarves.
+  variant3: Dwarven work. => This is the work of dwarves.
+M018_022 M018 dialogue
+J とりたてて言うことのない 宝石箱だな。 /
+  variant2: 宝石箱だな。 => 宝石箱ね。
+  variant3: 宝石箱だな。 => 宝石箱ですね。
+E Nothing special about this jewel box. /
+  variant2: It's an ordinary jewel box. /
+  variant3: Nothing special => There is nothing remarkable
+M018_023 M018 dialogue
+J 本当に魔力があるかどうか、 呪文で確かめよう。 /
+  variant2: 呪文で確かめよう。 => 呪文で確かめましょう。
+E Let's use a spell to see if it's really magical. /
+  variant2: We should check its magic with a spell. /
+  variant3: Let us cast a spell to verify its magical properties. /
+M018_024 M018 dialogue
+J 確かに魔力はあるようだな。 /
+  variant2: 確かに魔力はあるようね。 /
+  variant3: 確かに魔力はあるようですね。 /
+E It does seem magical. /
+  variant2: It certainly seems to have magic. /
+  variant3: It does appear to possess magical power. /
+M018_025 M018 dialogue
+J 本物だとしても、 ちょっと相場より 高いんじゃないか? /
+  variant2: 高いんじゃないか? => 高いんじゃない?
+  variant3: 高いんじゃないか? => 高いんじゃないですか?
+E Even if it's genuine, isn't that above the going rate? /
+  variant2: that above => ; going rate? => price rather high?
+  variant3: Even if it's genuine, is the price not somewhat above its market value? /
+M018_026 M018 dialogue
+J すまない、 よくわからない。 /
+  variant2: ごめん、 よくわからないわ。 /
+  variant3: すみません、 よくわかりません。 /
+E Sorry, I can't tell. /
+  variant2: I'm sorry, I don't know. /
+  variant3: My apologies. I cannot determine that. /
+M018_027 M018 dialogue
+J なんだ、これ? 魔力なんか、ないじゃないか。 /
+  variant2: なに、これ? 魔力なんか、ないじゃない。 /
+  variant3: なんです、これ? 魔力なんか、ないじゃないですか。 /
+E What is this? There's no magic in it! /
+  variant2: What's this? It isn't magical at all! /
+  variant3: What is this supposed to be? It has no magical power. /
+M018_028 M018 dialogue
+J これは、めずらしいサカナだ。 西のコリアの海でしかとれない アオヒゲだ。 /
+  variant2: これは、めずらしいサカナよ。 西のコリアの海でしかとれない アオヒゲだわ。 /
+  variant3: これは、めずらしいサカナです。 西のコリアの海でしかとれない アオヒゲですよ。 /
+  variant4: これは、めずらしいサカナじゃ。 西のコリアの海でしかとれない アオヒゲじゃ。 /
+E That's a rare fish. It's a bluewhisker, found only in the western waters of Coria. /
+  variant2: That's a rare => It's an unusual
+  variant3: That's => This is;  => species of
+M018_029 M018 dialogue
+J その貴族って奴が、 食べたことがなければいいが...... /
+  variant2: その貴族って人が、 食べたことがなければいいけど...... /
+  variant3: その貴族って奴が、 => その貴族って人が、
+E Let's hope that noble hasn't eaten it before. /
+  variant2: I hope the nobleman has never tasted it. /
+  variant3: It would be best if the nobleman has never eaten it before. /
+M018_02A M018 dialogue
+J さむいところでしかとれない パンナの実だ。 あまくておいしいぞ。 /
+  variant2: さむいところでしかとれない パンナの実よ。 あまくておいしいわよ。 /
+  variant3: さむいところでしかとれない パンナの実です。 あまくておいしいですよ。 /
+  variant4: パンナの実だ。 => パンナの実じゃ。
+E Panna fruit grows only in cold places. It's sweet and tasty. /
+  variant2: sweet and tasty. => deliciously sweet.
+  variant3: It's => It has a pleasant,; and tasty. => taste.
+M018_02B M018 dialogue
+J でも、ラムリアースはさむい国だから、 めずらしくもないだろう。 /
+  variant2: めずらしくもないだろう。 => めずらしくもないでしょう。
+E But Ramurias is a cold country. It can't be very unusual there. /
+  variant2: It can't be very unusual => I doubt it's rare
+  variant3: can't => is unlikely to; very unusual => a rarity
+M018_02C M018 dialogue
+J おい、見てられないよ。 とめに入ろうか? /
+  variant2: ねぇ、見てられないわ。 とめに入りましょうか? /
+  variant3: ねぇ、見てられません。 とめに入りましょうか? /
+E Hey, I can't watch this. Shall we step in? /
+  variant2: Hey, => Listen,; watch => stand watching
+  variant3: Hey, => ; can't => cannot stand by and
+M018_02D M018 dialogue
+J やめないか。 相手は年よりじゃないか。 /
+  variant2: やめなさいよ。 相手は年よりじゃないの。 /
+  variant3: やめなさいよ。 相手は年よりじゃないですか。 /
+E Stop it! They're elderly! /
+  variant2: Leave them alone! They're old! /
+  variant3: Stop that. Your victim is an elderly person. /
+M018_02E M018 dialogue
+J 何だと! /
+  variant2: 何ですって! /
+  variant3: 何だって! /
+E What did you say?! /
+  variant2: What?! /
+  variant3: I beg your pardon?! /
+M018_02F M018 dialogue
+J こんなところで さわぎを起こしたくない。 おとなしく金を渡そう。 /
+  variant2: こんなところで さわぎを起こしたくないわ。 おとなしく金を渡しましょう。 /
+  variant3: こんなところで さわぎを起こしたくありません。 おとなしく金を渡しましょう。 /
+E I don't want to cause a scene here. Let's just hand over the money. /
+  variant2: just hand over the money. => pay them quietly.
+  variant3: Let's just => We should; money. => money without a fuss.
+M018_030 M018 dialogue
+J 古代語で文字が彫ってあるぞ。 「ちかいを結ばんとする2人 我を持てば その未来、太陽のごとし」 / 古代王国の、 結婚のお守りじゃないか! /
+  variant2: 古代語で文字が彫ってあるぞ。 => 古代語で文字が彫ってあるわ。; 結婚のお守りじゃないか! => 結婚のお守りじゃないの!
+  variant3: 古代語で文字が彫ってあるぞ。 => 古代語で文字が彫ってあります。; 結婚のお守りじゃないか! => 結婚のお守りじゃないですか!
+E There's an inscription in the ancient language. "Two who would pledge themselves, hold me, and their future shall shine like the sun." / It's a marriage charm from the ancient kingdom! /
+  variant2: a marriage charm from the => an; kingdom! => kingdom wedding charm!
+  variant3: It's => This is; charm => talisman
+M018_031 M018 dialogue
+J これは、いいみやげになるな。 品物に加えたいな。 /
+  variant2: これは、いいみやげになるわね。 品物に加えたいわ。 /
+  variant3: これは、いいみやげになりますね。 品物に加えたいですね。 /
+E This would make a fine gift. Let's add it. /
+  variant2: What a lovely gift! I'd like to include it. /
+  variant3: This would be an excellent gift. We should add it to our selection. /
+M018_032 M018 dialogue
+J おいおい、気をつけろよ。 /
+  variant2: あらあら、気をつけなさいよ。 /
+  variant3: おいおい、気をつけなさいよ。 /
+E Hey, watch where you're going. /
+  variant2: Oh, do be careful. /
+  variant3: Please be more careful. /
+M018_033 M018 dialogue
+J ちょっと待った。 ポケットのものを 見せてもらおうか。 /
+  variant2: ちょっと待って。 ポケットのものを 見せてもらいましょうか。 /
+E Hold on. Let's see what's in your pockets. /
+  variant2: Hold on. Let's see => Wait a moment. Show us
+  variant3: One moment. Please show us the contents of your pockets. /
+M018_034 M018 dialogue
+J おや、おれのサイフ。 一体、いつの間に...... /
+  variant2: おや、おれのサイフ。 => あら、私のサイフ。
+  variant3: おや、おれのサイフ。 => おや、私のサイフ。
+  variant4: おや、おれのサイフ。 => おや、わしのサイフ。
+E Hey, my purse! When did you...? /
+  variant2: Hey, => Oh, that's
+  variant3: Hey, => Why, that is
+M018_035 M018 dialogue
+J あっ、金がへってるぞ! /
+  variant2: あっ、金がへってるわ! /
+  variant3: あっ、金がへってます! /
+E Hey, some money's missing! /
+  variant2: Oh, there's money missing! /
+  variant3: Some of our money is gone! /
+M018_036 M018 dialogue
+J よかった。じゃあ報酬は? /
+E Good. Then what about our payment? /
+M018_037 M018 dialogue
+J それは、残念だったな。 /
+  variant2: それは、残念だったわね。 /
+  variant3: それは、残念でしたね。 /
+E That's a shame. /
+  variant2: How disappointing. /
+  variant3: That is unfortunate. /
+M018_038 M018 dialogue
+J それは、 くやしい思いをさせたな。 /
+  variant2: それは、 くやしい思いをさせたわね。 /
+  variant3: それは、 くやしい思いをさせましたね。 /
+E Sorry we let you down. /
+  variant2: I'm sorry we caused you such disappointment. /
+  variant3: I regret that we caused you such frustration. /
+M018_039 M018 dialogue
+J ナテイラの店ってとこに、 行かなくていいのか? せっかくもらった報酬だ。 使わなくちゃもったいない。 /
+  variant2: ナテイラの店ってとこに、 行かなくていいの? せっかくもらった報酬よ。 使わなくちゃもったいないわ。 /
+  variant3: 行かなくていいのか? せっかくもらった報酬だ。 => 行かなくていいのですか? せっかくもらった報酬です。
+  variant4: せっかくもらった報酬だ。 => せっかくもらった報酬じゃ。
+E Aren't we going to Nateira's shop? We earned that reward. It'd be a waste not to use it. /
+  variant2: Aren't we going to Nateira's shop? It's our hard-earned reward. We shouldn't let it go to waste. /
+  variant3: earned => received; reward. It'd => reward for our efforts. It would; a waste => wasteful
+M018_03A M018 dialogue
+J ああ。 ここの金券をもらったんで 買物に来たんだ。 何かほり出し物はないか? /
+  variant2: ええ。 ここの金券をもらったんで 買物に来たの。 何かほり出し物はない? /
+  variant3: ええ。 ここの金券をもらったんで 買物に来たんです。 何かほり出し物はないですか? /
+  variant4: 買物に来たんだ。 => 買物に来たんじゃ。
+E Yeah. We received vouchers for this shop, so we came to buy something. Any good bargains? /
+  variant2: Yeah. => Yes.
+  variant3: Yeah. => Indeed.
+M018_03B M018 dialogue
+J どんな病気でも治してしまう、 魔法のアイテムだ。 /
+  variant2: 魔法のアイテムだ。 => 魔法のアイテムよ。
+  variant3: 魔法のアイテムだ。 => 魔法のアイテムです。
+  variant4: 魔法のアイテムだ。 => 魔法のアイテムじゃ。
+E It's a magic item that cures any disease. /
+  variant2: It can magically cure any illness. /
+  variant3: This magical item can cure any disease. /
+M018_03C M018 dialogue
+J とても買えないな、 そんな値段じゃ。 /
+  variant2: とても買えないわ、 そんな値段じゃ。 /
+  variant3: とても買えないですね、 そんな値段じゃ。 /
+E We can't afford that price. /
+  variant2: That's far too expensive for us. /
+  variant3: can't => could never;  => it at
+M018_03D M018 dialogue
+J なんだ、これは? /
+  variant2: なに、これは? /
+  variant3: なんです、これは? /
+E What's this? /
+  variant2: What is this thing? /
+  variant3: What might this be? /
+M018_03E M018 dialogue
+J 仕方ないな。 きっと役に立ってくれるさ。 /
+  variant2: 仕方ないわね。 きっと役に立ってくれるわよ。 /
+  variant3: 仕方ないですね。 きっと役に立ってくれますよ。 /
+E Can't be helped. I'm sure it'll come in handy. /
+  variant2: Oh, well. It'll surely be useful. /
+  variant3: It cannot be helped. I am sure it will prove useful. /
+M018_03F M018 dialogue
+J ああ、そうだ。 /
+  variant2: ええ、そうよ。 /
+  variant3: ええ、そうです。 /
+  variant4: ああ、そうじゃ。 /
+E Yeah, that's right. /
+  variant2: Yeah, => Yes,
+  variant3: Yes, that is correct. /
+M018_040 M018 dialogue
+J 何か? /
+E Yes? What is it? /
+M018_041 M018 dialogue
+J いくらなんでも、 見ず知らずの奴に貸すなんて、 できるわけないだろう。 /
+  variant2: いくらなんでも、 見ず知らずの人に貸すなんて、 できるわけないでしょう。 /
+E We can't just lend it to a total stranger. /
+  variant2: We couldn't possibly lend it to someone we don't know. /
+  variant3: Surely you cannot expect us to lend it to a complete stranger. /
+M018_042 M018 dialogue
+J サテュロスの角笛を、 ほしがってる奴がいたんだ。 あれには、ほかにも特別な効力でも あるのか? /
+  variant2: ほしがってる奴がいたんだ。 => ほしがってる奴がいたのよ。; あるのか? => あるの?
+  variant3: ほしがってる奴がいたんだ。 => ほしがってる奴がいたんです。; あるのか? => あるのですか?
+  variant4: ほしがってる奴がいたんだ。 => ほしがってる奴がいたんじゃ。
+E Someone wanted the Satyr's Horn. Does it have some other special power? /
+  variant2: some => any; power? => effects?
+  variant3: have some other => possess any additional; power? => properties?
+M018_043 M018 dialogue
+J おや、さっき置いてあった ユニコーンの角は? /
+  variant2: あら、さっき置いてあった ユニコーンの角は? /
+E Hey, what happened to the unicorn horn that was here? /
+  variant2: Oh, where is the unicorn horn you had here? /
+  variant3: What became of the unicorn horn that was on display? /
+M018_044 M018 dialogue
+J それはすごい。 金持ちがいるもんだなあ。 /
+  variant2: それはすごい。 金持ちがいるもんね。 /
+  variant3: それはすごい。 金持ちがいるもんですね。 /
+E Amazing. Some people really are rich. /
+  variant2: Amazing. There are some very wealthy people around. /
+  variant3: really are rich. => certainly possess considerable wealth.
+M018_045 M018 dialogue
+J 仕方ない、言う通りにしよう。 /
+  variant2: 仕方ないわ、言う通りにしましょう。 /
+  variant3: 仕方ない、言う通りにしましょう。 /
+E No choice. Let's do as they say. /
+  variant2: We can't help it. Let's follow their instructions. /
+  variant3: We have no alternative. We should comply. /
+M018_046 M018 dialogue
+J だから、それだって。 /
+  variant2: だから、それよ。 /
+  variant3: だから、それですよ。 /
+E That's the one I mean! /
+  variant2: Yes, that one! /
+  variant3: Yes, that is precisely the one! /

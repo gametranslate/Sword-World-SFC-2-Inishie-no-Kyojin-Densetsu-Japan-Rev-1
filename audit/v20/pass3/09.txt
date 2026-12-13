@@ -1,0 +1,445 @@
+M016_00A M016 dialogue
+Then maybe we'll rest a little. /
+  variant2: Then perhaps we could rest for a while. /
+  variant3: Then we shall take a short rest, if we may. /
+M016_00B M016 dialogue
+It's been a long time since you last met. I'm sure you two have plenty to talk about. We'll leave you to it. /
+  variant2: leave => give; to it. => some time alone.
+  variant3: We'll leave you to it. => We shall excuse ourselves.
+M016_00C M016 dialogue
+It's all right. It's written all over your face that you don't want to be disturbed. /
+  variant2: It's all right. => That's fine.
+  variant3: It's all right. => Please don't worry.
+M016_00D M016 dialogue
+Ha ha ha! /
+  variant2: Hee hee. /
+  variant3: ha! => ha.
+M016_00E M016 dialogue
+Wow. Amazing... /
+  variant2: Oh, how lovely... /
+  variant3: My, how impressive... /
+M016_00F M016 dialogue
+To be able to paint something so magnificent... /
+M016_010 M016 dialogue
+But they're wonderful paintings. It's a shame some have faded. /
+M016_011 M016 dialogue
+Oh, did I ask something I shouldn't have? /
+M016_012 M016 dialogue
+What is it? /
+  variant2: What? /
+  variant3: it? => the matter?
+M016_013 M016 dialogue
+Let's cast Cure Wounds. /
+  variant2: Let's cast => We should use
+  variant3: Let's => Let us
+M016_014 M016 dialogue
+Why aren't her wounds healing? /
+  variant2: Why won't the wounds heal? /
+  variant3: Why do her wounds fail to heal? /
+M016_015 M016 dialogue
+Her heart seems to be rejecting the healing power. /
+  variant2: Her heart seems to be refusing to accept the healing. /
+  variant3: Her heart seems to be resisting the power of healing. /
+M016_016 M016 dialogue
+I think the problem's in her heart... /
+  variant2: the problem's in => it's something within
+  variant3: think => believe; problem's => cause lies
+M016_017 M016 dialogue
+What? Vivid colors...? /
+M016_018 M016 dialogue
+That's it! Merry Bell is a fairy of color. Take her somewhere full of vivid colors, and she'll recover. /
+  variant2: Take => She'll recover if we take; full of vivid colors, and she'll recover. => filled with bright colors.
+  variant3: Take => Bringing; colors, and she'll recover. => colors should restore her strength.
+M016_019 M016 dialogue
+The paintings in the sitting room should work. Let's carry her there. /
+  variant2: carry => take; there. => to the sitting room.
+  variant3: Let's => We should; there. => to the sitting room.
+M016_01A M016 dialogue
+...No, that can't be. /
+M016_01B M016 dialogue
+So that's why she looked so sad. /
+  variant2: That explains her sorrowful expression. /
+  variant3: So that was why she wore such a sad expression. /
+M016_01C M016 dialogue
+To restore her will to live, we have to surround her with vivid colors... /
+M016_01D M016 dialogue
+Then we'll go and gather those plants. Please get ready to paint. /
+  variant2: we'll => we will
+  variant3: we'll => we shall
+M016_01F M016 dialogue
+Joshua... /
+M016_020 M016 dialogue
+After what you said, that's pretty selfish of you. /
+  variant2: pretty => a very; of you. => thing to say.
+  variant3: that's pretty => that is a remarkably; of you. => demand.
+M016_021 M016 dialogue
+What did you say?! /
+  variant2: What?! /
+  variant3: I beg your pardon?! /
+M016_022 M016 dialogue
+Hmm. Fairies draw their life force from something different than we do. /
+  variant2: Hmm. The source of a fairy's life is different from ours. /
+  variant3: draw => derive; life force => vitality; something => a;  => source
+M016_023 M016 dialogue
+That's it! She's a fairy of color. Elves are forest fairies, and live in a kind of symbiosis with trees. / Could Merry Bell, a fairy of color, have the same relationship with colors? /
+  variant2: That's it! => Of course!
+  variant3: That's => I have
+M016_024 M016 dialogue
+Let's take her to the sitting room. Joshua's magnificent paintings are there! /
+  variant2: Let's take => We should bring
+  variant3: Let's => Let us
+M016_025 M016 dialogue
+Oh! All the paintings in the sitting room have turned gray! /
+  variant2: Oh! The paintings have all turned gray! /
+  variant3: Oh! Every painting in the sitting room has become gray! /
+M016_026 M016 dialogue
+No, that can't be... /
+M016_027 M016 dialogue
+Then, if you painted them again... /
+M016_028 M016 dialogue
+All right! Let's go see! /
+  variant2: Yes! Let's go and look! /
+  variant3: Very well! Let us see! /
+M016_029 M016 dialogue
+Wow... /
+  variant2: My... /
+  variant3: Oh... /
+  variant4: Well, well... /
+M016_02A M016 dialogue
+Amazing! It's sending shivers down my spine. /
+  variant2: Amazing! It gives me goosebumps. /
+  variant3: Amazing! It is enough to make me shiver. /
+M016_02B M016 dialogue
+What brilliant colors! /
+  variant2: How radiant those colors are! /
+  variant3: Such wonderfully radiant colors! /
+M016_02C M016 dialogue
+Joshua, what are you talking about?! /
+  variant2: talking about?! => saying?!
+  variant3: Joshua, what do you mean?! /
+M016_02D M016 dialogue
+Doesn't look like this is the right flower. /
+  variant2: I don't think this is the flower. /
+  variant3: This does not appear to be the correct flower. /
+M016_02E M016 dialogue
+That's Red Vine. /
+  variant2: That's => It's
+  variant3: That's => This is
+M016_02F M016 dialogue
+That's Orange Herb. /
+  variant2: That's => It's
+  variant3: That's => This is
+M016_030 M016 dialogue
+That's Yellow Narcissus. /
+  variant2: That's => It's
+  variant3: That's => This is
+M016_031 M016 dialogue
+That's Green Saffron. /
+  variant2: That's => It's
+  variant3: That's => This is
+M016_032 M016 dialogue
+That's Blue Paulownia Herb. /
+  variant2: That's => It's
+  variant3: That's => This is
+M016_033 M016 dialogue
+That's Cha Za Mallow. /
+  variant2: That's => It's
+  variant3: That's => This is
+M016_034 M016 dialogue
+That's Purple Dayflower. /
+  variant2: That's => It's
+  variant3: That's => This is
+M016_035 M016 dialogue
+There's a mechanism on the door! /
+  variant2: The door has a mechanism! /
+  variant3: There is a device fitted to the door! /
+M016_036 M016 dialogue
+Hold it! That wall looks suspicious. /
+  variant2: Hold it! => Wait!
+  variant3: Hold it! => Please wait!
+M016_037 M016 dialogue
+Hold it! / That section of floor is some kind of switch. /
+  variant2: Hold it! => Wait!
+  variant3: Hold it! => One moment!
+M016_039 M016 dialogue
+It's too soon to leave the village. /
+  variant2: We shouldn't leave the village yet. /
+  variant3: It's => It is; soon => early for us
+M017_000 M017 dialogue
+What in the world happened to this village? /
+  variant2: Whatever happened here? /
+  variant3: What has happened in this village? /
+M017_001 M017 dialogue
+Hey, someone's lying there! /
+  variant2: Look, someone has collapsed! /
+  variant3: Look, someone is lying on the ground! /
+M017_002 M017 dialogue
+Are we leaving that man to die? /
+  variant2: Are we abandoning that man? /
+  variant3: Do you intend to abandon the fallen man? /
+M017_003 M017 dialogue
+Even if we asked for help now, it wouldn't come in time. Don't we have to find somewhere to escape? /
+  variant2: wouldn't come in time. => would be too late.
+  variant3: wouldn't come => could not arrive
+M017_004 M017 dialogue
+What? What do you mean? /
+  variant2: do you => does that
+  variant3: Pardon? Could you explain? /
+M017_005 M017 dialogue
+North? There's a village that way too? /
+  variant2: North? Is there another village that way? /
+  variant3: North? Is there also a village to the north? /
+M017_006 M017 dialogue
+They haven't gone to steal the magic weapons from the cave, have they? /
+  variant2: Surely they haven't gone to the cave to steal its magic weapons? /
+  variant3: I hope they have not gone to seize the cave's magic weapons. /
+M017_007 M017 dialogue
+The cave isn't that way. /
+  variant2: That's not the way to the cave. /
+  variant3: The cave is in the other direction. /
+M017_008 M017 dialogue
+That's right. Who are you? /
+  variant2: Yes. And you are? /
+  variant3: That is correct. Who might you be? /
+M017_009 M017 dialogue
+They're after the magic arms in those ruins after all. /
+  variant2: So they really do intend to steal the magic arms. /
+  variant3: As we suspected, they intend to seize the ruins' magic arms. /
+M017_00A M017 dialogue
+Block the road? That'd be a disaster! /
+  variant2: Block the road? That would be terrible! /
+  variant3: Block the road? We cannot allow that to happen! /
+M017_00B M017 dialogue
+We have to do something before the magic arms are stolen... /
+M017_00C M017 dialogue
+If that many ogres get their hands on magic arms, there'll be no stopping them. / Shouldn't we hurry and warn Hecatoncheires? /
+  variant2: there'll => we won't; no stopping => able to stop
+  variant3: there'll => they will; no stopping them. => impossible to contain.
+M017_00D M017 dialogue
+Watch out! A hard blow could bring this down. /
+  variant2: Watch out! => Be careful!
+  variant3: Watch out! => Take care!
+M017_00E M017 dialogue
+We could use this to get across. /
+  variant2: This should help us cross. /
+  variant3: We should be able to cross using this. /
+M017_00F M017 dialogue
+What's left of a raft. /
+  variant2: It's the remains of a raft. /
+  variant3: These are the remains of a raft. /
+M017_010 M017 dialogue
+This plant looks like a mandrake. Best not to touch it. /
+  variant2: Best not to => We shouldn't; it. => it carelessly.
+  variant3: Best => We would be wise; touch => disturb
+M017_011 M017 dialogue
+A pit trap! We'll be fine if we don't step there. /
+  variant2: A pit trap! Just avoid that part of the floor. /
+  variant3: A pit trap! We will be safe if we avoid that section of floor. /
+M017_012 M017 dialogue
+Whoa! A pit trap! /
+  variant2: Whoa! A => Aah! It's a
+  variant3: Whoa! => Ah!
+M017_013 M017 dialogue
+Ow, ow... /
+M017_014 M017 dialogue
+It's hot! My armor's melting... /
+M017_015 M017 dialogue
+We're not up to anything. We only want to use the cave above as a shelter. /
+  variant2: up to anything. => suspicious people.
+  variant3: We're not up to anything. => We mean no harm.
+M017_016 M017 dialogue
+Well, you see... /
+M017_017 M017 dialogue
+An ancient legacy? /
+M017_018 M017 dialogue
+We won't do that, so will you leave the villagers alone? /
+  variant2: We won't do that, so please don't hurt the villagers. /
+  variant3: We won't do that, so could you refrain from harming the villagers? /
+M017_019 M017 dialogue
+If we set traps in the cave before they arrive, we can thin them out. /
+  variant2: thin them out. => reduce their numbers.
+  variant3: can thin them out. => should be able to reduce their numbers.
+M017_01A M017 dialogue
+We can't let the ogres block the road. Let's do what we can. /
+  variant2: Let's do what we can. => We have to try something.
+  variant3: Let's => We must
+M017_01B M017 dialogue
+That's settled, then. Let's head back to the cave entrance first. /
+  variant2: head back => return; cave => 
+  variant3: That's settled, then. We should first return to the cave entrance. /
+M017_01C M017 dialogue
+First, let's head back to the cave entrance. /
+  variant2: Let's return to the cave entrance first. /
+  variant3: We should first return to the cave entrance. /
+M017_01D M017 dialogue
+Let's go back to the cave entrance for now. /
+  variant2: Let's return to the entrance for the moment. /
+  variant3: For now, we should return to the cave entrance. /
+M017_01E M017 dialogue
+Looks like we can set a trap here. /
+  variant2: We should be able to set a trap here. /
+  variant3: This seems a suitable place for a trap. /
+M017_01F M017 dialogue
+They're almost here. Let's fall back, setting traps as we go. /
+  variant2: They're almost here. We'll set traps as we retreat. /
+  variant3: They're almost here. We should retreat while laying traps behind us. /
+M017_020 M017 dialogue
+We could rig this to collapse under their weight. But once it's set, we won't be able to cross either. /
+  variant2: won't be able => can't use it; either. => anymore.
+  variant3: we won't be able to cross either. => it will also prevent us from crossing.
+M017_021 M017 dialogue
+Don't cross! You'll fall! /
+  variant2: cross! => go across!
+  variant3: Do not attempt to cross! You will fall! /
+M017_022 M017 dialogue
+We did it! Let's set a trap at the next spot. /
+  variant2:  => move on and; a trap at => ; spot. => trap.
+  variant3: We did it! We should proceed to the next trap site. /
+M017_023 M017 dialogue
+We can't take on an army that size. Let's fall back, setting traps as we go. /
+  variant2: Let's fall back, setting => We'll set; go. => retreat.
+  variant3: Let's fall back, setting => We should retreat while laying; as we go. => behind us.
+M017_024 M017 dialogue
+Set it quickly, or they'll be here! /
+  variant2: Hurry and set it before they arrive! /
+  variant3: We must set the trap before they reach us! /
+M017_025 M017 dialogue
+Blast! Let's retreat farther inside! /
+  variant2: Blast! Let's fall back deeper into the cave! /
+  variant3: Let's => We must; inside! => into the cave!
+M017_026 M017 dialogue
+This passage looks unstable. A hard blow should bring it down. / We can bury the ogres as they pass underneath. /
+  variant2: A hard blow should bring => We could collapse; down. => with a strong impact.
+  variant3: hard blow => sufficiently strong impact; bring it down. => collapse it.
+M017_027 M017 dialogue
+Now! Everyone, bring the passage down! /
+  variant2: Now! Everyone, collapse the passage! /
+  variant3: Now! We must all collapse the passage together! /
+M017_028 M017 dialogue
+We can wait here and drop rocks on the ogres. /
+  variant2: If we ambush them here, we can crush them with rocks. /
+  variant3: By waiting here and dropping rocks, we could crush the ogres below. /
+M017_029 M017 dialogue
+Now! Everyone, push this rock down! /
+  variant2: Now! Let's all drop this rock! /
+  variant3:  => we must; down! => over!
+M017_02A M017 dialogue
+We could wait on the far bank and send the ogres over the falls. /
+  variant2: If we ambush them from the far bank, we can send them over the falls. /
+  variant3: We should be able to send the ogres over the waterfall from the far bank. /
+M017_02B M017 dialogue
+We'll use that broken raft. /
+  variant2: We'll => We can
+  variant3: We should use the remains of that raft. /
+M017_02C M017 dialogue
+When they arrive, we'll float this wrecked raft downstream. /
+  variant2: When they arrive, we'll send the raft's remains down from upstream. /
+  variant3: When they arrive, we should release the broken raft into the river upstream. /
+M017_02D M017 dialogue
+Now! Throw it in! /
+  variant2: Throw => Toss
+  variant3: Now! Cast it into the river! /
+M017_02E M017 dialogue
+Unless we limit their route, setting traps will be a pain. / Let's block either the southeast or the southwest teleporter. / There should be a statue we can use to block it. /
+  variant2: setting traps will => it'll; a pain. => difficult to lay traps.
+  variant3: setting traps => it; a pain. => difficult to position the traps.
+M017_02F M017 dialogue
+They're nearly here. We haven't got time to go back. /
+  variant2: We haven't got => There's no; go => turn
+  variant3: haven't got => cannot spare the; go back. => return.
+M017_030 M017 dialogue
+Shall we block this teleporter? /
+  variant2: Should we block this one? /
+  variant3: Shall => Do;  => want to
+M017_031 M017 dialogue
+All right, let's retreat through the other teleporter. /
+  variant2: All right, let's retreat => Fine. Let's fall back
+  variant3: All right, let's => Very well. We should
+M017_032 M017 dialogue
+We can probably set a trap in this room too. /
+  variant2: This room looks suitable for a trap too. /
+  variant3: We should be able to lay a trap in this room as well. /
+M017_033 M017 dialogue
+This could be useful. I'll pull up this mandrake, so cover your ears! /
+  variant2:  => everyone,
+  variant3:  => please
+M017_034 M017 dialogue
+Heave! /
+M017_035 M017 dialogue
+We did it! Let's go to the next room. /
+  variant2: Let's go => Now, let's move
+  variant3: Let's go => Let us proceed
+M017_036 M017 dialogue
+Let's bring the Skeleton Warrior statue here. /
+  variant2: Let's bring => We should carry
+  variant3: Let's bring => Let us move; here. => to this spot.
+M017_037 M017 dialogue
+All right, drop the statue! /
+  variant2: All right, => Right, let's
+  variant3: Very well. Release the statue! /
+M017_038 M017 dialogue
+Stand a mirror north of the pit. /
+  variant2: Stand => Let's put;  => on the;  => side
+  variant3: Stand => We should place; pit. => pitfall.
+M017_039 M017 dialogue
+Even ogres won't fall into a hole they can see. /
+  variant2: Even an ogre would notice a hole in plain sight. /
+  variant3: Even ogres would avoid a clearly visible pit. /
+M017_03A M017 dialogue
+Let's go to the next room, then. /
+  variant2: Then let's move to the next room. /
+  variant3: Let us proceed to the next room. /
+M017_03B M017 dialogue
+That's it! We'll darken the room with magic. /
+  variant2: That's it! Let's use magic to darken the room. /
+  variant3: That's it! We should use magic to conceal the room in darkness. /
+M017_03C M017 dialogue
+Want me to call a spirit of darkness? /
+  variant2: Want me to call => Shall I summon
+  variant3: Want => Would you like; call => summon
+M017_03D M017 dialogue
+Want me to use my mana to darken the room? /
+  variant2: Shall I shroud the room in darkness with my mana? /
+  variant3: Should I use my mana to envelop the room in darkness? /
+M017_03E M017 dialogue
+Are you sure we don't need a trap here? /
+  variant2: We really aren't setting a trap in this room? /
+  variant3: Are you certain we need no trap in this room? /
+M017_03F M017 dialogue
+Hey! Over here! /
+  variant2: Hey! => This way!
+  variant3: Over here! This way! /
+M017_040 M017 dialogue
+Pull that light from the floor above the stairs. /
+  variant2: We should pull on that light from upstairs. /
+  variant3: Pull that => We must pull the; above => at the top of
+M017_041 M017 dialogue
+Put the stone statue there... /
+M017_042 M017 dialogue
+Now! Let go! /
+  variant2: Now! Release it! /
+  variant3: Let => Please let
+M017_043 M017 dialogue
+What about you? Why attack human villages and block the road?! /
+  variant2: Why are you attacking villages and cutting off the road?! /
+  variant3: about you? Why attack => is your purpose in attacking; block => blocking
+M017_044 M017 dialogue
+That doesn't give you the right to make innocent people suffer! /
+M017_045 M017 dialogue
+That was Wraith Form. /
+  variant2: That's the Wraith Form spell. /
+  variant3: That appears to be the Wraith Form spell. /
+M017_046 M017 dialogue
+Anyway, I'm glad you're safe. It seems they didn't steal the magic arms, either. /
+  variant2: Anyway, I'm glad => In any case, it's a relief
+  variant3: Anyway, I'm => At any rate, I am; you're safe. => you are unharmed.
+M017_047 M017 dialogue
+Are we abandoning the village? /
+  variant2: Are we leaving the village to its fate? /
+  variant3: Do you intend to abandon the village? /
+M017_048 M017 dialogue
+Ugga ugga! /
+M017_049 M017 dialogue
+Let's hurry to the next village! /
+  variant2: Let's get to the neighboring village quickly! /
+  variant3: Let's => We must; next => neighboring

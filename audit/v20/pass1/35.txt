@@ -1,0 +1,435 @@
+M08C_009 M08C dialogue
+J やだん、もう。 ここのモンスター、強いじゃないの。 /
+E Oh, come on! The monsters here are strong! /
+M08C_00A M08C dialogue
+J くすん。あたし、帰る。 /
+E Sniff... I'm going home. /
+M08C_00B M08C dialogue
+J きゃあああ〜! /
+E Aaaah! /
+M08C_00C M08C dialogue
+J もう〜 ザボなんて大きらい! /
+E Ooh! I hate you, Zabo! /
+M08C_011 M08C dialogue
+J やだぁ、 あたしは装備を変えたくないの。 /
+E No! I don't want to change my equipment. /
+M08C_012 M08C dialogue
+J そうね。 あたしたちも、がんばるわ。 /
+E Right. We'll do our best too. /
+M08D_000 M08D dialogue
+J 体力しか自信はないけど、 そのぶん戦士として役に立つと思うよ。 / ケッチャが行くならぼくも行くし、 ケッチャが行かないなら ぼくも置いてってほしいけど。 /
+E My strength is all I'm confident in, but that should make me useful as a fighter. / I'll go if Ketcha goes. If she doesn't, I'd rather stay behind too. /
+M08D_001 M08D dialogue
+J 役に立てれば いいんだけど...... /
+E I hope I can be useful... /
+M08D_002 M08D dialogue
+J しかたない。 ぼくは残っていよう。 /
+E Can't be helped. I'll stay behind. /
+M08D_003 M08D dialogue
+J だれか残っていないと まずいよ。 /
+E Someone has to stay here. /
+M08D_004 M08D dialogue
+J やあ、どうも。 けいきはどうだい? /
+E Hi there. How's life treating you? /
+M08D_005 M08D dialogue
+J ディーボ、ひどいじゃないか。 ケッチャだって、 これでも一生けんめい やってるんだから。 /
+E That's mean, Deebo. Ketcha's doing her best too, you know. /
+M08D_006 M08D dialogue
+J おいおい、無理だよ。 どう見たってこの人たちのほうが、 ウデがたちそうじゃないか。 /
+E Come on, that's impossible. These people look far more skilled than us. /
+M08D_007 M08D dialogue
+J そこのあんた、騎士だろう? 時間があったら、 ぜひともケイコをつけてもらいたい ところだなあ。 /
+E You there, you're a knight, aren't you? If you have time, I'd love a training bout. /
+M08D_008 M08D dialogue
+J それは大変だ! 助けにいかなければ。 /
+E That's terrible! We have to help them! /
+M08D_009 M08D dialogue
+J こんなもの、 すぐに動かしてやるさ。 ほらユズ、手を貸してくれ。 /
+E We'll move this in no time. Come on, Yuzu, give me a hand. /
+M08D_00A M08D dialogue
+J おまえが一番、力があるだろう。 さっさとしろよ。 /
+E You're the strongest of us. Hurry up. /
+M08D_00B M08D dialogue
+J うんうん、さすがだな。 /
+E Yes, just as I expected. /
+M08D_00C M08D dialogue
+J へ〜え、ますますすごい。 ほんのちょっとおしただけで、 あれか。 /
+E Wow, even more impressive. All that from just a little push? /
+M08D_00D M08D dialogue
+J だいじょうぶだって、 ぼくがついてる。 /
+E It's all right. I'm here with you. /
+M08D_00E M08D dialogue
+J ほら、ケッチャ。 せなかにクモが! /
+E Look, Ketcha! A spider on your back! /
+M08D_00F M08D dialogue
+J ははは、 その元気があればだいじょうぶ。 さあ、行くよ。 /
+E Hahaha! With that much energy, you'll be fine. Come on, let's go. /
+M08D_010 M08D dialogue
+J ぼくの装備は、このままでいいよ。 /
+E My equipment is fine as it is. /
+M08D_012 M08D dialogue
+J [c19:00]、手を貸すぜ。 /
+E [c19:00], I'll lend a hand. /
+M08D_015 M08D dialogue
+J こっちこそ。 いい経験になったよ。 /
+E Likewise. It was a good experience. /
+M08E_000 M08E dialogue
+J わしなら戦えるし、 ケガの手当てもできるぞ。 頼りになると思うがな。 /
+E I can fight and tend wounds. I should be a reliable companion. /
+M08E_001 M08E dialogue
+J よ〜し、 わしの力をおもうぞんぶん 見せつけてやるわい。 /
+E Right! I'll show you what I can really do! /
+M08E_002 M08E dialogue
+J なんと。 わしを置いて行くのか? /
+E What? You're leaving me behind? /
+M08E_003 M08E dialogue
+J 2人は残っていないと まずいぞ。 /
+E Two of us need to stay here. /
+M08E_004 M08E dialogue
+J ここの酒はなかなかいけるよ。 あんたたちもイッパイどうだい? /
+E The drink here is quite good. Care for a cup yourselves? /
+M08E_005 M08E dialogue
+J ならば、 もっと効果的な魔法の使い方を 覚えてほしいもんじゃのう。 /
+E Then I'd like you to learn to use your magic more effectively. /
+M08E_006 M08E dialogue
+J またゆっくり、 いっしょに酒でものもうぞ。 /
+E Let's sit down for another drink together sometime. /
+M08E_007 M08E dialogue
+J ではこうしよう。あんたが、 連れていきたい者を選んでくれ。 残った2人が、 ここで待機することにしよう。 /
+E Then let's do this. You choose who you want to take. The other two will wait here. /
+M08E_008 M08E dialogue
+J ふん、こんなもの、 すぐに動かしてやる。 ほらユズ、手を貸さんか。 /
+E Hmph, I'll move this in no time. Yuzu, give me a hand. /
+M08E_009 M08E dialogue
+J おまえさんが一番、 力があるじゃろう。 つべこべ言わんと、さっさとせんか。 /
+E You're the strongest here, aren't you? Stop arguing and get on with it. /
+M08E_00A M08E dialogue
+J うんうん、さすがじゃのう。 /
+E Yes, just as I'd expect. /
+M08E_00B M08E dialogue
+J ほほう、ますますすごい。 ほんのちょっとおしただけで、 あれか。 /
+E Well now, even more impressive. And that was just a little push? /
+M08E_00C M08E dialogue
+J わしは、 この装備が気に入ってるんじゃ。 /
+E I happen to like this equipment. /
+M08E_00E M08E dialogue
+J 何じゃ? /
+E What is it? /
+M08E_00F M08E dialogue
+J ふんっ! 大切なのは、気の持ちようじゃ。 おのれの心がきたえてあれば、 何も心配することなんか、ないわい。 /
+E Hmph! What matters is your state of mind. Train your spirit, and you've nothing to fear. /
+M08E_013 M08E dialogue
+J ああ。 ひとつ、宝探しに行こうかってね。 /
+E Yes. We thought we'd try a little treasure hunting. /
+M08F_000 M08F dialogue
+J 私、本職は吟遊詩人だけど、 戦うこともできます。 力になりたいんですが...... /
+E I'm a bard by trade, but I can fight too. I'd like to help... /
+M08F_001 M08F dialogue
+J 私、力がないから...... だいじょうぶかしら。 /
+E I'm not very strong... Will I be all right? /
+M08F_002 M08F dialogue
+J そうね。 足出まといになるわね。 /
+E You're right. I'd only slow you down. /
+M08F_003 M08F dialogue
+J パーティの人数が 多すぎません? /
+E Isn't your party too large? /
+M08F_004 M08F dialogue
+J こんにちは。 よかったら1曲、 聞いてもらえません? /
+E Hello. Would you like to hear a song? /
+M08F_005 M08F dialogue
+J まあまあ、おさえて。 私は吟遊詩人のユズっていいます。 /
+E Now, now, calm down. I'm Yuzu, a bard. /
+M08F_006 M08F dialogue
+J ......... /
+E ... /
+M08F_007 M08F dialogue
+J そうみたいね。 私たちなんて、 ぎゃくに足手まといになりそう。 /
+E It looks that way. We'd probably just get in your way. /
+M08F_008 M08F dialogue
+J アンデッドが出るようになったのは、 ごく最近になってからだそうです。 どうしてかしら? /
+E They say the undead only started appearing very recently. I wonder why? /
+M08F_009 M08F dialogue
+J そうよ。 こまった時はおたがいさま。 私たちで役に立つかわからないけど、 いっしょに行ってみましょう? /
+E That's right. We should help each other in times of need. I don't know how useful we'll be, but shall we go together? /
+M08F_00A M08F dialogue
+J 私が? /
+E Me? /
+M08F_00B M08F dialogue
+J ちがうって! 私、そんなに力、いれてないわ。 /
+E No! I hardly used any strength at all! /
+M08F_010 M08F dialogue
+J 私の装備は、このままでいいです。 /
+E My equipment is fine as it is. /
+M0C8_000 M0C8 dialogue
+J あるとも。 おまえさんたちに うってつけの仕事がな。 / このオランの街から 東に少し行ったところに、 新しい地下遺跡が見つかったんだ。 / 古代王国時代のものだろうが、 まだ誰も調べに行っていないはずだ。 行ってみたらどうだい? /
+E I do. A job that's just right for you. / New underground ruins were found a short way east of Oran. / They're probably from the ancient kingdom, and I don't think anyone has explored them yet. Why not take a look? /
+M0C8_001 M0C8 dialogue
+J そうか。 がんばるんだぞ。 /
+E Good. Give it your best. /
+M0C8_002 M0C8 dialogue
+J どうだい。 仕事ははかどってるかい? /
+E Well? How's the job going? /
+M0C8_003 M0C8 dialogue
+J そうかい。 気が変わったらまた来てくれよ。 /
+E I see. Come back if you change your mind. /
+M0C8_004 M0C8 dialogue
+J だめだね。 仲間をふやしてから来てくれ。 /
+E No. Come back after you've found more companions. /
+M0C9_000 M0C9 dialogue
+J つい最近、 古代王国の遺跡が 見つかったんだってな。 /
+E I hear they recently discovered ruins of the ancient kingdom. /
+M0C9_001 M0C9 dialogue
+J 2人組に先をこされないように、 気をつけるこったな。 /
+E Be careful those two don't beat you to it. /
+M0C9_002 M0C9 dialogue
+J ああ。 それがどうかしたか? /
+E Yeah. What about it? /
+M0C9_003 M0C9 dialogue
+J ああ、いいとも。 1人はとても小がらな男で、 魔術師の杖を持っていた。 / もう1人は、額に傷のある 目つきの悪い男だったよ。 / それから、 何に使うつもりか知らないが 2人とも大きなシャベルを 持っていたなあ。 /
+E Sure. One was a very small man carrying a sorcerer's staff. / The other had a scar on his forehead and a nasty look in his eyes. / Also, both were carrying big shovels. No idea what they wanted them for. /
+M0C9_004 M0C9 dialogue
+J あんた、武器を装備するのを わすれてないかい? /
+E You haven't forgotten to equip a weapon, have you? /
+M0C9_005 M0C9 dialogue
+J あんたたち、闘技場には行ったか? 金もうけにはもってこいだぜ。 /
+E Have you been to the arena? It's a great place to make money. /
+M0C9_006 M0C9 dialogue
+J おれも冒険者なんだが、 まだモンスターと 戦ったことがないんだ。 こわくてね。 /
+E I'm an adventurer too, but I've never actually fought a monster. I'm too scared. /
+M0C9_007 M0C9 dialogue
+J このドレックノールは、 盗賊都市っていわれているんだ。 気をつけたほうがいいぜ。 /
+E Drecknoor is known as the City of Thieves. You'd better watch out. /
+M0C9_008 M0C9 dialogue
+J おれも、金がなくなったら 行ってみようと思って、 この前、下見に行ったんだが...... / 2人組の男が、 遺跡のまわりをうろついてたぜ。 /
+E I thought I'd go there when my money ran low, so I scouted the place the other day... / Two men were hanging around the ruins. /
+M0CA_000 M0CA dialogue
+J バカなことを言うな。 貴族を殺したりすれば 盗賊ギルドがつぶされちまう。 / そいつはきっと、 よその国から来た暗殺者のしわざだぜ。 /
+E Don't be ridiculous. Killing a noble would get the Thieves' Guild crushed. / It must have been assassins from another country. /
+M0CA_001 M0CA dialogue
+J ............ ま、金しだいだな。 100ガメルほどもらおうか。 /
+E ...Well, that depends on the money. Let's say 100 Gamel. /
+M0CA_002 M0CA dialogue
+J ケッ、好きにしな。 /
+E Tch. Suit yourself. /
+M0CA_003 M0CA dialogue
+J よしよし、そうこなくちゃな。 そいつらがオランから 逃げようとするなら、 たぶん陸路は使わんだろうな。 /
+E Good, that's more like it. If they're trying to flee Oran, they probably won't go by land. /
+M0CA_004 M0CA dialogue
+J さあ、そいつはどうかな。 ほとぼりがさめるまで、 どこかにひそんでるかもしれん。 おれだったらスラムに身をかくすな。 /
+E Who knows? They may be hiding until things cool down. I'd hide in the slums myself. /
+M0CA_005 M0CA dialogue
+J ............ もう200だな。 /
+E ...Another 200. /
+M0CA_006 M0CA dialogue
+J 最後まで聞いたほうがいいと思うぜ。 /
+E I think you'd better hear the rest. /
+M0CA_007 M0CA dialogue
+J よしよし。 あの辺に詳しいのは、 ワンウェイ・チケットという うちのメンバーだな。 / そいつは、犯罪者を 街の外に逃がすという仕事も やっている。 / もしかしたら、 ノルン卿を殺したという奴らも あいつと接触しているかもしれん。 / スラムの酒場にいるはずだから、 会いに行ったらどうだ? /
+E Good. One of our members, One-Way Ticket, knows that area well. / He also makes a living smuggling criminals out of the city. / Maybe the men who killed Lord Norn have contacted him. / He should be at the tavern in the slums. Why not pay him a visit? /
+M0CA_008 M0CA dialogue
+J 教えられるのは、ここまでだぜ。 /
+E That's all I can tell you. /
+M0CB_000 M0CB dialogue
+J そうだが...... 誰だよ、おまえら? /
+E That's me... Who are you? /
+M0CB_001 M0CB dialogue
+J なるほどね。 確かに、その2人組と 会ったことはあるが...... /
+E I see. Yes, I've met those two, but... /
+M0CB_002 M0CB dialogue
+J おいおい。 あいつらは、 おれに仕事を頼んできたんだ。 / オランから逃げ出したいってな。 お客さんを売るわけにはいかねえよ。 /
+E Hold on. They hired me for a job. / They want to get out of Oran. I can't sell out my customers. /
+M0CB_003 M0CB dialogue
+J ダメなものはダメさ。 帰りな。 /
+E No means no. Get lost. /
+M0CB_004 M0CB dialogue
+J ......わ、わかったよ。 荒っぽいことはよそうじゃねえか。 あいつらは、ここから東にある 小さな廃屋にかくれて住んでるよ。 /
+E ...A-all right. No need to get rough. They're hiding in a small abandoned house east of here. /
+M0CB_005 M0CB dialogue
+J ......あ〜あ。 これで、おれの信用もガタ落ちだぜ。 /
+E ...Great. There goes my reputation. /
+M0CB_006 M0CB dialogue
+J ......わ、わかったよ。 あいつらは、 ここから東にある 小さな廃屋にかくれて住んでるよ。 /
+E ...A-all right. They're hiding in a small abandoned house east of here. /
+M0CC_000 M0CC dialogue
+J くそっ。 あの盗賊め、ばらしやがったな! / こうなったら仕方がない。 死にやがれ! /
+E Damn it! That thief sold us out! / Then there's only one thing to do. Die! /
+M0CC_001 M0CC dialogue
+J う、ううっ...... /
+E U-urgh... /
+M0CC_002 M0CC dialogue
+J くそっ。 こんなところで見つかるとは...... / こうなったら仕方がない。 死にやがれ! /
+E Damn it! I never thought you'd find us here... / Then there's only one thing to do. Die! /
+M0CD_000 M0CD dialogue
+J どうした。 ものものしいかっこうで? /
+E What's going on? Why all the heavy gear? /
+M0CD_001 M0CD dialogue
+J ふーん。 そう言えば、そいつらによくにた 2人組を見たぜ。 /
+E Hmm. Come to think of it, I saw two men matching that description. /
+M0CD_002 M0CD dialogue
+J この港で、 船を探してるみたいだった。 そのうち、また来るんじゃないか? /
+E They seemed to be looking for a ship here in the harbor. Maybe they'll come back. /
+M0CE_000 M0CE dialogue
+J おれはエレミアから来たんだ。 最近は、自由人たちの街道に 山賊が出るようになったんで、 旅人の数も少なくなっちまったなあ。 /
+E I'm from Elemia. Bandits have been appearing on the Freeman's Road lately, so there aren't as many travelers. /
+M0CE_001 M0CE dialogue
+J このオランの街は アレクラスト大陸で最大の街さ。 /
+E Oran is the largest city on the continent of Alecrast. /
+M0CE_002 M0CE dialogue
+J 闘技場の賭けに負けて、 スッカラカンになっちまったよぉ。 /
+E I lost my bet at the arena. Now I'm completely broke! /
+M0CE_003 M0CE dialogue
+J 盗賊ギルドには、 シーフ技能を持った者がいないと 入れてもらえないぞ。 / 冒険するならシーフ技能は 必要だと思うがな。 /
+E The Thieves' Guild won't let you in unless someone has the Thief skill. / I reckon that skill is essential for adventuring. /
+M0CE_004 M0CE dialogue
+J この街の公衆浴場は有名なんで 行きたいんだが、 どこにあるんだろうね? /
+E I want to visit this town's famous public baths. Where could they be? /
+M0CE_005 M0CE dialogue
+J ザインに行きたいんだけど、 疫病さわぎで入国できないらしいね。 あんた方、よくここまで来れたな。 /
+E I want to go to Zain, but apparently they're refusing entry because of the plague. You did well to get this far. /
+M0CE_006 M0CE dialogue
+J ドレックノールの盗賊ギルドには、 さからわないほうが身のためだよ。 /
+E For your own good, don't cross Drecknoor's Thieves' Guild. /
+M0CE_007 M0CE dialogue
+J ずいぶん危険な旅のようだね。 顔に書いてあるよ。 /
+E Looks like you've had a dangerous journey. It's written on your faces. /
+M0CF_000 M0CF dialogue
+J 来たか。 /
+E You have come. /
+M0CF_001 M0CF dialogue
+J そなたか? 前の事件で アーヴェルに協力してくれた 冒険者というのは。 /
+E Are you the adventurer who aided Arvel in the recent affair? /
+M0CF_002 M0CF dialogue
+J ふむ...... ところで、アーヴェルよ。 今日、おまえを呼んだ 理由はわかっていような。 /
+E Hmm... Now, Arvel. You know why I have summoned you today. /
+M0CF_003 M0CF dialogue
+J アーヴェルよ。 おまえの、 騎士の資格をはくだつする。 /
+E Arvel. I hereby strip you of your knighthood. /
+M0CF_004 M0CF dialogue
+J [c19:00]よ。 ノルン卿を殺したのは、 オランの北西にある国、 / ロドーリルのはなった 暗殺者のしわざだったのだ。 /
+E [c19:00]. Lord Norn was murdered by assassins sent from Rodoril... / the country northwest of Oran. /
+M0CF_005 M0CF dialogue
+J となれば、もちろん ロドーリルの罪は問わねばならん。 だが、今はその時ではないのだ。 / 今、ロドーリルに対して 戦いをしかければ、 我がオランは負けてしまうだろう。 / よって、 まだ真相をかくしておくべきだと 余は考えたのだ。 / ところが、おまえたちは 余のもくろみをぶちこわしにした。 いぞんあるか、アーヴェル? /
+E Naturally, Rodoril must answer for its crime. But now is not the time. / If we went to war against Rodoril now, Oran would likely be defeated. / Therefore, I decided that the truth should remain hidden for the time being. / Yet you have ruined my plans. Have you any objection, Arvel? /
+M0CF_007 M0CF dialogue
+J よって、アーヴェルよ。 おまえの騎士の資格をはくだつする。 / だが......おまえのとった行動は、 ある意味で 騎士としてふさわしいもの だったのかもしれぬ。 /
+E Thus, Arvel, I strip you of your knighthood. / However... in a sense, your actions may have been worthy of a knight. /
+M0CF_008 M0CF dialogue
+J そこで、 おまえに機会をあたえよう。 / この大陸の西の果て、 パルマーの村まで行って、 村の秘宝を借りてくるのだ。 どうだ、使命を受けるか? /
+E Therefore, I shall grant you an opportunity. / Travel to Palmar's village at the western edge of this continent and borrow its secret treasure. Will you accept this mission? /
+M0CF_009 M0CF dialogue
+J よし。 [c19:00]よ。 /
+E Good. Now, [c19:00]. /
+M0CF_00A M0CF dialogue
+J そなたも、 アーヴェルに協力してくれぬか? /
+E Will you also lend Arvel your aid? /
+M0CF_00B M0CF dialogue
+J そうだ。パルマーの村までは、 半年近くもかかる道のりだろう。 だが、そなたがいれば アーヴェルも使命を果たせるはずだ。 /
+E Yes. The journey to Palmar's village will take nearly half a year. With your help, Arvel should be able to fulfill his mission. /
+M0CF_00C M0CF dialogue
+J 余からも礼を言うぞ。 無事にもどったあかつきには、 そなたにも十分にむくいよう。 / そして、アーヴェルの名誉も 回復させようぞ。 /
+E You have my thanks. Upon your safe return, you too shall be well rewarded. / And Arvel's honor shall be restored. /
+M0CF_00D M0CF dialogue
+J うむ...... /
+E Hmm... /
+M0CF_00E M0CF dialogue
+J パルマーの秘宝は 借り受けてきたのか? /
+E Have you borrowed Palmar's secret treasure? /
+M0CF_00F M0CF dialogue
+J おお。 よくやったな、アーヴェル。 約束どおり、 そなたの騎士の資格は回復させようぞ。 /
+E Excellent. Well done, Arvel. As promised, I shall restore your knighthood. /
+M0CF_010 M0CF dialogue
+J アーヴェルに協力してやった そなたたちにも、 十分な報酬は取らそう。 まことに、ごくろうであった。 /
+E You who aided Arvel shall also receive ample rewards. You have served us well. /
+M0D0_000 M0D0 dialogue
+J う......うう......やられた...... 山賊が、荷物と女たちを...... /
+E Ugh... They got us... Bandits took the cargo and the women... /
+M0D0_001 M0D0 dialogue
+J おれは、だいじょうぶだ...... それよりも、荷物と女たちを 取りもどしてくれ......頼む。 /
+E I'll be all right... Please, recover the cargo and rescue the women... I'm begging you. /
+M0D0_002 M0D0 dialogue
+J ありがとう...... おれはここで待っている。 頼んだぞ...... /
+E Thank you... I'll wait here. I'm counting on you... /
+M0D0_003 M0D0 dialogue
+J そんな...... 何て、はくじょうな奴らだ...... /
+E No... How can you be so heartless...? /
+M0D0_004 M0D0 dialogue
+J そうか。ありがたい...... /
+E I see. Thank you... /
+M0D0_005 M0D0 dialogue
+J おお、ありがとう。 あなたたちのごおんは わすれません。 /
+E Oh, thank you! I'll never forget your kindness. /
+M0D0_006 M0D0 dialogue
+J ......ん? /
+E ...Hmm? /
+M0D0_007 M0D0 dialogue
+J おかしいな? たりないぞ。 /
+E That's odd. Something's missing. /
+M0D0_008 M0D0 dialogue
+J ロマールで買った、 サイクロプスの彫像です。 めずらしい物なので、オランでは 高く売れるはずなんだが...... / お願いです。 あれも取りもどしてください。 お礼に、 魔法の指輪をさしあげますから...... /
+E A cyclops statue I bought in Romarl. It's a rare piece, so it should fetch a high price in Oran... / Please recover that too. I'll give you a magic ring as a reward... /
+M0D0_009 M0D0 dialogue
+J よろしく、お願いします。 /
+E Please, I'm counting on you. /
+M0D0_00A M0D0 dialogue
+J それは、確かに 私がロマールで買ったものです。 オランに持っていけば 高い値段で売れると思って / 運んでいたんだが...... 他の荷物はありませんでしたか? それにセレナとマリータという 2人の娘は...... /
+E Yes, that's what I bought in Romarl. I was carrying it to Oran, hoping to sell it for a high price... / Did you find the rest of the cargo? And the two girls, Serena and Marita...? /
+M0D0_00B M0D0 dialogue
+J お願いです。 荷物を、そしてあの娘たちを 取りもどしてください。 / お礼に、 魔法の指輪をさしあげますから...... /
+E Please recover the cargo and rescue those girls. / I'll give you a magic ring as a reward... /
+M0D0_00C M0D0 dialogue
+J これはほんの気持ちです。 お受け取りください。 どうせ、一度は盗まれた ものですから...... /
+E This is a small token of my thanks. Please accept it. It was stolen from me once already, after all... /
+M0D2_000 M0D2 dialogue
+J 何だ、てめえらは! 生きて帰れると思うなよ! /
+E Who the hell are you!? Don't think you'll leave here alive! /
+M0D3_000 M0D3 dialogue
+J 助けにきてくれたんですか! /
+E You came to rescue us! /
+M0D3_001 M0D3 dialogue
+J ありがとうございます! /
+E Thank you! /
+M0D4_000 M0D4 dialogue
+J こわかった...... /
+E I was so scared... /
+M0D6_000 M0D6 dialogue
+J ああ。最近続いた雨のせいで、 シリール川の水がふえちまってよ。 橋が流れちまったんだ。 / まったく奇妙な話だが、この地方で、 こんなに雨がふり続けるなんて、 この100年なかったことなんだぜ。 /
+E Yeah. The recent rains made the Siril River rise and washed the bridge away. / It's strange. We haven't had rain last this long in this region for 100 years. /
+M0D6_001 M0D6 dialogue
+J これで橋をかけなおすことができる。 ありがとうよ。 /
+E Now we can rebuild the bridge. Thank you. /
+M0D7_000 M0D7 dialogue
+J この橋は、 自由人たちの街道を造った時に、 パルマーたちがきずいたんだ。 / りっぱな橋だったのにな。 2度とあんな橋はかけられないだろう。 /
+E Palmar and his companions built this bridge when they made the Freeman's Road. / It was a splendid bridge. I doubt we could ever build another like it. /
+M0D7_001 M0D7 dialogue
+J へぇぇ。 川の精霊と話をつけてきたのか。 さすが冒険者だなぁ、すげぇぜ。 /
+E Wow. You came to an agreement with the river spirit? You adventurers are amazing. /
+M0D8_000 M0D8 dialogue
+J こまった、こまった。 商売、あがったりだ。 /
+E Oh dear, oh dear. My business is ruined. /
+M0D8_001 M0D8 dialogue
+J これで、また商売を始められますよ。 みなさん、 どうもありがとうございました。 /
+E Now I can get back to business. Thank you all so much. /
+M0D9_000 M0D9 dialogue
+J こまった、こまった。 橋が流されてしまった。 /
+E What a disaster. The bridge has washed away. /
+M0D9_001 M0D9 dialogue
+J 助かった。 はんらんがおさまったぞ。 /
+E We're saved! The flooding has stopped. /
+M0DA_000 M0DA dialogue
+J ここは、船着場なんですが...... 川がはんらんして、 船が出せないんだそうです。 /
+E This is the landing, but... they can't launch any boats while the river is flooding. /
+M0DA_001 M0DA dialogue
+J これで、また旅が続けられます。 /
+E Now I can continue my journey. /
+M0DB_000 M0DB dialogue
+J 私が、この村の村長だ。 君たちは、もしかすると冒険者かね? /
+E I am the elder of this village. Might you be adventurers? /
+M0DB_001 M0DB dialogue
+J うむ。橋がこわれてしまって、 我々も君たちもこまっている というわけだ。 /
+E Yes. The ruined bridge is causing trouble for us and for you. /
+M0DB_002 M0DB dialogue
+J 冒険者とみこんで、頼みがある。 シリール川が、これほどの はんらんをおこしたのは、 / 川の中州にある、かつてパルマーが 水の精霊と契約を結んだ 聖壇が、何かの理由で こわれたのだと思う。 /
+E I have a request for you as adventurers. I believe the Siril River is flooding so severely because... / the altar on its central island, where Palmar once made a pact with the water spirits, has somehow been destroyed. /
+M0DB_003 M0DB dialogue
+J その契約の聖壇がどうなっているか 調べて、はんらんをしずめる方法を 見つけてきてはくれまいか? /
+E Would you inspect the Altar of the Pact and find a way to calm the flood? /

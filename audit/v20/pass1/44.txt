@@ -1,0 +1,414 @@
+M193_014 M193 dialogue
+J 本当にありがとう。 あんたたちには、ひどいことも言った。 本当にすまなかったよ。 /
+E Thank you so much. I said terrible things to you. I'm truly sorry. /
+M193_015 M193 dialogue
+J 長の座は、 ダリムにゆずることにしたよ。 わしは1人で、 頭をひやすことにしよう。 /
+E I've decided to pass leadership to Darim. I'll spend some time alone and reflect. /
+M193_016 M193 dialogue
+J そうだな...... /
+E Yes... /
+M194_000 M194 dialogue
+J 何かもんくがあるのか? おれたちは村の長に頼まれて、 ここにいるんだぞ。 はっはっは。 /
+E Any complaints? We're here at the village chief's request. Hahaha. /
+M194_001 M194 dialogue
+J 人間なんぞにきょうみはない。 さっさと村を出て行くんだな。 /
+E I've no interest in humans. Get out of the village. /
+M194_002 M194 dialogue
+J 契約書は ゴドが自分から書いたものだ。 お前たちがどうかんしょうしようと、 はきできるものではない。 / 消え失せろ! /
+E Godo wrote that contract of his own free will. No amount of interference from you can break it. / Begone! /
+M194_003 M194 dialogue
+J とっとと、 この村から消え失せろ! /
+E Get out of this village, now! /
+M194_004 M194 dialogue
+J しつこい奴らだな。 おれたちが人間の味が大きらいで、 助かったと思え。 /
+E Persistent, aren't you? Count yourselves lucky we hate the taste of humans. /
+M194_005 M194 dialogue
+J しつこい奴らだな。 何度来たって同じだ。 ゴドの気持ちは変わらんよ。 /
+E You never give up. Come as often as you like; Godo won't change his mind. /
+M194_006 M194 dialogue
+J その必要はない! /
+E That won't be necessary! /
+M194_007 M194 dialogue
+J ふん、こちらもちょうど、 お前のそんざいが じゃまになっていたところだ。 / 長き眠りから 目覚めさせてくれたことには、 感謝している。 だが利用するのも面倒になった。 / いっそ殺して、 アンデッドにしてから あやつってやろう。 / そこの冒険者どもも、 おれたちに関わったことを くやむがいい! /
+E Hmph. You were just beginning to get in our way. / We're grateful you woke us from our long sleep. But using you has become tiresome. / We'll kill you, make you undead, and control you that way. / You adventurers will regret involving yourselves with us too! /
+M194_008 M194 dialogue
+J おろかな人間ごときに...... やられるとは......グフッ。 /
+E Defeated... by mere foolish humans... Urgh. /
+M195_000 M195 dialogue
+J ここでは、 我々の命令をきかない奴を かんきんしている。 /
+E We imprison those who disobey our orders here. /
+M195_001 M195 dialogue
+J 目ざわりな奴らだな。 あっちへ行け! /
+E You're an eyesore. Go away! /
+M195_002 M195 dialogue
+J だめだ。 誰もここに入れるわけにはいかん。 /
+E No. Nobody may enter. /
+M195_003 M195 dialogue
+J ええい、うるさいぞ! /
+E Enough! Be quiet! /
+M196_000 M196 dialogue
+J ふんっ! たとえ死んだって、 デーモンの命令なんかきかんぞ。 /
+E Hmph! I'd rather die than obey a demon! /
+M196_001 M196 dialogue
+J そうだ。 何か用か? /
+E That's right. What do you want? /
+M196_002 M196 dialogue
+J ああ、あれか。 本当だから仕方ない。ゴドは デーモンの言いなりになる代わりに、 テエムを生き返らせてもらったんだ。 /
+E Oh, that? It's the truth. Godo agreed to obey the demons in exchange for Teem's resurrection. /
+M196_003 M196 dialogue
+J そうだ。 テエムは村を広げる工事の最中に、 事故で死んじまった。 / なのに何日かたってから、 ゴドはテエムとデーモンを連れて、 工事現場からもどってきたんだ。 / テエムが死んだのはまちがいだった、 危ないところを 助かったって説明してたが、 そんなはずはない。 / テエムが土砂にのまれていくのを、 おれはこの目で見たんだからな。 / 奴はデーモンに魂を売って、 テエムを生き返らせてもらったに ちがいない! /
+E Yes. Teem died in an accident while we were expanding the village. / A few days later, Godo returned from the construction site with Teem and the demons. / He claimed we'd been mistaken about her death, that she'd narrowly survived. But that's impossible. / I saw the earth and rubble swallow Teem with my own eyes. / He must have sold his soul to the demons to bring her back! /
+M196_004 M196 dialogue
+J 村の東側が工事現場だよ。 今は事故のせいで、 工事は中断してるけどね。 /
+E The construction site is east of the village. Work has stopped because of the accident. /
+M196_005 M196 dialogue
+J そうか。 やっぱりゴドはデーモンと...... /
+E I see. So Godo really did make a pact with the demons... /
+M196_006 M196 dialogue
+J これは村からの感謝のしるしだ。 受け取ってくれ。 /
+E This is a token of the village's gratitude. Please accept it. /
+M197_001 M197 dialogue
+J うん。 ごめんね、兄ちゃん。 じゃあね! /
+E Yeah. Sorry, mister. Bye! /
+M197_002 M197 dialogue
+J げっ、あっ、 あの時の兄さんじゃないか どっどうしたんだい。恐い顔して。 /
+E Gah! Y-you're the fellow from before. W-what's wrong? You look scary. /
+M197_003 M197 dialogue
+J 何のこと? オイラ知らないよ。 /
+E What are you talking about? I don't know anything. /
+M197_004 M197 dialogue
+J わっ、わかったよ。 兄さんたちからもらった手紙だろ? /
+E A-all right. You mean that letter I got from you? /
+M197_005 M197 dialogue
+J 何が書いてあるのか、 ぜんぜんわかんなかったから、 下水道にすてちゃった。 /
+E I couldn't understand a word of it, so I threw it in the sewer. /
+M197_006 M197 dialogue
+J ほら、兄さんたちに 追いかけられている時、 横に下水道の入口があっただろ? あれだよ。 /
+E Remember the sewer entrance beside us when you were chasing me? That one. /
+M197_007 M197 dialogue
+J ごめんね。 /
+E Sorry. /
+M197_008 M197 dialogue
+J 本当さ。 オイラの話術を持ってすれば、 冒険者なんてかんたんに だますことができるんだ。 /
+E It's true. With my gift of gab, fooling adventurers is easy. /
+M197_009 M197 dialogue
+J 今日だって、取った物を返せって 言ってきた奴らに、下水道にすてたと ウソをついたばかりさ。 今ごろ、奴ら下水道で...... /
+E Just today, some people demanded their stolen property back. I lied and said I'd tossed it in the sewer. Right now, they're probably down there... /
+M197_00A M197 dialogue
+J げっ、いつのまに...... /
+E Gah! When did you...? /
+M197_00B M197 dialogue
+J オイラ、知らないよ。 おどされたって言うもんか! /
+E I don't know anything. Threaten me all you want; I won't tell! /
+M197_00C M197 dialogue
+J このおしゃべりが! /
+E You blabbermouth! /
+M198_000 M198 dialogue
+J ああ、 グラスランナーのシーフだろ? 知ってるぜ。 / しかし、タダじゃ話せないな。 100ガメルもらおうか。 /
+E Ah, the grassrunner thief? I know him. / But information isn't free. 100 Gamel. /
+M198_001 M198 dialogue
+J 奴の名はリンプ。 / そうだな、今じぶんなら 「よいどれエルフ亭」で ムダグチたたいてるだろう。 /
+E His name's Limp. / At this hour, he's probably shooting his mouth off at the Drunken Elf Inn. /
+M198_002 M198 dialogue
+J じゃあ、自分で捜すんだな。 /
+E Then find him yourself. /
+M198_003 M198 dialogue
+J 「よいどれエルフ亭」だ。 さっさと行きな。 /
+E The Drunken Elf Inn. Get going. /
+M198_006 M198 dialogue
+J ん? 何のことだ。 / 冒険者だか何だか知らんが、 このドレックノールの街では、 あんまりでかい顔はするなよ。 命がおしけりゃあ、な...... /
+E Hmm? What are you talking about? / Adventurers or whatever you are, don't get too full of yourselves in Drecknoor. Not if you value your lives... /
+M198_007 M198 dialogue
+J このドレックノールの街では、 あんまりでかい顔はするなよ。 命がおしけりゃあ、な...... /
+E Don't get too full of yourselves in Drecknoor. Not if you value your lives... /
+M199_000 M199 dialogue
+J うちの酒は、質は悪いが 安いのが、じまんでね。 /
+E Our booze is poor quality, but we're proud of how cheap it is. /
+M199_001 M199 dialogue
+J いらっしゃい。 きたない酒場だが、楽しくやってくれ。 /
+E Welcome. It's a filthy tavern, but enjoy yourselves. /
+M19A_000 M19A dialogue
+J オレはなぁ。 酒によったことなんかないぞ〜 ウヒャヒャヒャ〜 /
+E Me? I've never been drunk in my life! Heeheehee! /
+M19B_000 M19B dialogue
+J オレはもうダメだ〜 彼女にフラレちゃったんだよ〜 /
+E It's all over for me! She dumped me! /
+M19C_000 M19C dialogue
+J ニャオウン。 /
+E Meow. /
+M19C_001 M19C dialogue
+J ニャア。 /
+E Mew. /
+M19C_002 M19C dialogue
+J フニャアッ! /
+E Hiss! /
+M19C_003 M19C dialogue
+J ニャアン。 /
+E Meoow. /
+M19D_000 M19D dialogue
+J なあ、お前さんたち。 そのネコは、わしの使い魔じゃ。 はなしてはくれんかの。 /
+E You there. That cat is my familiar. Would you let it go? /
+M19D_001 M19D dialogue
+J わしがあやまってすててしまった 巻物を探させていたのじゃ。 /
+E I sent it to find a scroll I accidentally threw away. /
+M19D_002 M19D dialogue
+J 地下で育てていたキマイラたちが いうことを聞かなくなったから、 その巻物が必要だったんじゃ。 /
+E The chimeras I was raising underground stopped obeying me, so I needed that scroll. /
+M19D_003 M19D dialogue
+J そうじゃ。 いずれも、 探していた巻物ではなかったがの。 /
+E Yes. Though none of them was the scroll I sought. /
+M19D_004 M19D dialogue
+J いや、わしは見なかったぞ。 /
+E No, I didn't see it. /
+M19D_005 M19D dialogue
+J やれやれ。 もう一度、 始めから育てなおしじゃわい。 /
+E Good grief. I'll have to start raising them all over again. /
+M19E_000 M19E dialogue
+J 本当か? 信用できないな。 /
+E Really? I don't believe you. /
+M19E_001 M19E dialogue
+J おれ、知らね。 /
+E Don't know anything. /
+M19E_002 M19E dialogue
+J 手紙? ああ、それなら...... / タダじゃ話せないな。 少しばかり、ふところがさむくてね。 / 100ガメルでどうだい? おれはコイツとちがって ウソの情報は言わないぜ。 /
+E A letter? Oh, that... / I can't tell you for free. I'm a little short of cash. / How about 100 Gamel? Unlike this fellow, I don't sell false information. /
+M19E_003 M19E dialogue
+J まあ、気が変わったらいつでもきな。 /
+E Well, come back anytime if you change your mind. /
+M19E_004 M19E dialogue
+J そうこなくっちゃ。 あんたたちが捜しているのは、 こんくらいの紙のツツだろ? / それなら、「ザンク」って盗賊に リンプは渡したぜ。 /
+E That's more like it. You're looking for a rolled-up paper about this big, right? / Limp gave it to a thief named Zank. /
+M19E_005 M19E dialogue
+J ウソつきよりましさ。 ザンクの家は、 ここの通りをまっすぐの所だ。 行ってみたらどうだい? /
+E Better than being a liar. Zank's house is straight down this street. Why not visit? /
+M19E_006 M19E dialogue
+J ザンクの家は、 ここの通りをまっすぐの所だ。 行ってみたらどうだい? /
+E Zank's house is straight down this street. Why not visit? /
+M19E_00A M19E dialogue
+J ひさしぶりだな。 /
+E Long time no see. /
+M19E_00B M19E dialogue
+J 覚えててくれたかい。 あの親書をなくした時の あんたらのあわてよう、 今思い出しても笑えるぜ。 /
+E You remember me? I still laugh when I think of how you panicked over that missing letter. /
+M19E_00C M19E dialogue
+J まさか。 おれはそれほど悪しゅみじゃねぇよ。 実はな、ちょっと 頼みたいことがあってよ。 /
+E Of course not. My taste isn't that bad. Actually, I have a favor to ask. /
+M19E_00D M19E dialogue
+J ま、話だけでも聞きなって。 おれが頼みたいことってのは、 つい先日、この街の近くを通った 巨人たちのことなんだ。 /
+E At least hear me out. It's about those giants that passed near town the other day. /
+M19E_00E M19E dialogue
+J ん? 何だ、知ってるのかよ。 /
+E Huh? You already know about them? /
+M19E_00F M19E dialogue
+J おいおい。 それを聞いて、 どうするつもりなんだ? /
+E Hold on. What are you planning to do with that information? /
+M19E_010 M19E dialogue
+J なーんだ。 それならそうと先に言えよ。 / おれもちょうど、あいつらを 見張ってきてくれって 頼みたかったんだ。 / それなら話は早いぜ。 あいつらの目的地について 耳よりな情報があるんだが...... /
+E Oh! You should've said so. / I was just going to ask you to watch them. / That makes things simple. I've got useful information about their destination... /
+M19E_011 M19E dialogue
+J そうこなくっちゃな。 こんな所で立ち話もなんだし、 ちょっとギルドまで ついてきてくれんか? /
+E That's the spirit. We can't stand talking here. Come with me to the guild. /
+M19E_012 M19E dialogue
+J どうだい、いい部屋だろ? ここで待っててくれ。 巨人を見かけたっていう奴を 連れてくるからよ。 /
+E Nice room, isn't it? Wait here. I'll fetch the fellow who saw the giants. /
+M19E_013 M19E dialogue
+J いやならいいんだぜ。 無理にとは言わねぇよ。 /
+E If you don't want to, fine. I won't force you. /
+M19F_000 M19F dialogue
+J お前たち誰だ? /
+E Who are you? /
+M19F_001 M19F dialogue
+J ま、まあ、まてよ。 おおぜいの冒険者を相手に ケンカするほど、おろかじゃねえ。 しかたないなぁ。 /
+E H-hold on. I'm not foolish enough to fight a whole party of adventurers. Can't be helped... /
+M1A0_000 M1A0 dialogue
+J このような西の果てまで、 ごくろうじゃった。 /
+E You've traveled far, to this western edge of the world. /
+M1A0_001 M1A0 dialogue
+J ふむ。 だいたいの話は パーミアから聞いている。 / その親書とやらを、 ゆっくり、はいけんするとしよう。 今夜はゆっくりお休みなされ。 /
+E Hmm. Parmia has told me the broad outline. / I'll take my time reading this letter. Please rest tonight. /
+M1A0_002 M1A0 dialogue
+J おお、パーミアではないか! /
+E Oh, Parmia! It's you! /
+M1A0_003 M1A0 dialogue
+J 元気そうでなによりだ。 ところで連れの方たちは? /
+E I'm glad to see you well. And who are your companions? /
+M1A0_004 M1A0 dialogue
+J ふむ。 聞かなければならない話が たくさんあるようだな。 じゃが今夜はゆっくりお休みなされ。 / 親書とやらは、明日にでも ゆっくり、はいけんするとしよう。 パーミアも、大陸で見てきたことを、 いろいろ話してほしい。 /
+E Hmm. It seems there's much I must hear. But rest well tonight. / I'll read the letter carefully tomorrow. Parmia, I'd also like to hear about what you've seen across the continent. /
+M1A0_005 M1A0 dialogue
+J アーヴェルどのは、 パルマーの秘宝を 持ち帰るために来られたのだな。 /
+E Arvel, you've come to take Palmar's secret treasure back with you. /
+M1A0_006 M1A0 dialogue
+J 書物じゃ。 街道を造るための技術が、 1さつの書物にまとめられておる。 /
+E A book. The techniques for building roads are collected in a single volume. /
+M1A0_007 M1A0 dialogue
+J もちろん、いぞんはない。 じゃが、 ひとつ、頼まれてはくれぬか? /
+E Of course, I have no objection. But would you do us one favor? /
+M1A0_008 M1A0 dialogue
+J じつは10日ほど前、西の沼地に、 リザードマンが移り住んできたのじゃ。 あのあたりは、パルマーの村にとって 大切な狩りの場所。 / このままあそこを せんりょうされていては、 パルマーの村は 食料不足になってしまう。 /
+E About 10 days ago, lizardmen moved into the western marsh. That area is an important hunting ground for our village. / If they continue occupying it, Palmar will run short of food. /
+M1A0_009 M1A0 dialogue
+J いや、そうではない。 以前の住みかである西の未開地に もどってくれるよう、 説得してもらいたいのじゃ。 / リザードマンの数は数十人。 戦って追い返してもいいのだが、 わしたちは自由人のまつえい、 むえきな争いはしたくないからのう... /
+E No, that's not what I mean. I want you to persuade them to return to their former home in the western wilderness. / There are several dozen of them. We could drive them out by force, but as descendants of the freemen, we wish to avoid needless conflict... /
+M1A0_00A M1A0 dialogue
+J 今はそのことを 深くなやむ時ではない。 アーヴェルどの、 頼まれてくれるな? /
+E Now is not the time to dwell on that. Arvel, will you accept? /
+M1A0_00B M1A0 dialogue
+J 西の沼地に行って、 リザードマンたちと 話しあってきてくれ。 / その後でかならず、 パルマーの秘宝をさずけよう。 /
+E Go to the western marsh and speak with the lizardmen. / Afterward, I promise to entrust Palmar's treasure to you. /
+M1A0_00C M1A0 dialogue
+J ......パーミアじゃないか...... /
+E ...Parmia... Is that you...? /
+M1A0_00D M1A0 dialogue
+J 巨人たちがおそってきて...... パルマーの秘宝を...... /
+E The giants attacked... Palmar's treasure... /
+M1A0_00E M1A0 dialogue
+J 奴ら、 何か儀式をするつもりだ...... 村人を......たくさん...... 連れて行ってしまった。 / わしたちのことはいい、 みんなを早く...... 助けてやってくれ...... /
+E They're planning some sort of ritual... They took... so many villagers... / Don't worry about us. Hurry... Save them... /
+M1A0_00F M1A0 dialogue
+J 奴ら、 何か儀式をするつもりだ...... 村人を......たくさん...... 連れて行ってしまった。 /
+E They're planning some sort of ritual... They took... so many villagers... /
+M1A0_010 M1A0 dialogue
+J ああ......パーミアも連れていかれた。 ......わしたちのことはいい、 みんなを早く...... 助けてやってくれ...... /
+E Ah... They took Parmia too. Forget about us... Hurry... Save everyone... /
+M1A0_014 M1A0 dialogue
+J パルマーの村人たちを 救っていただき、 感謝の言葉もありません。 / おそくなってしまいましたが、 お約束どおり、 パルマーの手記をお渡ししましょう。 /
+E Words cannot express our gratitude for saving the villagers of Palmar. / It is overdue, but as promised, I will give you Palmar's journal. /
+M1A0_015 M1A0 dialogue
+J なんと? これを持ち帰ることは、 オラン王よりの 使命ではなかったのですか? /
+E What? Wasn't bringing this back your mission from the king of Oran? /
+M1A0_016 M1A0 dialogue
+J わかりました。 では、パルマーの手記は お渡ししないことにしましょう。 / それで、 これからどうなさるつもりですか? 使命をほうきしたら、 もうオランにはもどれないでしょう? /
+E I understand. Then I shall keep Palmar's journal here. / What do you intend to do now? If you abandon your mission, surely you cannot return to Oran? /
+M1A0_017 M1A0 dialogue
+J そうしていただけると、 とてもありがたいですな。 あまりお礼もできませんが...... /
+E We would be very grateful. Though we cannot offer much in return... /
+M1A0_018 M1A0 dialogue
+J ははは...... /
+E Hahaha... /
+M1A1_000 M1A1 dialogue
+J もう何日も、狩りに出ていないんだ。 そろそろ、 たくわえも底をついてきたよ。 /
+E We haven't hunted in days. Our stores are nearly exhausted. /
+M1A1_001 M1A1 dialogue
+J ああ、パーミア...... おそいじゃないか。 /
+E Oh, Parmia... You're late... /
+M1A1_002 M1A1 dialogue
+J ......巨人の奴らだ。 奴らが......おそってきたんだ...... /
+E ...The giants. They... attacked us... /
+M1A1_006 M1A1 dialogue
+J ああ、いそがしい! /
+E Oh, there's so much to do! /
+M1A1_007 M1A1 dialogue
+J 何人もの仲間が死んでしまった。 でも、おれたちは 自由人パルマーのまつえい。 どんなことにもくじけはしないさ! /
+E Many of our friends died. But we're descendants of Palmar the freeman. Nothing will break our spirit! /
+M1A2_000 M1A2 dialogue
+J 私たちとリザードマンは、 おたがいに傷つけあわず、 くらしてきたんです。 どうして急に、こんな近くまで...... /
+E We and the lizardmen have lived without harming one another. Why have they suddenly come so close...? /
+M1A2_001 M1A2 dialogue
+J パーミア! みんなを助けておくれよ。 巨人たちが...... 連れて行ってしまった。 /
+E Parmia! Please save everyone. The giants... took them away. /
+M1A2_002 M1A2 dialogue
+J 奴らが来た......東へ...... 儀式のいけにえにするとか、 言っていたわ...... /
+E East... back the way they came... They said something about sacrificing them in a ritual... /
+M1A2_003 M1A2 dialogue
+J 子供たちを...... みんなを助けておくれよ。 巨人たちが...... 連れて行ってしまった。 /
+E The children... Save everyone. The giants... took them away. /
+M1A4_000 M1A4 dialogue
+J わし、おまえたちのことば、 すこし、わかる。 /
+E I understand your words. A little. /
+M1A4_001 M1A4 dialogue
+J いない、りーだー、いない。 /
+E Not here. Leader not here. /
+M1A4_002 M1A4 dialogue
+J まもの、たおしにいった。 にしの、もり。 でも、かえってこない。 /
+E Went to kill monster. Western forest. But not come back. /
+M1A4_003 M1A4 dialogue
+J わしたち、まものから、にげてきた。 でもここ、にんげんのむら、ちかい。 かえりたい。 / りーだーのむすこ、まもの、 ころされた。 りーだー、おこった。 おとこたち、まものたおしにいった。 /
+E We fled monster. But here, human village close. Want go home. / Leader's son, monster killed. Leader angry. Men went to kill monster. /
+M1A4_004 M1A4 dialogue
+J まものしねば、わしたち、かえれる。 でもおとこたち、おそい。 ぜんぜん、かえってこない。 /
+E Monster dies, we go home. But men late. None come back. /
+M1A4_005 M1A4 dialogue
+J わし、しんぱい。 まもの、やっつけてほしい。 そしたらわしたち、にしにかえる。 にんげんから、とおくにいく。 /
+E I worry. Want you kill monster. Then we go west. Far from humans. /
+M1A4_006 M1A4 dialogue
+J め、ひとつ。あし、ひとつ。 からだ、おおきい。たてがみ、 ぼうぼう。まものにやられて、 なかま、いしになった。 /
+E One eye. One leg. Big body. Shaggy mane. Monster attacked friends. Friends became stone. /
+M1A4_007 M1A4 dialogue
+J かがみ? /
+E Mirror? /
+M1A4_008 M1A4 dialogue
+J ......ああ、かがみ! ある、ある。 うらのこや、ある。 / むかし、にんげんのいえ、いった。 きれい、とってきた。 でもいらない、おまえ、あげる。 もっていっていい。 /
+E ...Ah, mirror! Have one. Shed behind us. / Long ago, went human house. Pretty, took it. But not need. Give you. Take it. /
+M1A4_009 M1A4 dialogue
+J けがしてるか? ここで、ねるか? /
+E You hurt? Sleep here? /
+M1A4_00A M1A4 dialogue
+J まもの、たおしてくれ。 そしたらわしたち、かえる。 /
+E Kill monster. Then we go home. /
+M1A4_00B M1A4 dialogue
+J そう...... おとこたち、みんな、いしになった。 でもおまえたち、まもの、たおした。 やくそく。わしたち、にしにかえる。 /
+E I see... All men became stone. But you killed monster. We promise. We go west. /
+M1A4_00C M1A4 dialogue
+J ありがとう。 わしたち、これでかえれる。 /
+E Thank you. Now we can go home. /
+M1A5_000 M1A5 dialogue
+J ......おや。 これはようこそ。 /
+E ...Ah. Welcome. /
+M1A5_001 M1A5 dialogue
+J クモのアミにかかったムシは、 それが自分のために 用意されたものだと、 気付くことはないだろう。 /
+E An insect caught in a spider's web never realizes it was prepared especially for it. /
+M1A5_002 M1A5 dialogue
+J あざむかれたことを知るより、 知らぬままでいるほうが 幸せだろう。 /
+E Better to remain ignorant than to learn you have been deceived. /
+M1A5_003 M1A5 dialogue
+J さあ、娘よ。 こちらに来るのだ。 /
+E Come, girl. Come to me. /
+M1A5_004 M1A5 dialogue
+J すべてを狩りつくす狩人は、 利口ではない。 では、さらばだ。 /
+E A hunter who exhausts all his prey is not wise. Farewell. /
+M1A5_005 M1A5 dialogue
+J えいえんの生命をもつ者に、 死は意味をなさぬ...... /
+E To one with eternal life, death has no meaning... /
+M1A5_006 M1A5 dialogue
+J 欲せざるものを手に入れた時は、 それを欲する者にあたえよ。 すでに、ここにはおらぬ。 巨人たちの国の使者に渡した。 /
+E When you obtain something you do not desire, give it to one who does. She is no longer here. I handed her to an envoy from the land of giants. /
+M1A6_000 M1A6 dialogue
+J いらっしゃい。 傭兵をやといたいのかい? /
+E Welcome. Looking to hire mercenaries? /
+M1A6_001 M1A6 dialogue
+J 傭兵には、いろんな強さの奴がいる。 もちろん、 強い奴ほど、やとう値段も高くなる。 どうするね? /
+E Mercenaries vary in strength. Naturally, stronger ones cost more to hire. What will you do? /
+M1A7_000 M1A7 dialogue
+J うわあ〜 た、たいへんだあ! /
+E Aaaah! T-terrible news! /
+M1A7_001 M1A7 dialogue
+J 街外れで、 巨人のたいぐんを見たんだよ! /
+E I saw a huge army of giants outside town! /
+M1A7_002 M1A7 dialogue
+J とにかく、そいつらは全部で 150人くらいはいたぜ。 それから、たくさんの人間が ほりょみたいにして連れられていた。 /
+E There must have been about 150 of them. They were leading lots of humans along like prisoners. /
+M1A7_003 M1A7 dialogue
+J とにかく、このことを街の人にも 知らせなきゃ。あいつら、 南東の山の方に進んでたから、 レイドに来ないとは思うけどな。 / ......じゃあなっ! /
+E I have to warn the townspeople. They were heading for the southeastern mountains, so I don't think they'll come to Reid. / ...See you! /
+M1A8_000 M1A8 dialogue
+J どのようなご用件でしょうか? /
+E How may I help you? /
+M1A8_001 M1A8 dialogue
+J わかりました。 テレポートの呪文で この手紙を運んでおきましょう。 それで、料金のことですが...... /
+E Understood. We'll transport this letter using Teleport. Now, about the fee... /
+M1A8_003 M1A8 dialogue
+J では、確かに手紙は おとどけしておきますので。 /
+E Then rest assured, the letter will be delivered. /
+M1A9_000 M1A9 dialogue
+J 外の世界から来た者よ。 出て行くがいい。 /
+E Outsiders. Leave this place. /
+M1A9_001 M1A9 dialogue
+J そのようなことは知らぬ。 たとえ何者であろうと、 我らが聖なる場に 入れるわけにはいかん。 /
+E I know nothing of that. Whoever you are, you cannot enter our sacred ground. /
+M1A9_002 M1A9 dialogue
+J 「墜とされし巨人」...... 生けにえの儀式? あの方が、まさか...... /
+E The Fallen Giant... A sacrificial ritual? Surely he wouldn't... /
+M1A9_003 M1A9 dialogue
+J 「地を裂く剣」! おれは反対だ。 外の世界の者を 我らの村に入れるなど...... /
+E Earthcleaver! I object. Bringing outsiders into our village... /

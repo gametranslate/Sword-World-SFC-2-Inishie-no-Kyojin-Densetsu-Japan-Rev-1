@@ -1,0 +1,511 @@
+M015_010 M015 dialogue
+J ああ、そうだな。 さっきも、エサがなくなったんで、 牧場のヒツジをおそいに来たとか 言っていた。 /
+  variant2: ああ、そうだな。 => ええ、そうね。; 言っていた。 => 言ってたわ。
+  variant3: ああ、そうだな。 => ええ、そうですね。; 言っていた。 => 言っていました。
+E Yeah, that's right. Earlier, they said they attacked the farm's sheep because they'd run out of food. /
+  variant2: Yeah, => Yes,; right. => true.
+  variant3: Yeah, that's right. => Yes, indeed.
+M015_011 M015 dialogue
+J 巨人とか、病気とか、 どういうことだろう......? /
+  variant2: 巨人とか、病気とか、 どういうこと......? /
+  variant3: 巨人とか、病気とか、 どういうことでしょう......? /
+E Giants and disease... What's going on? /
+  variant2: Giants and illness... What could it mean? /
+  variant3: What's going on? => What is the connection?
+M015_012 M015 dialogue
+J これは巨人の足跡だな。 おかしいな。奴らがどうして、 こんな人ざと近くまで 出てきてるんだ? /
+  variant2: これは巨人の足跡ね。 おかしいわね。奴らがどうして、 こんな人ざと近くまで 出てきてるの? /
+  variant3: これは巨人の足跡ですね。 おかしいな。奴らがどうして、 こんな人ざと近くまで 出てきてるんです? /
+  variant4: 出てきてるんだ? => 出てきてるんじゃ?
+E Those are a giant's footprints. That's odd. Why have they come so close to a human settlement? /
+  variant2: That's odd. => How strange.
+  variant3: That's odd. => That is peculiar.
+M015_013 M015 dialogue
+J いや、こちらこそ。 泊めてもらって...... /
+  variant2: いや、こちらこそ。 => いえ、こちらこそ。
+E No, we should thank you. You let us stay the night... /
+  variant2: we should => 
+  variant3: should thank you. => are the grateful ones.
+M015_014 M015 dialogue
+J ヒツジもいいけど、 あんまりご主人さんを 心配させるなよ。 /
+  variant2: 心配させるなよ。 => 心配させないでね。
+  variant3: 心配させるなよ。 => 心配させてはいけませんよ。
+E The sheep are important, but don't make your master worry so much. /
+  variant2: don't make => try not to worry; worry => 
+  variant3: don't make => you must not cause; worry => ; much. => much worry.
+M015_015 M015 dialogue
+J 早くヒツジをつかまえないと、 オオカミに食べられてしまうぞ。 /
+  variant2: 早くヒツジをつかまえないと、 オオカミに食べられてしまうわ。 /
+  variant3: 早くヒツジをつかまえないと、 オオカミに食べられてしまいますよ。 /
+E If we don't catch the sheep quickly, the wolves will eat them! /
+  variant2: the wolves will eat them! => they'll be eaten by wolves!
+  variant3: eat => devour
+M015_016 M015 dialogue
+J アビィを見殺しにはできないぞ。 /
+  variant2: アビィを見殺しにはできないわ。 /
+  variant3: アビィを見殺しにはできません。 /
+E We can't leave Abby to die! /
+  variant2: We mustn't abandon Abby! /
+  variant3: We cannot let Abby die! /
+M016_000 M016 dialogue
+J やっかいな仕事じゃないだろうな? /
+  variant2: やっかいな仕事じゃないでしょうね? /
+E This won't be a troublesome job, will it? /
+  variant2: It isn't going to be difficult, is it? /
+  variant3: I hope this will not be a troublesome assignment. /
+M016_001 M016 dialogue
+J へえ〜 何をしてる方なんです? /
+E Oh? What do they do? /
+M016_002 M016 dialogue
+J 画家、ですか? /
+E A painter? /
+M016_003 M016 dialogue
+J そうだな。出発しよう。 /
+  variant2: そうね。出発しましょう。 /
+  variant3: そうですね。出発しましょう。 /
+E Right, let's go. /
+  variant2: Yes, let's set off. /
+  variant3: Agreed. Let us depart. /
+M016_004 M016 dialogue
+J もう夜もおそいぞ。 今夜は、 この村の宿屋に泊まろう。 /
+  variant2: もう夜もおそいわ。 今夜は、 この村の宿屋に泊まりましょう。 /
+  variant3: もう夜もおそいです。 今夜は、 この村の宿屋に泊まりましょう。 /
+E It's getting late. Let's stay at this village's inn tonight. /
+  variant2: It's getting late. Shall we stay at the village inn tonight? /
+  variant3: It's getting late. We should spend the night at the inn here. /
+M016_005 M016 dialogue
+J アホか、あいつら? /
+  variant2: 何よ、あいつら? /
+  variant3: 何です、あいつら? /
+E Are those people idiots? /
+  variant2: What's wrong with those people? /
+  variant3: What is the matter with them? /
+M016_006 M016 dialogue
+J 色彩の精霊だって? そんな精霊がいたのか。 /
+  variant2: 色彩の精霊ですって? そんな精霊がいたの。 /
+  variant3: 色彩の精霊ですって? そんな精霊がいたのですか。 /
+E Spirits of color? There are spirits like that? /
+  variant2: Spirits of color? I didn't know such spirits existed. /
+  variant3: Spirits of color? Do such spirits really exist? /
+M016_007 M016 dialogue
+J そうなのか...... /
+  variant2: そうなの...... /
+E Is that so... /
+  variant2: I see... /
+  variant3: So that is how it is... /
+M016_008 M016 dialogue
+J えっ? /
+E What? /
+M016_009 M016 dialogue
+J ありがたい。 ちょうどノドが カラカラだったんですよ。 /
+  variant2: ありがたい。 => うれしい。
+E Thanks. My throat was just getting parched. /
+  variant2: Thanks. => How lovely.
+  variant3: Thanks. => Thank you.
+M016_00A M016 dialogue
+J じゃあ、 少し休ませてもらおうかな。 /
+  variant2: じゃあ、 少し休ませてもらおうかしら。 /
+E Then maybe we'll rest a little. /
+  variant2: Then perhaps we could rest for a while. /
+  variant3: Then we shall take a short rest, if we may. /
+M016_00B M016 dialogue
+J ひさしぶりで会えたんだ。 ゆっくりと、2人で 話したいこともあるでしょう。 おれたちは失礼しますよ。 /
+  variant2: ひさしぶりで会えたのよ。 ゆっくりと、2人で 話したいこともあるでしょう。 私たちは失礼しますわ。 /
+  variant3: ひさしぶりで会えたんです。 ゆっくりと、2人で 話したいこともあるでしょう。 私たちは失礼しますよ。 /
+  variant4: ひさしぶりで会えたんじゃ。 ゆっくりと、2人で 話したいこともあるでしょう。 わしたちは失礼しますよ。 /
+E It's been a long time since you last met. I'm sure you two have plenty to talk about. We'll leave you to it. /
+  variant2: leave => give; to it. => some time alone.
+  variant3: We'll leave you to it. => We shall excuse ourselves.
+M016_00C M016 dialogue
+J いいさ。 じゃまをしてほしくないって 顔に書いてあるよ。 /
+  variant2: いいわよ。 じゃまをしてほしくないって 顔に書いてあるわよ。 /
+  variant3: 顔に書いてあるよ。 => 顔に書いてありますよ。
+E It's all right. It's written all over your face that you don't want to be disturbed. /
+  variant2: It's all right. => That's fine.
+  variant3: It's all right. => Please don't worry.
+M016_00D M016 dialogue
+J はははは。 /
+  variant2: うふふ。 /
+E Ha ha ha! /
+  variant2: Hee hee. /
+  variant3: ha! => ha.
+M016_00E M016 dialogue
+J へえぇ。すごいな...... /
+  variant2: へえぇ。すごい...... /
+E Wow. Amazing... /
+  variant2: Oh, how lovely... /
+  variant3: My, how impressive... /
+M016_00F M016 dialogue
+J ここまで、 見事な絵をかけるなんて...... /
+E To be able to paint something so magnificent... /
+M016_010 M016 dialogue
+J でも、ステキな絵じゃありませんか。 いくつか退色しているのが 残念ですが。 /
+E But they're wonderful paintings. It's a shame some have faded. /
+M016_011 M016 dialogue
+J あ、何か つまらないことを聞いたかな? /
+E Oh, did I ask something I shouldn't have? /
+M016_012 M016 dialogue
+J なんだ? /
+  variant2: なに? /
+  variant3: なんです? /
+  variant4: なんじゃ? /
+E What is it? /
+  variant2: What? /
+  variant3: it? => the matter?
+M016_013 M016 dialogue
+J キュア・ウーンズをかけよう。 /
+  variant2: キュア・ウーンズをかけましょう。 /
+E Let's cast Cure Wounds. /
+  variant2: Let's cast => We should use
+  variant3: Let's => Let us
+M016_014 M016 dialogue
+J なぜ傷が なおらないんだ? /
+  variant2: なぜ傷が なおらないの? /
+  variant3: なぜ傷が なおらないんでしょう? /
+  variant4: なぜ傷が なおらないんじゃ? /
+E Why aren't her wounds healing? /
+  variant2: Why won't the wounds heal? /
+  variant3: Why do her wounds fail to heal? /
+M016_015 M016 dialogue
+J 彼女の心が、いやしの力を こばんでいるようだな。 /
+  variant2: 彼女の心が、いやしの力を こばんでいるようね。 /
+  variant3: 彼女の心が、いやしの力を こばんでいるようですね。 /
+E Her heart seems to be rejecting the healing power. /
+  variant2: Her heart seems to be refusing to accept the healing. /
+  variant3: Her heart seems to be resisting the power of healing. /
+M016_016 M016 dialogue
+J 彼女の心の問題と思うんだが...... /
+  variant2: 彼女の心の問題と思うんだけど...... /
+  variant3: 彼女の心の問題と思うのですが...... /
+E I think the problem's in her heart... /
+  variant2: the problem's in => it's something within
+  variant3: think => believe; problem's => cause lies
+M016_017 M016 dialogue
+J え? あざやかな色って...... /
+E What? Vivid colors...? /
+M016_018 M016 dialogue
+J そうだ! メリー・ベルは、色彩の妖精だ。 あざやかな色彩があふれる場所へ 連れて行けば、元気をとりもどせる。 /
+  variant2: そうだ! メリー・ベルは、色彩の妖精よ。 あざやかな色彩があふれる場所へ 連れて行けば、元気をとりもどせるわ。 /
+  variant3: そうだ! メリー・ベルは、色彩の妖精です。 あざやかな色彩があふれる場所へ 連れて行けば、元気をとりもどせます。 /
+  variant4: メリー・ベルは、色彩の妖精だ。 => メリー・ベルは、色彩の妖精じゃ。
+E That's it! Merry Bell is a fairy of color. Take her somewhere full of vivid colors, and she'll recover. /
+  variant2: Take => She'll recover if we take; full of vivid colors, and she'll recover. => filled with bright colors.
+  variant3: Take => Bringing; colors, and she'll recover. => colors should restore her strength.
+M016_019 M016 dialogue
+J 居間の絵なら、効果があるだろう。 居間へ運ぼう。 /
+  variant2: 居間の絵なら、効果があるでしょう。 居間へ運びましょう。 /
+E The paintings in the sitting room should work. Let's carry her there. /
+  variant2: carry => take; there. => to the sitting room.
+  variant3: Let's => We should; there. => to the sitting room.
+M016_01A M016 dialogue
+J ......そんな、ばかな。 /
+E ...No, that can't be. /
+M016_01B M016 dialogue
+J それで彼女は、あんなに 悲しそうな表情をしていたのか。 /
+  variant2: それで彼女は、あんなに 悲しそうな表情をしていたのね。 /
+  variant3: それで彼女は、あんなに 悲しそうな表情をしていたのですね。 /
+E So that's why she looked so sad. /
+  variant2: That explains her sorrowful expression. /
+  variant3: So that was why she wore such a sad expression. /
+M016_01C M016 dialogue
+J 彼女に生きる力を とりもどさせるためには、 あざやかな色彩で、 彼女の周囲を満たしてやらないと...... /
+E To restore her will to live, we have to surround her with vivid colors... /
+M016_01D M016 dialogue
+J じゃあ、おれたちが その植物をとりに行きましょう。 あなたは、 絵をかく準備をしていてください。 /
+  variant2: じゃあ、おれたちが => じゃあ、私たちが
+  variant3: じゃあ、おれたちが => じゃあ、わしたちが
+E Then we'll go and gather those plants. Please get ready to paint. /
+  variant2: we'll => we will
+  variant3: we'll => we shall
+M016_01F M016 dialogue
+J ジョシュア...... /
+E Joshua... /
+M016_020 M016 dialogue
+J あんなことを言っておいて、 ずいぶん勝手な言いぐさだな。 /
+  variant2: あんなことを言っておいて、 ずいぶん勝手な言いぐさね。 /
+  variant3: あんなことを言っておいて、 ずいぶん勝手な言いぐさですね。 /
+E After what you said, that's pretty selfish of you. /
+  variant2: pretty => a very; of you. => thing to say.
+  variant3: that's pretty => that is a remarkably; of you. => demand.
+M016_021 M016 dialogue
+J 何だと! /
+  variant2: 何ですって! /
+E What did you say?! /
+  variant2: What?! /
+  variant3: I beg your pardon?! /
+M016_022 M016 dialogue
+J う〜ん。 妖精は、生命力の根源が、 我々とはことなるからな。 /
+  variant2: 我々とはことなるからな。 => 我々とはことなるものね。
+  variant3: 我々とはことなるからな。 => 我々とはことなりますからね。
+E Hmm. Fairies draw their life force from something different than we do. /
+  variant2: Hmm. The source of a fairy's life is different from ours. /
+  variant3: draw => derive; life force => vitality; something => a;  => source
+M016_023 M016 dialogue
+J そうだ! 彼女は、色彩の妖精なのだから、 森の妖精であるエルフが、 樹木と半ば共生関係にあるように / 色彩の妖精であるメリー・ベルは、 色彩と共生関係にあるのでは? /
+  variant2: そうだ! => そうだわ!
+  variant3: そうだ! => そうじゃ!
+E That's it! She's a fairy of color. Elves are forest fairies, and live in a kind of symbiosis with trees. / Could Merry Bell, a fairy of color, have the same relationship with colors? /
+  variant2: That's it! => Of course!
+  variant3: That's => I have
+M016_024 M016 dialogue
+J 居間へ連れていこう。 あそこにはジョシュアのかいた すばらしい絵がある! /
+  variant2: 居間へ連れていきましょう。 あそこにはジョシュアのかいた すばらしい絵があるわ! /
+  variant3: 居間へ連れていきましょう。 あそこにはジョシュアのかいた すばらしい絵があります! /
+E Let's take her to the sitting room. Joshua's magnificent paintings are there! /
+  variant2: Let's take => We should bring
+  variant3: Let's => Let us
+M016_025 M016 dialogue
+J ああ! 居間の絵が すべて灰色に変わっている! /
+  variant2: ああ! 居間の絵が すべて灰色に変わっているわ! /
+  variant3: ああ! 居間の絵が すべて灰色に変わっています! /
+E Oh! All the paintings in the sitting room have turned gray! /
+  variant2: Oh! The paintings have all turned gray! /
+  variant3: Oh! Every painting in the sitting room has become gray! /
+M016_026 M016 dialogue
+J そんな、ばかな...... /
+E No, that can't be... /
+M016_027 M016 dialogue
+J じゃあ、もう一度、 絵をかきなおせば...... /
+E Then, if you painted them again... /
+M016_028 M016 dialogue
+J よし! 見に行こう! /
+  variant2: いいわ! 見に行きましょう! /
+  variant3: よし! 見に行きましょう! /
+E All right! Let's go see! /
+  variant2: Yes! Let's go and look! /
+  variant3: Very well! Let us see! /
+M016_029 M016 dialogue
+J へぇ〜 /
+  variant2: ほお〜 /
+E Wow... /
+  variant2: My... /
+  variant3: Oh... /
+  variant4: Well, well... /
+M016_02A M016 dialogue
+J すごい! せすじがゾクゾクするほどだ。 /
+  variant2: すごい! せすじがゾクゾクするほどだわ。 /
+  variant3: すごい! せすじがゾクゾクするほどです。 /
+  variant4: すごい! せすじがゾクゾクするほどじゃ。 /
+E Amazing! It's sending shivers down my spine. /
+  variant2: Amazing! It gives me goosebumps. /
+  variant3: Amazing! It is enough to make me shiver. /
+M016_02B M016 dialogue
+J なんて、 かがやくような色彩なんだろう。 /
+  variant2: なんて、 かがやくような色彩なんでしょう。 /
+E What brilliant colors! /
+  variant2: How radiant those colors are! /
+  variant3: Such wonderfully radiant colors! /
+M016_02C M016 dialogue
+J ジョシュア、 何を言ってるんだ! /
+  variant2: ジョシュア、 何を言ってるの! /
+  variant3: ジョシュア、 何を言ってるんです! /
+  variant4: ジョシュア、 何を言ってるんじゃ! /
+E Joshua, what are you talking about?! /
+  variant2: talking about?! => saying?!
+  variant3: Joshua, what do you mean?! /
+M016_02D M016 dialogue
+J どうも、この花じゃなさそうだ。 /
+  variant2: どうも、この花じゃなさそうよ。 /
+  variant3: どうも、この花じゃなさそうです。 /
+  variant4: どうも、この花じゃなさそうじゃ。 /
+E Doesn't look like this is the right flower. /
+  variant2: I don't think this is the flower. /
+  variant3: This does not appear to be the correct flower. /
+M016_02E M016 dialogue
+J これは、アカカズラだ。 /
+  variant2: これは、アカカズラよ。 /
+  variant3: これは、アカカズラです。 /
+  variant4: これは、アカカズラじゃ。 /
+E That's Red Vine. /
+  variant2: That's => It's
+  variant3: That's => This is
+M016_02F M016 dialogue
+J これは、ダイダイソウだ。 /
+  variant2: これは、ダイダイソウよ。 /
+  variant3: これは、ダイダイソウです。 /
+  variant4: これは、ダイダイソウじゃ。 /
+E That's Orange Herb. /
+  variant2: That's => It's
+  variant3: That's => This is
+M016_030 M016 dialogue
+J これは、キイロスイセンだ。 /
+  variant2: これは、キイロスイセンよ。 /
+  variant3: これは、キイロスイセンです。 /
+  variant4: これは、キイロスイセンじゃ。 /
+E That's Yellow Narcissus. /
+  variant2: That's => It's
+  variant3: That's => This is
+M016_031 M016 dialogue
+J これは、ミドリサフランだ。 /
+  variant2: これは、ミドリサフランよ。 /
+  variant3: これは、ミドリサフランです。 /
+  variant4: これは、ミドリサフランじゃ。 /
+E That's Green Saffron. /
+  variant2: That's => It's
+  variant3: That's => This is
+M016_032 M016 dialogue
+J これは、アオギリソウだ。 /
+  variant2: これは、アオギリソウよ。 /
+  variant3: これは、アオギリソウです。 /
+  variant4: これは、アオギリソウじゃ。 /
+E That's Blue Paulownia Herb. /
+  variant2: That's => It's
+  variant3: That's => This is
+M016_033 M016 dialogue
+J これは、チャザ・アオイだ。 /
+  variant2: これは、チャザ・アオイよ。 /
+  variant3: これは、チャザ・アオイです。 /
+  variant4: これは、チャザ・アオイじゃ。 /
+E That's Cha Za Mallow. /
+  variant2: That's => It's
+  variant3: That's => This is
+M016_034 M016 dialogue
+J これは、ムラサキツユクサだ。 /
+  variant2: これは、ムラサキツユクサよ。 /
+  variant3: これは、ムラサキツユクサです。 /
+  variant4: これは、ムラサキツユクサじゃ。 /
+E That's Purple Dayflower. /
+  variant2: That's => It's
+  variant3: That's => This is
+M016_035 M016 dialogue
+J 扉にしかけがあるぞ! /
+  variant2: 扉にしかけがあるわ! /
+  variant3: 扉にしかけがあります! /
+E There's a mechanism on the door! /
+  variant2: The door has a mechanism! /
+  variant3: There is a device fitted to the door! /
+M016_036 M016 dialogue
+J 待て! そこの壁があやしいぞ。 /
+  variant2: 待って! そこの壁があやしいわ。 /
+  variant3: 待ってください! そこの壁があやしいです。 /
+E Hold it! That wall looks suspicious. /
+  variant2: Hold it! => Wait!
+  variant3: Hold it! => Please wait!
+M016_037 M016 dialogue
+J 待った! / そこのユカは 何かのスイッチになっている。 /
+  variant2: 待って! / そこのユカは 何かのスイッチになっているわ。 /
+  variant3: 待って! / そこのユカは 何かのスイッチになっています。 /
+E Hold it! / That section of floor is some kind of switch. /
+  variant2: Hold it! => Wait!
+  variant3: Hold it! => One moment!
+M016_039 M016 dialogue
+J 村を出るのは、まだ早いぞ。 /
+  variant2: 村を出るのは、まだ早いわ。 /
+  variant3: 村を出るのは、まだ早いですよ。 /
+E It's too soon to leave the village. /
+  variant2: We shouldn't leave the village yet. /
+  variant3: It's => It is; soon => early for us
+M017_000 M017 dialogue
+J この村で、 一体、何があったんだ? /
+  variant2: この村で、 一体、何があったの? /
+  variant3: この村で、 一体、何があったんです? /
+  variant4: この村で、 一体、何があったんじゃ? /
+E What in the world happened to this village? /
+  variant2: Whatever happened here? /
+  variant3: What has happened in this village? /
+M017_001 M017 dialogue
+J おい、人がたおれているぞ! /
+  variant2: ねぇ、人がたおれているわ! /
+  variant3: ねぇ、人がたおれていますよ! /
+E Hey, someone's lying there! /
+  variant2: Look, someone has collapsed! /
+  variant3: Look, someone is lying on the ground! /
+M017_002 M017 dialogue
+J たおれている男を、 みすてて行くのか? /
+  variant2: たおれている男を、 みすてて行くの? /
+  variant3: たおれている男を、 みすてて行くのですか? /
+E Are we leaving that man to die? /
+  variant2: Are we abandoning that man? /
+  variant3: Do you intend to abandon the fallen man? /
+M017_003 M017 dialogue
+J 今から助けを求めても 間に合わない。 どこかに逃げ出すしか ないんじゃないか? /
+  variant2: 今から助けを求めても 間に合わないわ。 どこかに逃げ出すしか ないんじゃない? /
+  variant3: 今から助けを求めても 間に合いません。 どこかに逃げ出すしか ないんじゃないですか? /
+E Even if we asked for help now, it wouldn't come in time. Don't we have to find somewhere to escape? /
+  variant2: wouldn't come in time. => would be too late.
+  variant3: wouldn't come => could not arrive
+M017_004 M017 dialogue
+J 何だって? どういうことだ? /
+  variant2: 何ですって? どういうこと? /
+  variant3: 何ですって? どういうことです? /
+  variant4: 何だって? どういうことじゃ? /
+E What? What do you mean? /
+  variant2: do you => does that
+  variant3: Pardon? Could you explain? /
+M017_005 M017 dialogue
+J 北だって? そっちにも村があるのか? /
+  variant2: 北ですって? そっちにも村があるの? /
+  variant3: 北だって? そっちにも村があるのですか? /
+E North? There's a village that way too? /
+  variant2: North? Is there another village that way? /
+  variant3: North? Is there also a village to the north? /
+M017_006 M017 dialogue
+J まさか、洞窟に 魔法の武器をうばいに行ったんじゃ ないだろうな。 /
+  variant2: ないだろうな。 => ないでしょうね。
+E They haven't gone to steal the magic weapons from the cave, have they? /
+  variant2: Surely they haven't gone to the cave to steal its magic weapons? /
+  variant3: I hope they have not gone to seize the cave's magic weapons. /
+M017_007 M017 dialogue
+J 洞窟はそっちじゃないぞ。 /
+  variant2: 洞窟はそっちじゃないわ。 /
+  variant3: 洞窟はそっちじゃないですよ。 /
+E The cave isn't that way. /
+  variant2: That's not the way to the cave. /
+  variant3: The cave is in the other direction. /
+M017_008 M017 dialogue
+J そうだが。あんたは? /
+  variant2: そうだけど。あなたは? /
+  variant3: そうですが。あなたは? /
+E That's right. Who are you? /
+  variant2: Yes. And you are? /
+  variant3: That is correct. Who might you be? /
+M017_009 M017 dialogue
+J やっぱり奴らは あの遺跡の魔法の武具を うばうつもりだ。 /
+  variant2: うばうつもりだ。 => うばうつもりよ。
+  variant3: うばうつもりだ。 => うばうつもりです。
+  variant4: うばうつもりだ。 => うばうつもりじゃ。
+E They're after the magic arms in those ruins after all. /
+  variant2: So they really do intend to steal the magic arms. /
+  variant3: As we suspected, they intend to seize the ruins' magic arms. /
+M017_00A M017 dialogue
+J 街道を封鎖だって? そんなことをされたら大変だ。 /
+  variant2: 街道を封鎖ですって? そんなことをされたら大変よ。 /
+  variant3: 街道を封鎖ですって? そんなことをされたら大変です。 /
+  variant4: 街道を封鎖だって? そんなことをされたら大変じゃ。 /
+E Block the road? That'd be a disaster! /
+  variant2: Block the road? That would be terrible! /
+  variant3: Block the road? We cannot allow that to happen! /
+M017_00B M017 dialogue
+J 魔法の武具がうばわれる前に なんとかしないと...... /
+E We have to do something before the magic arms are stolen... /
+M017_00C M017 dialogue
+J あれだけのオーガーのむれが 魔法の武具を手に入れたら 手がつけられなくなってしまう。 / 急いでヘカトンケイレスに 知らせに行った方が いいんじゃないのか? /
+  variant2: 手がつけられなくなってしまう。 => 手がつけられなくなってしまうわ。; いいんじゃないのか? => いいんじゃない?
+  variant3: 手がつけられなくなってしまう。 => 手がつけられなくなってしまいます。; いいんじゃないのか? => いいんじゃないですか?
+E If that many ogres get their hands on magic arms, there'll be no stopping them. / Shouldn't we hurry and warn Hecatoncheires? /
+  variant2: there'll => we won't; no stopping => able to stop
+  variant3: there'll => they will; no stopping them. => impossible to contain.
+M017_00D M017 dialogue
+J 気をつけろ! 強いしょうげきをあたえると、 くずれそうだ。 /
+  variant2: 気をつけて! 強いしょうげきをあたえると、 くずれそうよ。 /
+  variant3: 気をつけて! 強いしょうげきをあたえると、 くずれそうです。 /
+  variant4: くずれそうだ。 => くずれそうじゃ。
+E Watch out! A hard blow could bring this down. /
+  variant2: Watch out! => Be careful!
+  variant3: Watch out! => Take care!
+M017_00E M017 dialogue
+J これを使えば 向こうへ渡れそうだ。 /
+  variant2: これを使えば 向こうへ渡れそうよ。 /
+  variant3: これを使えば 向こうへ渡れそうです。 /
+  variant4: これを使えば 向こうへ渡れそうじゃ。 /
+E We could use this to get across. /
+  variant2: This should help us cross. /
+  variant3: We should be able to cross using this. /
+M017_00F M017 dialogue
+J イカダのざんがいだ。 /
+  variant2: イカダのざんがいよ。 /
+  variant3: イカダのざんがいです。 /
+  variant4: イカダのざんがいじゃ。 /
+E What's left of a raft. /
+  variant2: It's the remains of a raft. /
+  variant3: These are the remains of a raft. /

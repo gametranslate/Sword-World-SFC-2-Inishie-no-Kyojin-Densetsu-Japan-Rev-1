@@ -1,0 +1,352 @@
+M074_006 M074 dialogue
+Teleportation? /
+  variant2: You mean teleportation? /
+  variant3: Instantaneous teleportation? /
+M074_007 M074 dialogue
+What!? Can't we stop it? /
+  variant2: Can't we => Is there no way to
+  variant3: What!? Can it not be halted? /
+M074_008 M074 dialogue
+No idea... /
+  variant2: I don't know... /
+  variant3: I do not know... /
+M074_009 M074 dialogue
+Let's try going out. That fence isn't likely to show up if we just wait here. /
+  variant2: Let's go outside. Waiting here won't make that fence appear. /
+  variant3: Let us try going outside. The fence is unlikely to appear while we remain here. /
+M074_00A M074 dialogue
+Can we get back up? /
+  variant2: Do you think we can return above? /
+  variant3: Does it appear possible to return upward? /
+M074_00B M074 dialogue
+That rotten fence... What's he planning to do with us? /
+  variant2: That fence... What does he intend to do to us? /
+  variant3: That fence... What does he intend for us? /
+M074_00C M074 dialogue
+Where are we? /
+  variant2: Where on earth is this? /
+  variant3:  => exactly
+M074_00D M074 dialogue
+We were in a room at the Thieves' Guild. / Then the whole room suddenly sank underground and brought us here... /
+  variant2: We had been in one of the Thieves' Guild's rooms. / Then somehow the entire room descended underground, and we ended up here... /
+  variant3: room at => chamber within; Then => Then, before we realized it,; whole => ; suddenly sank => itself descended; brought us => arrived
+M074_00E M074 dialogue
+What are you going to do to Parmia!? /
+M074_010 M074 dialogue
+How do we purify this soil? /
+  variant2: What will cleanse this soil? /
+  variant3: How can this soil be purified? /
+M074_011 M074 dialogue
+All right, let's take it. We have to expose it to sunlight, right? /
+  variant2: Let's bring it along. We're to put it in sunlight, aren't we? /
+  variant3: Very well. Let us take it. We must expose it to sunlight, correct? /
+M074_012 M074 dialogue
+Whoa! /
+  variant2: Eek! /
+  variant3: Ah! /
+M074_013 M074 dialogue
+Where did you take Parmia!? /
+  variant2: What have you done with Parmia!? /
+  variant3: did => have; take => taken
+M074_014 M074 dialogue
+From Dudent? /
+M074_015 M074 dialogue
+Why did that manticore hand Parmia over to Dudent? /
+  variant2: I wonder why the manticore gave Parmia to the people of Dudent. /
+  variant3: did => would; hand => deliver; over => 
+M074_016 M074 dialogue
+There aren't enough of us now. We should find adventurers in Romarl willing to join us. /
+  variant2: We're short of people. There should be adventurers in Romarl who'll come with us. /
+  variant3:  => Our numbers are insufficient.; aren't enough of us now. We => ; find => be
+M074_017 M074 dialogue
+That fence must have set us up. Why don't we ask the Thieves' Guild who put him up to it? /
+  variant2: We were probably trapped by that fence. Shall we ask the Thieves' Guild who was behind it? /
+  variant3: The fence presumably deceived us. Shall we visit the Thieves' Guild to discover who ordered it? /
+M074_018 M074 dialogue
+How dare you set us up! /
+  variant2: You had the nerve to trap us! /
+  variant3: So you were the one who deceived us! /
+M074_01A M074 dialogue
+They're not coming back... Looks like we've purified all the tainted earth. /
+  variant2: They aren't reviving anymore... We must have cleansed all the tainted earth. /
+  variant3: They no longer revive... It appears we have purified all the tainted earth. /
+M075_001 M075 dialogue
+Isn't it obvious? We rescue Parmia... and the people of Palmar's village. /
+  variant2: Of course we're going to save Parmia... and all the villagers of Palmar. /
+  variant3: Isn't it obvious? => Our course is clear.;  => shall
+M075_002 M075 dialogue
+Let's hire mercenaries in Reid. Then we should be able to fight the giants. /
+  variant2: Let's => We can; Then we => They; be able to fight => help us stand against
+  variant3: Let's => Let us; Then => With their aid,; fight => oppose
+M075_003 M075 dialogue
+That's right. Wait, isn't Parmia here? /
+  variant2: Yes. Oh, is Parmia not here? /
+  variant3: That is correct. Is Parmia not present? /
+M075_004 M075 dialogue
+Giants attacked Palmar's village. Didn't you know? / Aren't you people from Palmar? /
+  variant2: Palmar's village was attacked by giants. Hadn't you heard? / You're from Palmar, aren't you? /
+  variant3: Palmar's village was attacked by giants. Were you unaware? / Are you not inhabitants of Palmar? /
+M075_005 M075 dialogue
+Come to think of it... I've seen your face before. /
+  variant2: Now that you mention it... I recognize you. /
+  variant3: Now that I think of it... Your face is familiar. /
+M075_006 M075 dialogue
+Something terrible? /
+M075_007 M075 dialogue
+What!? What is this Fallen Giant planning...? /
+  variant2: What did you say!? Why would the Fallen Giant...? /
+  variant3: is => could; planning...? => intend...?
+M075_008 M075 dialogue
+Let's get back to Reid for now. We shouldn't linger here. /
+  variant2: We should return to Reid. It isn't wise to stay here. /
+  variant3: For now, let us return to Reid. It would be unwise to linger here. /
+M075_009 M075 dialogue
+The Fallen Giant... What now? This sounds like more than we can handle alone. /
+  variant2: The Fallen Giant... What should we do? This seems beyond us alone. /
+  variant3: The Fallen Giant... How shall we proceed? This appears beyond our ability to resolve alone. /
+M075_00A M075 dialogue
+...Well, we can't wait for Master Balen to arrive. / Once we've sent word, let's head for Dudent right away. /
+  variant2: ...Still, we can't afford to wait for Master Balen. / Let's leave for Dudent as soon as we've contacted him. /
+  variant3: ...In any case, we cannot wait for Master Balen's arrival. / Once we have made contact, let us depart for Dudent immediately. /
+M075_00B M075 dialogue
+We'd like to contact Master Balen at Oran's Mages' Guild... /
+  variant2: We want to get word to Master Balen at the Mages' Guild in Oran... /
+  variant3: We wish to contact Master Balen at the Mages' Guild in Oran... /
+M075_00C M075 dialogue
+That's done. Now let's hurry to Dudent. /
+  variant2: All settled. Let's make haste to Dudent. /
+  variant3: That is settled. Now let us hurry to Dudent. /
+M075_00D M075 dialogue
+Let's hurry to Dudent. /
+  variant2: Let's => We must
+  variant3: Let us make haste to Dudent. /
+M076_000 M076 dialogue
+Listen. We've come to rescue the people of Palmar's village who were kidnapped by an army of giants! /
+  variant2: Please listen. We're here to save the people of Palmar's village taken by the giant army! /
+  variant3: Please hear us. We have come to rescue the villagers of Palmar who were abducted by an army of giants! /
+M076_001 M076 dialogue
+Believe us! We haven't come to invade your country. / We hear the Fallen Giant plans to sacrifice the people of Palmar to gain the power to become a god. / We can't let such an evil plan go ahead! /
+  variant2: Please believe us! We're not here to invade your land. / The Fallen Giant intends to sacrifice Palmar's villagers to gain the strength to become a god, doesn't he? / We cannot ignore something so evil! /
+  variant3: Believe us! => Please believe us.; haven't => have not; hear => understand; plans => intends; the people of Palmar => Palmar's villagers; can't let => cannot permit; plan go ahead! => scheme!
+M076_002 M076 dialogue
+Earthcleaver! Listen. Something terrible's happening. /
+  variant2: Listen. => Please listen.; terrible's => dreadful is
+  variant3: Earthcleaver! Please hear us. A terrible crisis has arisen. /
+M076_003 M076 dialogue
+Thanks! But are you sure? /
+  variant2: Thank you! But is that all right? /
+  variant3: We are grateful! But are you certain? /
+M076_004 M076 dialogue
+A cyclops called the Fallen Giant ordered the attack on Palmar's village. /
+  variant2: The Fallen Giant, a cyclops, had Palmar's village attacked. /
+  variant3: called => known as; the attack => an assault
+M076_005 M076 dialogue
+The Fallen Giant kidnapped the villagers and took them to Dudent. / He's going to use them in a sacrificial ritual! /
+  variant2: The Fallen Giant had the villagers abducted and taken to Dudent. / He intends to sacrifice the villagers in a ritual! /
+  variant3: The Fallen Giant abducted the villagers of Palmar and brought them to Dudent. / He intends to conduct a ritual in which the villagers will be sacrificed! /
+M076_006 M076 dialogue
+The legend of the Perfect Giant? /
+M076_007 M076 dialogue
+Earthcleaver. Is that legend true? /
+  variant2:  => there truth in; legend true? => legend?
+  variant3: true? => based in truth?
+M076_008 M076 dialogue
+It doesn't matter whether the legend's true. / We can't let them sacrifice the people of Palmar. /
+  variant2: Whether the legend is true isn't the point. / We mustn't let Palmar's villagers be sacrificed. /
+  variant3: The truth of the legend is not the issue. / We cannot allow the villagers of Palmar to be sacrificed. /
+M076_009 M076 dialogue
+Sorry, but we don't have time. The people of Palmar could be sacrificed at any moment. /
+  variant2: I'm sorry, there's no time for that. We don't know when they'll sacrifice the villagers. /
+  variant3: I am sorry, but we have no time. We do not know when Palmar's villagers will be sacrificed. /
+M076_00A M076 dialogue
+...All right. We'll go. /
+  variant2: ...I understand. We'll go. /
+  variant3: ...Understood. We shall go. /
+M076_00B M076 dialogue
+No, that is not the case. We have come to see you at Earthcleaver's request. /
+M076_00C M076 dialogue
+The Fallen Giant has kidnapped the people of Palmar's village and plans to sacrifice them in a ritual. / We wish to stop the ritual and rescue the villagers. /
+M076_00D M076 dialogue
+We couldn't help you then... I still regret it. /
+  variant2: I'm still sorry... that we couldn't help you then. /
+  variant3: I still regret... that we were unable to help you at that time. /
+M076_00E M076 dialogue
+We've been allowed into your village once before. /
+  variant2: You let us enter your village on a previous visit. /
+  variant3: We were permitted to enter your village on a previous occasion. /
+M076_00F M076 dialogue
+Oh, I'm sorry. I didn't mean that. Please give us another chance. /
+M077_001 M077 dialogue
+He said what the Fallen Giant's doing is definitely wrong. / But he doesn't seem willing to interfere. /
+  variant2: He agreed that the Fallen Giant's actions are wrong. / But apparently he won't intervene himself. /
+  variant3: He stated that the Fallen Giant's intentions are unquestionably wrong. / However, he appears to have no intention of intervening personally. /
+M077_002 M077 dialogue
+Nothing we can do about that. Still, to think your sword was the Giant-Slaying Sword... /
+  variant2: That can't be helped. But I never imagined your sword was the Giant-Slaying Sword... /
+  variant3: That is unavoidable. Nevertheless, I never imagined that your weapon was the Giant-Slaying Sword... /
+M077_003 M077 dialogue
+Yeah. /
+  variant2: Yes. /
+  variant3: Indeed. /
+M077_004 M077 dialogue
+That's right. /
+  variant2: Yes, that's so. /
+  variant3: That is correct. /
+M077_005 M077 dialogue
+Master Balen! /
+M077_006 M077 dialogue
+Followers of the Fallen Giant? /
+  variant2: Followers of => Do they serve
+  variant3: Followers => Are they followers
+M077_007 M077 dialogue
+...Who's there? /
+  variant2: ...Who is it? /
+  variant3: ...Who are you? /
+M077_008 M077 dialogue
+You're right. A giant with an icy aura is making an ice bridge over the flames. /
+  variant2: It's true. The giant gives off an icy aura and builds a frozen bridge above the fire. /
+  variant3: Indeed. A giant emanating an icy aura is forming a bridge of ice over the flames. /
+M077_009 M077 dialogue
+It's a picture of a storm. One giant makes the wind blow, while another brings the rain. /
+  variant2: This painting shows a storm. One giant blows the wind, and another makes it rain. /
+  variant3: The painting depicts a storm. One giant creates wind, while another produces rain. /
+M077_00A M077 dialogue
+This orb might come in handy. Let's take it. /
+  variant2: This orb could be useful. Let's bring it along. /
+  variant3: This orb may prove useful. Let us take it with us. /
+M077_00B M077 dialogue
+Won't the orb fit right into the pedestal? /
+  variant2: Doesn't the orb look like a perfect fit for the pedestal? /
+  variant3: Won't => Would;  => not; right => precisely
+M077_00C M077 dialogue
+Something that makes a volcano? Maybe we need to put in two orbs. /
+  variant2: Does it create a volcano? Perhaps we should insert two orbs. /
+  variant3: Does this create a volcano? Perhaps we should insert two orbs. /
+M077_00D M077 dialogue
+This should work. All or nothing, let's jump! /
+  variant2: We should be all right now. Let's take the plunge! /
+  variant3: This should suffice. We must take our chances and jump! /
+M077_00E M077 dialogue
+That waterfall's too powerful. Jump in and we'll die. /
+  variant2: The waterfall is so fierce. We'd be killed if we jumped in. /
+  variant3: The waterfall's force is tremendous. Jumping into it would be fatal. /
+M077_00F M077 dialogue
+Shall we put the orb on the pedestal after all? /
+  variant2: Should we place the orb on the pedestal, then? /
+  variant3: put => place
+M077_010 M077 dialogue
+But there doesn't seem to be another way. What choice do we have? /
+  variant2: Still, there seems to be no other way. We can't help it. /
+  variant3: However, there appears to be no alternative route. We have no choice. /
+M077_011 M077 dialogue
+Something that makes a storm? Maybe we need to put in two orbs. /
+  variant2: Does this make a storm? Perhaps two orbs will do it. /
+  variant3: Does this create a storm? Perhaps we should insert two orbs. /
+M077_012 M077 dialogue
+We had a dreadful time. You see... /
+M077_013 M077 dialogue
+That's fine, but... Master Balen, what have you been doing all this time? /
+M077_014 M077 dialogue
+Understood. /
+M077_015 M077 dialogue
+Have you worked it out? /
+M077_016 M077 dialogue
+A ritual? We won't let you sacrifice the people of Palmar! /
+  variant2: A ritual, you say? We can't allow you to sacrifice Palmar's villagers! /
+  variant3: A ritual? We cannot permit the sacrifice of Palmar's villagers! /
+M077_017 M077 dialogue
+Hurry! Parmia... and all the people of Palmar are in danger! /
+  variant2: Let's hurry! Parmia... The villagers are in danger! /
+  variant3: Hurry! => Let us hurry.; and all the people => The villagers
+M077_018 M077 dialogue
+...Stop it! /
+  variant2: ...Stop! /
+  variant3: it! => this!
+M077_019 M077 dialogue
+Parmia! Wake up! Get over here, quickly! /
+  variant2: Parmia! Wake up! Hurry, come to us! /
+  variant3: Parmia! Awaken! Come here immediately! /
+M077_01A M077 dialogue
+Of course! You vile giant, we won't stand by and let you do this! /
+  variant2: Naturally! You wicked giant, we won't let your plan succeed! /
+  variant3: Naturally. Evil giant, we cannot allow your scheme to proceed! /
+M077_01B M077 dialogue
+We did it... /
+M077_01C M077 dialogue
+Parmia... I'm so glad you're safe. /
+M077_01D M077 dialogue
+...Yeah. But no one else will be sacrificed to the giant. Let's go back, Parmia. /
+  variant2: ...Yes. But there won't be any more sacrifices to the giant. Parmia, let's return. /
+  variant3: ...Yes. But there will be no further sacrifices to the giant. Parmia, let us return. /
+M077_01E M077 dialogue
+Impossible... /
+  variant2: It can't be... /
+  variant3: That is impossible... /
+M077_01F M077 dialogue
+But how do we hurt something with no body? /
+  variant2: But how can we wound an opponent without a body? /
+  variant3: How can we harm an opponent that has no physical body? /
+M077_023 M077 dialogue
+Yeah. Let's take the surviving villagers back to the village at the foot of the mountain. /
+  variant2: Yes. We should bring the survivors back to the village below. /
+  variant3: Indeed. Let us escort the surviving villagers to the village at the mountain's foot. /
+M077_027 M077 dialogue
+...Yeah. /
+  variant2: ...Yes. /
+  variant3: ...Indeed. /
+M077_028 M077 dialogue
+Earthcleaver... /
+M077_029 M077 dialogue
+I'm glad we could save the villagers. /
+  variant2: It's such a relief that we rescued the villagers. /
+  variant3: I am glad that we were able to rescue the villagers. /
+M077_02A M077 dialogue
+But Palmar and the other freemen built the Freeman's Road. / It's thanks to them that Alecrast has prospered so much. Don't lose heart. /
+  variant2: It's thanks to them that => That's why; prospered => become; much. Don't lose heart. => prosperous. Please don't be discouraged.
+  variant3: It's thanks => It is their achievement that brought such prosperity; them that Alecrast has prospered so much. Don't => Alecrast. Please do not
+M077_02B M077 dialogue
+Arvel... Are you sure? /
+  variant2: Arvel... Is that what you want? /
+  variant3: sure? => certain of this?
+M077_02C M077 dialogue
+Gladly. You're welcome to join us, Arvel. /
+  variant2: Gladly. We'd be happy to have you, Arvel. /
+  variant3: Gladly. We welcome you, Arvel. /
+M077_02D M077 dialogue
+Elder, rebuilding after the giants' attack must be difficult. If you'll have us, we'd be happy to help. /
+M077_02E M077 dialogue
+Don't worry about a reward. Even adventurers work for free once in a while. /
+M077_02F M077 dialogue
+Shall we go, then, Elder? /
+M077_030 M077 dialogue
+...All right. Farewell, Earthcleaver. /
+  variant2: ...All right. => ...I understand.
+  variant3: ...All right. => ...Understood.
+M077_031 M077 dialogue
+The village looks mostly back to normal. It's about time we left. /
+  variant2: The village seems to have recovered quite a bit. We should be on our way. /
+  variant3: The village appears largely restored. It is time for us to depart. /
+M077_032 M077 dialogue
+Goodbye, Parmia. I hope we'll meet again someday. /
+  variant2: we'll meet => we can see each other; someday. => one day.
+  variant3: we'll => we shall
+M077_033 M077 dialogue
+If war breaks out, maybe there's something we can do to help. / But until then, let's enjoy the adventurer's life. /
+  variant2: If fighting starts, we might be able to lend a hand. / Until then, let's take life as adventurers as it comes. /
+  variant3: Should war break out, we may be able to offer assistance. / Until then, let us enjoy our freedom as adventurers. /
+M077_034 M077 dialogue
+Being an adventurer is a pretty good life! /
+  variant2: Life as an adventurer isn't bad at all! /
+  variant3: An adventurer's life is quite rewarding! /
+M077_035 M077 dialogue
+Barkeep, got any good work? /
+  variant2: got => is there; work? => work for us?
+  variant3: got => do you have; good => promising
+M077_036 M077 dialogue
+Sounds good. We'll bring back heaps of treasure. /
+  variant2: Wonderful. We'll return with plenty of treasure. /
+  variant3: Excellent. We shall return with a great deal of treasure. /
+M077_037 M077 dialogue
+Whoa, this is amazing. /
+  variant2: Oh my, how wonderful. /
+  variant3: Oh, this is remarkable. /

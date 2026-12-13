@@ -1,0 +1,2 @@
+id	en_old	en_new	reason
+U01E0A0	Accuracy[c03:0E02]Power[c03:0404]Critical[c03:0E04]Bonus Dmg[c03:0406]Evasion[c03:0E06]Armor	[c03:0202]Accuracy[c03:0B02]Power[c03:0204]Critical[c03:0B04]Bonus Dmg[c03:0206]Evasion[c03:0B06]Armor	FIELD-002: fit equipment columns beside enlarged full FE HUD. ok:tokens

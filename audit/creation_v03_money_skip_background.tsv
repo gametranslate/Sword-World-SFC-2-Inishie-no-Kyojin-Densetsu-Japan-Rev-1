@@ -1,0 +1,2 @@
+id	en_old	en_new	reason
+U03AF84	[c03:130C]Money[n][c03:1316]Create[c03:1816][c05:02]Help[c05:00]	[c03:1307]Money[n][c03:1316]Create[c03:1816][c05:02]Help[c05:00]	ok:tokens Elf/other fixed-background Manual skips the Background roll and uses slot 8 for Money; heading y7 aligns above the actual slot-8 roll/result at y9. Observed in v03_final_moneyalias on candidate 22.

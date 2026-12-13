@@ -1,0 +1,364 @@
+M06B_013 M06B dialogue
+Looks that way, but... what is this room? /
+  variant2: Looks that way, => So it seems,
+  variant3: It would appear so, but... what exactly is this chamber? /
+M06B_015 M06B dialogue
+Land! /
+M06B_016 M06B dialogue
+You did all this to the village for that!? /
+M06B_017 M06B dialogue
+This is no time for idle chatter! It's attacking! /
+  variant2: How can you be so calm? Here it comes! /
+  variant3: idle chatter! It's => complacency! It is
+M06B_018 M06B dialogue
+Make sure this never happens again. /
+M06B_019 M06B dialogue
+...Was this taken from those mandrakes? /
+M06B_01A M06B dialogue
+I see. In that case, we'll take it. /
+M06B_01B M06B dialogue
+That's why we brought medicinal herbs. Will you let us through? /
+  variant2: We brought medicinal herbs for that very reason. Can we pass? /
+  variant3: That's => That is;  => have; Will => Would;  => please
+M06B_01C M06B dialogue
+Looks like we have no choice. /
+  variant2: That's our only option, then. /
+  variant3: It seems we have no alternative. /
+M06C_000 M06C dialogue
+Then when can we leave? /
+  variant2: When will we be allowed out, then? /
+  variant3: can => will;  => be permitted to
+M06C_001 M06C dialogue
+(Uh-oh...!) /
+M06C_002 M06C dialogue
+All right. (Great. We can't exactly run away now.) /
+  variant2: I understand. (Oh dear. We can't just escape, can we?) /
+  variant3: Understood. (This is awkward. Fleeing is hardly an option.) /
+M06C_003 M06C dialogue
+Know him, Arvel? /
+  variant2: Know => Do you know
+  variant3: Is he an acquaintance of yours, Arvel? /
+M06C_004 M06C dialogue
+Another whole month? /
+M06C_005 M06C dialogue
+Hmm... Where did this giant come from? /
+  variant2: I wonder... Where could that giant have come from? /
+  variant3: did => might; come from? => have originated?
+M06C_006 M06C dialogue
+Could the giant be carrying some terrible disease? /
+M06C_007 M06C dialogue
+Well, we can't leave town for a month anyway. We might as well accept. Right, everyone? /
+  variant2: We'll be stuck here for a month regardless. Why don't we accept? What do you all think? /
+  variant3: We cannot leave town for roughly a month in any case. Perhaps we should accept. Would you all agree? /
+M06C_008 M06C dialogue
+An odd traveler? /
+M06C_009 M06C dialogue
+Where is that cave? /
+M06C_00A M06C dialogue
+Ah! That eyepatch... You're the suspicious traveler the woodcutter mentioned. /
+  variant2: Oh! That eyepatch... You must be the shady traveler the woodcutter told us about. /
+  variant3: You're => You must be;  => described by; woodcutter mentioned. => woodcutter.
+M06C_00B M06C dialogue
+Does that ring a bell? /
+  variant2: Do you have any idea? /
+  variant3: Does anything come to mind? /
+M06C_00C M06C dialogue
+Wait. We haven't searched that man's body yet. /
+  variant2: Hold on. We still haven't searched his body. /
+  variant3: Please wait. We have yet to search the man's body. /
+M06C_00D M06C dialogue
+Did this Count Larnos order him to spread the plague in town? But why...? /
+  variant2: Did this => Could; order => have told; plague in => epidemic through
+  variant3: Did => Could; order => have instructed
+M06C_00F M06C dialogue
+Sure. I wouldn't want to leave this half-finished. /
+  variant2: Of course. I'd hate to abandon it halfway. /
+  variant3: Certainly. I would not wish to leave the matter unresolved. /
+M06C_010 M06C dialogue
+The count himself? /
+M06C_011 M06C dialogue
+No. We defeated the giant. /
+  variant2: No. We => No, we already
+  variant3: defeated => have slain
+M06C_012 M06C dialogue
+Mmm... I slept well. /
+M06C_013 M06C dialogue
+Huh? He's gone. /
+  variant2: Oh? He isn't here. /
+  variant3: Oh? He appears to be absent. /
+M06C_014 M06C dialogue
+Where is he? I don't see him anywhere... /
+M06C_015 M06C dialogue
+Yeah. Probably because we found that ring with Count Larnos's crest. /
+  variant2: Yes. It must be because we obtained the ring bearing Count Larnos's crest. /
+  variant3: Indeed. Presumably because we acquired the ring bearing Count Larnos's crest. /
+M06C_016 M06C dialogue
+Arvel. You mean "all of us," don't you? /
+  variant2: Arvel, shouldn't you say "we"? /
+  variant3: Arvel. Surely you mean "all of us"? /
+M06C_017 M06C dialogue
+But let's be careful. We don't want to end up like Talva. /
+  variant2: Let's be cautious, though. We mustn't suffer Talva's fate. /
+  variant3: However, we should proceed carefully. We must avoid repeating Talva's experience. /
+M06C_018 M06C dialogue
+Was Sigurd stockpiling weapons for a rebellion? /
+  variant2: Could Sigurd have been buying those weapons in preparation for a revolt? /
+  variant3:  => this; stockpiling => gathering;  => in preparation
+M06C_019 M06C dialogue
+Oh... /
+M06C_01A M06C dialogue
+We hear you've been gathering a great many weapons lately. /
+M06C_01B M06C dialogue
+Hmm... I see... /
+M06C_01C M06C dialogue
+No, nothing in particular. /
+M06C_01D M06C dialogue
+Hmm. Should we follow him? /
+  variant2: I wonder if we ought to follow him. /
+  variant3: Should we => Would it be wise to
+M06C_01E M06C dialogue
+Where did you go after we left last time? /
+M06C_020 M06C dialogue
+Overthrow the royal family!? So Sigurd was buying weapons for a rebellion after all. /
+  variant2: So => Then;  => really; buying => gathering; rebellion after all. => revolt.
+  variant3: buying => indeed procuring; rebellion after all. => rebellion.
+M06C_021 M06C dialogue
+No. We still haven't got enough evidence. And he mentioned someone pulling the strings. /
+  variant2: No, we need more evidence first. Besides, he hinted at someone behind all this. /
+  variant3: No. We lack sufficient evidence. He also suggested that someone else was behind it. /
+M06C_022 M06C dialogue
+What now? Shall we break into his house and have a look? /
+  variant2: What shall we do? Should we enter the house and investigate? /
+  variant3: How shall we proceed? Shall we infiltrate the house to investigate? /
+M06C_024 M06C dialogue
+But at least we found a lead. /
+  variant2: Still, we've found a clue. /
+  variant3: However, we have obtained a lead. /
+M06C_025 M06C dialogue
+Yes... /
+M06C_026 M06C dialogue
+Oh... No, I don't really drink... /
+M06C_028 M06C dialogue
+Urgh... Cough, cough. /
+M06C_029 M06C dialogue
+No... It just went down the wrong way. Whew, that was unpleasant. /
+  variant2: No... I just choked on it. Oh, that was awful. /
+  variant3: No... I merely choked. Ah, that was most unpleasant. /
+M06C_02A M06C dialogue
+...I'll remember that. /
+M06C_02B M06C dialogue
+(So it wasn't poison...) /
+  variant2: (Then it wasn't poisoned...) /
+  variant3: it wasn't => there was no
+M06C_02C M06C dialogue
+Well... /
+M06C_02D M06C dialogue
+...Who knows? I wonder why. /
+M06C_02E M06C dialogue
+No. That wasn't what I meant... /
+M06C_02F M06C dialogue
+Then let's spend the night at the Fleeting Dream Inn and wait for Talva. /
+  variant2: Shall we stay at the Fleeting Dream Inn tonight and wait for Talva? /
+  variant3: let's spend => let us stay; and => while we
+M06D_000 M06D dialogue
+Are you... a fairy? /
+  variant2: You... Are you a fairy? /
+  variant3: you... => you perhaps...
+M06D_001 M06D dialogue
+Joshua, we've brought you to the village, so we'll be taking our leave now. /
+M06D_003 M06D dialogue
+What's wrong? /
+  variant2: What's the matter? /
+  variant3: What has happened? /
+M06D_004 M06D dialogue
+Then why don't you leave him and return to the fairy realm of color? /
+  variant2: don't you leave => not part with; return => go back
+  variant3: don't => do;  => not
+M06D_005 M06D dialogue
+I see... Maybe it's not my place, but I'll have a word with Joshua. /
+  variant2: Oh, I see... It may be meddling, but I'll try talking some sense into Joshua. /
+  variant3: I understand... It may be presumptuous, but I will offer Joshua some advice. /
+M06D_006 M06D dialogue
+Joshua. /
+M06D_007 M06D dialogue
+It's about Merry Bell. She's terribly upset that you're compromising your painting just to make a living. /
+  variant2: It's Merry Bell. She's heartbroken that you're sacrificing the quality of your work to earn a living. /
+  variant3: It concerns Merry Bell. She is deeply saddened that you are debasing your art to make a living. /
+M06D_008 M06D dialogue
+None of our business...? /
+M06D_009 M06D dialogue
+That's not true. With your talent, someone is bound to appreciate... /
+  variant2: That isn't so. Anyone who paints as well as you is sure to find someone who understands... /
+  variant3: That's => That is; talent, => skill, surely; is bound to => will
+M06D_00A M06D dialogue
+All right. We'll help. /
+  variant2: I understand. We'll lend a hand. /
+  variant3: Very well. We shall assist you. /
+M06D_00B M06D dialogue
+Yeah, you're right. /
+  variant2: Yes, that's true. /
+  variant3: Indeed. /
+M06D_00C M06D dialogue
+All right, let's head for those ruins. /
+  variant2: Then let's go to the ruins. /
+  variant3: Very well. Let us proceed to the ruins. /
+M06D_00D M06D dialogue
+Let's hurry and carry her home. /
+  variant2: Let's get her home quickly. /
+  variant3: Let us take her home at once. /
+M06D_00E M06D dialogue
+Then let's go get that plant. /
+  variant2: Let's find the plant, then. /
+  variant3: let's go get => let us retrieve
+M06D_00F M06D dialogue
+Getting it will help, right? Then let's go get it. / Joshua, stay here and get ready to paint. /
+  variant2: If we fetch it, that should help, shouldn't it? Let's go, then. / Joshua, please stay here and prepare your painting. /
+  variant3: Obtaining it should help, should it not? Then let us retrieve it. / Joshua, please remain here and make preparations for your painting. /
+M06D_010 M06D dialogue
+You did it! /
+  variant2: It's finished! /
+  variant3: did => have completed
+M06D_011 M06D dialogue
+Don't make Merry Bell sad again. /
+  variant2: Take care not to upset Merry Bell. /
+  variant3: Please do not cause Merry Bell further sorrow. /
+M06D_012 M06D dialogue
+Just one more to go. Let's hurry. /
+  variant2: We only need one more. Let's keep moving. /
+  variant3: Only one remains. Let us make haste. /
+M06D_013 M06D dialogue
+That's everything. Let's get back to Joshua's house. /
+  variant2: We have everything now. Let's hurry to Joshua's house. /
+  variant3: We now have all we need. Let us return to Joshua's house quickly. /
+M06E_000 M06E dialogue
+Dudent... That big peninsula south of Zain and Romarl, right? / They call it the Land of Giants. I hear there are plenty of giants living there... / Did those giants invade Romarl? /
+  variant2: That big => You mean the large; Romarl, right? => Romarl?; I hear there are plenty of => Apparently many; living => live; Did those => Have the; invade => from there attacked
+  variant3: That big => The large; right? => correct?; I hear there are plenty of giants living there... => It is said to be home to numerous giants...; those => the;  => of Dudent
+M06E_001 M06E dialogue
+First the bandits outside Oran, then the giant in Zain... / I've got a feeling Dudent's giants are up to something. Why don't we go to the arena and sound that giant out? /
+  variant2: I've got a feeling Dudent's => I suspect the;  => of Dudent; up to => plotting; Why don't => Shall; go to => visit; sound => discreetly ask; giant out? => giant?
+  variant3: I've got a feeling Dudent's => I suspect the;  => of Dudent; up to => plotting; Why don't => Shall; sound that => question the; out? => discreetly?
+M06E_002 M06E dialogue
+No, that's not it... We have some questions. / It's about the giant brought here from the Dudent Peninsula... /
+  variant2: No, not that... There's something we'd like to ask. / It's about that giant you brought from the Dudent Peninsula... /
+  variant3: No, that is not why we came... We have a question. / It concerns the giant reportedly brought from the Dudent Peninsula... /
+M06E_003 M06E dialogue
+Could we have a word with that giant? /
+  variant2: Could you let us talk with the giant for a moment? /
+  variant3: Might we be permitted to speak briefly with the giant? /
+M06E_005 M06E dialogue
+...Here. Let us through. /
+  variant2: Let => Please let
+  variant3: ...Here. Please allow us to pass. /
+M06E_006 M06E dialogue
+We've decided to enter that tournament you mentioned. /
+  variant2: We've chosen to enter the tournament you told us about. /
+  variant3: We have decided to participate in the tournament you mentioned earlier. /
+M06E_007 M06E dialogue
+What about the gladiator named Kazack? /
+M06E_008 M06E dialogue
+Then... could you be from Dudent? /
+M06E_00A M06E dialogue
+There's something we want to ask. We've met giants several times on our travels. / In Zain, a man was working with a giant. He conspired with a local noble to spread a plague through the town. / And that man hated the very existence of the Freeman's Road... Why? /
+  variant2: There's something we want => We'd like; ask. => ask you something.; met => encountered; several => a few; travels. => journey.; Why? => Why would he?
+  variant3: There's something we want to ask. We've met => We have a question. We have encountered; on => during; Why? => Why was that?
+M06E_00B M06E dialogue
+What was that giant trying to say...? /
+M06E_00C M06E dialogue
+Looks like the fight's started. Will that giant come back...? /
+  variant2: The fight seems to have begun. I wonder if the giant will return... /
+  variant3: The fight appears to have begun. Will the giant return...? /
+M06E_00D M06E dialogue
+Hey, a moment. /
+  variant2: Hey, => Excuse me,
+  variant3: Excuse me. /
+M06E_00E M06E dialogue
+Shouldn't you heal this giant? He looks badly hurt... /
+  variant2: Doesn't this giant need a healing spell? His wounds look terrible... /
+  variant3: Should you not cast a healing spell on this giant? He appears severely injured... /
+M06E_00F M06E dialogue
+Falaris!? /
+  variant2:  => You said
+  variant3: Falaris, did you say!? /
+M06E_010 M06E dialogue
+Hey! I'd like to hear the rest of what you were saying... /
+  variant2: Excuse me! Could you tell us the rest of your story...? /
+  variant3: Hey! I'd => Excuse me. We would; saying... => telling us...
+M06E_011 M06E dialogue
+But... it's the roads that allow people to meet and exchange things... /
+M06E_012 M06E dialogue
+The people who suffered in Zain had nothing to do with the invasion of Dudent. / But... at least I'd like to get you out of this arena. / It may not make up for what's been done to your people... /
+  variant2: The people of Zain who fell ill weren't responsible for Dudent's invasion. / But... I would at least like to help you escape this arena. / It may not be enough to atone for what your people have suffered... /
+  variant3:  => of Zain;  => from the plague had no part; Zain had nothing to do with => ;  => I would; I'd => ; get => free; out of => from; make up => atone; what's => what has
+M06E_013 M06E dialogue
+True. But there is a way. /
+  variant2: That's true. But we have a way. /
+  variant3: True. But => Indeed. However,
+M06E_014 M06E dialogue
+Remember what the receptionist said? / A slave gladiator who wins the tournament celebrating Lord Dynas's birthday will be granted freedom... /
+  variant2: Remember what => Didn't; said? => mention it?
+  variant3: Remember => Recall; said? => told us.
+M06E_015 M06E dialogue
+Exactly. Earthcleaver looks strong. There's just one thing bothering me... / That priest deliberately refused to heal Earthcleaver. /
+  variant2: Yes. Earthcleaver seems strong enough. But something worries me... / That priest chose not to cast a healing spell on Earthcleaver. /
+  variant3: Precisely. Earthcleaver appears strong. However, one thing concerns me... / The priest deliberately withheld healing magic from Earthcleaver. /
+M06E_016 M06E dialogue
+Hmm... If we do nothing, Earthcleaver might lose. / Entering the tournament ourselves would be safer, but... what do you say, Arvel? /
+  variant2: If we don't act, Earthcleaver might be defeated. / It might be surer if we entered as well... What do you think, Arvel? /
+  variant3: Hmm... Without intervention, Earthcleaver may lose. / Our own participation would make success more certain, but... what shall we do, Arvel? /
+M06E_017 M06E dialogue
+You'd better watch out yourself. Someone seems determined to stop you winning. / By the way, are weapons banned in this tournament? /
+  variant2: Take care yourself. It seems someone doesn't want you to win. / Come to think of it, can't you use weapons in this tournament? /
+  variant3: Please be careful yourself. Someone appears intent on preventing your victory. / Incidentally, are weapons forbidden in this tournament? /
+M06E_018 M06E dialogue
+Who are you? Where are you going? You're acting suspiciously. /
+  variant2: are => do;  => think you're; acting suspiciously. => rather suspicious.
+  variant3: You're acting suspiciously. => You seem most suspicious.
+M06E_019 M06E dialogue
+You're not getting away! /
+  variant2: I won't let you escape! /
+  variant3: You shall not escape! /
+M06E_01A M06E dialogue
+Were you going to kill Earthcleaver? Who hired you? /
+  variant2: You meant to murder Earthcleaver? Who put you up to it? /
+  variant3: going => intending; hired => commissioned
+M06E_01B M06E dialogue
+You'd kill him just because you hate him? /
+  variant2: Is hatred alone reason enough to kill him? /
+  variant3: Would you kill him merely out of hatred? /
+M06E_01C M06E dialogue
+Fine. Now get lost! /
+  variant2: Very well. Leave at once! /
+  variant3: Very well. Now be gone! /
+M06E_01D M06E dialogue
+Whatever Dynas throws at us, he can't complain if either we or Earthcleaver win. /
+  variant2: No matter how Dynas interferes, he can't object if we or Earthcleaver take the title. /
+  variant3:  => interference; throws at us, => attempts,; can't complain => can have no objection
+M06E_01E M06E dialogue
+That giant's sword... What an edge! /
+  variant2: The sword that giant carries... It's incredibly sharp. /
+  variant3: What an edge! => It possesses a remarkable edge.
+M06E_01F M06E dialogue
+(That's the man who was glaring at the giant...) /
+  variant2: (That's => (It's; glaring => scowling
+  variant3: (That's => (That is; giant...) => giant earlier...)
+M06E_020 M06E dialogue
+Hmm... Let's head back to the giant for now. /
+  variant2: Well... Shall we return to the giant for now? /
+  variant3: Hmm... For now, let us return to the giant. /
+M06E_021 M06E dialogue
+Hey! Earthcleaver hasn't got a weapon! /
+  variant2: Look! Earthcleaver is unarmed! /
+  variant3: Look! Earthcleaver has no weapon! /
+M06E_022 M06E dialogue
+Right. Why don't we just heal him ourselves? /
+  variant2: Yes. Shall we go ahead and heal him ourselves? /
+  variant3: Indeed. Perhaps we should simply heal him ourselves. /
+M06E_023 M06E dialogue
+We don't want money. We demand freedom for Earthcleaver, the giant from Dudent! /
+  variant2: want => need any; demand freedom for => ask that; Dudent! => Dudent, be freed!
+  variant3: don't want money. => require no payment.;  => the; for => of
+M06E_025 M06E dialogue
+What now, Earthcleaver? /
+  variant2:  => will you do
+  variant3:  => are your plans

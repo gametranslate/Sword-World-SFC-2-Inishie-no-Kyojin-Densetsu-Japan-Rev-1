@@ -1,0 +1,2 @@
+id	en_new	reason	en_old
+D01EC45	[c03:0302][c0E:0180][c0E:0200]Accuracy[c03:0902]1H[c03:0E02]2H[c03:0304]Power[c03:0904]1H[c03:0E04]2H[c03:0306]Critical[c03:0A02]--[c03:0A04]--[c03:1002]--[c03:1004]--[c03:0806][c06:E605000123]	v19 visual review: keep 8px gap after Accuracy and 6px before signed value; ok:tokens	[c03:0302][c0E:0180][c0E:0200]Accuracy[c03:0802]1H[c03:0E02]2H[c03:0304]Power[c03:0804]1H[c03:0E04]2H[c03:0306]Critical[c03:0A02]--[c03:0A04]--[c03:1002]--[c03:1004]--[c03:0806][c06:E605000123]

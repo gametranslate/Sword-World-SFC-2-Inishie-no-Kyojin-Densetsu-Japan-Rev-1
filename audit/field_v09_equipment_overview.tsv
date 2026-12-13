@@ -1,0 +1,6 @@
+id	en_old	en_new	reason
+U01E319	Both Hands[c0E:0100][c0E:0200] 	Both Hands 	ok:tokens FIELD-011: slot labels and equipped names remain full FE; two-pixel separator.
+U01E32B	Right Hand[c0E:0100][c0E:0200] 	Right Hand 	ok:tokens FIELD-011: slot labels and equipped names remain full FE; two-pixel separator.
+U01E33D	Left Hand[c0E:0100][c0E:0200] 	Left Hand 	ok:tokens FIELD-011: slot labels and equipped names remain full FE; two-pixel separator.
+U01E34F	Body[c0E:0100][c0E:0200] 	Body 	ok:tokens FIELD-011: slot labels and equipped names remain full FE; two-pixel separator.
+D01E361	Accessory[c0E:0100][c0E:0200] 	Accessory 	ok:tokens FIELD-011: slot labels and equipped names remain full FE; two-pixel separator.

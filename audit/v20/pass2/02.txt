@@ -1,0 +1,983 @@
+G01BCB8 DATA_skill skill
+Cripple
+G01BCBF DATA_skill skill
+Plague
+G01BCC6 DATA_skill skill
+Death
+G01DBDE DATA_item unused?
+[c00:615864510F96C08CC0]ー
+G01DBDF DATA_item item
+None
+G01DBE4 DATA_item item
+Dagger
+G01DBEA DATA_item item
+Katar
+G01DBEF DATA_item item
+Short Sword
+G01DBF8 DATA_item item
+Broadsword
+G01DC03 DATA_item item
+Bastard Sword
+G01DC0F DATA_item item
+Rapier
+G01DC15 DATA_item item
+Scimitar
+G01DC1A DATA_item item
+Falchion
+G01DC21 DATA_item item
+Cutlass
+G01DC26 DATA_item item
+Saber
+G01DC2C DATA_item item
+Greatsword
+G01DC36 DATA_item item
+Estoc
+G01DC3C DATA_item item
+Flamberge
+G01DC46 DATA_item item
+Shamshir
+G01DC4D DATA_item item
+Hand Axe
+G01DC56 DATA_item item
+Battle Axe
+G01DC5F DATA_item item
+Greataxe
+G01DC69 DATA_item item
+Short Spear
+G01DC7B DATA_item item
+[c0E:0480]Javelin[c0E:0400]
+G01DC89 DATA_item item
+Trident
+G01DC91 DATA_item item
+Light Mace
+G01DC98 DATA_item item
+Heavy Mace
+G01DCA0 DATA_item item
+Maul
+G01DCA4 DATA_item item
+Club
+G01DCA9 DATA_item item
+Quarterstaff
+G01DCB3 DATA_item item
+Greatclub
+G01DCBD DATA_item item
+Morning Star
+G01DCC7 DATA_item item
+Light Flail
+G01DCCF DATA_item item
+Heavy Flail
+G01DCD8 DATA_item item
+Pick
+G01DCDD DATA_item item
+War Hammer
+G01DCE5 DATA_item item
+Mattock
+G01DCEA DATA_item item
+Arrow
+G01DCEE DATA_item item
+Short Bow
+G01DCF6 DATA_item item
+Longbow
+G01DCFE DATA_item item
+Bolt
+G01DD04 DATA_item item
+Light Crossbow
+G01DD19 DATA_item item
+Sling
+G01DD1F DATA_item item
+Staff Sling
+G01DD29 DATA_item item
+Mage Staff
+G01DD32 DATA_item item
+Harp
+G01DD38 DATA_item item
+Lute
+G01DD3D DATA_item item
+Flute
+G01DD4F DATA_item item
+Regal Blade
+G01DD5B DATA_item item
+Small Shield
+G01DD65 DATA_item item
+Large Shield
+G01DD79 DATA_item item
+Cloth
+G01DD7E DATA_item item
+Soft Leather
+G01DD86 DATA_item item
+Hard Leather
+G01DD8F DATA_item item
+Chain Mail
+G01DD97 DATA_item item
+Plate Mail
+G01DDAA DATA_item item
+Silver Plate
+G01DDE3 DATA_item item
+Guardian Tablet
+G01DDEF DATA_item item
+Thief's Gloves
+G01DE06 DATA_item item
+Guardian Stone
+G01DE2B DATA_item item
+Ring of Life
+G01DE34 DATA_item item
+Ring of Magic Ward
+G01DE3D DATA_item item
+Ring of Defense
+G01DE49 DATA_item item
+Ring of Magic
+G01DE52 DATA_item item
+Ring of Fire Ward
+G01EE80 DATA_item_desc item_desc
+Lets you cast Enchant Weapon.
+G01EE97 DATA_item_desc item_desc
+Lets you cast Counter Magic.
+G01EEAD DATA_item_desc item_desc
+Lets you cast Protection.
+G01EEC1 DATA_item_desc item_desc
+Reflects all magic.
+G01EECE DATA_item_desc item_desc
+Dexterity bonus +1.
+G01EEE1 DATA_item_desc item_desc
+Nullifies all magic.
+G01EEF0 DATA_item_desc item_desc
+Protects you from death once.
+G01EF03 DATA_item_desc item_desc
+Plays a melody that causes confusion.
+G01EF2F DATA_item_desc item_desc
+Physical Resist +3.
+G01EF40 DATA_item_desc item_desc
+Mental Resist +3.
+G01EF50 DATA_item_desc item_desc
+Damage Reduction +1.
+G01EF64 DATA_item_desc item_desc
+Lets you cast sorcery without equipping a Mage Staff.
+G02042E DATA_name name
+Nameless
+G020432 DATA_name name
+Debug
+G02043A DATA_name name
+Arvel
+G020441 DATA_name name
+Salem
+G020445 DATA_name name
+Matiara
+G02044B DATA_name name
+Lunand
+G020451 DATA_name name
+Parmia
+G020457 DATA_name name
+Bart
+G02045C DATA_name name
+Rizan
+G020461 DATA_name name
+Shiralm
+G020466 DATA_name name
+Plum
+G02046B DATA_name name
+Ramza
+G020470 DATA_name name
+Cynthia
+G020475 DATA_name name
+Gaius
+G02047B DATA_name name
+Lauda
+G020480 DATA_name name
+McRoy
+G020485 DATA_name name
+Receptionist
+G02048A DATA_name name
+Salt Dock
+G020494 DATA_name name
+Shopkeeper
+G020499 DATA_name name
+Falis Priest
+G0204A1 DATA_name name
+Myrii Priest
+G0204A9 DATA_name name
+Rada Priest
+G0204B1 DATA_name name
+Cha Za Priest
+G0204BA DATA_name name
+Marfa Priest
+G0204C2 DATA_name name
+Proprietor
+G0204C6 DATA_name name
+Old Man
+G0204CB DATA_name name
+Doimar
+G0204D2 DATA_name name
+Halsen
+G0204D7 DATA_name name
+Man
+G0204DA DATA_name name
+Attendant
+G0204DF DATA_name name
+Informant
+G0204E6 DATA_name name
+One-Way Ticket
+G0204F1 DATA_name name
+Adventurer
+G0204F5 DATA_name name
+Gargoyle
+G0204FD DATA_name name
+Skeleton Warrior
+G020509 DATA_name name
+Flesh Golem
+G020515 DATA_name name
+Assassin
+G02051A DATA_name name
+Sailor
+G020520 DATA_name name
+Kaialtard VII
+G02052C DATA_name name
+Jean
+G020531 DATA_name name
+Bend
+G020537 DATA_name name
+Serena
+G02053B DATA_name name
+Marita
+G020540 DATA_name name
+Tsaluga
+G020547 DATA_name name
+Bandit
+G02054C DATA_name name
+Bandit Chief
+G020554 DATA_name name
+Troll
+G020559 DATA_name name
+Ogre
+G02055E DATA_name name
+Villager
+G020561 DATA_name name
+Traveler
+G020565 DATA_name name
+Village Elder
+G020568 DATA_name name
+Boatman
+G02056D DATA_name name
+Undine
+G020575 DATA_name name
+Skeleton
+G02057B DATA_name name
+Zombie
+G020581 DATA_name name
+Ghoul
+G020586 DATA_name name
+Wolf
+G02058A DATA_name name
+Grizzly
+G020592 DATA_name name
+Tiger
+G020598 DATA_name name
+Scylla
+G02059D DATA_name name
+Child
+G0205A2 DATA_name name
+Reina
+G0205A6 DATA_name name
+Ringmaster
+G0205AA DATA_name name
+Performer
+G0205AF DATA_name name
+Dog
+G0205B5 DATA_name name
+Panther
+G0205BE DATA_name name
+Monkey
+G0205C1 DATA_name name
+Pixie
+G0205C7 DATA_name name
+Viper
+G0205CE DATA_name name
+Giant Bat
+G0205DA DATA_name name
+Elan
+G0205DE DATA_name name
+Woman
+G0205E1 DATA_name name
+Elder
+G0205E5 DATA_name name
+Roujin
+G0205EB DATA_name name
+Apparition
+G0205EF DATA_name name
+Elbart
+G0205F6 DATA_name name
+Specter
+G0205FD DATA_name name
+Ghost
+G020603 DATA_name name
+Harpy
+G020610 DATA_name name
+Yard
+G020615 DATA_name name
+Crew Member
+G02061A DATA_name name
+Expedition Member
+G020623 DATA_name name
+Giant Ant
+G020633 DATA_name name
+Blob
+G02063E DATA_name name
+Tack
+G020642 DATA_name name
+Phil
+G020646 DATA_name name
+Saifa
+G02064B DATA_name name
+Jake
+G020651 DATA_name name
+Lucas
+G020655 DATA_name name
+Kelvin
+G02065C DATA_name name
+Guard
+G020668 DATA_name name
+Giant Statue
+G02066E DATA_name name
+Nalman
+G020673 DATA_name name
+Krin
+G020677 DATA_name name
+Guild Member
+G02067F DATA_name name
+Kazak
+G020684 DATA_name name
+Laine
+G020689 DATA_name name
+Chit
+G02068D DATA_name name
+Watchman
+G020694 DATA_name name
+Gordon
+G02069B DATA_name name
+Thief
+G0206A0 DATA_name name
+Bodyguard
+G0206A7 DATA_name name
+Iron Golem
+G0206B1 DATA_name name
+Floor Imitator
+G0206BB DATA_name name
+Fungus
+G0206C2 DATA_name name
+Land
+G0206C7 DATA_name name
+Esnoa
+G0206CC DATA_name name
+Killer Creeper
+G0206D6 DATA_name name
+Mandrake
+G0206DE DATA_name name
+Mandrake Leader
+G0206EB DATA_name name
+Woman Adventurer
+G0206F1 DATA_name name
+Talva
+G0206F7 DATA_name name
+Woodcutter
+G0206FC DATA_name name
+Dvergr
+G020704 DATA_name name
+Knight
+G020709 DATA_name name
+Sigurd
+G020710 DATA_name name
+Count Larnos
+G020719 DATA_name name
+Henchman
+G02071C DATA_name name
+Larnos's Adviser
+G020727 DATA_name name
+Abby
+G02072C DATA_name name
+Dicton
+G020733 DATA_name name
+Werewolf
+G02073A DATA_name name
+Sheep
+G02073F DATA_name name
+Joshua
+G020746 DATA_name name
+Geiss
+G02074B DATA_name name
+Merry Bell
+G020753 DATA_name name
+Hooligan
+G02075A DATA_name name
+Griffin
+G020761 DATA_name name
+Leprechaun
+G020769 DATA_name name
+Giant Spider
+G020778 DATA_name name
+Frenzied Sylph
+G020780 DATA_name name
+Frenzied Valkyrie
+G02078B DATA_name name
+Elder's Daughter
+G020791 DATA_name name
+Hecatoncheires
+G02079A DATA_name name
+Gesena
+G02079F DATA_name name
+Giant Slug
+G0207AC DATA_name name
+Gremlin
+G0207B3 DATA_name name
+Hellhound
+G0207BB DATA_name name
+Goblin
+G0207C2 DATA_name name
+Hobgoblin
+G0207CC DATA_name name
+Goblin Shaman
+G0207D8 DATA_name name
+Giant Crab
+G0207E4 DATA_name name
+Chest Imitator
+G0207EE DATA_name name
+Mirror Imitator
+G0207F8 DATA_name name
+Muzzle
+G0207FD DATA_name name
+Devious
+G020804 DATA_name name
+Slave
+G020809 DATA_name name
+Ruffian
+G02080F DATA_name name
+Nateira
+G020814 DATA_name name
+Young Woman
+G020817 DATA_name name
+Salamander
+G02081F DATA_name name
+Spectator
+G020823 DATA_name name
+Elder Dragon
+G02082F DATA_name name
+Giant
+G020833 DATA_name name
+Earthcleaver
+G02083C DATA_name name
+Kazack
+G020842 DATA_name name
+Gladiator
+G020849 DATA_name name
+Woman Gladiator
+G020852 DATA_name name
+High Priest
+G020857 DATA_name name
+Lord Dynas
+G02085F DATA_name name
+Captive Soldier
+G020868 DATA_name name
+Minotaur
+G02086F DATA_name name
+Basilisk
+G020877 DATA_name name
+Adden
+G02087D DATA_name name
+Mizar
+G020882 DATA_name name
+Rizma
+G020887 DATA_name name
+Zuaia
+G02088D DATA_name name
+Simba
+G020892 DATA_name name
+Midison
+G020899 DATA_name name
+Sandworm
+G0208A2 DATA_name name
+Door Imitator
+G0208AC DATA_name name
+Giant Webspinner
+G0208BD DATA_name name
+Earthworm
+G0208C5 DATA_name name
+Large Gargoyle
+G0208D1 DATA_name name
+Giant Master Mummy
+G0208EC DATA_name name
+Shadow Stalker
+G0208F7 DATA_name name
+Lean
+G0208FB DATA_name name
+Jarl
+G020901 DATA_name name
+Shadow Blade
+G02090D DATA_name name
+Doan
+G020913 DATA_name name
+Merchant
+G020917 DATA_name name
+Farmer
+G02091C DATA_name name
+Mercenary
+G020921 DATA_name name
+Watch Soldier
+G020928 DATA_name name
+Satyr
+G020934 DATA_name name
+Bloody Petal
+G020941 DATA_name name
+Manticore
+G020948 DATA_name name
+Alician
+G02094E DATA_name name
+Kane
+G020952 DATA_name name
+Ketcha
+G020957 DATA_name name
+Zabo
+G02095C DATA_name name
+Deebo
+G020963 DATA_name name
+Yuzu
+G020967 DATA_name name
+Palmar
+G020972 DATA_name name
+Wight
+G020976 DATA_name name
+Counter Attendant
+G02097B DATA_name name
+Customer
+G020984 DATA_name name
+Demon
+G02098A DATA_name name
+Godo
+G02098F DATA_name name
+Teem
+G020993 DATA_name name
+Meizeron
+G02099B DATA_name name
+Darim
+G0209A0 DATA_name name
+Corpse
+G0209A5 DATA_name name
+Zalbard
+G0209AE DATA_name name
+Grunel
+G0209B4 DATA_name name
+Ragnakang
+G0209BD DATA_name name
+Limp
+G0209C2 DATA_name name
+Passerby
+G0209C7 DATA_name name
+Rat
+G0209CC DATA_name name
+Cockroach
+G0209D6 DATA_name name
+Mage
+G0209DB DATA_name name
+Fanz
+G0209E1 DATA_name name
+Zank
+G0209E6 DATA_name name
+Chimera
+G0209EB DATA_name name
+Matthew
+G0209F0 DATA_name name
+Lizardman
+G0209F9 DATA_name name
+Young Lizardman
+G020A06 DATA_name name
+Elder Lizardman
+G020A11 DATA_name name
+Giant Toad
+G020A1D DATA_name name
+Wyvern
+G020A24 DATA_name name
+Humbaba
+G020A2B DATA_name name
+Librion
+G020A33 DATA_name name
+Lesser Vampire
+G020A3F DATA_name name
+Undead Knight
+G020A49 DATA_name name
+Hill Giant
+G020A53 DATA_name name
+Forest Giant
+G020A60 DATA_name name
+Flame-Haired
+G020A69 DATA_name name
+Mountain Cry
+G020A74 DATA_name name
+Gentle Giant
+G020A7C DATA_name name
+Worm
+G020A80 DATA_name name
+Balen
+G020A85 DATA_name name
+Frau
+G020A89 DATA_name name
+Fallen Giant
+G020A93 DATA_name name
+Lesser Dragon
+G020A9E DATA_name name
+Worshipper
+G020AA2 DATA_name name
+Bugbear
+G020AAD DATA_name name
+Wind Giant
+G020AB4 DATA_name name
+Fire Giant
+G020ABB DATA_name name
+Earth Giant
+G020AC3 DATA_name name
+Water Giant
+G020AC9 DATA_name name
+Frenzied Gnome
+G020AD1 DATA_name name
+Cerberus
+G020AE3 DATA_name name
+Hydra
+G020AE9 DATA_name name
+Sea Serpent
+U0002FE UI_00 menu
+The party has been wiped out![c05:00]
+U0082EA UI_01 shop
+A hidden door! /
+  variant2: A secret door! /
+  variant3: A => There's a
+  variant4: door! => door, eh!
+U008D47 UI_01 menu
+: Enter
+U008D4E UI_01 menu
+: Leave
+U00A054 UI_01 location
+Oran
+U00A05B UI_01 location
+Elemia
+U00A064 UI_01 location
+Zain
+U00A06D UI_01 location
+Romarl
+U00A076 UI_01 location
+Reid
+U00A07F UI_01 location
+Beldyne
+U00A08E UI_01 location
+Zarn
+U00A097 UI_01 location
+Drecknoor
+U00A0B3 UI_01 location
+Dudent
+U00A0C4 UI_01 location
+Shia Village
+U00A0CB UI_01 location
+Village
+U00A0CE UI_01 location
+Denderga Village
+U00A2B3 UI_01 location
+World Map
+U00A2C0 UI_01 location
+Ancient Kingdom's Gate Inn
+U00A2D1 UI_01 location
+Home Sweet Home Inn
+U00A2E6 UI_01 location
+Mages' Guild
+U00A2F7 UI_01 location
+Thieves' Guild
+U00A306 UI_01 location
+Temple of Falis
+U00A313 UI_01 location
+Temple of Myrii
+U00A320 UI_01 location
+Temple of Rada
+U00A32D UI_01 location
+Temple of Cha Za
+U00A33C UI_01 location
+Temple of Marfa
+U00A349 UI_01 location
+Arms Shop
+U00A352 UI_01 location
+Miracle Shop
+U00A35B UI_01 location
+Harbor
+U00A35E UI_01 location
+Whale on the Hill Inn
+U00A36D UI_01 location
+Silver Fox Inn
+U00A37A UI_01 location
+Fleeting Dream Inn
+U00A389 UI_01 location
+Red Armor Inn
+U00A396 UI_01 location
+Arena
+U00A39D UI_01 location
+Northern Polar Bear Inn
+U00A3AA UI_01 location
+Mercenaries' Guild
+U00A3B9 UI_01 location
+Prison Inn
+U00A3C0 UI_01 location
+Moonlit Slope Inn
+U00A3CB UI_01 location
+Midnight Horse Inn
+U00A3DB UI_01 location
+Elder's House
+U00A3E4 UI_01 location
+Underground Ruins
+U00A3ED UI_01 location
+Lord Norn's Manor
+U00A3FA UI_01 location
+Slums
+U00A401 UI_01 location
+Bandit Hideout
+U00A410 UI_01 location
+Siril River
+U00A41B UI_01 location
+Boatman's House
+U00A424 UI_01 location
+River Island
+U00A429 UI_01 location
+Gorge
+U00A42E UI_01 location
+Green Roof Inn
+U00A43F UI_01 location
+Village Outskirts
+U00A44A UI_01 location
+Hill Behind the Village
+U00A44F UI_01 location
+Village of Mist
+U00A456 UI_01 location
+Forest
+U00A459 UI_01 location
+Mine
+U00A45E UI_01 location
+Carters' Guild
+U00A46D UI_01 location
+Smiths' Guild
+U00A47C UI_01 location
+Leatherworkers' Guild
+U00A48D UI_01 location
+Warehouse District
+U00A494 UI_01 location
+Gordon's Mansion
+U00A4A9 UI_01 location
+Secret Path to Zain
+U00A4BC UI_01 location
+Woods
+U00A4BF UI_01 location
+Knights' Post
+U00A4CA UI_01 location
+Sigurd's House
+U00A4DB UI_01 location
+House on the Outskirts
+U00A4EA UI_01 location
+Larnos's Mansion
+U00A4FB UI_01 location
+Pasture
+U00A502 UI_01 location
+Rancher's House
+U00A50D UI_01 location
+Inn
+U00A512 UI_01 location
+Joshua's House
+U00A523 UI_01 location
+Ancient Ruins
+U00A52C UI_01 location
+Linked Stones
+U00A533 UI_01 location
+Cave
+U00A538 UI_01 location
+Nateira's Shop
+U00A545 UI_01 location
+Black Market
+U00A55D UI_01 location
+Bandit Cave
+U00A568 UI_01 location
+Tsunzem Village
+U00A575 UI_01 location
+Roimon Village
+U00A580 UI_01 location
+Sunset Canyon
+U00A591 UI_01 location
+Nearby Hill
+U00A59A UI_01 location
+Abandoned House
+U00A59F UI_01 location
+Catacombs
+U00A5A8 UI_01 location
+Public Baths
+U00A5B1 UI_01 location
+Town Streets
+U00A5B6 UI_01 location
+Drunken Elf Inn
+U00A5C9 UI_01 location
+Zank's House
+U00A5D6 UI_01 location
+Marsh
+U00A5DB UI_01 location
+Western Forest
+U00A5E2 UI_01 location
+Southeastern Mountain
+U00A5EB UI_01 location
+Mountain Path
+U00A5F0 UI_01 location
+Palace of the Fallen Giant
+U00CD73 UI_01 menu
+: Recruit?
+U00CECB UI_01 menu
+View status?
+U00CF2A UI_01 menu
+Dismiss someone?
+U00CFA3 UI_01 menu
+Who will you dismiss?
+U00D002 UI_01 menu
+cannot be dismissed![c05:00]
+U00D149 UI_01 menu
+added [c06:E91B000240] Gamel to the party's funds.
+U00D238 UI_01 menu
+From the party's funds, [c06:E91B000240] Gamel
+U00D25B UI_01 menu
+received this amount.
+U00E716 UI_01 shop
+Welcome to the Mages' Guild. /
+U00E73A UI_01 shop
+Please visit us again. /
+U00E781 UI_01 shop
+Here to buy Thief's Wisdom? /
+U00E7A5 UI_01 shop
+Get going, then. /
+U00E83D UI_01 shop
+Welcome. We've plenty of fine mercenaries here. /
+U00E87A UI_01 shop
+Drop by again when you feel like it. /
+U00E89E UI_01 shop
+Welcome. What can I do for you? /
+U00E8C5 UI_01 shop
+Come back again. /
+U00E8F4 UI_01 shop
+I've got no information right now. Get going, then. /
+U00E99F UI_01 shop
+How may I help you? /
+U00E9B7 UI_01 shop
+May Falis watch over you. /
+U00EA0F UI_01 shop
+What brings you here? /
+U00EA2B UI_01 shop
+May Myrii's justice be with us. /
+U00EA77 UI_01 shop
+What troubles you? /
+U00EA93 UI_01 shop
+May Rada grant you wisdom. /
+U00EAFF UI_01 shop
+May Cha Za bless you. /
+U00EB79 UI_01 shop
+May Marfa bestow her grace upon you. /
+U00EBB7 UI_01 shop
+Use a Mage's Heart if you wish to increase your Spirit. /
+U00EBF1 UI_01 shop
+Mana Crystals supply the MP you spend on magic. Be sure to carry some. /
+U00EC4E UI_01 shop
+You must equip a Mage Staff to cast sorcery. /
+U00EC8E UI_01 shop
+With common runes equipped, even someone without Sorcerer skills can cast certain sorcery spells. /
+U00ED27 UI_01 shop
+You do have money, right? /
+U00ED42 UI_01 shop
+You can't go wrong with a little more Agility. /
+U00ED83 UI_01 shop
+Does anyone need healing? /
+U00ED9A UI_01 shop
+Those without money may receive healing free of charge. /
+U00EDD0 UI_01 shop
+Some divine spells are available only to followers of a particular god. /
+U00EE13 UI_01 shop
+It's a great help that people rewind the tapes these days. /
+U00EE5B UI_01 shop
+[c0E:0280]If you've weapons you don't need, bring them here to sell. /
+U00EE98 UI_01 shop
+Be careful which weapons you equip. There's little point if they stop you using your skills. /
+U00EEE5 UI_01 shop
+Gear with a higher Strength requirement is more powerful, but heavier too. Keep that in mind. /
+U00EF47 UI_01 shop
+You won't find our goods anywhere else. /
+U00EF75 UI_01 shop
+If there's anything you don't need, I might take it off your hands. /
+U00EFAD UI_01 shop
+You need an instrument equipped to perform magical songs. /
+U00EFE5 UI_01 shop
+Our Mana Crystals are more powerful than the Mages' Guild's. They're well worth buying. /
+U00F047 UI_01 shop
+Ours are strong, you know. /
+U00F05E UI_01 shop
+You'll have a hard time without them. /
+U00F081 UI_01 shop
+Why not give them a try? /
+U00F0A0 UI_01 shop
+Each of our units has 10 men. /
+U0106FE UI_02 menu
+Fighter skills available
+U01071A UI_02 menu
+Thief skills available
+U010732 UI_02 menu
+Ranger skills available
+U010750 UI_02 menu
+Sage skills available
+U01076A UI_02 menu
+Bard skills available
+U010786 UI_02 menu
+Sorcerer skills available
+U0107A2 UI_02 menu
+Shaman skills available
+U0107BE UI_02 menu
+Priest skills available
+U0107EC UI_02 menu
+Fighter skills restricted
+U01080C UI_02 menu
+Thief skills restricted
+U010828 UI_02 menu
+Ranger skills restricted
+U01084A UI_02 menu
+Sage skills restricted
+U010868 UI_02 menu
+Bard skills restricted
+U010888 UI_02 menu
+Sorcerer skills restricted
+U0108A8 UI_02 menu
+Shaman skills restricted
+U0108C8 UI_02 menu
+Priest skills restricted
+U01159F UI_02 menu
+/ Sword World SFC 2[c05:00] / Begin Adventure Create Character Erase Adventure Record Copy Adventure Record
+U01167C UI_02 menu
+[c09:020213032001] / Begin Adventure
+U011725 UI_02 menu
+[c09:020213032001] / Create Character
+U0117E0 UI_02 menu
+[c09:020213032001] / Erase Adventure Record
+U011837 UI_02 menu
+[c09:020213032001] / Copy Adventure Record
+U01189E UI_02 menu
+[c09:020213032001] / Choose the destination slot.
+U0118C0 UI_02 menu
+[c09:020213032001] / This slot already has a record![c05:00]
+U0118E0 UI_02 menu
+[c09:020213032001] / This slot has no record![c05:00]
+U011ABA UI_02 menu
+Empty
+U011AFF UI_02 menu
+Erased.
+U012581 UI_02 menu
+Discard Item Discard Equipment
+U0126D4 UI_02 menu
+equipment item(s). Discard which one?[c00:000020010100004000][c01:00] / [c09:00200F602001]
+U012727 UI_02 menu
+Discard it?
+U012764 UI_02 menu
+/ No equipment to discard![c05:00]
+U01281C UI_02 menu
+Save / Load Formation Message History Discard [c05:02]Help[c05:00]
+U0128D2 UI_02 menu
+Brightness / Window Color / Sound / Dark / Bright[c0E:0100][c0E:0200] / [gED][gEE][gEE][gEE][gEF][c0E:0180] / Red[c0E:0100][c0E:0200] / [gED][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEF][c0E:0180] / Green[c0E:0100][c0E:0200] / [gED][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEF][c0E:0180] / Blue[c0E:0100][c0E:0200] / [gED][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEF][c0E:0180] / Mono / Stereo
+U012B4A UI_02 menu
+Speed / Battle Mode / Display / Sound[c09:00200A062001] / [c05:01]Dice Battle Text Battle Action Battle[c05:00]

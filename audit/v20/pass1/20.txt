@@ -1,0 +1,485 @@
+M01E_029 M01E dialogue
+J だめだな。 本人に、その気がまったくない。 もう、かまってられないよ。 /
+  variant2: だめね。 本人に、その気がまったくないわ。 もう、かまってられないわよ。 /
+  variant3: だめですね。 本人に、その気がまったくない。 もう、かまってられません。 /
+E No good. He doesn't want to change. We can't waste more time. /
+  variant2: It's no use. He has no intention of changing his mind. /
+  variant3: This is futile. He has no desire to change. We cannot persist forever. /
+M01E_02A M01E dialogue
+J あ〜あ。 ホネオリゾンかよ。 さあさあ、街に帰ろうぜ。 /
+  variant2: あ〜あ。 ホネオリゾンね。 さあさあ、街に帰りましょう。 /
+  variant3: あ〜あ。 ホネオリゾンですか。 さあさあ、街に帰りましょう。 /
+E Oh, well. All that work for nothing. Let's go back to town. /
+  variant2: Oh, well. What a wasted effort. Let's return to town. /
+  variant3: Oh, well. Our efforts were in vain. Let us return to town. /
+M01E_02B M01E dialogue
+J いや...... /
+  variant2: いえ...... /
+E No... /
+  variant2: Well, no... /
+  variant3: No, that is... /
+M01E_02C M01E dialogue
+J あれだけ、人間はおそうなって、 クギをさしておいたのに。 /
+E We made it quite clear they mustn't attack humans. /
+M01E_02D M01E dialogue
+J もう一度、 ゴドのところに行こう。 今度こそ、目を覚まさせないと。 /
+  variant2: ゴドのところに行こう。 => ゴドのところに行きましょう。
+E Let's see Godo again. This time, we have to make him see reason. /
+  variant2: Let's see Godo again. => We should go back to Godo.
+  variant3: Let's see => Let us return to; again. => once more.
+M01E_02E M01E dialogue
+J 洞窟をぬけて街に帰ったら、 行方不明者が出ていたぞ。 デーモンが 連れて行ったんじゃないのか? /
+  variant2: 洞窟をぬけて街に帰ったら、 行方不明者が出ていたわよ。 デーモンが 連れて行ったんじゃないの? /
+  variant3: 洞窟をぬけて街に帰ったら、 行方不明者が出ていました。 デーモンが 連れて行ったんじゃないのですか? /
+E When we returned through the cave, people had gone missing in town. The demons took them, didn't they? /
+  variant2: The => Could the; took them, didn't they? => have carried them off?
+  variant3: The demons took them, didn't they? => Were they not abducted by the demons?
+M01E_02F M01E dialogue
+J でも、げんに...... /
+E But the fact is... /
+M01E_030 M01E dialogue
+J くそっ。 ゴドの奴、すっかり デーモンを信じてしまってる。 /
+  variant2: もうっ。 ゴドの奴、すっかり デーモンを信じてるわ。 /
+  variant3: くそっ。 ゴドの奴、すっかり デーモンを信じてますよ。 /
+E Blast! Godo trusts those demons completely. /
+  variant2: Honestly! Godo believes everything the demons say. /
+  variant3: Confound it! Godo has placed complete trust in the demons. /
+M01E_031 M01E dialogue
+J 一体、どうしたら...... /
+E What can we possibly do...? /
+M01E_032 M01E dialogue
+J あれはテエム! どこへ行くんだろう? /
+  variant2: あれはテエム! どこへ行くんでしょう? /
+E That's Teem! Where's she going? /
+  variant2: That's Teem! I wonder where she's going. /
+  variant3: That's Teem! Where could she be headed? /
+M01E_033 M01E dialogue
+J こっ、これは!? /
+E Wh-what is this?! /
+M01E_034 M01E dialogue
+J なんてことだ。 人間の......血をすってる...... /
+  variant2: なんてことだ。 => なんてこと。
+  variant3: なんてことだ。 => なんてことじゃ。
+E No... She's drinking... human blood... /
+  variant2: No... => How awful...
+  variant3: No... => This is dreadful...
+M01E_035 M01E dialogue
+J オーラがおかしいと思ってたんだ。 完全にアンデッドじゃないか! /
+  variant2: オーラがおかしいと思ってたのよ。 完全にアンデッドじゃないの! /
+  variant3: オーラがおかしいと思ってたんです。 完全にアンデッドじゃないか! /
+  variant4: オーラがおかしいと思ってたんじゃ。 完全にアンデッドじゃないか! /
+E I thought there was something wrong with her aura. She's completely undead! /
+  variant2: completely => become
+  variant3: She's completely => She is entirely
+M01E_036 M01E dialogue
+J デーモンの奴ら、 生き返らせるどころか、 アンデッドにしていただけなのか。 / うまく、きおくを残してあったから、 うたがいもしなかったんだ。 /
+  variant2: アンデッドにしていただけなのか。 => アンデッドにしていただけなのね。; うたがいもしなかったんだ。 => うたがいもしなかったのよ。
+  variant3: うたがいもしなかったんだ。 => うたがいもしなかったんです。
+  variant4: うたがいもしなかったんだ。 => うたがいもしなかったんじゃ。
+E The demons didn't bring her back to life. They only made her undead. / They kept her memories, so he never suspected. /
+  variant2: They kept => Because; memories, so => memories remained,; never suspected. => didn't doubt her.
+  variant3: They kept => By preserving; so he never suspected. => they prevented him from suspecting the truth.
+M01E_037 M01E dialogue
+J でも、モンスターはモンスターだ。 人間の血をすするとは...... /
+  variant2: でも、モンスターはモンスターだわ。 人間の血をすするとは...... /
+  variant3: でも、モンスターはモンスターです。 人間の血をすするとは...... /
+  variant4: でも、モンスターはモンスターじゃ。 人間の血をすするとは...... /
+E But a monster is still a monster. To drink human blood... /
+  variant2:  => she's; is still a monster. => all the same.
+  variant3: is still => remains
+M01E_038 M01E dialogue
+J 何を言ってるんだ。 テエムはすでに、死んでるんだぞ。 もう、生命のひとかけらさえ、 残っちゃいない。 /
+  variant2: 何を言ってるの。 テエムはすでに、死んでるのよ。 もう、生命のひとかけらさえ、 残っちゃいないわ。 /
+  variant3: 何を言ってるんです。 テエムはすでに、死んでるんですよ。 もう、生命のひとかけらさえ、 残っちゃいません。 /
+  variant4: 何を言ってるんだ。 => 何を言ってるんじゃ。
+E What are you talking about? Teem is already dead. Not a trace of life remains in her. /
+  variant2: talking about? => saying?
+  variant3: are => do; talking about? => mean?
+M01E_039 M01E dialogue
+J わかったろう? デーモンたちはあんたを 利用していたんだ。 /
+  variant2: わかったでしょう? デーモンたちはあなたを 利用していたのよ。 /
+  variant3: わかったでしょう? デーモンたちはあなたを 利用していたんです。 /
+  variant4: 利用していたんだ。 => 利用していたんじゃ。
+E Do you see now? The demons were using you. /
+  variant2: Do you see now? => You understand now, don't you?
+  variant3: see => understand
+M01E_03A M01E dialogue
+J もういいさ。 すんだことだ。 /
+  variant2: もういいわよ。 すんだことですもの。 /
+  variant3: もういいさ。 すんだことです。 /
+  variant4: もういいさ。 すんだことじゃ。 /
+E It's all right now. It's over. /
+  variant2: It's all right. That's in the past. /
+  variant3: It is all right. What is done is done. /
+M01E_03B M01E dialogue
+J いつか奥さんのことも、 いい思い出になるだろうさ。 /
+  variant2: いつか奥さんのことも、 いい思い出になるでしょう。 /
+E One day, you'll be able to remember your wife fondly. /
+  variant2: Someday your memories of her will bring you comfort. /
+  variant3: In time, your memories of your wife will become a source of comfort. /
+M01E_03C M01E dialogue
+J じゃあ、 おれたちは帰るとしよう。 /
+  variant2: じゃあ、 私たちは帰るとしましょう。 /
+  variant3: じゃあ、 わしたちは帰るとしよう。 /
+E Well, we'd better head back. /
+  variant2: Then we should be on our way. /
+  variant3: We shall take our leave, then. /
+M01E_03D M01E dialogue
+J ああ。 もう出てくることはないだろう。 /
+  variant2: ええ。 もう出てくることはないでしょう。 /
+E Yeah. They won't be coming out again. /
+  variant2: Yes, I doubt we'll see any more. /
+  variant3: Yes. They should not emerge again. /
+M01E_03E M01E dialogue
+J こんなところに、かくし部屋が...... 行ってみよう。 /
+  variant2: 行ってみよう。 => 行ってみましょう。
+E A hidden room here... Let's have a look. /
+  variant2: Let's have a look. => We should go and see.
+  variant3: Let's have a look. => Let us investigate.
+M01E_03F M01E dialogue
+J フロに入るんじゃないのか? /
+  variant2: フロに入るんじゃないの? /
+  variant3: フロに入るんじゃないのですか? /
+E Weren't we going to have a bath? /
+  variant2: Aren't we taking a bath? /
+  variant3: Were we not going to bathe? /
+M01F_000 M01F dialogue
+J アーヴェル、 何かとられてないか? / ここは、盗賊都市ドレックノール だからな。 気をつけた方がいいぜ。 /
+  variant2: アーヴェル、 何かとられてない? / ここは、盗賊都市ドレックノール ですものね。 気をつけた方がいいわよ。 /
+  variant3: アーヴェル、 何かとられてないですか? / ここは、盗賊都市ドレックノール ですものね。 気をつけた方がいいですよ。 /
+E Arvel, did anyone take anything? / This is Drecknoor, the city of thieves. You'd better be careful. /
+  variant2: did anyone take => are you missing
+  variant3: did anyone take anything? => has anything been stolen from you?
+M01F_001 M01F dialogue
+J だめだ、追いつけない。 /
+  variant2: だめだわ、追いつけないわ。 /
+  variant3: だめだ、追いつけません。 /
+E No good. We can't catch up. /
+  variant2: It's no use. They're too fast. /
+  variant3: It is futile. We cannot catch them. /
+M01F_002 M01F dialogue
+J なんて名前...... /
+E What a name... /
+M01F_003 M01F dialogue
+J そうか、すなおに返さないなら! /
+  variant2: そう、すなおに返さないなら! /
+E Fine! If you won't give it back willingly...! /
+  variant2: So you won't return it quietly...! /
+  variant3: If you refuse to return it of your own accord...! /
+M01F_004 M01F dialogue
+J やってない! /
+  variant2: やってないわ! /
+  variant3: やってません! /
+E I didn't do it! /
+  variant2: It wasn't me! /
+  variant3: I did no such thing! /
+M01F_005 M01F dialogue
+J すてちゃった? /
+E You threw it away? /
+M01F_006 M01F dialogue
+J どこの下水道だ? /
+  variant2: どこの下水道なの? /
+  variant3: どこの下水道です? /
+  variant4: どこの下水道じゃ? /
+E Which sewer? /
+  variant2: Where in the sewers? /
+  variant3: Which sewer do you mean? /
+M01F_007 M01F dialogue
+J どうする? /
+  variant2: どうします? /
+E What do we do? /
+  variant2: do => should
+  variant3: How should we proceed? /
+M01F_008 M01F dialogue
+J ごめん、じゃない! /
+E "Sorry" isn't good enough! /
+M01F_009 M01F dialogue
+J さて、 探しに行くか...... /
+  variant2: さて、 探しに行こうかな...... /
+  variant3: さて、 探しに行きますか...... /
+E Well, let's go look for it... /
+  variant2: Well, shall we start searching... /
+  variant3: Well, let us begin our search... /
+M01F_00A M01F dialogue
+J きたないなぁ〜 /
+  variant2: きたないわねぇ〜 /
+E It's filthy... /
+  variant2: How disgusting... /
+  variant3: This is most unsanitary... /
+M01F_00B M01F dialogue
+J 何だよ、もとはと言えば、 アーヴェルが、 親書をすられたりするから いけないんじゃないか! /
+  variant2: 何よ、もとはと言えば、 アーヴェルが、 親書をすられたりするから いけないんじゃない! /
+  variant3: もとはと言えば、 アーヴェルが、 親書をすられたりするから いけないんじゃないですか! /
+E Come on! This is Arvel's fault for letting the letter get stolen! /
+  variant2: Honestly, we're here because Arvel let someone steal the letter! /
+  variant3: We would not be here had Arvel not allowed the official letter to be stolen. /
+M01F_00C M01F dialogue
+J ゴミがたまっているじゃないか。 探している親書も、もしやこの中に? /
+  variant2: ゴミがたまっているじゃないか。 => ゴミがたまっているじゃない。
+  variant3: ゴミがたまっているじゃないか。 => ゴミがたまっているじゃないですか。
+E There's a pile of rubbish here. Maybe the letter's in it? /
+  variant2: Maybe the letter's => Could our letter be; it? => there?
+  variant3: Maybe => Might; letter's in => letter we seek be among
+M01F_00D M01F dialogue
+J だめだ、ゴミばかりだよ。 /
+  variant2: だめだわ、ゴミばかりだわ。 /
+  variant3: だめだ、ゴミばかりです。 /
+E No good. Just rubbish. /
+  variant2: Nothing but rubbish. /
+  variant3: It is no use. There is only rubbish here. /
+M01F_00E M01F dialogue
+J ゴミの中に何かいる。 /
+  variant2: ゴミの中に何かいるわ。 /
+  variant3: ゴミの中に何かいます。 /
+E Something's in the rubbish. /
+  variant2: Something's => There's something moving
+  variant3: There is something among the refuse. /
+M01F_00F M01F dialogue
+J モンスターか? /
+  variant2: モンスターなの? /
+  variant3: モンスターですか? /
+E A monster? /
+  variant2: A => Is it a
+  variant3: A => Could it be a
+M01F_010 M01F dialogue
+J わからない。 /
+  variant2: わからないわ。 /
+  variant3: わかりません。 /
+E No idea. /
+  variant2: I can't tell. /
+  variant3: I do not know. /
+M01F_011 M01F dialogue
+J これが、モンスターか? /
+  variant2: これが、モンスター? /
+E This is a monster? /
+  variant2: This is => That's supposed to be
+  variant3: Is this the supposed monster? /
+M01F_012 M01F dialogue
+J かんちがいは誰にでもある。 /
+  variant2: かんちがいは誰にでもあるわ。 /
+  variant3: かんちがいは誰にでもあります。 /
+E Anyone can make a mistake. /
+  variant2: We all make mistakes. /
+  variant3: Anyone can be mistaken. /
+M01F_013 M01F dialogue
+J ひょっとして。 /
+E Could it be...? /
+M01F_014 M01F dialogue
+J また、コイツか...... /
+  variant2: また、コイツなの...... /
+E This one again... /
+  variant2: This => It's that
+  variant3: The same creature again... /
+M01F_015 M01F dialogue
+J あっ、また何かくわえているぞ。 捕まえるか? /
+  variant2: あっ、また何かくわえているわ。 捕まえる? /
+  variant3: あっ、また何かくわえています。 捕まえますか? /
+E It's got something in its mouth again. Shall we catch it? /
+  variant2: Shall => Should;  => try to
+  variant3: catch => attempt to capture
+M01F_016 M01F dialogue
+J よし、つかまえた。 /
+  variant2: つかまえたわ。 /
+  variant3: よし、つかまえました。 /
+E All right, got it! /
+  variant2: I've caught it! /
+  variant3: We have caught it. /
+M01F_017 M01F dialogue
+J 何だ、くわえているのは ただの紙じゃないか。 /
+  variant2: 何よ、くわえているのは ただの紙じゃない。 /
+  variant3: 何だ、くわえているのは ただの紙じゃないですか。 /
+  variant4: 何じゃ、くわえているのは ただの紙じゃないか。 /
+E What? It's just a scrap of paper. /
+  variant2: Oh, all it's carrying is ordinary paper. /
+  variant3: It appears to be carrying nothing more than plain paper. /
+M01F_018 M01F dialogue
+J つかまえたりして、悪かったな。 そら、好きな所へ行きな。 /
+  variant2: つかまえたりして、悪かったわね。 そら、好きな所へ行きなさい。 /
+  variant3: そら、好きな所へ行きな。 => そら、好きな所へ行きなさい。
+E Sorry for catching you. Off you go. /
+  variant2: I'm sorry we caught you. Go wherever you like. /
+  variant3: My apologies for capturing you. You are free to go. /
+M01F_019 M01F dialogue
+J こら、あばれるなよ! はなしてほしいのか? /
+  variant2: こら、あばれないで! はなしてほしいの? /
+  variant3: こら、あばれないで! はなしてほしいのかな? /
+E Hey, stop struggling! Want to be let go? /
+  variant2: Don't struggle! Do you want us to release you? /
+  variant3: Please stop struggling. Do you wish to be released? /
+M01F_01A M01F dialogue
+J 仕方ないな。 はなしてやるよ。 /
+  variant2: 仕方ないわね。 はなしてあげるわ。 /
+  variant3: 仕方ないですね。 はなしてあげます。 /
+E Oh, all right. I'll let you go. /
+  variant2: It can't be helped. I'll release you. /
+  variant3: Very well. I shall release you. /
+M01F_01B M01F dialogue
+J ゴミの好きな奴だなあ。 /
+  variant2: ゴミの好きな子ねぇ。 /
+  variant3: ゴミの好きな奴ですね。 /
+E It really likes rubbish. /
+  variant2: It does love rummaging through rubbish. /
+  variant3: It seems very fond of refuse. /
+M01F_01C M01F dialogue
+J わるいが、ネズミよけに もう少しいっしょに ついてきてくれよ。 /
+  variant2: わるいけど、ネズミよけに もう少しいっしょに ついてきて。 /
+  variant3: ついてきてくれよ。 => ついてきてください。
+E Sorry, but come along a bit longer to keep the rats away. /
+  variant2: Sorry, but stay with us a little longer and scare off the rats. /
+  variant3: Sorry, but please accompany us a little longer to deter the rats. /
+M01F_01D M01F dialogue
+J ネズミのむれが パニックを起こしている。 足をふみ入れたら、 かじられてしまうぞ。 /
+  variant2: ネズミのむれが パニックを起こしているわ。 足をふみ入れたら、 かじられてしまうわよ。 /
+  variant3: かじられてしまうぞ。 => かじられてしまいます。
+E The rats are in a panic. Step in there and they'll bite us. /
+  variant2: The rats are in a panic. They'll bite if we step into the swarm. /
+  variant3: The rats are in a panic. We will be bitten if we enter that swarm. /
+M01F_01E M01F dialogue
+J 害虫たちが パニックを起こしている。 こんなの、 足のふみ場もないじゃないか。 /
+  variant2: 害虫たちが パニックを起こしているわ。 こんなの、 足のふみ場もない。 /
+  variant3: 足のふみ場もないじゃないか。 => 足のふみ場もないですよ。
+E The vermin are in a panic. There's nowhere to put a foot! /
+  variant2: nowhere => no room even; put a foot! => step!
+  variant3: The vermin are in a panic. There is no clear footing anywhere. /
+M01F_01F M01F dialogue
+J 何で、地下下水道に キマイラがいるんだ!? しかも、2匹。 /
+  variant2: キマイラがいるんだ!? => キマイラがいるの!?
+  variant3: キマイラがいるんだ!? => キマイラがいるんです!?
+  variant4: キマイラがいるんだ!? => キマイラがいるんじゃ!?
+E Why are there chimeras in the sewers?! And two of them! /
+  variant2: What are chimeras doing down here?! And two of them! /
+  variant3: the => these underground
+M01F_020 M01F dialogue
+J ネズミや虫たちがさわいでいたのは このキマイラにおびえていたんだな。 /
+  variant2: ネズミや虫たちがさわいでいたのは このキマイラにおびえていたのね。 /
+  variant3: ネズミや虫たちがさわいでいたのは このキマイラにおびえていたんですね。 /
+E So the rats and insects were scared of these chimeras. /
+  variant2: The chimeras were what frightened all those rats and insects. /
+  variant3: So the => The; scared of => agitated because they feared
+M01F_021 M01F dialogue
+J 何でこんなところに キマイラがいたんだろう? /
+  variant2: 何でこんなところに キマイラがいたんでしょう? /
+E Why were chimeras down here? /
+  variant2: What brought those chimeras here? /
+  variant3: Why would chimeras inhabit such a place? /
+M01F_022 M01F dialogue
+J おい、あばれるなよ。 何だ、あそこに行きたいのか? /
+  variant2: ねぇ、あばれないで。 何だ、あそこに行きたいの? /
+  variant3: おい、あばれるなよ。 => あばれないで。
+E Hey, stop struggling. What, do you want to go over there? /
+  variant2: Hey, stop struggling. => Come on, don't struggle.
+  variant3: Hey, stop struggling. => Please remain still.
+M01F_023 M01F dialogue
+J わかったよ。 階段の上に行ってみよう。 /
+  variant2: わかったわよ。 階段の上に行ってみましょう。 /
+  variant3: わかったよ。 階段の上に行ってみましょう。 /
+E All right. Let's try going upstairs. /
+  variant2: All right. => I understand.
+  variant3: All right. => Very well.
+M01F_024 M01F dialogue
+J 使い魔だって? それじゃあ、このネコが ゴミをあさっていたのは...... /
+  variant2: 使い魔だって? => 使い魔ですって?
+E A familiar? Then this cat was searching the rubbish because... /
+  variant2: A familiar? So the reason it was rummaging around was... /
+  variant3: A familiar? Then the cat's search through the refuse was... /
+M01F_025 M01F dialogue
+J 一体、どういうことだ? /
+  variant2: 一体、どういうこと? /
+  variant3: 一体、どういうことです? /
+  variant4: 一体、どういうことじゃ? /
+E What's going on? /
+  variant2: What does this mean? /
+  variant3: Could you explain what this means? /
+M01F_026 M01F dialogue
+J そういうことか。 ところで、そこの巻物の山が このネコがあさってきた ゴミかい? /
+  variant2: そういうことか。 => そういうことだったの。; ゴミかい? => ゴミなの?
+  variant3: そういうことか。 => そういうことですか。; ゴミかい? => ゴミですか?
+E I see. Is that pile of scrolls the rubbish this cat found? /
+  variant2: I see. Are those scrolls what the cat brought back? /
+  variant3: I see. Are those piles of scrolls the refuse collected by this cat? /
+M01F_027 M01F dialogue
+J その中に、親書らしきものは なかったかい? /
+  variant2: なかったかい? => なかった?
+  variant3: なかったかい? => なかったですか?
+E Was there anything like an official letter among them? /
+  variant2: Did you find anything resembling an official letter? /
+  variant3: anything like => ; them? => the recovered papers?
+M01F_028 M01F dialogue
+J うーん、このあたりには 親書は流れてきていないのか? /
+  variant2: うーん、このあたりには 親書は流れてきていないの? /
+  variant3: うーん、このあたりには 親書は流れてきていないのですか? /
+E Hmm. Hasn't the letter washed down this way? /
+  variant2: Hmm. I wonder if the letter hasn't reached here. /
+  variant3: Hmm. Has the letter not been carried to this area? /
+M01F_029 M01F dialogue
+J いったん、地上にもどろう。 それじゃあな。 /
+  variant2: いったん、地上にもどりましょう。 それじゃあね。 /
+  variant3: いったん、地上にもどりましょう。 それじゃ。 /
+E Let's go back to the surface for now. See you. /
+  variant2: Let's return to the surface. Goodbye. /
+  variant3: We should return above ground for now. Farewell. /
+M01F_02A M01F dialogue
+J 何よ、結局よごれただけじゃない。 /
+E Honestly, all we did was get dirty. /
+M01F_02B M01F dialogue
+J 見つかるかな? /
+  variant2: 見つかるかしら? /
+  variant3: 見つかるでしょうか? /
+E Will we find it? /
+  variant2: I wonder if we'll ever find it. /
+  variant3: Will => Do you think;  => will
+M01F_02C M01F dialogue
+J なかったな、どこにも。 /
+  variant2: なかったわね、どこにも。 /
+  variant3: なかったですね、どこにも。 /
+E It wasn't anywhere. /
+  variant2: We couldn't find it anywhere. /
+  variant3: It was nowhere to be found. /
+M01F_02E M01F dialogue
+J なあ、もしザンクが親書を読んだなら、 おれたちになりかわって、 パルマーの秘宝を手に入れようと するんじゃないか? /
+  variant2: ねぇ、もしザンクが親書を読んだなら、 私たちになりかわって、 パルマーの秘宝を手に入れようと するんじゃない? /
+  variant3: ねぇ、もしザンクが親書を読んだなら、 私たちになりかわって、 パルマーの秘宝を手に入れようと するんじゃないですか? /
+  variant4: おれたちになりかわって、 => わしたちになりかわって、
+E If Zank read the letter, couldn't he pose as us to get Palmar's secret treasure? /
+  variant2: couldn't => might; pose as us => try; get => take our place and claim
+  variant3: couldn't => might; pose as => impersonate; get => obtain
+M01F_02F M01F dialogue
+J お前がザンクか!? /
+  variant2: あなたがザンクなの!? /
+E You're Zank?! /
+  variant2: So you're Zank?! /
+  variant3: Are you Zank?! /
+M01F_030 M01F dialogue
+J 渡さないというなら、 力ずくで...... /
+E If you won't hand it over, we'll take it by force... /
+M01F_031 M01F dialogue
+J 盗賊ギルドに聞けば、 何かわかるかも知れない。 行って聞いてみよう。 /
+  variant2: 盗賊ギルドに聞けば、 何かわかるかも知れないわ。 行って聞いてみましょう。 /
+  variant3: 行って聞いてみよう。 => 行って聞いてみましょう。
+E The Thieves' Guild might know something. Let's go ask. /
+  variant2: Let's go ask. => We should ask them.
+  variant3: Let's go ask. => Let us inquire there.
+M01F_032 M01F dialogue
+J パルマーへ急ごう。 /
+  variant2: パルマーへ急ぎましょう。 /
+E Let's hurry to Palmar! /
+  variant2: We must get to Palmar quickly! /
+  variant3: Let us make haste to Palmar! /
+M020_000 M020 dialogue
+J 元気そうだな。 /
+  variant2: 元気そうね。 /
+  variant3: 元気そうですね。 /
+E You look well. /
+  variant2: look => seem to be doing
+  variant3: You appear to be in good health. /
+M020_001 M020 dialogue
+J では我々に、 リザードマンを退治しろと? /
+E Then you want us to get rid of the lizardmen? /
+M020_002 M020 dialogue
+J おかしいな。 ここにいるリザードマンは、 年よりや女子供ばかりだ。 /
+  variant2: おかしいわね。 ここにいるリザードマンは、 年よりや女子供ばかりだわ。 /
+  variant3: おかしいですね。 ここにいるリザードマンは、 年よりや女子供ばかりです。 /
+  variant4: 年よりや女子供ばかりだ。 => 年よりや女子供ばかりじゃ。
+E That's odd. The only lizardmen here are the elderly, women, and children. /
+  variant2: That's odd. => How strange.
+  variant3: That's odd. => That is unusual.

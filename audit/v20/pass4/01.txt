@@ -1,0 +1,762 @@
+G01309E DATA_menu_desc menu_desc
+Shown by the "!" icon.
+G0130B0 DATA_menu_desc menu_desc
+Shown by the "X" icon.
+G0130C2 DATA_menu_desc menu_desc
+Shown by the explosion icon.
+G0130D8 DATA_menu_desc menu_desc
+Shown by the "?" icon.
+G0130EA DATA_menu_desc menu_desc
+Shown by the poison bottle icon.
+G013102 DATA_menu_desc menu_desc
+Shown by the horned demon icon.
+G01311D DATA_menu_desc menu_desc
+Shown by the skull icon.
+G01315D DATA_menu_desc menu_desc
+Resolve actions with dice, as in tabletop RPGs. Battles take longer.
+G01319B DATA_menu_desc menu_desc
+Battle results appear as text. Battles take a moderate time.
+G0131C0 DATA_menu_desc menu_desc
+Battle results appear as icons and numbers. Battles are quicker.
+G0131F1 DATA_menu_desc menu_desc
+Explains each icon shown in Action Battle mode.
+G01340B DATA_menu_desc menu_desc
+Higher Accuracy makes attacks more likely to hit.
+G013429 DATA_menu_desc menu_desc
+Higher Power lets you deal more damage to enemies.
+G01344C DATA_menu_desc menu_desc
+A lower value makes critical hits more likely.
+G01346E DATA_menu_desc menu_desc
+Extra damage added to the damage determined by Power.
+G01348F DATA_menu_desc menu_desc
+Higher Evasion makes enemy attacks easier to dodge.
+G0134AF DATA_menu_desc menu_desc
+Higher Armor reduces damage from enemy attacks.
+G0134D7 DATA_menu_desc menu_desc
+Damage taken is reduced by this amount.
+G0134F7 DATA_menu_desc menu_desc
+Earned by completing adventures. Needed to raise skills.
+G013519 DATA_menu_desc menu_desc
+Dexterity measures deftness. Affects disarming traps and weapon accuracy.
+G013546 DATA_menu_desc menu_desc
+Agility measures quickness. Affects action order in battle.
+G01356A DATA_menu_desc menu_desc
+Intelligence affects magic power, finding traps, and similar tasks.
+G013591 DATA_menu_desc menu_desc
+Strength affects the weight of gear you can use and damage dealt with weapons.
+G0135C2 DATA_menu_desc menu_desc
+Vitality measures how much physical damage you can endure.
+G0135E4 DATA_menu_desc menu_desc
+Spirit is spent to cast spells. Also affects resistance to magic.
+G01360B DATA_menu_desc menu_desc
+[icon:physical] Physical Resist Resists poison and similar effects. Higher is better.
+G013635 DATA_menu_desc menu_desc
+[icon:mental] Mental Resist Higher values make magic less likely to affect you.
+G013755 DATA_menu_desc menu_desc
+Balanced abilities. Can learn every skill.
+G01377E DATA_menu_desc menu_desc
+Gifted at magic, but physically weak. Cannot learn Priest skills.
+G0137B6 DATA_menu_desc menu_desc
+Strong in body and spirit. Cannot learn Sorcerer or Shaman skills.
+G0137EC DATA_menu_desc menu_desc
+Quick and dexterous. Cannot learn spellcasting skills.
+G01381C DATA_menu_desc menu_desc
+Abilities fall between humans and elves. Available skills depend on upbringing.
+G013A51 DATA_menu_desc menu_desc
+Broad knowledge of all fields of study. No restrictions.
+G013A7E DATA_menu_desc menu_desc
+Music, song, and local lore. Equip an instrument to sing magical songs.
+G013B2F DATA_menu_desc menu_desc
+Supreme god of order and justice. Fought the dark god in the age of myth.
+G013B5B DATA_menu_desc menu_desc
+God of war. Honors just battles; condemns dishonor and cowardice.
+G013BB5 DATA_menu_desc menu_desc
+God of commerce. Forbids acts that bring misfortune to others.
+G013BD9 DATA_menu_desc menu_desc
+The earth mother. Wishes people to live in harmony with their nature.
+G013FEF DATA_menu menu
+Human
+G013FF2 DATA_menu menu
+Elf
+G013FF6 DATA_menu menu
+Dwarf
+G013FFC DATA_menu menu
+Grassrunner
+G014005 DATA_menu menu
+Half-Elf (Human)
+G01400F DATA_menu menu
+Half-Elf (Elf)
+G0142A8 DATA_status status
+Dead
+G0142AE DATA_status status
+Cannot Act
+G0142B7 DATA_status status
+Cannot Move
+G0142C1 DATA_status status
+Petrified
+G0142C7 DATA_status status
+Unconscious
+G0142CD DATA_status status
+Asleep
+G0142D1 DATA_status status
+Paralyzed
+G0142D5 DATA_status status
+Poisoned
+G0142D9 DATA_status status
+Confused
+G0142DF DATA_status status
+Afraid
+G0142E5 DATA_status status
+Prone
+G0142EB DATA_status status
+Cannot Cast
+G0142F3 DATA_status status
+Blind
+G0142FC DATA_status status
+Deaf
+G014305 DATA_status status
+Berserk
+G01430B DATA_status status
+Diseased
+G014311 DATA_status status
+Cursed
+G0146CE DATA_menu menu
+Falis
+G0146D5 DATA_menu menu
+Myrii
+G0146DC DATA_menu menu
+Rada
+G0146E4 DATA_menu menu
+Cha Za
+G0146EC DATA_menu menu
+Marfa
+G01988B DATA_item item
+Mana Crystal
+G019890 DATA_item item
+Warrior's Potion
+G019898 DATA_item item
+Antidote
+G01989F DATA_item item
+Smelling Salts
+G0198A6 DATA_item item
+Heal Stone
+G0198AE DATA_item item
+Heal Rod
+G0198B6 DATA_item item
+Magic Thread
+G0198BE DATA_item item
+Winged Statuette
+G0198C6 DATA_item item
+Mage's Heart
+G0198CF DATA_item item
+Thief's Wisdom
+G0198D8 DATA_item item
+Myrii's Blessing
+G0198E1 DATA_item item
+Marfa's Blessing
+G0198EA DATA_item item
+Rada's Teachings
+G0198F3 DATA_item item
+Cha Za's Teachings
+G0198FD DATA_item item
+Holy Water
+G019901 DATA_item item
+Cloud Egg
+G01990B DATA_item item
+Ring of Recall
+G019915 DATA_item item
+Wind Spirit Stone
+G01991E DATA_item item
+Fire Spirit Stone
+G019927 DATA_item item
+Water Spirit Stone
+G01992F DATA_item item
+Ice Spirit Stone
+G019938 DATA_item item
+Wind Orb
+G019940 DATA_item item
+Water Orb
+G019947 DATA_item item
+Fire Orb
+G01994F DATA_item item
+Ice Orb
+G019957 DATA_item item
+Earth Orb
+G019960 DATA_item item
+Darkness Orb
+G019968 DATA_item item
+10 Mercenaries
+G019971 DATA_item item
+Gem
+G019976 DATA_item item
+Dress
+G01997B DATA_item item
+Necklace
+G019981 DATA_item item
+Bracelet
+G019989 DATA_item item
+Tiara
+G01998E DATA_item item
+Opal
+G019994 DATA_item item
+Land's Medicine
+G01999C DATA_item item
+Hero's Emblem
+G0199A3 DATA_item item
+Wagon Cargo
+G0199AC DATA_item item
+Cyclops Statuette
+G0199B7 DATA_item item
+Key Ring
+G0199BC DATA_item item
+Water Talisman
+G0199C3 DATA_item item
+Hallowed Mana Crystal
+G0199CD DATA_item item
+Null-Magic Orb
+G0199D6 DATA_item item
+Ring
+G0199DB DATA_item item
+Letter
+G0199DF DATA_item item
+Red Vine
+G0199E6 DATA_item item
+Orange Herb
+G0199EF DATA_item item
+Yellow Narcissus
+G0199F7 DATA_item item
+Green Saffron
+G019A00 DATA_item item
+Blue Paulownia Herb
+G019A08 DATA_item item
+Cha Za Mallow
+G019A11 DATA_item item
+Purple Dayflower
+G019A1A DATA_item item
+Paint Ingredients
+G019A25 DATA_item item
+Wedding Ring
+G019A2E DATA_item item
+Pearl Necklace
+G019A39 DATA_item item
+Everlasting Bouquet
+G019A43 DATA_item item
+Long Spear
+G019A4C DATA_item item
+Jewel Box
+G019A53 DATA_item item
+Flute of Serenity
+G019A5E DATA_item item
+Smoked Fish
+G019A67 DATA_item item
+Heavy Crossbow
+G019A72 DATA_item item
+Arnica Flower
+G019A7A DATA_item item
+Gold Brooch
+G019A83 DATA_item item
+Chicken
+G019A88 DATA_item item
+Horse
+G019A8B DATA_item item
+Painting
+G019A90 DATA_item item
+Warding Rune
+G019A98 DATA_item item
+Silver Chain
+G019AA2 DATA_item item
+Love Passion
+G019AAD DATA_item item
+Amethyst Earrings
+G019ABB DATA_item item
+Pig
+G019ABF DATA_item item
+Bronze Statue
+G019AC5 DATA_item item
+Flying Boots
+G019ACE DATA_item item
+Fruit
+G019AD2 DATA_item item
+Voucher
+G019AD7 DATA_item item
+Autumn Crocus
+G019ADE DATA_item item
+Medick
+G019AE5 DATA_item item
+Kouou Herb
+G019AEC DATA_item item
+Belladonna
+G019AF4 DATA_item item
+Map
+G019AF9 DATA_item item
+Cargo Box Key
+G019B02 DATA_item item
+Contract
+G019B09 DATA_item item
+Mirror
+G019B0E DATA_item item
+Tainted Earth
+G019B16 DATA_item item
+Giant's Sword
+G019B1D DATA_item item
+Cat
+G019EDC DATA_item_desc item_desc
+A stone that stores MP.
+G019EE9 DATA_item_desc item_desc
+Raises Accuracy at the cost of Evasion.
+G019F02 DATA_item_desc item_desc
+Neutralizes poison.
+G019F0C DATA_item_desc item_desc
+Restores sanity.
+G019F1A DATA_item_desc item_desc
+Heals wounds.
+G019F22 DATA_item_desc item_desc
+Lets you cast Cure Wounds.
+G019F37 DATA_item_desc item_desc
+Lets you escape from dungeons and similar places.
+G019F4C DATA_item_desc item_desc
+Spirit +1.
+G019F58 DATA_item_desc item_desc
+Agility +1.
+G019F66 DATA_item_desc item_desc
+Strength +1.
+G019F71 DATA_item_desc item_desc
+Vitality +1.
+G019F7E DATA_item_desc item_desc
+Intelligence +1.
+G019F88 DATA_item_desc item_desc
+Dexterity +1.
+G019F96 DATA_item_desc item_desc
+Affects the undead.
+G019FA9 DATA_item_desc item_desc
+Contains magical smoke.
+G019FB9 DATA_item_desc item_desc
+Brings an item you own to your hand.
+G019FD1 DATA_item_desc item_desc
+Provides wind spirit power while carried.
+G019FE7 DATA_item_desc item_desc
+Provides fire spirit power while carried.
+G019FFD DATA_item_desc item_desc
+Provides water spirit power while carried.
+G01A012 DATA_item_desc item_desc
+Provides ice spirit power while carried.
+G01A028 DATA_item_desc item_desc
+A tornado damages targets within an area.
+G01A049 DATA_item_desc item_desc
+A firestorm damages targets within an area.
+G01A06A DATA_item_desc item_desc
+An ice storm damages targets within an area.
+G01A08C DATA_item_desc item_desc
+Strikes with a light spirit to deal damage.
+G01A0A5 DATA_item_desc item_desc
+Provides fighting strength.
+G01A0AC DATA_item_desc item_desc
+Sells for a high price.
+G01A5EF DATA_skill skill
+Morale
+G01A5F3 DATA_skill skill
+Peace
+G01A5F8 DATA_skill skill
+Resistance
+G01A600 DATA_skill skill
+Lullaby
+G01A606 DATA_skill skill
+Sing
+G01A60B DATA_skill skill
+Dance
+G01A610 DATA_skill skill
+Requiem
+G01A616 DATA_skill skill
+War Horn
+G01A621 DATA_skill skill
+Satyr's Horn
+G01A63F DATA_skill_desc skill_desc
+Inspires courage, allowing listeners to fight bravely.
+G01A65A DATA_skill_desc skill_desc
+Saps the will to fight, reducing Accuracy.
+G01A675 DATA_skill_desc skill_desc
+Invigorates body and mind to raise resistance.
+G01A691 DATA_skill_desc skill_desc
+Puts listeners to sleep. Takes effect after 4 rounds of continuous playing.
+G01A6B1 DATA_skill_desc skill_desc
+Makes listeners sing, preventing spellcasting.
+G01A6C6 DATA_skill_desc skill_desc
+Prevents all magic except divine magic and common runes.
+G01A6E3 DATA_skill_desc skill_desc
+Calms hostile undead. Takes effect after 4 rounds of continuous playing.
+G01A9DD DATA_skill skill
+Unlock
+G01A9E3 DATA_skill skill
+Energy Bolt
+G01A9EE DATA_skill skill
+Enchant Weapon
+G01A9FA DATA_skill skill
+Counter Magic
+G01AA05 DATA_skill skill
+Protection
+G01AA0E DATA_skill skill
+Sleep Cloud
+G01AA19 DATA_skill skill
+Dispel Magic
+G01AA26 DATA_skill skill
+Sense Magic
+G01AA2F DATA_skill skill
+Fire Weapon
+G01AA39 DATA_skill skill
+Physical Enchant
+G01AA46 DATA_skill skill
+Sharpness
+G01AA4E DATA_skill skill
+Dullness
+G01AA54 DATA_skill skill
+Strength
+G01AA5B DATA_skill skill
+Weakness
+G01AA62 DATA_skill skill
+Quickness
+G01AA69 DATA_skill skill
+Slowness
+G01AA6F DATA_skill skill
+Lightning
+G01AA77 DATA_skill skill
+Conceal Self
+G01AA80 DATA_skill skill
+Sense Aura
+G01AA87 DATA_skill skill
+Fireball
+G01AA90 DATA_skill skill
+Paralyze
+G01AA98 DATA_skill skill
+Blizzard
+G01AAA1 DATA_skill skill
+Suppress Elemental
+G01AAAD DATA_skill skill
+Apport
+G01AAB3 DATA_skill skill
+Acid Cloud
+G01AABE DATA_skill skill
+Slow
+G01AAC2 DATA_skill skill
+Haste
+G01AAC7 DATA_skill skill
+Rune Rope
+G01AACF DATA_skill skill
+Full Potential
+G01AAD9 DATA_skill skill
+Blade Net
+G01AAE3 DATA_skill skill
+Stun Cloud
+G01AAEC DATA_skill skill
+Force Field
+G01AAF7 DATA_skill skill
+Lightning Bind
+G01AB05 DATA_skill skill
+Disintegrate
+G01AB12 DATA_skill skill
+Petrification
+G01AB1E DATA_skill skill
+Rune Shield
+G01AB27 DATA_skill skill
+Death Cloud
+G01AB30 DATA_skill skill
+Meteor Strike
+G01AB39 DATA_skill skill
+Enchantment Rune
+G01AB4A DATA_skill skill
+Defense Rune
+G01ABE9 DATA_skill_desc skill_desc
+Opens locks.
+G01ABF1 DATA_skill_desc skill_desc
+Fires a bolt of energy.
+G01AC01 DATA_skill_desc skill_desc
+Weapon Power +5.
+G01AC11 DATA_skill_desc skill_desc
+Increases resistance to magic.
+G01AC22 DATA_skill_desc skill_desc
+Creates a magical barrier.
+G01AC2F DATA_skill_desc skill_desc
+Creates a cloud of sleep.
+G01AC3D DATA_skill_desc skill_desc
+Dispels magic.
+G01AC46 DATA_skill_desc skill_desc
+Detects magical items.
+G01AC56 DATA_skill_desc skill_desc
+Wreathes a weapon in magical fire. Power +10.
+G01AC72 DATA_skill_desc skill_desc
+Changes ability scores.
+G01AC80 DATA_skill_desc skill_desc
+Raises Dexterity.
+G01AC8C DATA_skill_desc skill_desc
+Lowers Dexterity.
+G01AC98 DATA_skill_desc skill_desc
+Raises Strength.
+G01ACA1 DATA_skill_desc skill_desc
+Lowers Strength.
+G01ACAA DATA_skill_desc skill_desc
+Raises Agility.
+G01ACB6 DATA_skill_desc skill_desc
+Lowers Agility.
+G01ACC2 DATA_skill_desc skill_desc
+Fires a lightning bolt.
+G01ACCD DATA_skill_desc skill_desc
+Makes you invisible.
+G01ACD9 DATA_skill_desc skill_desc
+Reveals the spirit powers active in the area.
+G01ACF1 DATA_skill_desc skill_desc
+Causes an explosion that deals damage.
+G01AD08 DATA_skill_desc skill_desc
+Paralyzes enemies.
+G01AD11 DATA_skill_desc skill_desc
+Creates an ice storm.
+G01AD1C DATA_skill_desc skill_desc
+Cancels one spirit power active in the area.
+G01AD51 DATA_skill_desc skill_desc
+Turns the air in an area into strong acid, dealing damage.
+G01AD73 DATA_skill_desc skill_desc
+Halves the target's Agility.
+G01AD88 DATA_skill_desc skill_desc
+Doubles the target's Agility.
+G01AD9C DATA_skill_desc skill_desc
+An invisible rope immobilizes the target.
+G01ADA9 DATA_skill unused?
+標を動けなくする
+G01ADB4 DATA_skill_desc skill_desc
+Strength, Dexterity, and Agility +6 each.
+G01ADD1 DATA_skill_desc skill_desc
+A magic net restrains the target, dealing damage if it tries to act.
+G01ADFA DATA_skill_desc skill_desc
+Creates a paralyzing cloud.
+G01AE06 DATA_skill_desc skill_desc
+An invisible wall wards off physical attacks.
+G01AE1E DATA_skill_desc skill_desc
+A net of lightning deals damage every round.
+G01AE3D DATA_skill_desc skill_desc
+Disintegrates the target.
+G01AE50 DATA_skill_desc skill_desc
+Petrifies the target.
+G01AE5D DATA_skill_desc skill_desc
+Creates a wall that blocks magic.
+G01AE6C DATA_skill_desc skill_desc
+Alters the air, instantly killing living things in the area.
+G01AE8D DATA_skill_desc skill_desc
+Drops a rock, causing a massive explosion.
+G01B17C DATA_skill skill
+Snare
+G01B180 DATA_skill skill
+Destruction
+G01B18A DATA_skill skill
+Fire Bolt
+G01B193 DATA_skill skill
+Will-o'-Wisp
+G01B19E DATA_skill skill
+Water Screen
+G01B1A9 DATA_skill skill
+Confusion
+G01B1B3 DATA_skill skill
+Shade
+G01B1B9 DATA_skill skill
+Fanaticism
+G01B1C3 DATA_skill skill
+Hold
+G01B1C9 DATA_skill skill
+Invisibility
+G01B1D5 DATA_skill skill
+Binding
+G01B1E0 DATA_skill skill
+Healing
+G01B1E7 DATA_skill skill
+Mute
+G01B1EC DATA_skill skill
+Stone Blast
+G01B1F6 DATA_skill skill
+Sleep
+G01B1FC DATA_skill skill
+Fear
+G01B200 DATA_skill skill
+Restore Health
+G01B208 DATA_skill skill
+Valkyrie Javelin
+G01B216 DATA_skill skill
+Missile Protection
+G01B223 DATA_skill skill
+Shoot Arrow
+G01B22B DATA_skill skill
+Control Sound
+G01B237 DATA_skill skill
+Windstorm
+G01B241 DATA_skill skill
+Valkyrie Blessing
+G01B250 DATA_skill skill
+Ice Storm
+G01B258 DATA_skill skill
+Firestorm
+G01B261 DATA_skill skill
+Earthquake
+G01B269 DATA_skill skill
+Freeze
+G01B26F DATA_skill skill
+Flute of Confusion
+G01B2C9 DATA_skill_desc skill_desc
+Knocks enemies down.
+G01B2D4 DATA_skill_desc skill_desc
+Disrupts concentration, preventing spellcasting.
+G01B2EB DATA_skill_desc skill_desc
+Fires a flaming bolt.
+G01B310 DATA_skill_desc skill_desc
+Reduces fire damage.
+G01B320 DATA_skill_desc skill_desc
+Confuses enemies.
+G01B32B DATA_skill_desc skill_desc
+Strikes with a dark spirit to damage MP.
+G01B349 DATA_skill_desc skill_desc
+Lowers Evasion and raises Accuracy. Men only.
+G01B366 DATA_skill_desc skill_desc
+Prevents enemies from moving.
+G01B380 DATA_skill_desc skill_desc
+Prevents enemies from acting.
+G01B38D DATA_skill_desc skill_desc
+Heals wounds. Women only.
+G01B39E DATA_skill_desc skill_desc
+Prevents enemies from casting spells.
+G01B3AA DATA_skill_desc skill_desc
+Hurls stones to deal damage.
+G01B3C0 DATA_skill_desc skill_desc
+Puts enemies into an endless sleep.
+G01B3D1 DATA_skill_desc skill_desc
+Fills enemies with fear.
+G01B3DE DATA_skill_desc skill_desc
+Cures poison and disease. Women only.
+G01B3F9 DATA_skill_desc skill_desc
+Strikes with a spear of light.
+G01B405 DATA_skill_desc skill_desc
+Protects everyone in the area from projectiles.
+G01B41D DATA_skill_desc skill_desc
+Fires an arrow that always hits.
+G01B430 DATA_skill_desc skill_desc
+Controls sound within an area.
+G01B43F DATA_skill_desc skill_desc
+A tornado damages targets in the area every round.
+G01B467 DATA_skill_desc skill_desc
+Adds an energy shield to armor.
+G01B487 DATA_skill unused?
+、範囲内の目標に ダメージを与える
+G01B494 DATA_skill unused?
+ダメージを与える
+G01B4C2 DATA_skill_desc skill_desc
+An earthquake damages targets in the area every round.
+G01B4EA DATA_skill_desc skill_desc
+Freezes the target, killing it instantly.
+G01B737 DATA_skill skill
+Cure Wounds
+G01B741 DATA_skill skill
+Transfer
+G01B749 DATA_skill skill
+Turn Undead
+G01B754 DATA_skill skill
+Sanity
+G01B759 DATA_skill skill
+Luck
+G01B75D DATA_skill skill
+Cure Blindness
+G01B76B DATA_skill skill
+Cure Deafness
+G01B775 DATA_skill skill
+Holy Weapon
+G01B77F DATA_skill skill
+Force
+G01B784 DATA_skill skill
+Cure Poison
+G01B78F DATA_skill skill
+Holy Light
+G01B797 DATA_skill skill
+Weak Point
+G01B7A6 DATA_skill skill
+Cure Disease
+G01B7B3 DATA_skill skill
+Heat Protection
+G01B7C0 DATA_skill skill
+Cold Protection
+G01B7CF DATA_skill skill
+Remove Curse
+G01B7D8 DATA_skill skill
+Battle Song
+G01B7E1 DATA_skill skill
+Force Explosion
+G01B7F1 DATA_skill skill
+Divine Armor
+G01B7FC DATA_skill skill
+Divine Weapon
+G01B808 DATA_skill skill
+Refresh
+G01B80F DATA_skill skill
+Banish
+G01B816 DATA_skill skill
+Resurrection
+G01B81F DATA_skill skill
+Rescue
+G01B825 DATA_skill skill
+Holy War
+G01B9A2 DATA_skill_desc skill_desc
+Transfers some of your MP.
+G01B9D0 DATA_skill_desc skill_desc
+Once cast, turns one failed resistance roll, such as Physical Resist, into a success.
+G01B9F9 DATA_skill_desc skill_desc
+Restores sight lost through magic.
+G01BA0F DATA_skill_desc skill_desc
+Restores hearing lost through magic.
+G01BA25 DATA_skill_desc skill_desc
+Weapon Power against undead +10.
+G01BA44 DATA_skill_desc skill_desc
+Fires a shock wave to deal damage.
+G01BA60 DATA_skill_desc skill_desc
+Removes poison from the body.
+G01BA6C DATA_skill_desc skill_desc
+Emits light that damages the undead.
+G01BA87 DATA_skill_desc skill_desc
+Exposes an enemy's weakness.
+G01BA95 DATA_skill_desc skill_desc
+Removes the target's hostility.
+G01BAA3 DATA_skill_desc skill_desc
+Cures disease.
+G01BAAC DATA_skill_desc skill_desc
+Protects the party from intense heat.
+G01BAB1 DATA_skill unused?
+らパーティを守る
+G01BABC DATA_skill_desc skill_desc
+Protects the party from intense cold.
+G01BACC DATA_skill_desc skill_desc
+Frees the target from a curse spell.
+G01BADD DATA_skill_desc skill_desc
+Listeners' Accuracy +2.
+G01BAF0 DATA_skill_desc skill_desc
+An explosion centered on you damages everyone nearby.
+G01BB18 DATA_skill_desc skill_desc
+Creates force-field armor with Armor 30.
+G01BB2D DATA_skill_desc skill_desc
+Creates a force-field weapon with Power 30.
+G01BB43 DATA_skill_desc skill_desc
+Restores the target to perfect health.
+G01BB5A DATA_skill_desc skill_desc
+Banishes unnatural beings.
+G01BB6F DATA_skill_desc skill_desc
+Brings the dead back to life.
+G01BB7C DATA_skill_desc skill_desc
+Lets the party escape to safety.
+G01BB94 DATA_skill_desc skill_desc
+Grants Falis's followers great prowess in battle.
+G01BC44 DATA_skill skill
+Wounds
+G01BC4A DATA_skill skill
+Mental Attack
+G01BC53 DATA_skill skill
+Insanity
+G01BC64 DATA_skill skill
+Blindness
+G01BC73 DATA_skill skill
+Poison
+G01BC7A DATA_skill skill
+Steal Life
+G01BC8D DATA_skill unused?
+ブ
+G01BC9F DATA_skill skill
+Mesmerize

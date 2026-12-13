@@ -1,0 +1,507 @@
+[
+  {
+    "id": "G01319B",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "G01DE34",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "G01DE52",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M005_00A",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M009_001",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M009_010",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M009_014",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00A_00A",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00A_019",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00C_00A",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00C_00F",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00C_020",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00D_013",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00D_016",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00D_024",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00D_028",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00D_02B",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00D_032",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00D_03E",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00D_03F",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00D_040",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00D_041",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00E_015",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00E_02B",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00F_004",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00F_009",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M00F_028",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M010_017",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M012_014",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M016_009",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M016_016",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M017_003",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M018_01D",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M018_028",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M018_030",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M01A_00E",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M01B_004",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M01C_01F",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M01D_000",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M01E_029",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M01F_00C",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M01F_01E",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M020_02A",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M021_00C",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M021_01B",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M021_01D",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M022_010",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M023_00B",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M024_008",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M024_038",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M025_003",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M025_006",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M06A_006",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M06B_006",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M06C_026",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M06E_00D",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M06E_011",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M06E_012",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M06E_016",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M06F_00C",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M06F_00E",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M070_011",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M071_000",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M072_00A",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M074_00A",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M074_00D",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M074_01A",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M077_00C",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M077_011",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M077_019",
+    "voices": 4,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M078_026",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M078_080",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M078_0E6",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M07B_001",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M07C_042",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M084_016",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M08A_009",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M08B_005",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M08C_000",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M0DE_000",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M0F3_00D",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M0F6_000",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M113_00B",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M128_006",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M128_00A",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M136_014",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M149_009",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M168_003",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M168_026",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M17B_000",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M19E_011",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M1A5_004",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "U0126D4",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "U06E342",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "U00D238",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "U00D25B",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "U06E421",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "U06E42E",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "U06E431",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M07C_016",
+    "voices": 1,
+    "effective_controls_identical": true
+  },
+  {
+    "id": "M114_00B",
+    "voices": 1,
+    "effective_controls_identical": true
+  }
+]

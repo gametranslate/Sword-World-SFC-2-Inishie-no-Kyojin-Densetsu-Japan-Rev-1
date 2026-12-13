@@ -1,0 +1,9 @@
+id	en_old	en_new	reason
+D014657	Fighter [c06:E605000103][n]	Fighter [c06:E605000140][n]	ok:tokens CREATE-006: dynamic job levels use unpadded FE digits; native blank-field padding corrupts the proportional allocation
+D014664	Thief [c06:E605000103][n]	Thief [c06:E605000140][n]	ok:tokens CREATE-006: dynamic job levels use unpadded FE digits; native blank-field padding corrupts the proportional allocation
+D014671	Ranger [c06:E605000103][n]	Ranger [c06:E605000140][n]	ok:tokens CREATE-006: dynamic job levels use unpadded FE digits; native blank-field padding corrupts the proportional allocation
+D01467F	Sage [c06:E605000103][n]	Sage [c06:E605000140][n]	ok:tokens CREATE-006: dynamic job levels use unpadded FE digits; native blank-field padding corrupts the proportional allocation
+D01468D	Bard [c06:E605000103][n]	Bard [c06:E605000140][n]	ok:tokens CREATE-006: dynamic job levels use unpadded FE digits; native blank-field padding corrupts the proportional allocation
+D01469C	Sorcerer [c06:E605000103][n]	Sorcerer [c06:E605000140][n]	ok:tokens CREATE-006: dynamic job levels use unpadded FE digits; native blank-field padding corrupts the proportional allocation
+D0146A9	Shaman [c06:E605000103][n]	Shaman [c06:E605000140][n]	ok:tokens CREATE-006: dynamic job levels use unpadded FE digits; native blank-field padding corrupts the proportional allocation
+D0146B6	Priest [c06:E605000103][n]	Priest [c06:E605000140][n]	ok:tokens CREATE-006: dynamic job levels use unpadded FE digits; native blank-field padding corrupts the proportional allocation

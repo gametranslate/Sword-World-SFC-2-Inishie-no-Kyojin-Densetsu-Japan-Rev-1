@@ -1,0 +1,31 @@
+{
+  "title": {
+    "observed": "analysis/qa_numericfix/01000.png",
+    "text": "SWORD WORLD SFC2 is already Latin; small Japanese copyright/publisher marks remain",
+    "translated_artwork": false,
+    "asset_offsets": "NOT_LOCATED"
+  },
+  "publisher_logo": {
+    "observed": "analysis/qa_numericfix/00400.png",
+    "text": "T&E SOFT PRESENTS",
+    "translated_artwork": false
+  },
+  "ending_credits": {
+    "status": "NOT_RUN",
+    "asset_offsets": "NOT_LOCATED"
+  },
+  "map_tile_text": {
+    "status": "NOT_EXHAUSTIVE"
+  },
+  "scope": "Visual inventory of observed title/boot assets; not a complete graphics extraction.",
+  "fixed_ui": {
+    "status": "PASS limited, D096BF69",
+    "source": "Shared Yes/No immediate tilemap writes at $88BEF6, $88BF79, $88BF94, $88BFAF; native slash $12E and G $136",
+    "translations": {
+      "はい": "Yes",
+      "いいえ": "No"
+    },
+    "assets": "adapter/assets/fe_fixed_ui.bin",
+    "catalog_note": "Hardcoded tilemap artwork tracked here; not a text-reader record in master.tsv."
+  }
+}

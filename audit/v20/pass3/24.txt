@@ -1,0 +1,352 @@
+M105_004 M105 dialogue
+The monster? It's slimy, like sludge... / and it swallows anything and everything. /
+M105_005 M105 dialogue
+I see. That's good to hear. /
+M105_006 M105 dialogue
+He went to the trouble of luring this prey here. We can't let it escape now. /
+M106_000 M106 dialogue
+Be careful. That creature is dangerous. /
+M107_000 M107 dialogue
+We're saved. We were running out of food and didn't know what to do. /
+M108_000 M108 dialogue
+Name's Tack. I once studied at Oran's Academy of Sages to master magic... / But the adventurer's life is better. Don't you think? /
+M108_001 M108 dialogue
+This is no joke. / Someone staying at this inn might have killed that man, right? /
+M108_003 M108 dialogue
+...So what? Don't tell me you suspect me! /
+M108_004 M108 dialogue
+Shut up! I was asleep in this room the whole time. Get out! Out! /
+M108_005 M108 dialogue
+You're persistent. I told you it wasn't me! /
+M108_006 M108 dialogue
+What? You still suspect me? I had nothing to do with those two victims! /
+M108_009 M108 dialogue
+I told you. I wasn't the killer. /
+M109_000 M109 dialogue
+The road to Zain is closed because there's a plague there. /
+M109_001 M109 dialogue
+It's all right, Saifa. I'll protect you. /
+M109_002 M109 dialogue
+Someone was murdered? We know nothing about it. / We were together all day yesterday. Right, Saifa? /
+M109_003 M109 dialogue
+Kelvin and Jake were both killed with Fireball, right? Then the killer must be a sorcerer. /
+M109_004 M109 dialogue
+Someone like you, for instance... /
+M109_005 M109 dialogue
+Was there some connection between the two victims...? /
+M109_006 M109 dialogue
+The truth is... we left the Thieves' Guild and eloped. / I thought the three murders might be the work of an assassin sent by the guild... / But if that were true, we'd be the first targets... /
+M109_007 M109 dialogue
+It's all right, Saifa. I'll keep you safe. /
+M109_008 M109 dialogue
+Don't be ridiculous. It has nothing to do with us. /
+M109_009 M109 dialogue
+It's unrelated. There's nothing to tell you. /
+M109_00A M109 dialogue
+Hey. Thanks for getting rid of the ghost. /
+M10A_000 M10A dialogue
+They say this inn is haunted... I'm scared, Phil. /
+M10A_001 M10A dialogue
+Yes... It's just as Phil says. /
+M10A_002 M10A dialogue
+We have nothing to do with it. We've never even met that Kelvin fellow. /
+M10A_003 M10A dialogue
+Phil, I'm scared... /
+M10A_004 M10A dialogue
+Phil... Could a murderer be staying at this inn? /
+M10A_005 M10A dialogue
+But could those two deaths... somehow be our fault...? /
+M10A_006 M10A dialogue
+Oh, no... /
+M10A_007 M10A dialogue
+Phil, let's run away. If we stay, we'll be killed too! / This inn must be cursed! /
+M10A_008 M10A dialogue
+To think the previous owner was a murderer... /
+M10B_000 M10B dialogue
+I am Jake, a traveling warrior priest. I journey from place to place to spread the justice of Falis. /
+M10B_001 M10B dialogue
+Whatever the circumstances, murder cannot be forgiven. The killer must face the judgment of Falis. /
+M10B_002 M10B dialogue
+May the souls of the departed find peace. /
+M10C_000 M10C dialogue
+Zain's blockade is causing me no end of trouble... Would you care for a song? /
+M10C_001 M10C dialogue
+These lazy guards are hopeless. The murderer could be a guest at this very inn... /
+M10C_002 M10C dialogue
+What are the guards doing? Two people have been killed. They need to start investigating... /
+M10C_003 M10C dialogue
+Another victim... That sorcerer was killed. I thought he was suspicious... / Keeping us locked in here... Does that guard want us dead!? /
+M10C_005 M10C dialogue
+People keep dying. At this rate, I'll be killed too...! / Weren't you the ones who killed them all!? /
+M10C_006 M10C dialogue
+What? What was I doing in the courtyard? / I thought I'd be killed if I stayed, so I was looking for a way out. / Believe me! I didn't kill anyone! Maybe it was you...! /
+M10C_007 M10C dialogue
+You did splendidly. /
+M10D_000 M10D dialogue
+Apparently a ghost has been appearing at this inn lately... /
+M10E_000 M10E dialogue
+Welcome. Staying the night? /
+M10E_001 M10E dialogue
+Hey, wake up! It's terrible! Someone's been murdered! /
+M10E_002 M10E dialogue
+It's awful... I heard moaning from the room, so I unlocked the door and went in... / Kelvin had been murdered...! /
+M10E_003 M10E dialogue
+Y-yes... I was getting ready to bake the morning bread when I heard a terrible scream from Kelvin's room. / I went to see what had happened and heard moaning inside... / When I opened the door with my spare key, Kelvin was... burned black. Dead... /
+M10E_004 M10E dialogue
+Y-yes... /
+M10E_005 M10E dialogue
+Yes, I'm certain of that. /
+M10E_006 M10E dialogue
+H-hey... /
+M10E_007 M10E dialogue
+How could this happen? A guest murdered in my inn... / I won't charge you for lodging, but please stay inside until the guard says you may leave. /
+M10E_008 M10E dialogue
+I heard a terrible moan somewhere a moment ago... Frightening... /
+M10E_009 M10E dialogue
+Well... I'm not really sure... /
+M10E_00A M10E dialogue
+It's terrible! Jake has been murdered! /
+M10E_00B M10E dialogue
+The same way as Kelvin. What's happening to my inn!? /
+M10E_00C M10E dialogue
+It's terrible! Tack has been murdered! /
+M10E_00D M10E dialogue
+It's terrible! Phil and Saifa have been murdered! /
+M10E_00E M10E dialogue
+It's terrible! Lucas has been murdered! /
+M10E_00F M10E dialogue
+I never imagined there was a room on the second basement level... Apparently, the previous owner killed his mistress after his wife discovered their affair. / He hid the body in that room and placed a seal on it to prevent her from haunting him. / A giant ant must have broken the seal, allowing her ghost to emerge... / In any case, you've solved the mystery. Thank you. Here is your reward for defeating the ghost. /
+M10E_010 M10E dialogue
+They were all killed the same way. What's happening to my inn!? /
+M10E_011 M10E dialogue
+You've solved the case. Thank you very much. /
+M10F_000 M10F dialogue
+You must stay inside until the killer is caught. / Zain's roads are closed because of the plague, but plenty of people still enter illegally. / We're busy dealing with them. We won't be able to investigate for a while, but you must not leave this inn. /
+M10F_001 M10F dialogue
+Another murder... In any case, no one leaves until the killer is caught. /
+M10F_003 M10F dialogue
+You murderers! /
+M10F_004 M10F dialogue
+Everyone is dead, including Halsen, the innkeeper. / You're the only survivors! That means you're the killers! /
+M10F_006 M10F dialogue
+Save your excuses for the guardhouse. Come! /
+M10F_007 M10F dialogue
+You're released. You may leave. /
+M10F_008 M10F dialogue
+Yes. There was a hidden room on the inn's second basement level. A specter was lurking there. /
+M10F_009 M10F dialogue
+A woman murdered by the previous owner became a specter. Her hatred must have kept her from passing on. /
+M10F_00A M10F dialogue
+Well done. You're free to leave now. /
+M110_000 M110 dialogue
+I hate them... I hate all who live...! /
+M110_001 M110 dialogue
+The previous owner of this inn murdered me. So... I'll kill you too! /
+M111_000 M111 dialogue
+Yes, I'm in quite a fix. /
+M111_001 M111 dialogue
+What are you saying? This wheel is brand-new. I just replaced it in Elemia. / I'd stocked up on goods and was about to set out to sell them. /
+M111_002 M111 dialogue
+I-impossible. The guild guaranteed the quality... /
+M111_003 M111 dialogue
+I thought Elemia's Artisans' Guild could be trusted. That's it! I'm furious! / I'll complain to the Smiths' Guild and the Leatherworkers' Guild! You're my witnesses. Will you come with me? /
+M111_004 M111 dialogue
+I see. So you're saying it's my fault. Fine, I'll go alone. /
+M111_005 M111 dialogue
+Sorry to interrupt your journey. I'll reward you. Call me Nalman. Now, which guild should we visit first? /
+M111_007 M111 dialogue
+The wheel I just bought has broken. What's the meaning of this? /
+M111_008 M111 dialogue
+Hmph. These people witnessed it. Didn't you? /
+M111_009 M111 dialogue
+What!? You saw it break on a perfectly clear road! / ...Forget it. I don't need your help! /
+M111_00A M111 dialogue
+Anyway, give me a wheel from your stock here. /
+M111_00B M111 dialogue
+And make sure it's good quality. Otherwise, Elemia's Artisans' Guild will be a laughingstock. /
+M111_00C M111 dialogue
+Right. Now to the Leatherworkers' Guild! /
+M111_00D M111 dialogue
+You've been a great help. I never want to go through that again. This isn't much, but please accept it as thanks. /
+M111_00E M111 dialogue
+Look at this. There were defective reins in my delivery. /
+M111_00F M111 dialogue
+What would I gain by doing that!? I was about to leave on business! / Imagine my shock when I saw these reins. These people were there. Weren't you? /
+M111_010 M111 dialogue
+What!? That was the first moment I learned the reins were defective! / ...Forget it. I don't need your help! /
+M111_011 M111 dialogue
+Anyway, give me some reins from your stock here. /
+M111_012 M111 dialogue
+Right. Now to the Smiths' Guild! /
+M111_013 M111 dialogue
+Whew. That was close. /
+M112_000 M112 dialogue
+Oh, Nalman? Hadn't you already left? /
+M112_001 M112 dialogue
+What? That can't be... Such a thing would never happen with Elemia's Artisans' Guild. / We don't normally sell to individuals. We made a special exception because you're a valued customer and asked us to. / Surely it broke because you were careless? /
+M112_002 M112 dialogue
+I'm terribly sorry. We had none in stock here, so we sent it directly from the warehouse to your inn, correct? /
+M112_003 M112 dialogue
+Y-yes. I'll have it delivered at once. /
+M112_004 M112 dialogue
+We would never make defective goods. It's true. /
+M112_005 M112 dialogue
+Hello, Nalman. Thank you for yesterday's purchase... /
+M112_006 M112 dialogue
+What? Impossible... Nothing like that could happen with Elemia's Artisans' Guild. / Do you have some grudge against us? /
+M112_007 M112 dialogue
+Y-yes. We'll deliver it immediately. /
+M112_008 M112 dialogue
+Oh, it's you. We would never make defective goods. Really. /
+M112_009 M112 dialogue
+You're here from the Leatherworkers' Guild? Please do something. / We would never make defective goods. It's true. /
+M112_00A M112 dialogue
+You're here from the Smiths' Guild? Please do something. / We would never make defective goods. It's true. /
+M112_00C M112 dialogue
+How insulting. Nothing of the sort happens here. / The Smiths' Guild and Leatherworkers' Guild must be cutting corners. /
+M112_00D M112 dialogue
+The Carters' Guild has an excellent reputation. Please don't spread strange rumors. /
+M112_00E M112 dialogue
+You may not enter the back without permission. /
+M112_00F M112 dialogue
+Thank you very much. Elemia's Artisans' Guild is secure once more. /
+M113_000 M113 dialogue
+Wait a moment. /
+M113_001 M113 dialogue
+I'm Krin, an official of the Smiths' Guild. You're adventurers, aren't you? I'd like you to hear me out. /
+M113_002 M113 dialogue
+That's right. We've heard many complaints like that recently. Apparently similar rumors are circulating about the Leatherworkers' Guild. / We're confident in our work and proud of it, but at this rate, we'll lose everyone's trust. / What's more, Elemia's Quality Improvement Committee may inspect us soon. / Could you investigate what's happening? /
+M113_003 M113 dialogue
+I see. Then please forget you heard any of this. /
+M113_004 M113 dialogue
+Let me know if you learn anything. I'll arrange for you to ask questions at the Leatherworkers' Guild too. /
+M113_005 M113 dialogue
+Thanks to these rumors, more people are buying from the Carters' Guild. / Our quality is better... At this rate, they'll take all our customers. /
+M113_006 M113 dialogue
+Come to think of it, all the complaints concern goods sent straight from the warehouse to merchants. Did something go wrong there? /
+M113_007 M113 dialogue
+I'm Krin, an official of the Smiths' Guild. I hear the Leatherworkers' Guild hired you. / We're at our wits' end too. Someone must be sabotaging us. Please find the culprit. /
+M113_008 M113 dialogue
+All the goods reported as defective were delivered directly to merchants from the waterfront warehouses. /
+M113_009 M113 dialogue
+Oh? It seems you've gained a companion. /
+M113_00A M113 dialogue
+Thank you. ...Hmm? I feel as though I've seen your face somewhere. /
+M113_00B M113 dialogue
+Probably my imagination. I'm counting on your investigation. /
+M113_00C M113 dialogue
+Hmm. The more I think about it, the more certain I am something is happening at the warehouses. /
+M113_00D M113 dialogue
+Perhaps. But who...? Never mind. Could you hide in our warehouse overnight and watch what happens? /
+M113_00E M113 dialogue
+The Carters' Guild should be on guard tonight. Ask for their help if anything happens. /
+M113_00F M113 dialogue
+Apparently, the Carters' Guild joined forces with the influential Gordon to monopolize the wagon equipment trade. / Gordon expected a war soon, which would drive up demand. / Some craftspeople in the Carters' Guild had nothing to do with the scheme. / They'll now register with the guilds for their respective trades. / The leaders forgot their duties as craftspeople and chased personal gain. We must be careful ourselves. / You've been a tremendous help. This isn't much, but please accept it as thanks. /
+M113_010 M113 dialogue
+We'll keep working hard to provide good products at affordable prices. /
+M113_011 M113 dialogue
+I'm counting on you to investigate. /
+M114_001 M114 dialogue
+I'm Kazak, an official of the Leatherworkers' Guild. You're adventurers, aren't you? I'd like you to hear me out. /
+M114_002 M114 dialogue
+That's right. We've heard many complaints like that recently. Apparently similar rumors are circulating about the Smiths' Guild. / We're confident in our work and proud of it, but at this rate, we'll lose everyone's trust. / What's more, Elemia's Quality Improvement Committee may inspect us soon. / Could you investigate what's happening? /
+M114_004 M114 dialogue
+Let me know if you learn anything. I'll arrange for you to ask questions at the Smiths' Guild too. /
+M114_007 M114 dialogue
+I'm Kazak, an official of the Leatherworkers' Guild. I hear the Smiths' Guild hired you. / We're at our wits' end too. Someone must be sabotaging us. Please find the culprit. /
+M115_000 M115 dialogue
+What we have in common with the Leatherworkers' Guild is that we both make parts for wagons. / The Smiths' Guild makes wheels, and the Leatherworkers' Guild makes reins, for example. /
+M115_001 M115 dialogue
+What we have in common with the Smiths' Guild is that we both make parts for wagons. / The Smiths' Guild makes wheels, and the Leatherworkers' Guild makes reins, for example. /
+M115_002 M115 dialogue
+There's also the Carters' Guild, which handles all kinds of wagon equipment. / But I've never heard of defective goods turning up there. /
+M115_003 M115 dialogue
+Unlike the Carters' Guild, we employ only specialists in our craft. / Our goods are known for being far better quality. /
+M115_004 M115 dialogue
+We craftspeople would never make goods that cause trouble for people. I'd swear to it. /
+M115_005 M115 dialogue
+This crate holds goods the Smiths' Guild is proud to have made. /
+M115_006 M115 dialogue
+We keep a proper watch on the crates. They're safe at night too. / The Smiths', Leatherworkers', and Carters' Guilds take turns guarding them. /
+M115_007 M115 dialogue
+Every craftsperson in the guild takes pride in their work. Their honor wouldn't allow them to make defective goods. /
+M115_008 M115 dialogue
+The Smiths', Leatherworkers', and Carters' Guilds take turns guarding the warehouses each night. / I would think we'd notice anyone suspicious. /
+M115_009 M115 dialogue
+These hold valuable goods. We can't show them to outsiders. /
+M115_00A M115 dialogue
+...Hmph. Our products aren't cheap rubbish like those of the Smiths' and Leatherworkers' Guilds. /
+M115_00B M115 dialogue
+I hear you'll be watching the warehouse. / I'd like you to wait here until nightfall. Are you ready? /
+M115_00C M115 dialogue
+I'd like you to wait here until nightfall. Are you ready? /
+M115_00D M115 dialogue
+I'll go home, then. I'll lock the door from outside. I'm counting on you. /
+M115_00E M115 dialogue
+What? Who are you!? /
+M115_00F M115 dialogue
+...It's not my fault. Laine, one of the officials, planned it all. /
+M115_010 M115 dialogue
+He should be with this man's... /
+M115_011 M115 dialogue
+Laine, the official, is at Gordon's mansion. /
+M115_012 M115 dialogue
+Aah! Murder...! /
+M115_013 M115 dialogue
+This fellow works for Gordon, the wealthy merchant of Elemia. / The Carters' Guild was conspiring with Gordon to monopolize the wagon equipment trade. / Laine, the official, is at Gordon's mansion. /
+M115_014 M115 dialogue
+I'll keep working hard to make good products. /
+M115_015 M115 dialogue
+Time to get back to work. We have to regain people's trust. /
+M115_016 M115 dialogue
+No outsiders. Stay away. /
+M116_000 M116 dialogue
+If you've no business with the Carters' Guild, stay away. /
+M116_001 M116 dialogue
+Shut up! I was hired to guard this place. You've no right to tell me what to do. /
+M117_000 M117 dialogue
+Hey, someone's here! /
+M117_001 M117 dialogue
+This wasn't part of the deal! /
+M117_002 M117 dialogue
+You can't enter the Thieves' Guild without someone who has the Thief skill. Go on, leave. / Raise your Thief skill at an adventurers' tavern, or recruit someone who has it. /
+M117_003 M117 dialogue
+Hey, partner. How's it going? /
+M118_000 M118 dialogue
+Spare my life! I work for Gordon, Elemia's wealthy merchant. / My master conspired with the Carters' Guild to monopolize the wagon equipment trade. / I'm just an errand boy. /
+M118_001 M118 dialogue
+If you're going to the mansion, enter through the front and take the door at the back left. / A hidden passage branches off the corridor beyond that room. /
+M119_000 M119 dialogue
+...At last, the Quality Improvement Committee is going to inspect the Smiths' and Leatherworkers' warehouses. /
+M119_001 M119 dialogue
+Yes. Once they find the defective goods, those two guilds will need a long time to regain their reputation. /
+M119_002 M119 dialogue
+Now if only a war broke out, we'd make even more money. /
+M119_003 M119 dialogue
+Enough! Get them! /
+M119_004 M119 dialogue
+Ah... So this is the end of my ambitions... /
+M11A_000 M11A dialogue
+Excellent. The thieves we hired should be switching the warehouse goods again tonight. /
+M11A_001 M11A dialogue
+Thank you very much. We'll keep sending all our goods through you, Gordon. /
+M11A_002 M11A dialogue
+Hahahaha... /
+M11A_003 M11A dialogue
+Who are you!? /
+M11A_004 M11A dialogue
+How could this happen...? /
+M11B_000 M11B dialogue
+Apparently there's a plague in Zain, and its borders are closed. /
+M11C_000 M11C dialogue
+There's a village called Sero on the way to Zain where they grow medicinal herbs. Why not visit? /
+M11C_001 M11C dialogue
+Didn't you go to Sero? /
+M11D_000 M11D dialogue
+There's a plague in Zain, and the road is blocked just before the border. Going there now would be a waste of time. /
+M11D_001 M11D dialogue
+Well, take care on your way. /
+M11D_002 M11D dialogue
+Huh? Didn't you go to Zain? /
+M11E_000 M11E dialogue
+Thank you. You saved my life. /

@@ -1,0 +1,4 @@
+id	en_old	en_new	reason
+U01189E	[c09:020213040001][c03:0902]Choose the[n]destination slot.	[c09:020213042001][c03:0902]Choose the[n]destination slot.	CREATE-017: native blank tile is $0120, composed as $2120 with frame palette; $0100 produced a black rectangle. ok:tokens
+U0118C0	[c09:020213040001][c03:0902]This slot already[n]has a record![c05:00]	[c09:020213042001][c03:0902]This slot already[n]has a record![c05:00]	CREATE-017: native blank tile is $0120, composed as $2120 with frame palette; $0100 produced a black rectangle. ok:tokens
+U0118E0	[c09:020213040001][c03:0902]This slot has no[n]record![c05:00]	[c09:020213042001][c03:0902]This slot has no[n]record![c05:00]	CREATE-017: native blank tile is $0120, composed as $2120 with frame palette; $0100 produced a black rectangle. ok:tokens

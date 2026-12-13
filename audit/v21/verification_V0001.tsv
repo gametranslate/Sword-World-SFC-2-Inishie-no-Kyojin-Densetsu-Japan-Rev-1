@@ -1,0 +1,14 @@
+id	action	type	sev	en_new	reason
+G019AE5	AGREE	TERM	S3		Đồng ý tên French Marigold: từ điển 日外アソシエーツ xác nhận 紅黄草/コウオウソウ = Tagetes patula. M01C_009 đặt cạnh ba tên cây thật; giữ tác dụng hư cấu đúng JP. Nguồn: https://kotobank.jp/word/紅黄草-494143
+G0205E5	REJECT	TERM	S3		Chưa đủ căn cứ đổi thành Old Man: nguồn DATA_name đặt 老人/Elder ngay trước ロウジン/Roujin. Cần caller/cảnh để phân biệt nhãn chung với tên riêng; giữ REVIEW, không áp tên mới.
+G020AA2	AGREE	TERM	S2		Nguồn là バグベアード có âm cuối ド; Bugbeard giữ tên đó. KADOKAWA xác nhận tên バグベアード trong Sword World; Bugbeard là romanization của dự án, không tuyên bố tên Anh chính thức. https://www.kadokawa.co.jp/product/200404000158/
+M00A_01E	AGREE	FLOW	S3		Nhánh c16 JP là lời cảnh báo danh tiếng; câu khẳng định mới khớp dấu ! dùng chung. Đã đọc đủ bốn câu hiệu dụng và so selector, chỉ thay nội dung c16.
+M01A_02D	AGREE	TERM	S3		Đối chiếu U00A580 và chuỗi lời ca M176_002: canyon nối đúng manh mối địa danh Sunset Canyon. Giữ bốn giọng và mọi token chức năng.
+M06F_018	CHANGE	TERM	S3	A canyon where the sun sets...[n]Is there a canyon like that near here?[wait]	Đồng bộ canyon với U00A580/M176_002. Đề xuất gốc rộng 221 > 216 px; ngắt sau dấu ba chấm, giữ trọn câu hỏi và wait.
+M07C_020	AGREE	TERM	S3		Cùng nhân vật và danh hiệu 自由人パルマー với M07C_01F/M01D_007; viết hoa Freeman nhất quán, không đổi nghĩa.
+M138_008	AGREE	SOURCE	S2		Đồng ý để REVIEW: ba dấu ?? là literal trong JP. U04B44A có control bộ đếm thật nhưng chưa chứng minh caller M138_008 không chạy. Không tự chèn số hoặc xóa nghi vấn.
+M149_00F	AGREE	SOURCE	S2		Đồng ý để REVIEW: JP chứa ？？？（品物名） literal. M149_00E-011 xác nhận cảnh xem hàng, chưa xác nhận runtime thay tên; giữ nguyên.
+M16B_000	AGREE	SOURCE	S2		Đồng ý để REVIEW: tên quái và odds là placeholder JP; M16B_003 là một trận cụ thể khác. Chưa có runtime chứng minh mọi caller; không thay bằng số hoặc quái đoán.
+M176_002	AGREE	TERM	S3		Lời ca dùng 峡谷; canyon thống nhất nhãn Sunset Canyon và câu suy luận hướng tây. Giữ ý bị phong ấn bằng ảo ảnh.
+M176_004	AGREE	TERM	S3		JP chỉ khe núi phía tây Denderga; đồng bộ canyon trong cùng cuộc thoại, không sửa địa danh hoặc hướng.
+M1A1_007	AGREE	TERM	S3		Cùng danh hiệu Palmar the Freeman như M01D_003/M07C_01F; chỉ sửa chữ hoa, giữ mất mát và quyết tâm của hậu duệ.

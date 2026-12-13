@@ -1,0 +1,338 @@
+M168_016 M168 dialogue
+Yes. We higher giants are said to be diminished fragments of the Primordial Giant who created this world. / Among us, the Fallen Giant possesses power close to that of a god. The legend says he will regain his lost power and become a god... / I cannot say for certain that it is false. /
+M168_017 M168 dialogue
+I understand, [c19:00]. But you are humans from the outside world. Ordinarily... / you would not be permitted to enter Dudent, even with my support... /
+M168_018 M168 dialogue
+I understand. [c19:00], you should visit the palace of my lord, the Gentle Giant. / If he grants permission, you will be welcomed as guests. /
+M168_019 M168 dialogue
+He is a lord of Dudent whose power equals the Fallen Giant's. /
+M168_01A M168 dialogue
+His palace stands on a mountaintop about half a day's journey south of this village. /
+M168_01B M168 dialogue
+You needn't worry about that. The sacrifice can only be performed on the night of the new moon. /
+M168_01C M168 dialogue
+You'll go? Then take this. / It is proof that I, Earthcleaver, place my trust in [c19:00]. /
+M168_01D M168 dialogue
+Show him that sword, and the Gentle Giant should welcome you and your companions as guests, [c19:00]. /
+M168_01E M168 dialogue
+I'm counting on you. /
+M168_01F M168 dialogue
+Somehow... After the tournament, I slipped past the guards and escaped the arena. / Reaching Dudent was difficult, but my wounds have healed. I'm well now. /
+M168_020 M168 dialogue
+Don't worry. You and your friends did your best too, [c19:00]... /
+M168_022 M168 dialogue
+What did the Gentle Giant say? /
+M168_023 M168 dialogue
+I see... Then I cannot help you and your friends either, [c19:00]. /
+M168_024 M168 dialogue
+Yes. Invaders brought it when they attacked Dudent in the age of the ancient kingdom. / If you must fight the Fallen Giant, it will surely help. / Take it, [c19:00], my friend. / Beyond the mountains near the village is a temple belonging to the Fallen Giant's followers. / There should be a path from there to his palace. /
+M168_025 M168 dialogue
+Your opponent has power close to that of a god. Be careful. /
+M168_026 M168 dialogue
+Though he has strayed, seeking the destruction of one of our own leaves me with troubled feelings. /
+M168_02A M168 dialogue
+Has the Fallen Giant been defeated? /
+M168_02B M168 dialogue
+Though it was my lord the Gentle Giant's decision... the Fallen Giant was also a great being. /
+M168_02C M168 dialogue
+I'm not blaming you. He made a grave mistake. / Yes, our homeland was invaded. / But revenge against humans cannot restore what we lost. /
+M168_02D M168 dialogue
+We intend to move farther south and rebuild our village. / The road to the outside world must remain closed... That is the Gentle Giant's decision. /
+M168_02E M168 dialogue
+We giants will guard the southern tip of the Dudent Peninsula as our last sanctuary. / This time, we cannot admit anyone from the outside world... /
+M168_02F M168 dialogue
+Farewell, my friend [c19:00]. We will probably never meet again... /
+M169_001 M169 dialogue
+Outsiders have no right to interfere. We have our own circumstances to consider. /
+M169_002 M169 dialogue
+Our god Falaris, god of freedom, is most generous. /
+M169_003 M169 dialogue
+Now, no violence. I have a perfectly valid contract here. / If you attack me merely for being a priest of Falaris, the arena's sponsors will not stand for it. /
+M16A_001 M16A dialogue
+Ugh... L-Lord Dynas hired me... He hated this giant for defeating his gladiator... /
+M16A_002 M16A dialogue
+Maybe he had another motive, but I don't know. ...It's true! /
+M16B_000 M16B dialogue
+Want to place a bet? / The next match is Monster A against Monster B. The payouts are... / ?? times your stake if Monster A wins, and ?? times your stake if Monster B wins. /
+M16B_001 M16B dialogue
+Lucky you. Here's your payout. /
+M16B_002 M16B dialogue
+Bad luck. Come bet again. /
+M16B_003 M16B dialogue
+The last match paid 2 times for the giant and 4 for the gladiator. / The giant won, so bets on him pay double. / The gladiator was one of Lord Dynas's champions, though... /
+M16B_004 M16B dialogue
+He's one of the nobles supporting this arena. He's seated in the box of honor. /
+M16B_005 M16B dialogue
+A tournament will be held soon to celebrate his fiftieth birthday. /
+M16C_000 M16C dialogue
+Kazack is entering the next tournament. They say he's the strongest of Lord Dynas's gladiators. /
+M16D_000 M16D dialogue
+Each noble who sponsors the arena has personal gladiators. / Having strong gladiators brings the noble prestige. /
+M16D_001 M16D dialogue
+At last, the tournament sponsored by Lord Dynas begins! / Our first-round match: adventurers from the east against captured soldiers! /
+M16D_002 M16D dialogue
+Next, the giant from the southern peninsula faces a minotaur! /
+M16D_003 M16D dialogue
+The giant's weapon? Who knows? Lord Dynas probably ordered that he couldn't use it. /
+M16D_004 M16D dialogue
+Today is the second round! Adventurers from the east face wandering gladiators! /
+M16D_005 M16D dialogue
+Next, the giant from the southern peninsula faces an iron golem! /
+M16D_006 M16D dialogue
+Today we hold the semifinals! Adventurers from the east face gladiators! /
+M16D_007 M16D dialogue
+In the next semifinal, the giant from the southern peninsula faces a basilisk! /
+M16D_008 M16D dialogue
+At last, the final! Adventurers from the east face Kazack! /
+M16D_009 M16D dialogue
+In our next final, the giant from the southern peninsula faces gladiators! /
+M16D_00A M16D dialogue
+The eastern adventurers led by [c19:00] have won a splendid victory! / Now, the champions of this tournament receive a prize of 10,000 Gamel... /
+M16D_00B M16D dialogue
+What? Is that acceptable, Lord Dynas? /
+M16D_00C M16D dialogue
+And our other champion, the giant of Dudent, is granted his freedom! /
+M16D_00D M16D dialogue
+The champion, the giant of Dudent, is granted his freedom! /
+M16D_011 M16D dialogue
+There's no need. The giant of Dudent has also won his division. Why not take the prize money? /
+M16E_000 M16E dialogue
+Brave warriors. Accept this. /
+M16E_001 M16E dialogue
+...Very well. I approve. /
+M16E_002 M16E dialogue
+...It cannot be helped. I approve. /
+M16F_000 M16F dialogue
+What!? Get in our way, and we won't show mercy! /
+M16F_001 M16F dialogue
+Who the hell are you!? What do you want!? /
+M16F_002 M16F dialogue
+Enough nonsense! Get them! /
+M16F_003 M16F dialogue
+Intruders! Don't let them leave alive! /
+M170_001 M170 dialogue
+Ugh... You mustn't... People from outside... (Collapses.) /
+M170_002 M170 dialogue
+Thank you for earlier. You saved my life. /
+M170_003 M170 dialogue
+Tell the Village Elder you're messengers from Denderga, and he should understand. But... /
+M170_004 M170 dialogue
+He's very hard of hearing. Please speak slowly. /
+M170_009 M170 dialogue
+When the road to the outside world opened, we had hopes. Perhaps we could live in harmony with them... / But those hopes were betrayed. The Gentle Giant's decision must be right. /
+M171_000 M171 dialogue
+Halt! Invaders from the outside world! You may not pass! /
+M171_001 M171 dialogue
+Oh, isn't that Adden? I appreciate your kindness, but we cannot admit outsiders. / I'll take care of him from here. Please leave. /
+M171_002 M171 dialogue
+Wait. You know Earthcleaver? And is this person called [c19:00]? /
+M171_003 M171 dialogue
+What!? You're [c19:00] and the companions who saved Earthcleaver! / Earthcleaver spoke of you as his friends. Any friend of his will be welcomed with respect. / Forgive my earlier rudeness. Please enter our village. /
+M171_004 M171 dialogue
+Earthcleaver's friends are our friends. Please make yourselves at home. /
+M172_000 M172 dialogue
+You're from the outside world. I hear you saved one of our villagers? /
+M172_001 M172 dialogue
+Invaders from the northern city attacked us. Most left after plundering our treasures... / But some remained and have been causing trouble nearby. Just yesterday, they kidnapped our elder. /
+M172_002 M172 dialogue
+Yes. Would you rescue him? We will reward you. / I know we have little right to ask this of you... /
+M172_003 M172 dialogue
+I see... That's unfortunate. /
+M172_005 M172 dialogue
+Probably the cave a short distance east of this village. / We've seen them around there. /
+M172_006 M172 dialogue
+Elder! You rescued him! This is a small token of our thanks. Please accept it. /
+M172_00F M172 dialogue
+Many villagers were wounded in the invasion. My friend, and my friend's friend, were killed... /
+M173_000 M173 dialogue
+The bandits probably kidnapped the elder for the song passed down in Dudent. They kept asking about it. /
+M173_001 M173 dialogue
+Yes. Three sets of lyrics passed down in Tsunzem, Roimon, and our own Denderga. /
+M173_002 M173 dialogue
+Only the Village Elder knows the words. /
+M173_003 M173 dialogue
+Well... Some say combining the three verses reveals the location of treasure... But that's probably just a story. /
+M173_009 M173 dialogue
+You're Earthcleaver's guests, so we welcome you. /
+M173_00A M173 dialogue
+Is it true that people in the outside world worship gods without physical form? /
+M174_000 M174 dialogue
+Eh? What is it? /
+M174_001 M174 dialogue
+Eh? What did you say? /
+M174_002 M174 dialogue
+I am the elder of Denderga. /
+M174_003 M174 dialogue
+Is that sooo? Thank you very muuuch! /
+M174_004 M174 dialogue
+Thank you. I hardly know how to express my gratitude... / This has been passed down in our village. Perhaps it will be useful... Please accept it. /
+M174_005 M174 dialogue
+They wanted to know the words of our village's song. /
+M174_006 M174 dialogue
+Indeed. They are handed down through the elders of three villages: Denderga, Tsunzem, and Roimon. /
+M174_007 M174 dialogue
+Ah, give me a moment. I can't recall them at once. Let's see... /
+M174_008 M174 dialogue
+Ah yes, that's it. The words go like this. / "Long ago, evil ones descended upon our land of Dudent..." /
+M174_009 M174 dialogue
+...To put it simply, invaders from the outside world once attacked Dudent. / They slew many giants with enchanted weapons. / But our lord, the Gentle Giant, defeated the invaders... That's the gist of it. /
+M174_00A M174 dialogue
+...Who knows? There is a rumor that combining the three villages' verses reveals where a certain labyrinth lies... / The labyrinth where the invaders' Giant-Slaying Sword was sealed after that ancient battle. Perhaps they believed it. /
+M174_00B M174 dialogue
+Who can say? It wouldn't surprise me, but it's only a rumor... /
+M174_00C M174 dialogue
+That should be fine. You are our benefactors and friends of Earthcleaver. / The elders of Tsunzem and Roimon should already have heard about you. /
+M174_00D M174 dialogue
+That's all I know. /
+M174_00E M174 dialogue
+Have you gathered the verses? /
+M174_012 M174 dialogue
+Our village of Denderga will move farther south. / We people of Dudent will live in a closed world, protected by the giants. / It will take a long time to recover from the invasion. /
+M175_000 M175 dialogue
+Outsiders! Have you come to ravage Tsunzem!? /
+M175_001 M175 dialogue
+What!? Could you be [c19:00]? /
+M175_002 M175 dialogue
+Earthcleaver told us about you. You have something to ask me? Please, ask anything. /
+M175_003 M175 dialogue
+The lyrics? Yes, I know them. Normally, they're kept secret from everyone except the elder... / But you're Earthcleaver's friends. I will tell you. /
+M175_004 M175 dialogue
+They aren't particularly complicated. / "What lies there? Dreadful powers gained in battles long ago. / Where do they lie? Beyond the blood-red waterfall." That's all. /
+M175_005 M175 dialogue
+Is that so? I don't know the other villages' verses myself. /
+M175_006 M175 dialogue
+I'm afraid I don't know much about what the words mean. /
+M175_007 M175 dialogue
+Well... I know of no waterfall like that. /
+M175_008 M175 dialogue
+That's everything I know. /
+M176_000 M176 dialogue
+[c19:00]... Oh, forgive me. Earthcleaver has told me of you. / What did you wish to ask? /
+M176_001 M176 dialogue
+Those lyrics? Hmm. They're secret words passed down only to the Village Elder... / But since you're Earthcleaver's friends, I will tell you. /
+M176_002 M176 dialogue
+The words entrusted to me are these: "In the valley where the sun sets, an illusion seals it away." /
+M176_003 M176 dialogue
+Eh? Yes, but... /
+M176_004 M176 dialogue
+Well, there is a valley west of Denderga... /
+M176_005 M176 dialogue
+That is all I know. /
+M177_001 M177 dialogue
+...I came from Palmar's village. /
+M177_002 M177 dialogue
+Freemen...? Just fools. Building roads can bring conflict. / I helped build the road from Romarl to Dudent. And... / I saw this country invaded. I know just how much... / suffering our work caused! That's why I'll never return to Palmar... /
+M177_006 M177 dialogue
+Who are you? Have you come to rescue us? /
+M177_007 M177 dialogue
+Parmia? Isn't she in Palmar's village? /
+M177_008 M177 dialogue
+Yes, we're from Palmar. We were in Dudent, but fled. /
+M177_009 M177 dialogue
+While trying to escape Dudent, we were caught by giants coming from the west. /
+M177_00A M177 dialogue
+The giants of Dudent are plotting something terrible. /
+M177_00B M177 dialogue
+There is a giant called the Fallen Giant, regarded as the greatest of Dudent's giants. / He intends to perform a sacrificial ritual using humans from the outside world. / The villagers taken from Palmar will probably be the sacrifices... /
+M177_00C M177 dialogue
+Long ago, the Fallen Giant supposedly possessed power close to that of a god. Pride in his strength led him to try to become a god himself. / When Falis, the supreme god, learned of this, he stripped away the giant's power... / The Fallen Giant apparently intends to regain that power through the sacrificial ritual. / Then he means to destroy everyone in the outside world...! / We built the road from Romarl to Dudent. / But because of it, Romarl's army invaded Dudent. Our road... / became the source of disaster. Roads encourage exchange between people, but they can also bring conflict. / That's why we supported Dudent's plan to sever the Freeman's Road. / But we never imagined that the Fallen Giant and some of the others were planning something so terrible... /
+M177_00E M177 dialogue
+We'll return to Palmar's village. We're worried about what's happened there... /
+M177_012 M177 dialogue
+I hear you traveled from Oran to borrow Palmar's journal? /
+M177_013 M177 dialogue
+Have you considered why the king of Oran wants it? /
+M177_014 M177 dialogue
+We descendants of the freemen are scattered across the continent, still building roads. / One of our fellows told me Oran might soon be drawn into a war. /
+M177_015 M177 dialogue
+The road between Oran and Prisis is barely developed. / Doesn't Oran's king intend to improve it using the techniques in Palmar's writings? /
+M177_016 M177 dialogue
+Exactly. He plans to improve the border roads and send in a great army. Don't you think? /
+M177_017 M177 dialogue
+Knowing that, will you still deliver the treasure to Oran's king? / Even knowing your actions will lead to a great war!? /
+M177_018 M177 dialogue
+A knight's mission? / If a knight's honor matters more than the lives of people who will die in that war, then take Palmar's treasure home. /
+M178_000 M178 dialogue
+I am the guardian of the accursed sword... /
+M178_001 M178 dialogue
+Put down that sword and leave at once... /
+M179_000 M179 dialogue
+A young woman who collapsed from sudden illness was just carried in. Will she be all right? /
+M179_001 M179 dialogue
+I hear bodies have been turning up on Reid's streets lately. These are dangerous times. /
+M179_002 M179 dialogue
+Ah, those two. They seemed wary of their surroundings from the moment they arrived. /
+M17A_000 M17A dialogue
+That patient looked terribly pale. Did she eat something bad? /
+M17A_001 M17A dialogue
+Autumn Crocus suffocates, Medick kills slowly, Kouou Herb paralyzes, and Belladonna brings madness. / All are deadly poisonous herbs. /
+M17A_002 M17A dialogue
+Poisonous herbs can have medicinal effects if used properly. But ordinary people don't have that knowledge. /
+M17A_003 M17A dialogue
+Well, they didn't look like honest folk. /
+M17B_000 M17B dialogue
+That's an overdose of medicine. Such a burden for someone so young. /
+M17B_001 M17B dialogue
+Reid's Thieves' Guild is in an uproar. Apparently a band from another city has infiltrated the town. /
+M17B_002 M17B dialogue
+Hmm. Thieves, or perhaps former assassins. Maybe they left their organization and are being hunted. /
+M17B_003 M17B dialogue
+Look out! That's a common assassin's trick. /
+M17B_004 M17B dialogue
+Let me join you. /
+M17B_005 M17B dialogue
+You can't trust an assassin. Let's kill him. /
+M17B_007 M17B dialogue
+Leave it to me. /
+M17C_000 M17C dialogue
+Staying the night? / Someone who collapsed was brought in. It may be a little disruptive, so please bear with us. /
+M17C_001 M17C dialogue
+Ah, the patient? Go upstairs to the room at the very end. /
+M17C_002 M17C dialogue
+The lamp went out, though there was no wind. /
+M17C_003 M17C dialogue
+Well done. The young woman left a reward for you. /
+M17D_000 M17D dialogue
+Excuse me. My name is Jar... Ah, um... Jean. / You seem to be adventurers, and I have a favor to ask. /
+M17D_001 M17D dialogue
+Oh, thank goodness. /
+M17D_002 M17D dialogue
+The young lady of the household I serve... I must keep her name private... / fell suddenly ill and was carried to this inn. /
+M17D_003 M17D dialogue
+Ah, you've already heard. Her illness is rather troublesome... / Unless she keeps taking a special herb, the attacks recur... /
+M17D_004 M17D dialogue
+It's something she was born with. It seems even the gods cannot fully remedy it... / Even if it subsides, it soon returns. /
+M17D_005 M17D dialogue
+An herb that suppresses her attacks grows in the hills near Reid. / But I cannot leave her care... Would you gather it for us? /
+M17D_006 M17D dialogue
+Then I'm counting on you. /
+M17D_007 M17D dialogue
+Ah, you've brought the herbs. Thank you for your trouble. Here is your reward. /
+M17D_008 M17D dialogue
+...That is difficult to discuss here. / If you are willing, would you come to the abandoned house outside town tonight? /
+M17D_009 M17D dialogue
+This map shows where the house stands. I'll explain the details then... /
+M17D_00A M17D dialogue
+I understand... I have nothing more to say. /
+M17D_00B M17D dialogue
+Please be quiet. There's a sick person here. /
+M17E_000 M17E dialogue
+It's because we set traps that we're still alive. /
+M17E_001 M17E dialogue
+Impossible! That man was one of our pursuers!? /
+M17F_000 M17F dialogue
+Apparently a lion attacked a nearby village. We're searching the hills now. /
+M17F_001 M17F dialogue
+No one saw it clearly, but marks resembling lion tracks were found in the soft soil. /
+M17F_002 M17F dialogue
+Yes. It's terrible. /
+M17F_003 M17F dialogue
+Skilled adventurers really are something else. /
+M17F_004 M17F dialogue
+Well done. You have my thanks. /
+M180_000 M180 dialogue
+I surrender! Just spare my life! /
+M180_001 M180 dialogue
+The boss ordered us to kill you before you could join up with Lean. /
+M180_002 M180 dialogue
+The girl with that little man. She's a Drecknoor assassin called Shadow Needle. /

@@ -1,0 +1,792 @@
+U04B454 UI_09 shop
+J 頭、どこかにいるはずです。 ぼくもがんばりますからお願いします。 / [c0E:0001]
+E must still be out there somewhere. I'll keep trying too. Please help us. / [c0E:0001]
+U069A14 UI_0D menu
+J 戦闘を続ける 賞金をもらう
+E Keep Fighting Claim Prize
+U069A3C UI_0D shop
+J 東から来た冒険者一行がみごと [c06:7E607F0240]回勝ちぬきました。 彼らには闘技場主催者より多額の 報酬が支払われます /
+E The adventurers from the east have won [c06:7E607F0240] consecutive battles! The arena will award them a handsome prize! /
+U069AB1 UI_0D shop
+J ほほう、こいつはすごい! ここまで勝ちぬいたのは、 あんたたちが初めてだよ。 / どうだい、ここはひとつ、 わが闘技場じまんのエルダー・ドラゴン 「スレイヤー」と戦ってみないか? /
+E Well, now! That's incredible! You're the first to make it this far. / How about a match with our pride and joy, the elder dragon Slayer? /
+U069B79 UI_0D shop
+J す、すごい! あいつを倒すとは、 君たちこそ真の勇者だ。 / 闘技場のチャンピオンにして、 竜殺しのえいゆうである君たちに、 「勇者の証」をおくろう...... /
+E Incredible! You defeated it! You truly are heroes. / As arena champions and dragonslayers, you have earned the Hero's Emblem... /
+U06A20D UI_0D shop
+J あんたたち、 賭けをするのかい? 今から画面をフィールドに 移すからちょっと待っていてくれ。 /
+E Want to place a bet? Wait a moment while I switch the view to the field. /
+U06A270 UI_0D shop
+J 次の戦いの配当は 上のAグループが勝てば[c06:76607F0140].[c06:77607F0140]倍、 下のBグループが勝てば[c06:78607F0140].[c06:79607F0140]倍だ。 /
+E The next match pays [c06:76607F0140].[c06:77607F0140] times your bet if Group A, above, wins, or [c06:78607F0140].[c06:79607F0140] times if Group B, below, wins. /
+U06A2FB UI_0D menu
+J 何ガメル賭けますか? / [c0E:0100][c06:E91B000202]
+E How many Gamel will you bet? / [c0E:0100][c06:E91B000202]
+U06A335 UI_0D shop
+J あんたたち、 賭けをするのかい? わるいが所持金がたりないようだ、 また今度来てくれ。 /
+E Want to place a bet? Sorry, you haven't got enough money. Come back another time. /
+U06B328 UI_0D menu
+J どの精霊を打ち消しますか? / 大地の精霊 / 水の精霊 / 炎の精霊 / 風の精霊[c09:010917120001]
+E Suppress which spirit? / Earth / Water / Fire / Wind[c09:010917120001]
+U06CD16 UI_0D menu
+J アイテム / 攻撃 / 装備変更 / 魔法 / ステータス
+E Items / Attack / Equipment / Magic / Status
+U06CE5D UI_0D menu
+J 敵と遭遇した![c05:00]
+E Enemies encountered![c05:00]
+U06DE86 UI_0D menu
+J 話をする 回復 / 石化解除 / 復活 / アイテム購入 / セイントの呪文をかける[c09:010B170C0001]
+E Talk Heal / Cure Petrify / Revive / Buy Items / Cast Saint[c09:010B170C0001]
+U06DEEA UI_0D menu
+J 話をする 回復 / 石化解除 / 復活 / アイテム購入[c09:0109170E0001]
+E Talk Heal / Cure Petrify / Revive / Buy Items[c09:0109170E0001]
+U06DF35 UI_0D menu
+J 生命力の回復 精神力の回復[c09:010717100001]
+E Restore HP Restore MP[c09:010717100001]
+U06DF6B UI_0D menu
+J 誰の生命力を 回復させますか?[c09:010717100001]
+E Restore whose HP?[c09:010717100001]
+U06DFAE UI_0D menu
+J は生命力回復の 必要がありません![c09:010717100001][c05:00]
+E needs no HP restored![c09:010717100001][c05:00]
+U06DFFC UI_0D menu
+J の生命力を 回復させますか?[c09:0109170E0001]
+E : restore HP?[c09:0109170E0001]
+U06E03C UI_0D menu
+J 誰の精神力を 回復させますか?[c09:010717100001]
+E Restore whose MP?[c09:010715100001]
+U06E07F UI_0D menu
+J は精神力回復の 必要がありません![c09:010717100001][c05:00]
+E needs no MP restored![c09:010715100001][c05:00]
+U06E0C8 UI_0D menu
+J の精神力を 回復させますか?[c09:0109170E0001]
+E : restore MP?[c09:0109150E0001]
+U06E108 UI_0D menu
+J 誰の石化を解きますか?[c09:010517120001]
+E Cure whose petrification?[c09:010715100001]
+U06E147 UI_0D menu
+J 石化していません![c09:010717100001][c05:00]
+E Not petrified![c09:010715100001][c05:00]
+U06E184 UI_0D menu
+J の石化を 解きますか?[c09:0109170E0001]
+E : cure petrification?[c09:0109150E0001]
+U06E1BE UI_0D menu
+J 誰を復活させますか?[c09:010517120001]
+E Revive whom?[c09:010715100001]
+U06E1F8 UI_0D menu
+J は復活の 必要がありません![c09:010717100001][c05:00]
+E does not need reviving![c09:010715100001][c05:00]
+U06E243 UI_0D menu
+J 復活させますか?[c09:0109170E0001]
+E Revive?[c09:0109150E0001]
+U06E2DB UI_0D menu
+J 聖水を 買いますか?[c09:0109170E0001]
+E Buy Holy Water?[c09:0109150E0001]
+U06E31C UI_0D menu
+J 買いますか?[c09:0109170E0001]
+E Buy it?[c09:0109150E0001]
+U06E342 UI_0D menu
+J マイリーの守り」
+E Myrii's Blessing"
+U06E353 UI_0D menu
+J 「ラーダの教え」
+E Rada's Teachings
+U06E366 UI_0D menu
+J 「チャ・ザの教え」
+E Cha Za's Teachings
+U06E37B UI_0D menu
+J 「マーファの守り」
+E Marfa's Blessing
+U06E3A3 UI_0D menu
+J 誰に祝福をさずけますか?[c09:010517120001]
+E Bless whom?[c09:010715100001]
+U06E3DF UI_0D menu
+J セイントの呪文を かけますか?[c09:0109170E0001]
+E Cast Saint?[c09:0109150E0001]
+U06E421 UI_0D menu
+J 神よ、[c0E:0200]
+E O Lord, [c0E:0200]
+U06E431 UI_0D menu
+J 祝福をもたらし 使命を遂行する力をあたえよ![c09:0109170E0001]
+E : grant your blessing and the strength to fulfill this sacred duty![c09:0109150E0001]
+U06E47B UI_0D menu
+J すでに[c0E:0200]
+E Already, [c0E:0200]
+U06E48A UI_0D menu
+J には、 神の祝福があたえられています[c09:010717100001][c05:00]
+E has received the god's blessing.[c09:010715100001][c05:00]
+U06E4DC UI_0D menu
+J ファリス信者ではありません[c09:010717100001][c05:00]
+E Not a follower of Falis.[c09:010715100001][c05:00]
+U06E8B3 UI_0D menu
+J 呪付のルーン
+E / [c0E:0180]Enchantment Rune
+U06E8C6 UI_0D menu
+J 魔除のルーン
+E / [c0E:0180]Warding Rune
+U06E8D9 UI_0D menu
+J 防御のルーン
+E / [c0E:0180]Defense Rune
+U06E93C UI_0D menu
+J 話をする マジックアイテムを買う メイジスタッフを買う コモンルーンを買う[c09:010B170C0001]
+E Talk Buy Magic Items Buy Mage Staff Buy Common Runes[c09:010B170C0001]
+U06E9EB UI_0D menu
+J 魔晶石(10点)を 買いますか?
+E / Buy a Mana Crystal (10 MP)?
+U06EA2C UI_0D menu
+J 魔晶石(20点)を 買いますか?
+E / Buy a Mana Crystal (20 MP)?
+U06EA6D UI_0D menu
+J 魔導師の心を 買いますか?
+E / Buy a Mage's Heart?
+U06EAA4 UI_0D menu
+J 誰のメイジスタッフを 買いますか?[c09:010717100001]
+E / Buy a Mage Staff for whom?[c09:010717100001]
+U06EB2B UI_0D menu
+J 呪付のルーンを 買いますか?
+E / Buy an Enchantment Rune?
+U06EB68 UI_0D menu
+J 魔除のルーンを 買いますか?
+E / Buy a Warding Rune?
+U06EBA5 UI_0D menu
+J 防御のルーンを 買いますか?
+E / Buy a Defense Rune?
+U06ED99 UI_0D menu
+J 話をする アイテムを買う[c09:010717100001]
+E Talk Buy Items[c09:010717100001]
+U06EE0A UI_0D menu
+J 盗賊の知恵を 買いますか?
+E Buy Thief's Wisdom?
+U06F42B UI_0D menu
+J 話をする / アイテムを買う / 楽器を買う / アイテムを売る[c09:010717120001]
+E Talk / Buy Items / Buy Instrument / Sell Items[c09:010717120001]
+U06F511 UI_0D menu
+J 魔晶石(30点)を 買いますか?
+E Buy a Mana Crystal (30 MP)?
+U06F552 UI_0D menu
+J 戦士の薬を 買いますか?
+E Buy a Warrior's Potion?
+U06F58B UI_0D menu
+J 毒けし薬を 買いますか?
+E Buy an Antidote?
+U06F5C4 UI_0D menu
+J 気つけ薬を 買いますか?
+E Buy Smelling Salts?
+U06F5FD UI_0D menu
+J ヒールストーンを 買いますか?
+E Buy a Heal Stone?
+U06F63C UI_0D menu
+J ヒールロッドを 買いますか?
+E Buy a Heal Rod?
+U06F6BE UI_0D menu
+J たてごとを 買いますか?
+E Buy a Harp?
+U06F6F9 UI_0D menu
+J リュートを 買いますか?
+E Buy a Lute?
+U06F732 UI_0D menu
+J よこぶえを 買いますか?
+E Buy a Flute?
+U06F7C3 UI_0D menu
+J 所有数[c0E:0100][c06:04607F0201][c0E:0180] / 売る数 /
+E / Owned / [c06:04607F0222] / Sell Qty /
+U06FAD6 UI_0D menu
+J 風のクリスタル
+E Wind Crystal
+U06FAE5 UI_0D menu
+J 大地のクリスタル
+E Earth Crystal
+U06FAF6 UI_0D menu
+J 水のクリスタル
+E Water Crystal
+U06FB05 UI_0D menu
+J 炎のクリスタル
+E Fire Crystal
+U06FB14 UI_0D menu
+J 闇のクリスタル
+E Darkness Crystal
+U06FB23 UI_0D menu
+J 氷のクリスタル
+E Ice Crystal
+U06FB3D UI_0D menu
+J トレ゙ス
+E Dress
+U06FCEB UI_0D menu
+J [c00:000402120403000000][c01:00] / [c08:01011706][c0E:0180]話をする 傭兵をやとう[c09:010717100001]
+E [c00:000402120403000000][c01:00] / [c08:01011706][c0E:0180]Talk Hire Mercenaries[c09:010717100001]
+U06FD70 UI_0D menu
+J 傭兵をやといますか?
+E Hire mercenaries?
+U070CEB UI_0E battle
+J 武器か...... ラーノス伯爵が 反乱をくわだてているとすれば 武器を調達しているかもしれない。 /
+E Weapons... If Count Larnos is planning a rebellion, he may be gathering weapons. /
+U070D50 UI_0E battle
+J さあ。 そうとは限らないが...... /
+E Who knows? That may not be the case... /
+U070FC8 UI_0E battle
+J 最近、何か変わったことがあれば 教えてほしいんだ。 /
+E If anything unusual has happened lately, I'd like to hear about it. /
+U07257B UI_0E battle
+J どうか、村長を助けだして下さい。 /
+E Please rescue the village elder. /
+U079021 UI_0F menu
+J 回避に専念 抵抗に専念[c08:01071708][c09:010717080001]
+E Focus on Evasion Focus on Resistance[c08:01071708][c09:010717080001]
+U079DC8 UI_0F menu
+J 魔法を封じられています / [c08:01071708][c09:010717080001]
+E Your magic is sealed. / [c08:01071708][c09:010717080001]
+U07C0B9 UI_0F menu
+J 開発スタッフ: [c05:00] テメェー わざとやりやがったなー
+E Development Staff: [c05:00] You jerk! You did that on purpose!
+U07C10D UI_0F menu
+J ふざけんなー![c09:010517120001][c05:00]
+E Don't mess with us![c09:010517120001][c05:00]
+U07C13E UI_0F menu
+J うそつきはゆるさん!![c09:010517120001][c05:00]
+E We won't forgive a liar!![c09:010517120001][c05:00]
+U07C26A UI_0F menu
+J 精神集中を続けますか? /
+E Keep concentrating? /
+U07C2C0 UI_0F menu
+J 呪歌をけいぞくしますか?
+E Continue the song?
+U07C43E UI_0F menu
+J ライトクロスボウを
+E Light Crossbow
+U07C453 UI_0F menu
+J ヘビークロスボウを
+E Heavy Crossbow
+U07C46A UI_0F menu
+J スリングを
+E Sling
+U07C477 UI_0F menu
+J スタッフスリングを
+E Staff Sling
+U07C48C UI_0F menu
+J 準備した
+E readied.
+U07CC69 UI_0F menu
+J その場で待機した
+E waited in place.
+U07CC8B UI_0F menu
+J 起き上がった
+E stood up.
+U07CCA9 UI_0F menu
+J 目が覚めた
+E woke up.
+U07CCC5 UI_0F menu
+J はずした
+E unequipped it.
+U07CCDF UI_0F menu
+J 逃げました
+E fled.
+U07CCFB UI_0F menu
+J 元の位置にもどります!!
+E returns to the original position!
+U07CD25 UI_0F menu
+J 攻撃した
+E attacked
+U07CD3D UI_0F menu
+J 悲鳴をあげた
+E shrieked.
+U07CD5B UI_0F menu
+J 炎をはいた
+E breathed fire.
+U07CD75 UI_0F menu
+J にらみつけた
+E glared.
+U07CD91 UI_0F menu
+J こうせんをはっした
+E fired a beam.
+U07CDB3 UI_0F menu
+J 自動的に成功した
+E succeeded automatically.
+U07CDD3 UI_0F menu
+J 自動的に失敗した
+E failed automatically.
+U07CDF3 UI_0F menu
+J 回避した
+E dodged.
+U07CE0B UI_0F menu
+J 効果がなかった!
+E had no effect!
+U07CE2D UI_0F menu
+J クリティカルヒット!
+E Critical hit!
+U07CE88 UI_0F menu
+J のダメージをうけた
+E damage taken.
+U07CE9F UI_0F menu
+J 生命点が[c06:A71E000140]回復した
+E recovered [c06:A71E000140] HP.
+U07CEC5 UI_0F menu
+J ダメージをうけなかった
+E took no damage.
+U07CF26 UI_0F menu
+J の精神ダメージをうけた
+E MP damage taken.
+U07CF41 UI_0F menu
+J 精神点が[c06:A81E000140]回復した
+E recovered [c06:A81E000140] MP.
+U07CF67 UI_0F menu
+J 病気にかかった
+E became diseased.
+U07CF85 UI_0F menu
+J 恐怖した
+E became afraid.
+U07CF9D UI_0F menu
+J 混乱した
+E became confused.
+U07CFB5 UI_0F menu
+J 毒にかかった
+E was poisoned.
+U07CFD1 UI_0F menu
+J まひした
+E was paralyzed.
+U07CFE9 UI_0F menu
+J 眠った
+E fell asleep.
+U07CFFF UI_0F menu
+J 昏倒した
+E fell unconscious.
+U07D017 UI_0F menu
+J 石化した
+E was petrified.
+U07D02F UI_0F menu
+J 倒れた
+E collapsed.
+U07D045 UI_0F menu
+J 消えさった
+E vanished.
+U07D05F UI_0F menu
+J ひろってそうびした
+E picked it up and equipped it.
+U07D083 UI_0F menu
+J ひろった
+E picked it up.
+U07D09B UI_0F menu
+J なくした
+E lost it.
+U07D0B3 UI_0F menu
+J 気がついた
+E regained consciousness.
+U07D0CF UI_0F menu
+J はぐれて戦えません!
+E is separated and can't fight!
+U07DE4E UI_0F menu
+J 最大精神点が1あがった
+E : maximum MP +1.
+U07DE7D UI_0F menu
+J 効果がなかった[c05:00]
+E No effect.[c05:00]
+U07DF4D UI_0F menu
+J 敏捷度が1あがった
+E : Agility +1.
+U07E021 UI_0F menu
+J 筋力が1あがった
+E : Strength +1.
+U07E0F3 UI_0F menu
+J 最大生命点が1あがった
+E : maximum HP +1.
+U07E1CB UI_0F menu
+J 知力が1あがった
+E : Intelligence +1.
+U07E29D UI_0F menu
+J 器用度が1あがった
+E : Dexterity +1.
+U07EBA4 UI_0F menu
+J 使った
+E used.
+U07EBD1 UI_0F menu
+J 歌い始めた
+E began singing.
+U07EBEF UI_0F menu
+J 今は使えません!![c05:00]
+E Cannot use this now![c05:00]
+U07EC15 UI_0F menu
+J ふたつの呪歌が 重なり合い 効果が失われました[c05:00]
+E The two songs overlapped, canceling their effects.[c05:00]
+U07EC55 UI_0F menu
+J 唱えた
+E cast.
+U07EC7B UI_0F menu
+J 効果がなかった
+E had no effect.
+U07EC99 UI_0F menu
+J 抵抗を試みた
+E tried to resist.
+U07ECB5 UI_0F menu
+J 動けなくなった
+E can no longer move.
+U07ECD3 UI_0F menu
+J 消えた
+E disappeared.
+U07ECE9 UI_0F menu
+J 鍵が開いた
+E : lock opened.
+U07ED0B UI_0F menu
+J 魔法の効果が消えた
+E : magic dispelled.
+U07ED35 UI_0F menu
+J 打撃力が5あがった
+E : Power +5.
+U07ED61 UI_0F menu
+J 精神抵抗力が2あがった
+E : Mental Resist +2.
+U07ED91 UI_0F menu
+J ダメージ減少が1あがった
+E : Damage Reduction +1.
+U07EDC7 UI_0F menu
+J 打撃力が10あがった
+E : Power +10.
+U07EDF5 UI_0F menu
+J 器用度が6あがった
+E : Dexterity +6.
+U07EE21 UI_0F menu
+J 器用度が6さがった
+E : Dexterity -6.
+U07EE4D UI_0F menu
+J 筋力が6あがった
+E : Strength +6.
+U07EE77 UI_0F menu
+J 筋力が6さがった
+E : Strength -6.
+U07EEA1 UI_0F menu
+J 敏捷度が6あがった
+E : Agility +6.
+U07EECD UI_0F menu
+J 敏捷度が6さがった
+E : Agility -6.
+U07EF04 UI_0F menu
+J 敏捷度が半分になった
+E : Agility halved.
+U07EF30 UI_0F menu
+J 敏捷度が2倍になった
+E : Agility doubled.
+U07EF66 UI_0F menu
+J 器用度・筋力・敏捷度が 6あがった
+E : Dexterity, Strength, and Agility +6.
+U07EFA1 UI_0F menu
+J 攻撃をさえぎる壁を作った
+E created a wall against attacks.
+U07EFCB UI_0F menu
+J 魔法をさえぎる壁を作った
+E created a wall against magic.
+U07EFFB UI_0F menu
+J 転倒した
+E fell over.
+U07F019 UI_0F menu
+J 精神を乱された
+E : concentration disrupted.
+U07F037 UI_0F menu
+J 炎に対する壁を作った
+E created a barrier against fire.
+U07F061 UI_0F menu
+J 攻撃力が2あがった 回避力が2さがった
+E : Accuracy +2, Evasion -2.
+U07F0A4 UI_0F menu
+J 毒・病気がなおった
+E : poison and disease cured.
+U07F0CE UI_0F menu
+J 病気がなおった
+E : disease cured.
+U07F0F4 UI_0F menu
+J 完治した
+E : fully healed.
+U07F112 UI_0F menu
+J 音を消された
+E : sound silenced.
+U07F12E UI_0F menu
+J 精霊が飛び道具を 防いでくれます
+E is protected from projectiles by a spirit.
+U07F163 UI_0F menu
+J 呪歌がそうさされます
+E : song controlled.
+U07F189 UI_0F menu
+J 光の防具が現れた
+E : luminous protective gear appeared.
+U07F207 UI_0F menu
+J バーサークした
+E went berserk.
+U07F21A UI_0F menu
+J うごきがにぶくなった
+E : movements slowed.
+U07F235 UI_0F menu
+J 身動きできなくなった
+E can no longer act.
+U07F24C UI_0F menu
+J くずれさった
+E crumbled away.
+U07F26E UI_0F menu
+J 正気にもどった
+E regained sanity.
+U07F294 UI_0F menu
+J 1度だけ失敗がゆるされます
+E : 1 failure may be averted.
+U07F2C8 UI_0F menu
+J 視力が回復した
+E : sight restored.
+U07F2EE UI_0F menu
+J 聴力が回復した
+E : hearing restored.
+U07F314 UI_0F menu
+J アンデッドに対する 打撃力が10あがった
+E : Power against undead +10.
+U07F359 UI_0F menu
+J 毒が消えた
+E : poison removed.
+U07F37B UI_0F menu
+J 弱点を見つけられた
+E : weakness exposed.
+U07F3A3 UI_0F menu
+J 炎によるダメージが 2減少されます
+E : fire damage reduced by 2.
+U07F3E0 UI_0F menu
+J 冷気によるダメージが 2減少されます
+E : cold damage reduced by 2.
+U07F41F UI_0F menu
+J 呪いが解けた
+E : curse lifted.
+U07F443 UI_0F menu
+J 攻撃力が2あがった
+E : Accuracy +2.
+U07F469 UI_0F menu
+J 光のよろいが現れた
+E : luminous armor appeared.
+U07F48D UI_0F menu
+J 光の剣が現れた
+E : luminous sword appeared.
+U07F4B3 UI_0F menu
+J 復活した
+E returned to life.
+U07F4D1 UI_0F menu
+J 攻撃力・回避力・追加ダメージ が2あがった
+E : Accuracy, Evasion, and Bonus Damage +2.
+U07F518 UI_0F menu
+J 正気をなくした
+E lost sanity.
+U07F53C UI_0F menu
+J 目が見えなくなった
+E was blinded.
+U07F578 UI_0F menu
+J 意識を失った
+E lost consciousness.
+U07F611 UI_0F menu
+J 耳が不自由になった
+E : hearing impaired.
+U07F628 UI_0F menu
+J 目が不自由になった
+E : sight impaired.
+U07F63D UI_0F menu
+J 足が不自由になった
+E : legs impaired.
+U07F652 UI_0F menu
+J 口が不自由になった
+E : speech impaired.
+U07F667 UI_0F menu
+J 手が不自由になった
+E : hands impaired.
+U07F67C UI_0F menu
+J 頭が不自由になった
+E : mind impaired.
+U07F6C9 UI_0F menu
+J 攻撃力が1あがった
+E : Accuracy +1.
+U07F6F5 UI_0F menu
+J 攻撃力が1さがった
+E : Accuracy -1.
+U07F721 UI_0F menu
+J 抵抗力が1あがった
+E : resistance +1.
+U07F777 UI_0F menu
+J 踊り始めた
+E began dancing.
+U07F7E6 UI_0F menu
+J 影響をうけなかった
+E was unaffected.
+U07F86C UI_0F menu
+J 大地の上位精霊がいます[c09:010517130001]
+E A greater earth spirit is present.[c09:010517130001]
+U07F8BC UI_0F menu
+J 水の上位精霊がいます[c09:010517130001]
+E A greater water spirit is present.[c09:010517130001]
+U07F90A UI_0F menu
+J 炎の上位精霊がいます[c09:010517130001]
+E A greater fire spirit is present.[c09:010517130001]
+U07F958 UI_0F menu
+J 風の上位精霊がいます[c09:010517130001]
+E A greater wind spirit is present.[c09:010517130001]
+U07F9A6 UI_0F menu
+J 植物の上位精霊がいます[c09:010517130001]
+E A greater plant spirit is present.[c09:010517130001]
+U07F9F6 UI_0F menu
+J 氷の上位精霊がいます[c09:010517130001]
+E A greater ice spirit is present.[c09:010517130001]
+U07FA44 UI_0F menu
+J 大地の精霊がいます[c09:010517130001]
+E An earth spirit is present.[c09:010517130001]
+U07FA90 UI_0F menu
+J 水の精霊がいます[c09:010517130001]
+E A water spirit is present.[c09:010517130001]
+U07FADA UI_0F menu
+J 炎の精霊がいます[c09:010517130001]
+E A fire spirit is present.[c09:010517130001]
+U07FB24 UI_0F menu
+J 風の精霊がいます[c09:010517130001]
+E A wind spirit is present.[c09:010517130001]
+U07FB6E UI_0F menu
+J 光の精霊がいます[c09:010517130001]
+E A light spirit is present.[c09:010517130001]
+U07FBB8 UI_0F menu
+J 闇の精霊がいます[c09:010517130001]
+E A dark spirit is present.[c09:010517130001]
+U07FC02 UI_0F menu
+J 植物の精霊がいます[c09:010517130001]
+E A plant spirit is present.[c09:010517130001]
+U07FC4E UI_0F menu
+J 氷の精霊がいます[c09:010517130001]
+E An ice spirit is present.[c09:010517130001]
+U07FC90 UI_0F menu
+J 生命の精霊がいます[c09:010517130001]
+E A life spirit is present.[c09:010517130001]
+U07FCD4 UI_0F menu
+J 精神の精霊がいます[c09:010517130001]
+E A mind spirit is present.[c09:010517130001]
+U07FD18 UI_0F menu
+J その他の精霊がいます[c09:010517130001]
+E Another spirit is present.[c09:010517130001]
+U07FD8B UI_0F menu
+J 大地の精霊
+E Earth Spirit
+U07FD96 UI_0F menu
+J 水の精霊
+E Water Spirit
+U07FD9F UI_0F menu
+J 炎の精霊
+E Fire Spirit
+U07FDA8 UI_0F menu
+J 風の精霊
+E Wind Spirit
+U07FDB4 UI_0F menu
+J 打ち消した
+E suppressed.
+U07FDF5 UI_0F menu
+J 存在しなかった
+E was not present.
+U07FE2E UI_0F menu
+J サプレスエレメンタルは すでにかけられています[c05:00][c09:010717110001]
+E Suppress Elemental has already been cast.[c05:00][c09:010717110001]
+M000_000 M000 choice
+J 遺跡に行く ことわる
+E Go to the Ruins Decline
+M000_001 M000 choice
+J たて穴を上る やめる
+E Climb the Shaft Leave It
+M000_002 M000 choice
+J 100ガメル払う ことわる
+E Pay 100 Gamel Refuse
+M000_003 M000 choice
+J 200ガメル払う ことわる
+E Pay 200 Gamel Refuse
+M000_004 M000 dialogue
+J アーヴェルは、ノルン卿殺しの いきさつについて語った。 /
+E Arvel explained the circumstances of Lord Norn's murder. /
+M000_005 M000 choice
+J アーヴェルに協力する ことわる
+E Help Arvel Decline
+M000_006 M000 choice
+J 相手をおどす 説得する
+E Threaten Them Persuade Them
+M000_007 M000 dialogue
+J 1500ガメル手に入れた。 /
+E Obtained 1500 Gamel. /
+M000_008 M000 choice
+J 港を見張る やめる
+E Watch the Harbor Leave It
+M000_00C M000 dialogue
+J と言って、 アーヴェルは深いためいきをついた。 /
+E With that, Arvel let out a deep sigh. /
+M000_00D M000 dialogue
+J アーヴェルは、 うやうやしくひざまずいた。 /
+E Arvel knelt respectfully. /
+M000_00E M000 choice
+J 男の頼みを聞く ことわる
+E Accept the Man's Request Decline
+M000_010 M000 dialogue
+J [c19:00]たちは 荷物を取りもどして、 男の待つ街道にもどった。 /
+E [c19:00]'s party retrieved the cargo and returned to the man waiting on the road. /
+M000_011 M000 dialogue
+J 男は、聞きなれぬ言葉で 何かをさけんだ。 /
+E The man shouted something in an unfamiliar language. /
+M000_012 M000 dialogue
+J サイクロプスの像を取った [c19:00]たちは、 男の待つ街道にもどった。 /
+E Taking the Cyclops Statuette, [c19:00]'s party returned to the man waiting on the road. /
+M000_013 M000 dialogue
+J [c19:00]たちは、 男に荷物を返した。 /
+E [c19:00]'s party returned the cargo to the man. /
+M000_018 M000 choice
+J 村長の頼みを聞く ことわる
+E Accept the Elder's Request Decline
+M000_019 M000 choice
+J 村長の所に引き返す 料金を払う
+E Return to the Elder Pay the Fare
+M000_01A M000 dialogue
+J 水の護符を手に入れた。 /
+E Obtained a Water Talisman. /
+M000_01B M000 dialogue
+J 聖壇に魔晶石をはめた。 /
+E Placed the Mana Crystal in the altar. /
+M000_01C M000 dialogue
+J 水の護符をささげ持ち、 滝にすむ精霊のゆるしをこうた。 /
+E Holding the Water Talisman aloft, you asked permission of the spirit dwelling in the waterfall. /
+M000_01D M000 dialogue
+J 聖別の呪文が呪付された 魔晶石を手に入れた。 /
+E Obtained a Mana Crystal enchanted with a consecration spell. /
+M000_01E M000 dialogue
+J 水の精霊石を手に入れた。 /
+E Obtained a Water Spirit Stone. /
+M001_000 M001 choice
+J 村に行く 先を急ぐ
+E Visit the Village Hurry On
+M001_001 M001 choice
+J 村を出て行く やめる
+E Leave the Village Stay
+M001_002 M001 choice
+J 団長の頼みを聞く ことわる
+E Accept the Ringmaster's Request Decline
+M001_003 M001 choice
+J 動物を連れて村に帰る やめる
+E Take the Animals to the Village Leave It
+M001_007 M001 choice
+J 霧を調べに行く 先を急ぐ
+E Investigate the Mist Hurry On
+M001_008 M001 choice
+J ハーピィと戦う やめる
+E Fight the Harpy Leave It
+M001_009 M001 choice
+J 泊めてもらう やめる
+E Stay the Night Decline
+M001_00A M001 choice
+J 森から出る 森に残る
+E Leave the Forest Stay in the Forest
+M001_00B M001 choice
+J エルバルトの頼みを聞く ことわる
+E Accept Elbart's Request Decline
+M001_00C M001 choice
+J エルバルトと戦う 説得する
+E Fight Elbart Persuade Him
+M001_00D M001 dialogue
+J 村人たちから、きいろいオーラが 発せられている。 /
+E A yellow aura radiates from the villagers. /
+M001_010 M001 choice
+J 仕事を引き受ける ことわる
+E Accept the Job Decline
+M001_011 M001 dialogue
+J 船は、鉱山のある島へと向かった。 /
+E The ship set sail for the island mine. /
+M002_000 M002 dialogue
+J [c19:00]たちは 自分の名を名乗った。 /
+E [c19:00] and the others introduced themselves. /
+M002_001 M002 dialogue
+J シキモノをどけると、 かくし階段があった。 /
+E Moving the rug revealed a hidden stairway. /

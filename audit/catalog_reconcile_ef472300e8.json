@@ -1,0 +1,12 @@
+{
+  "before_sha256": "ef472300e80f03d8ab456a66026f915cf3b2a7a3c9a19bb7096e384fe5b86113",
+  "changes": [
+    {
+      "id": "U024BBF",
+      "action": "correct_source_boundary",
+      "old_offset": 150463,
+      "new_offset": 150465,
+      "reason": "Non-text bytes preceding the verified caller or table target were included in the scan."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+id	en_new	reason
+U013298	Races[c03:0304]Skills[c03:0D02]Attributes	ok:tokens user UI revision v0.12; layout only
+U025C76	Talk[c03:0304]Stay the Night[c03:0D02]Level Up	ok:tokens user UI revision v0.12; layout only
+U01405E	Level[n]Accuracy[n]Power[n]Critical[n]Bonus Dmg[n]Evasion[n]Armor[n]Dmg Reduc.[n]G[n][c00:030C08091201002000][c01:03][c02][c00:020C2809120300C000][c01:02][c02]Dex[n]Agi[n]Int[n]Str[n]Vit HP[n]Spr MP[n][icon:physical] P. Resist[n][icon:mental] M. Resist[n]XP[n]No Skills	ok:tokens user UI revision v0.12; layout only
+U0128D2	Brightness[c03:0307]Window Color[c03:0312]Sound[c03:0304]Dark[c03:1104]Bright[c0E:0100][c0E:0200][c03:0A04][gED][gEE][gEE][gEE][gEF][c0E:0180][c03:0309]Red[c0E:0100][c0E:0200][c03:0A09][gED][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEF][c0E:0180][c03:030C]Green[c0E:0100][c0E:0200][c03:0A0C][gED][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEF][c0E:0180][c03:030F]Blue[c0E:0100][c0E:0200][c03:0A0F][gED][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEF][c0E:0180][c03:0314]Mono[c03:0B14]Stereo	ok:tokens user UI revision v0.12; layout only
+U0246F2	Which skill will you raise?[c09:020701120001]	ok:tokens user UI revision v0.12; layout only
+U024C62	Which ability will you raise?[c09:020701120001]	ok:tokens user UI revision v0.12; layout only

@@ -1,0 +1,387 @@
+M0DB_004 M0DB dialogue
+J 引き受けてくれるのか。 これは、ありがたい。 契約の聖壇は、川の中州にある。 そこまでの安全な道を教えよう。 /
+E You accept? I'm most grateful. The Altar of the Pact stands on an island in the river. I'll show you a safe route there. /
+M0DB_005 M0DB dialogue
+J いそいでいるなら無理もいえないな。 村の北にウデのいい船頭がいる。 彼なら、このはんらんした川を 渡してくれるだろう。 / ......ただし、 奴はかなり金にきたないぞ。 /
+E If you're in a hurry, I can't insist. There's a skilled boatman north of the village. He should be able to take you across the flooded river. / ...But he's very greedy. /
+M0DB_007 M0DB dialogue
+J 水の護符かね? ああ、しばらく待っていてくれ。 /
+E The Water Talisman? Ah, wait a moment. /
+M0DB_008 M0DB dialogue
+J これが水の護符だ。 /
+E Here is the Water Talisman. /
+M0DB_009 M0DB dialogue
+J 無理を言うようで心苦しいが、 このままはんらんが続けば、 ここいらの農業や商売が、 ボロボロになってしまう。 / がんばってくれ。 /
+E I'm sorry to ask so much of you, but if this flood continues, local farming and trade will be ruined. / Please do your best. /
+M0DB_00A M0DB dialogue
+J ありがとう。 これで当分のあいだ、 川がはんらんすることもないだろう。 これは報酬だ。受け取ってくれ。 /
+E Thank you. The river shouldn't flood again for some time. Here is your reward. Please accept it. /
+M0DB_00B M0DB dialogue
+J ありがとう。 君たちのおかげだ。 /
+E Thank you. We owe it to you. /
+M0DC_000 M0DC dialogue
+J 何だ、おまえたちは...... 勝手に人の家に 上がりこみやがって。 /
+E Who are you...? Barging into my house without permission. /
+M0DC_001 M0DC dialogue
+J あの荒れた流れに船を出せって? 出せないこともないが、 料金は、高くなるぜ。 /
+E You want me to take a boat onto those raging waters? I could do it, but it'll cost you. /
+M0DC_002 M0DC dialogue
+J 500ガメルだな。 /
+E 500 Gamel. /
+M0DC_003 M0DC dialogue
+J びた1ガメルまからないね。 /
+E I won't take even 1 Gamel less. /
+M0DC_004 M0DC dialogue
+J しかたないな。 もうけそこなっちまった。 /
+E Can't be helped. There goes my profit. /
+M0DC_005 M0DC dialogue
+J じゃあ、船を出してやるぜ。 いっしょに、ついてきな。 /
+E Then I'll launch the boat. Follow me. /
+M0DC_006 M0DC dialogue
+J 何だ? サオが、何かやわらかいものに あたったような気が...... /
+E What's that? I think the pole hit something soft... /
+M0DC_007 M0DC dialogue
+J やれやれ。 /
+E Good grief. /
+M0DC_008 M0DC dialogue
+J ......さあ、ついたぜ。 さっさとおりてくんな。 /
+E ...Here we are. Hurry up and get out. /
+M0DC_009 M0DC dialogue
+J こらこら。 船の中にはくんじゃねぇぞ。 さっさとおりやがれ。 /
+E Hey, hey! Don't throw up in my boat! Get out already. /
+M0DD_000 M0DD dialogue
+J 助けてください...... /
+E Please help me... /
+M0DD_001 M0DD dialogue
+J ......私。 おなかがすいているんです! /
+E ...I'm hungry! /
+M0DE_000 M0DE dialogue
+J かつてパルマーが 御魂しずめの儀式をほどこして以来、 シリール川で死んだ者たちの 魂が迷うことはありませんでした。 / いたずらなレプラコーンが 聖壇をこわしたために、 亡者たちがさまよい出るように なってしまいました。 / 川をしずめるためには、 もう一度聖壇を きずきなおさなければなりません。 /
+E Since Palmar performed the rite to calm the souls, those who died in the Siril River had never wandered lost. / But a mischievous leprechaun destroyed the altar, and the dead began to roam. / To calm the river, the altar must be rebuilt. /
+M0DE_001 M0DE dialogue
+J シリール川の上流の渓谷には、 パルマーが儀式を行ったときの 聖別の魔晶石があります。 / あれを使えば、 聖壇に力を取りもどさせることが できるでしょう。 / 峡谷に住む水の精霊たちから、 聖別の魔晶石を 借りてきてもらえませんか? / 川岸の村に祭られている 水の護符をたずさえていけば、 精霊の怒りをかうことはないでしょう。 /
+E In the valley upstream lies the Hallowed Mana Crystal Palmar used for the rite. / It should restore the altar's power. / Would you borrow the crystal from the water spirits who dwell in the valley? / Carry the Water Talisman enshrined in the riverside village, and you should not incur the spirits' anger. /
+M0DE_002 M0DE dialogue
+J その魔晶石を、 聖壇にはめてください。 そうすれば、結界が復活します。 /
+E Place the crystal in the altar. That will restore the barrier. /
+M0DE_003 M0DE dialogue
+J これで、 川がはんらんすることはないと 思います。 /
+E I believe the river will no longer flood. /
+M0DF_000 M0DF dialogue
+J 私たちの聖地に、 何の用があってやってきたの? /
+E Why have you come to our sacred ground? /
+M0DF_001 M0DF dialogue
+J 聖別の魔晶石? 私たちは、パルマーから あれを守るように言われている...... / けれど、 パルマーの遺志を守るためというなら、 聖別の魔晶石を貸しましょう。 /
+E The Hallowed Mana Crystal? Palmar entrusted us with its protection... / But if you seek to preserve his wishes, we will lend it to you. /
+M0DF_002 M0DF dialogue
+J パルマーの遺志をつぐ者よ。 私たちとの友好のしるしに、 これをあげましょう。 /
+E You who carry on Palmar's will, accept this as a token of our friendship. /
+M0DF_003 M0DF dialogue
+J 朝つゆのようにはかなく結び、 はかなく消えるその命が、 精いっぱいの幸にみたされるよう、 祈っています。 /
+E Like morning dew, your lives form for a fleeting moment, then vanish. We pray those brief lives may be filled with happiness. /
+M0DF_004 M0DF dialogue
+J 私たちの聖地をさわがす者よ。 さっさと立ち去りなさい! /
+E You who disturb our sacred ground, leave at once! /
+M0E0_000 M0E0 dialogue
+J ああ、あんたたちか。 サーカス団の団長が捜してたよ。 頼みたいことがあるそうだ。 /
+E Oh, it's you. The circus ringmaster was looking for you. He has a favor to ask. /
+M0E1_000 M0E1 dialogue
+J サーカス団の奴らなら、 ちょっと休んでいるだけだそうだ。 いなか者に見せる芸はないってよ。 ふん、お高くとまりやがって。 /
+E The circus people say they're just stopping for a rest. They've no acts to waste on country folk. Hmph. Stuck-up lot. /
+M0E1_001 M0E1 dialogue
+J 裏山? 以前は人も住んでたけどな。 今は誰も足をふみいれないよ。 /
+E The hills behind the village? People used to live there, but no one goes there now. /
+M0E1_002 M0E1 dialogue
+J 聞いたかい? サーカス団の奴ら、 やっと出て行くんだってさ。 /
+E Heard the news? The circus is finally leaving. /
+M0E1_003 M0E1 dialogue
+J 聞いたかい? サーカス団が出発を のばして、この村で公演してくれる ことになったんだってさ。 /
+E Have you heard? The circus is delaying its departure to put on a show for our village. /
+M0E2_000 M0E2 dialogue
+J サーカス団には すごいおネエちゃんがいて、 動物と仲よしなんだって。 見てみたいなあ。 /
+E I hear there's an amazing lady in the circus who's friends with the animals. I want to see her! /
+M0E2_001 M0E2 dialogue
+J 裏山にはモンスターが出るよ。 お兄ちゃんたちは強そうだから、 たいしたことないよね。 /
+E There are monsters in the hills. You look strong, though, so they won't be any trouble, right? /
+M0E2_002 M0E2 dialogue
+J ねえねえ。 サーカス見られないんだって? どうして? 楽しみにしてたのに。 /
+E Hey! We can't see the circus? Why not? I was so excited! /
+M0E2_003 M0E2 dialogue
+J やっとサーカスが見られるんだ。 うれしいなあ。 /
+E We finally get to see the circus! I'm so happy! /
+M0E3_000 M0E3 dialogue
+J 次の公演場所はオランなんだ。 エレミアも大きな街だったけど、 オランはもっとすごいだろうなあ。 /
+E Our next show is in Oran. Elemia was a big city, but Oran must be even more impressive. /
+M0E3_001 M0E3 dialogue
+J 動物使いのレイナが、 動物たちを連れて裏の山のほうに 行くのを見たぜ。 えらいけんまくだったな。 /
+E I saw Reina, the animal trainer, taking the animals into the hills. She looked furious. /
+M0E3_002 M0E3 dialogue
+J レイナはサーカス団の方針のことで、 いつも団長と言い争ってたっけ。 動物をほうって逃げるような 奴じゃないんだけどな。 /
+E Reina was always arguing with the ringmaster about how he ran the circus. But she wouldn't just abandon the animals. /
+M0E3_003 M0E3 dialogue
+J いいじゃないですか、団長。 おれたち、別に金がほしくて 公演してるわけじゃないですよ。 /
+E Why not, boss? We're not just performing for the money. /
+M0E4_000 M0E4 dialogue
+J 村の人たちから 何か見せてくれって頼まれたけど、 団長はケチだからことわったのよ。 子供たちがかわいそう。 /
+E The villagers asked us to perform something, but the ringmaster's too stingy, so he refused. I feel sorry for the children. /
+M0E4_001 M0E4 dialogue
+J 団長はお金のことしか 考えてないのよ。 むかしはあんな人じゃ なかったんだけどね。 /
+E All the ringmaster thinks about is money. He wasn't always like that. /
+M0E4_002 M0E4 dialogue
+J レイナには代役をたてるそうだけど、 うまくいくとは思えないわ。 レイナほど、動物に好かれる人は いないんだから。 /
+E They say they'll find someone to replace Reina, but I don't think it'll work. No one else is loved by the animals as she is. /
+M0E4_003 M0E4 dialogue
+J そうです。私達だって 有名になるまでは、 小さな村の子供たちを よろこばせてあげてたじゃないですか。 /
+E That's right. Before we were famous, we used to bring joy to children in little villages, didn't we? /
+M0E5_000 M0E5 dialogue
+J いくら言ってもムダなんですか! /
+E Nothing I say will change your mind!? /
+M0E5_001 M0E5 dialogue
+J 利益しか頭にないんですね。 なら、あたしにも考えがあります! /
+E All you think about is profit. Fine, then I'll do things my way! /
+M0E5_002 M0E5 dialogue
+J じゃまよ、どいて! /
+E You're in the way! Move! /
+M0E5_003 M0E5 dialogue
+J あなたたち、誰? いいかげんに、ここから出して。 /
+E Who are you? Just get me out of here already. /
+M0E5_004 M0E5 dialogue
+J あら、ごめんなさい。 あの妖精ったら、 いいかくれ場所があるよって さそってきたのよ。 / どんなところかと思って来たら、 ここに閉じこめられちゃって。 /
+E Oh, I'm sorry. That fairy told me it knew a good hiding place. / I came to see what it was like, and it locked me up here. /
+M0E5_005 M0E5 dialogue
+J このあたしが、 おとなしく言うことを聞くもんですか。 / ......なんて怒ってる場合じゃないのよ。 動物たちを放ったままなの、 早く行かないと。 /
+E As if I'd quietly do whatever it told me! / ...But there's no time to be angry. I left the animals unattended. I have to hurry. /
+M0E5_006 M0E5 dialogue
+J ......そう。お礼を言わなきゃね。 あたしが無理をしたせいで、 動物たちにも めいわくかけちゃって...... /
+E ...I see. I owe you my thanks. My recklessness caused trouble for the animals too... /
+M0E5_007 M0E5 dialogue
+J おまえが私のニオイを 追いかけてくれたのね。 ありがとう。 /
+E You followed my scent, didn't you? Thank you. /
+M0E5_008 M0E5 dialogue
+J これからもあたしに、 動物たちの世話をさせて。 お願いだから...... /
+E Let me keep looking after the animals. Please... /
+M0E5_00A M0E5 dialogue
+J ここの村の子供たちは、 めったにサーカスなんて見れないのよ。 大都市でおおぜいの人を 楽しませるのもいいけど、 / 小さな村の子供たちに、 一生の思い出にしてもらうほうが あたしは幸せだわ。 /
+E The children here hardly ever get to see a circus. Entertaining big crowds in the cities is wonderful... / But I'm happier giving children in little villages a memory they'll treasure for life. /
+M0E5_00B M0E5 dialogue
+J ありがとう! これも、誰かさんたちのおかげよ。 本当に感謝するわ。 /
+E Thank you! We have certain people to thank for this. I'm truly grateful. /
+M0E5_00C M0E5 dialogue
+J よかった、間に合って。 もう一度お礼を言っておこうと思って。 あなたたち、 これから西に行くんでしょ? / エレミアは職人の王国って呼ばれてて、 質のいい品物が安く手に入るわ。 ザインは農業国だけど...... / 最近、奇妙な病気がはやってるって ウワサね。気をつけたほうが いいかもしれないわよ。 /
+E Good, I caught you in time. I wanted to thank you once more. You're heading west, aren't you? / Elemia is known as the Kingdom of Artisans. You can buy fine goods cheaply there. Zain is a farming country, but... / I hear a strange illness has been spreading lately. You might want to be careful. /
+M0E5_00D M0E5 dialogue
+J こちらこそありがとう。 また会うことがあったら、 ぜひ公演を見てちょうだいね。 /
+E Thank you too. If we meet again, please come and see our show. /
+M0E5_00E M0E5 dialogue
+J お元気で! /
+E Take care! /
+M0E6_000 M0E6 dialogue
+J おいおい、レイナ。 私はこのマクタブ一座の 利益を考えて...... /
+E Now, Reina. I'm thinking of what's best for the Mactav Troupe's finances... /
+M0E6_001 M0E6 dialogue
+J 何だ、あんたら。 関係ないなら出て行ってくれ。 /
+E Who are you? If this doesn't concern you, get out. /
+M0E6_002 M0E6 dialogue
+J あんたたち、冒険者だってな? /
+E I hear you're adventurers? /
+M0E6_003 M0E6 dialogue
+J うちのカンバン娘、 動物使いのレイナが、 ちょっとしたことで怒って 裏山にたてこもったんだ。 / しかもサーカス団の大事な動物たちを みんな連れて行ってしまった。 /
+E Our star attraction, Reina the animal trainer, got upset over a trifle and holed up in the hills. / Worse, she took all our precious animals with her. /
+M0E6_004 M0E6 dialogue
+J ああ、そうだ。レイナを説得して、 連れて帰ってくれないか? 報酬はたいして払えるわけではないが。 /
+E That's right. Could you persuade Reina to come back? I can't pay much of a reward. /
+M0E6_005 M0E6 dialogue
+J ありがとう。 レイナは裏山にいるそうだ。 よろしく頼んだぞ。 /
+E Thank you. Reina is apparently in the hills behind the village. I'm counting on you. /
+M0E6_006 M0E6 dialogue
+J 早く行ってくれ。 せめて動物たちだけでも 連れて帰ってくれよ。 /
+E Please hurry. At least bring the animals back. /
+M0E6_007 M0E6 dialogue
+J そうか。 すまなかったな。 /
+E I see. Sorry to trouble you. /
+M0E6_008 M0E6 dialogue
+J レイナを説得して、 連れて帰ってくれないか? /
+E Would you persuade Reina to come back? /
+M0E6_009 M0E6 dialogue
+J 犬は逃がしてしまったそうだな。 まあ、いいだろう。 少ないが報酬を受け取ってくれ。 /
+E I hear you let the dog escape. Well, never mind. It's not much, but here's your reward. /
+M0E6_00A M0E6 dialogue
+J 君たちが来るのに気づいて 逃げ出したんだろう。 彼女のかわりくらい、 すぐに見つけるよ。 /
+E She probably noticed you coming and ran away. I'll find her replacement soon enough. /
+M0E6_00B M0E6 dialogue
+J ずいぶん時間をムダにしてしまったな。 急いでオランに行って、もうけないと。 /
+E We've wasted so much time. We need to get to Oran and make some money. /
+M0E6_00C M0E6 dialogue
+J レ、レイナ! もどってきたのか。 /
+E R-Reina! You've come back. /
+M0E6_00D M0E6 dialogue
+J ろくに金も取れないいなかで 公演しろ、なんて言いはらないか? /
+E You won't insist on performing in the countryside where we can barely charge anything? /
+M0E6_00E M0E6 dialogue
+J ......そうだな。もともとわしたちは、 たくさんの子供たちに見てほしくて、 移動サーカス団を始めたんだった。 / よし。 これからは初心にかえって、 いろんな街や村で公演しよう。 /
+E ...You're right. We started this traveling circus because we wanted as many children as possible to see it. / All right. Let's return to that purpose and perform in all kinds of towns and villages. /
+M0E7_000 M0E7 dialogue
+J キャン、キャン! /
+E Yip, yip! /
+M0E7_003 M0E7 dialogue
+J ワンワン! /
+E Woof, woof! /
+M0E7_004 M0E7 dialogue
+J キューン、キューン。 /
+E Whine, whine... /
+M0E8_000 M0E8 dialogue
+J ちっ、見つかっちまったか。 おとなしく出ていけばいいのによ。 /
+E Tch, you found me. You should've just left quietly. /
+M0E8_001 M0E8 dialogue
+J な、何だよ。 ちょっとおどかしただけじゃないか。 /
+E W-what? I only gave you a little scare. /
+M0E8_002 M0E8 dialogue
+J ふん、知らないね。 /
+E Hmph. No idea. /
+M0E8_003 M0E8 dialogue
+J あわわ、わかったよ。 あんたらみたいなのを、 相手にしてられないからな。 / ちょっとヒマだったもんでね、 人間をいろいろ捕まえて、 そこの動物みたいに 芸を覚えさせようと思ったんだけど。 / なかなか思うように 調教できないもんだな。 じゃ、おいら帰るから。 / ごうじょうなネエちゃんなら 向こうにいるから、連れてってくれ。 /
+E Whoa, all right! I can't be bothered dealing with people like you. / I was bored, so I caught a few humans and tried teaching them tricks, like those animals. / But they don't train as easily as I'd hoped. I'm going home. / That stubborn girl is over there. Take her with you. /
+M0E9_000 M0E9 dialogue
+J 旅の途中、 この家に迷い込んじまったんだ。 / ちくしょう。あの妖精、 おれに玉乗りをさせたんだぜ。 いやがると、 メシぬきにされちまってよ。 /
+E I wandered into this house during my travels. / Damn that fairy. It made me balance on a ball. If I refused, it wouldn't feed me. /
+M0EA_000 M0EA dialogue
+J あの妖精ときたら、 言うことをきかないと ムチでたたくんですよ。 / こっちが何かしようもんなら、 透明になって逃げてしまうし、 ほんとに助かりましたよ。 /
+E That fairy whipped us whenever we disobeyed. / And if we tried anything, it turned invisible and escaped. You really saved us. /
+M0EB_000 M0EB dialogue
+J あんたたちは旅の人かね? この村は、 パルマーっていうんだ。 /
+E Are you travelers? This village is called Palmar. /
+M0EB_001 M0EB dialogue
+J 何だね、あんたたちは? 確かにわしたちは、 パルマー様のもとで、 街道を造ってきたけど...... /
+E Who are you? Yes, we built the road under Master Palmar, but... /
+M0EC_000 M0EC dialogue
+J ここにいる者たちは みんなパルマーさんをしたって 残った人ばかりなんだ。 /
+E Everyone here stayed because of their devotion to Palmar. /
+M0ED_000 M0ED dialogue
+J この村に旅人がくるのは ひさしぶりだ。 ゆっくりしていってくれ。 /
+E It's been a long time since travelers visited this village. Make yourselves at home. /
+M0ED_001 M0ED dialogue
+J いやぁ、そんな人は 見なかったと思うが...... /
+E No, I don't think I've seen anyone like that... /
+M0EE_000 M0EE dialogue
+J わしは、これから オランにもどるつもりなんじゃが、 あんたたちもどうかね? 旅は道連れと言うじゃろ。 /
+E I'm planning to return to Oran. Care to come? A journey is better with companions, as they say. /
+M0EF_000 M0EF dialogue
+J こんなところで、 落ち着いちゃダメだ。 もっともっと街道を先にのばすんだ! /
+E We can't settle down here. We must keep extending the road farther and farther! /
+M0F0_000 M0F0 dialogue
+J 私たちは、やっとの思いで、 ここまでたどり着いたのです。 / しかし、 いざ、たどり着いてみると、 故郷が無性に 恋しくなる時があります。 /
+E We struggled desperately to reach this place. / But now that we're here, there are times when I miss home terribly. /
+M0F1_000 M0F1 dialogue
+J 私と夫は、 街道造りの最中に 知り合ったんです。 /
+E My husband and I met while building the road. /
+M0F2_000 M0F2 dialogue
+J どうかね、今夜うちで 泊まって行かないか? 道中の話を聞かせてくれれば、 宿代なんかいらないよ。 /
+E Why not stay at my house tonight? Tell me about your travels, and you won't owe a thing. /
+M0F2_001 M0F2 dialogue
+J そうか、残念じゃの。 気がむいたら、 またたずねてきてくれ。 /
+E I see. What a shame. Come back if you change your mind. /
+M0F2_002 M0F2 dialogue
+J あんたたち、旅の人だね。 この村には宿屋がないので、 こまるじゃろう。 /
+E You're travelers, aren't you? You must be having trouble, since this village has no inn. /
+M0F3_000 M0F3 dialogue
+J 待ってください! その子を殺さないで! /
+E Please wait! Don't kill her! /
+M0F3_001 M0F3 dialogue
+J ぼくは、エランといいます。 街道造りにさんかした 人夫の1人です。 /
+E My name is Elan. I was one of the laborers who helped build the road. /
+M0F3_002 M0F3 dialogue
+J 怪物だからといって、 むやみやたらに殺すばかりが 正義じゃないでしょう。 / この子は、 ケガをしてるんですよ。 それでも戦うというのですか? /
+E Killing indiscriminately just because something is a monster isn't justice. / She's injured. Will you still fight her? /
+M0F3_003 M0F3 dialogue
+J よかった。 見逃してくれて、 ありがとうございます。 /
+E I'm glad. Thank you for sparing her. /
+M0F3_004 M0F3 dialogue
+J そうです。 あれは、あなたたちを ためすためにしたことです。 /
+E Yes. I did that to test you. /
+M0F3_005 M0F3 dialogue
+J はい。ぼくたちに 協力してくれる人物かどうか、 確かめるためです。 /
+E Yes. To find out whether you were people who might help us. /
+M0F3_006 M0F3 dialogue
+J あなたたちが見た通りですよ。 ケガをしていたのを治してあげたら、 なつかれてしまったんです。 悪さなんかしませんよ。 /
+E It was just as you saw. I healed her wounds, and she grew attached to me. She won't cause trouble. /
+M0F3_007 M0F3 dialogue
+J いいえ。 村の幻影をつくっていたのは、 この地に縛られている 亡霊たちすべてです。 / なぜなら、 それこそが彼らの望む、 一番のものだからです。 /
+E No. All the ghosts bound to this land created the village illusion. / Because that village is what they desire most. /
+M0F3_008 M0F3 dialogue
+J ぼくたちを祭ってあった 塚がこわれたせいでしょう。 /
+E Probably because the burial mound where we were enshrined collapsed. /
+M0F3_009 M0F3 dialogue
+J 確かに、塚を直せば ぼくたちは再び安らかに 眠ることができます。 / しかし、何年か後には また必ず塚はくずれるでしょう。 /
+E It's true that repairing the mound would let us rest peacefully again. / But in a few years, it will inevitably crumble once more. /
+M0F3_00A M0F3 dialogue
+J エルバルトもふくめて、 ぼくたちを現世の束縛から 解きはなってほしいのです。 / 僧侶の方がいらっしゃるのでしたら、 ターン・アンデッドの魔法で できると思うのですが...... / 呪歌のレクイエムでも おそらく...... /
+E I want you to free us all, including Elbart, from our ties to this world. / If you have a priest with you, I believe Turn Undead could do it... / The bard song Requiem would probably work too... /
+M0F3_00B M0F3 dialogue
+J もともと街道を造るために 集まった同志なのです。 / 街道がすでに完成していることを、 彼らも知れば、 納得してくれるかもしれません。 /
+E We were companions brought together to build the road. / If they learn the road is complete, perhaps they'll accept it. /
+M0F3_00C M0F3 dialogue
+J そうですか。 説得することはできませんでしたか。 /
+E I see. You couldn't persuade them. /
+M0F3_00D M0F3 dialogue
+J よかった。 あとは、ぼくたちだけですね。 よろしくお願いします。 /
+E I'm glad. Now only we remain. Please help us. /
+M0F3_00E M0F3 dialogue
+J 待ってください。 ぼくよりも、先にエルバルトを 解放してやってください。 /
+E Please wait. Free Elbart before me. /
+M0F4_000 M0F4 dialogue
+J まだだ。 まだこんなところで 倒れるわけにはいかない...... /
+E Not yet. I can't fall here... not yet... /
+M0F5_000 M0F5 dialogue
+J オランからのえんじょも 打ち切られてしまった。 しかし、街道は造らなきゃ いけないのだ。 /
+E Oran has cut off its support. But we must keep building the road. /
+M0F6_000 M0F6 dialogue
+J オランに残してきた妻と子は、 どうしてるだろう。 最後に一目会いたかった...... /
+E How are the wife and child I left in Oran? I wanted to see them one last time... /
+M0F7_000 M0F7 dialogue
+J 村が、村が 消えてしまった...... /
+E The village... The village has vanished... /
+M0F9_000 M0F9 dialogue
+J よく来た、旅人よ。 /
+E Welcome, travelers. /
+M0F9_001 M0F9 dialogue
+J わしは、エルバルトと言う。 この地で力つきた自由人の1人だ。 /
+E I am Elbart, one of the freemen who perished here. /
+M0F9_002 M0F9 dialogue
+J いや、ちがう。 おそらく、それは奴のしわざだ。 /
+E No, that is not so. It was probably his doing. /
+M0F9_003 M0F9 dialogue
+J 故郷へ帰りたいと願っている 亡霊だよ。 奴のおかげで、わしは この地をはなれることができん! / わしは街道造りを 続けなきゃならんというのに! 奴をやっつけてくれ! /
+E A ghost who longs to return home. Because of him, I cannot leave this land! / I must continue building the road! Defeat him for me! /
+M0F9_004 M0F9 dialogue
+J そうか、引き受けてくれるか。 奴は、この先の丘の上にある塚に ほうむられている。 さっそく行ってくれ。 /
+E You'll do it? He is buried in the mound on the hill ahead. Go there at once. /
+M0F9_005 M0F9 dialogue
+J そうか、 引き受けてはくれぬか。 それではしかたない。 /
+E I see. You won't accept. Then it cannot be helped. /
+M0F9_006 M0F9 dialogue
+J おお、あんたたちか。 奴らをやっつけてくれたか? /
+E Ah, it's you. Have you defeated them? /
+M0F9_007 M0F9 dialogue
+J きさまら! 裏切ったのか! /
+E You! You've betrayed me! /
+M0F9_008 M0F9 dialogue
+J 何だって!? /
+E What!? /
+M0F9_009 M0F9 dialogue
+J それは、本当か? /
+E Is that true? /
+M0F9_00A M0F9 dialogue
+J ......わかった。 おまえたちの言葉を信じよう。 ......わしらも、これでやっと、 解放される。 /
+E ...Very well. I will trust your words. At last... we can be free. /
+M0F9_00B M0F9 dialogue
+J なんだ、まだいたのか /
+E Oh, you're still here. /
+M0F9_00C M0F9 dialogue
+J 奴に頼まれた? わしを消滅させに来たのか? /
+E He asked you? You've come to destroy me? /
+M0FA_000 M0FA dialogue
+J このエレミアは 職人の国と呼ばれてるんだ。 /
+E Elemia is known as the land of artisans. /
+M0FA_001 M0FA dialogue
+J 2階の部屋にいる奴、 表情がうつろで気持ちが悪いんだよな。 まるで人間じゃないみたいで。 /
+E That person in the upstairs room has such a vacant expression. It's creepy. Almost inhuman. /

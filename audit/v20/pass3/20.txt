@@ -1,0 +1,406 @@
+M077_038 M077 dialogue
+You finally did it, Arvel. Now all that's left is to take it back to Oran. /
+  variant2: You did it at last, Arvel. We only need to bring this back to Oran now. /
+  variant3: You have succeeded at last, Arvel. All that remains is to return this to Oran. /
+M077_039 M077 dialogue
+Congratulations, Arvel. /
+M077_03A M077 dialogue
+Well, shall we lend a hand too? /
+  variant2: Shall we help as well? /
+  variant3: Now, let us offer our assistance as well. /
+M078_000 M078 dialogue
+I'd like to hear about the men you saw. / If you remember what they looked like, could you describe them? /
+M078_001 M078 dialogue
+I see! Thank you. That helps. /
+M078_002 M078 dialogue
+Yes. Those two men seen around the ruins before you entered... / They probably dug the tunnel we found there. /
+M078_003 M078 dialogue
+Most likely to enter Lord Norn's mansion. They must be the ones who assassinated him. /
+M078_004 M078 dialogue
+Yes. We have no leads yet, but those two are suspicious. / If they are the assassins, they may try to flee Oran. / I must report to my captain and have the main entrances to the city guarded... Excuse me for a moment. / I may need your help. Would you wait here a while? I'll be back soon. /
+M078_005 M078 dialogue
+Sorry to keep you waiting. Apparently, two men matching the description were spotted just after I ordered the guards into position. / They fled when someone tried to question them. /
+M078_006 M078 dialogue
+That's right. The guards gave chase, but lost them. / They must be hiding here in Oran. Fleeing at once like that... They must have killed Lord Norn. /
+M078_007 M078 dialogue
+Unfortunately... all we have is their description. / For now, let's ask around in different places and gather information. /
+M078_008 M078 dialogue
+You there! What are you doing here!? /
+M078_009 M078 dialogue
+Enough nonsense. How did you get into this mansion? /
+M078_00A M078 dialogue
+What...? Is that true? /
+M078_00B M078 dialogue
+Incredible... Actually, I don't live in that mansion. / Its owner, Lord Norn, was recently murdered. /
+M078_00C M078 dialogue
+That's right. I am Arvel, the knight investigating the case. / My inquiries established that it wasn't an inside job... / But I couldn't discover how the murderer entered. I never imagined there was a tunnel here... /
+M078_00D M078 dialogue
+Yes. I cannot tell you the details, but he was carrying out an important mission. Now, then... / The murderer must have entered these ruins before you. I'd like to learn more about them. / As adventurers, you must know how to obtain such information. Would you be willing to help me? / Naturally, there would be a reward... /
+M078_00E M078 dialogue
+Thank you. I'm grateful for your help. /
+M078_00F M078 dialogue
+I see... Then it can't be helped. /
+M078_010 M078 dialogue
+There's something I want to ask. You see... /
+M078_011 M078 dialogue
+I see! Where are they now? /
+M078_012 M078 dialogue
+What did you say!? /
+M078_013 M078 dialogue
+I'll get it out of you by force if I must! You're coming to the knights' guardhouse. /
+M078_014 M078 dialogue
+Thank you. I'm glad you understand. /
+M078_015 M078 dialogue
+Exactly. We can't let them get away with it. /
+M078_016 M078 dialogue
+We'll hear your story at the guardhouse. Thank you, adventurers. Your help made it possible to capture the culprits. / Here is your reward. Please accept it. /
+M078_017 M078 dialogue
+I'll take these men back to the guardhouse now. You have my sincere thanks for your help. /
+M078_019 M078 dialogue
+What!? /
+M078_01B M078 dialogue
+Hmm... But how many days would we have to keep watch...? /
+M078_01C M078 dialogue
+You assassins! Surrender quietly! /
+M078_01D M078 dialogue
+We've examined the mansion thoroughly. Let's look elsewhere. /
+M078_020 M078 dialogue
+There you are, [c19:00]. I was looking for you and your companions. /
+M078_021 M078 dialogue
+It's about Lord Norn's murder. / When I reported your involvement, His Majesty said he wished to meet your leader, [c19:00]... /
+M078_022 M078 dialogue
+Will you come, [c19:00]? /
+M078_023 M078 dialogue
+Then I'll show you the way. I was just heading for the royal castle myself... /
+M078_024 M078 dialogue
+His Majesty has summoned me as well. I'm to be reprimanded over Lord Norn's murder... /
+M078_025 M078 dialogue
+...It's complicated. I acted against His Majesty's wishes... / It's a matter of state secrecy, so I can't explain the details... /
+M078_026 M078 dialogue
+Your Majesty! Arvel, knight of Oran, appears before you as commanded. /
+M078_028 M078 dialogue
+...Yes, Your Majesty. /
+M078_029 M078 dialogue
+...None, Your Majesty. /
+M078_02A M078 dialogue
+...I accept the task. /
+M078_02B M078 dialogue
+[c19:00], please. Will you help me? /
+M078_02C M078 dialogue
+Thank you, [c19:00]. /
+M078_02D M078 dialogue
+Then we shall depart. /
+M078_02F M078 dialogue
+Our journey is urgent, but we can't abandon that man. Let's go to the bandits' hideout after all. /
+M078_030 M078 dialogue
+We must hurry, but we can't go to Elemia yet. /
+M078_033 M078 dialogue
+But we need to press on... /
+M078_034 M078 dialogue
+...All right. /
+M078_035 M078 dialogue
+Palmar, did you say!? /
+M078_036 M078 dialogue
+Is this really Palmar's village? The Palmar who built the Freeman's Road? /
+M078_037 M078 dialogue
+So it wasn't Palmar's village after all. /
+M078_03B M078 dialogue
+Return to Palmar? Then you are... /
+M078_03C M078 dialogue
+Really! We're on our way to Palmar's village ourselves. /
+M078_03D M078 dialogue
+[c19:00], let's take Parmia along. It would be reassuring to have someone who knows the village. /
+M078_040 M078 dialogue
+Several months... That would be too late. I need to reach Palmar's village as soon as possible... /
+M078_041 M078 dialogue
+But... that would mean entering the country illegally. /
+M078_042 M078 dialogue
+I'm sorry, but I must refuse. I can't bring myself to cross the border illegally. /
+M078_043 M078 dialogue
+(I'm a knight!) /
+M078_044 M078 dialogue
+What...? /
+M078_045 M078 dialogue
+We have no other option. We'll have to take the chance. /
+M078_046 M078 dialogue
+[c19:00]! The password! /
+M078_047 M078 dialogue
+Yes. The village to the west is safe now. /
+M078_048 M078 dialogue
+A plaque in Common, in ruins of the ancient kingdom? What does it say? /
+M078_049 M078 dialogue
+You look like adventurers... Did you come to explore these ruins? /
+M078_04A M078 dialogue
+Let's see... It says, "The Null-Magic Orb, which negates all magic." /
+M078_04E M078 dialogue
+Talva? It's been a long time. /
+M078_04F M078 dialogue
+Yes. This is Talva, a knight of Zain. /
+M078_050 M078 dialogue
+Circumstances led to my being stripped of my knighthood. I'm now on a mission to restore my honor. / These are the adventurers helping me. /
+M078_051 M078 dialogue
+Yes. My journey is urgent. I had no other choice. /
+M078_052 M078 dialogue
+...I'm sorry. /
+M078_054 M078 dialogue
+...Well, it can't be helped. I can't very well sneak out of the country this time. / We'll stay in town for about a month. /
+M078_055 M078 dialogue
+I understand... /
+M078_056 M078 dialogue
+...That would be appreciated, but... What do you think, [c19:00]? /
+M078_057 M078 dialogue
+Something like a crest is engraved on it. /
+M078_058 M078 dialogue
+A noble's crest? /
+M078_05A M078 dialogue
+True. I'm eager to leave as soon as possible, but I feel there's more to this affair with the giant than we know. / What do you think, [c19:00]? /
+M078_05B M078 dialogue
+That's right. He's helped me in the past, too. /
+M078_05C M078 dialogue
+Are we going to Count Larnos's mansion? /
+M078_05D M078 dialogue
+Hey. "Slept well" is an understatement. It's already past noon! / Talva must be waiting for us. /
+M078_05E M078 dialogue
+Perhaps he's already left. Barkeep! Has Talva been here? /
+M078_05F M078 dialogue
+He may be busy. Let's go to the knights' guardhouse. /
+M078_060 M078 dialogue
+We're friends of Talva. /
+M078_062 M078 dialogue
+No... Let me be the one to avenge him. /
+M078_063 M078 dialogue
+[c19:00]... /
+M078_064 M078 dialogue
+Yes. Count Larnos... If you ordered Talva's death, I'll never forgive you... /
+M078_065 M078 dialogue
+Well... Who knows? It seems worth investigating... /
+M078_066 M078 dialogue
+I was born in Oran, but I'm an adventurer now. /
+M078_067 M078 dialogue
+He's leaving just after we asked about the weapons. That means... / We might find a lead. What do you say, [c19:00]? /
+M078_068 M078 dialogue
+Something bothers me. Let's follow him. /
+M078_069 M078 dialogue
+Sigurd! We entered the house on the edge of town. / We found proof that you're involved in a plot to rebel! /
+M078_06A M078 dialogue
+What... You killed Talva...? You won't get away with this! /
+M078_06B M078 dialogue
+I knew it... Good. Now we know the truth. /
+M078_06C M078 dialogue
+What do you say, Talva? Shall we arrest Sigurd? /
+M078_06D M078 dialogue
+What do you say, [c19:00]? Shall we arrest Sigurd? /
+M078_06E M078 dialogue
+Hmm... That seems questionable too... /
+M078_06F M078 dialogue
+That's true, but... Do you adventurers always use such rough methods? /
+M078_070 M078 dialogue
+There's no doubt. This proves they're planning a rebellion. /
+M078_071 M078 dialogue
+Is this how adventurers always behave? /
+M078_072 M078 dialogue
+We've heard every word of your scheme. /
+M078_073 M078 dialogue
+Give up. You'll tell us everything you know. /
+M078_074 M078 dialogue
+Pretending ignorance won't do you any good. /
+M078_075 M078 dialogue
+He seems to be a mere underling. They probably haven't told him anything. /
+M078_076 M078 dialogue
+True. For now, let's leave him in custody at the knights' guardhouse. /
+M078_077 M078 dialogue
+What's wrong, [c19:00]!? /
+M078_078 M078 dialogue
+You killed Talva! /
+M078_079 M078 dialogue
+At the house on the edge of town, we seized a stockpile of weapons and captured several men. / They were discussing plans for a rebellion. You're plotting to plunge Zain into civil war! / Talva discovered your plans and was killed to silence him... Count Larnos, that was your doing! /
+M078_07A M078 dialogue
+We've seized the weapons you ordered stockpiled. / We've also captured Sigurd, who was plotting rebellion under your command. / You can't talk your way out of this, Larnos! / We know Sigurd murdered Talva on your orders. / Larnos... I will avenge Talva! /
+M078_07B M078 dialogue
+Talva... You are avenged... /
+M078_07F M078 dialogue
+Jousting is popular here, so spears seem an ideal choice. /
+M078_080 M078 dialogue
+They even buy and sell people... However pleased someone might be to receive such a gift, I absolutely oppose buying it. /
+M078_081 M078 dialogue
+Why not? As a knight, I can't tolerate people being robbed of their freedom. /
+M078_085 M078 dialogue
+...Yes. Why did the giant in Zain and the man who controlled disease come to hate the Freeman's Road...? /
+M078_086 M078 dialogue
+Don't be absurd! You expect us to become a public spectacle!? /
+M078_087 M078 dialogue
+Earthcleav... No, the giant from Dudent. Which event will he fight in? /
+M078_088 M078 dialogue
+So all we need is for Earthcleaver to win. /
+M078_089 M078 dialogue
+And Lord Dynas was furious when his gladiator was defeated... That worries me. /
+M078_08A M078 dialogue
+Fighting for public entertainment is beneath a knight. /
+M078_08B M078 dialogue
+But I'm no longer a knight... Earthcleaver, we will help you. / Forcing a conquered people to fight as slaves is something I cannot condone. /
+M078_08C M078 dialogue
+Well, shall we be on our way? /
+M078_08D M078 dialogue
+What? I want to reach Palmar's village as soon as I can. I'm curious about the land of giants, but we have no time for a detour. /
+M078_08E M078 dialogue
+But... /
+M078_08F M078 dialogue
+More haste, less speed? Perhaps you have a point, but... /
+M078_090 M078 dialogue
+It pains me to leave things this way, but there's nothing we can do... Shall we continue our journey? /
+M078_094 M078 dialogue
+It can't be helped. After Romarl's invasion, they can no longer trust people from the outside world. / Earthcleaver was the same at the arena, remember? Let's go back, [c19:00]. /
+M078_095 M078 dialogue
+We know Earthcleaver. We met him at the arena in Romarl. / He said he was returning to Dudent ahead of us. Is he well? /
+M078_099 M078 dialogue
+Draw your swords! Defend yourselves! /
+M078_09A M078 dialogue
+I cannot strike down someone begging for their life. /
+M078_09B M078 dialogue
+You, assassin. Why did you attack us? /
+M078_09C M078 dialogue
+You know about it? /
+M078_09D M078 dialogue
+Let's hurry. I swore this promise upon my sword. Breaking it would incur Myrii's wrath. /
+M078_09E M078 dialogue
+Mercenary, would you be willing to hold this assassin in custody for a while? /
+M078_09F M078 dialogue
+They're already under attack. Hurry! /
+M078_0A0 M078 dialogue
+We'll be all right. As long as our cause is just, we won't fall before we've accomplished it. /
+M078_0A1 M078 dialogue
+Be quiet. Someone without ideals wouldn't understand. /
+M078_0A5 M078 dialogue
+Who could have awakened the dead? /
+M078_0A6 M078 dialogue
+That may be true. Even the freemen had their doubts, but they kept building the road. / That's how strong their resolve was. /
+M078_0A7 M078 dialogue
+You've done so much for us. Let me thank you once more. /
+M078_0A8 M078 dialogue
+Ugh... I can't go on... /
+M078_0A9 M078 dialogue
+[c19:00]... Hurry... Get away... /
+M078_0AD M078 dialogue
+...We can defend ourselves. We're in a hurry. /
+M078_0B1 M078 dialogue
+Are you all right? It's dangerous to run so fast. /
+M078_0B2 M078 dialogue
+I'm all right... Ah! It's... gone... /
+M078_0B3 M078 dialogue
+The letter entrusted to me by the king of Oran! Without it, even if we reach Palmar's village, they won't lend us their secret treasure! /
+M078_0B4 M078 dialogue
+That letter. Where is it? /
+M078_0B5 M078 dialogue
+What choice do we have? It's for the letter. /
+M078_0B6 M078 dialogue
+Urgh... /
+M078_0B7 M078 dialogue
+We can't leave town until we find the letter. /
+M078_0B8 M078 dialogue
+What a stench. It looks like a sewer entrance, but we've no business there. /
+M078_0B9 M078 dialogue
+We must catch Zank and recover the letter... Let's hurry to Palmar. /
+M078_0BA M078 dialogue
+Parmia! /
+M078_0BB M078 dialogue
+I am Arvel, a knight of the kingdom of Oran. By command of King Kaialtard, I have come to deliver this letter. /
+M078_0BC M078 dialogue
+What exactly is this secret treasure? /
+M078_0BD M078 dialogue
+I fully understand its importance. However, I must fulfill my duty. / Would you be willing to lend us the treasure? /
+M078_0BE M078 dialogue
+If you will lend us the treasure, I will do everything in my power to help. /
+M078_0BF M078 dialogue
+That's right. There was someone from Palmar's village who sided with the giants because of that concern. /
+M078_0C0 M078 dialogue
+Yes! /
+M078_0C1 M078 dialogue
+I'm glad to hear it. The people of Palmar's village sent me here. / They would like you to return west. Are you this settlement's representative? /
+M078_0C2 M078 dialogue
+It was stolen!? /
+M078_0C3 M078 dialogue
+In any case, they've taken Palmar's secret treasure too. We have no choice but to follow them. /
+M078_0C7 M078 dialogue
+...Well, excuse us. Did you stop us just to mock us? /
+M078_0C8 M078 dialogue
+The question is whether we can find a way out... /
+M078_0C9 M078 dialogue
+The people of Dudent may be trying to kill us. / In any case, let's hurry to Dudent. We must rescue Parmia, whatever it takes. /
+M078_0CA M078 dialogue
+The people of Dudent may be trying to kill us. / In any case, let's hurry to Dudent. We must rescue the people of Palmar's village, whatever it takes... /
+M078_0CB M078 dialogue
+You're right. /
+M078_0CC M078 dialogue
+Is that information reliable? I find it hard to trust you. /
+M078_0CF M078 dialogue
+[c19:00]! We've come too far to run away now! /
+M078_0D3 M078 dialogue
+Yes, but... The Village Elder told me it was a book describing road-building techniques. /
+M078_0D4 M078 dialogue
+For what purpose...? /
+M078_0D5 M078 dialogue
+Yes. Our neighbor Prisis is being invaded by Rodoril. We hoped to aid Prisis while remaining neutral if possible. /
+M078_0D6 M078 dialogue
+Improve the roads... /
+M078_0D7 M078 dialogue
+Palmar's treasure... to improve the roads and send troops... / I admit the thought had crossed my mind... /
+M078_0D9 M078 dialogue
+No... I cannot accept it. /
+M078_0DA M078 dialogue
+If I deliver this to His Majesty, it will probably lead to a great war. So... /
+M078_0DB M078 dialogue
+Perhaps. But I cannot do something when I know it will lead to war. / His Majesty is known as the Sage King. / If I don't return, he may find a way to avoid fighting. /
+M078_0DC M078 dialogue
+...Yes. Here in Dudent, I've seen how people suffer when they're caught up in war. /
+M078_0DD M078 dialogue
+I intend to travel the world as an adventurer, together with [c19:00] and the others. Would that be all right, [c19:00]? /
+M078_0DE M078 dialogue
+Yes. But I don't intend to return to Oran. /
+M078_0DF M078 dialogue
+If I take Palmar's treasure back, a great war will soon follow... / Why did His Majesty want Palmar's journal, with its road-building techniques? / To improve the roads along Oran's border so he could send troops. /
+M078_0E0 M078 dialogue
+That may be. If the time comes... / I intend to serve the people suffering in the war, rather than His Majesty or the knights. /
+M078_0E1 M078 dialogue
+Thank you, Talva. Don't worry. I'm not alone. I have [c19:00] and the others. /
+M078_0E2 M078 dialogue
+Until we meet again... Talva. /
+M078_0E3 M078 dialogue
+...You're right. /
+M078_0E4 M078 dialogue
+...Indeed. /
+M078_0E5 M078 dialogue
+I'm sorry to ask more of you all, but we've come this far. Stay with me a little longer. / Elder, your village must have suffered terribly in the giants' attack. / If you'll have us, please let us help rebuild it. /
+M078_0E6 M078 dialogue
+Arvel, reporting my return. /
+M078_0E7 M078 dialogue
+Yes. Here it is. /
+M078_0E8 M078 dialogue
+Yes, Your Majesty! /
+M079_000 M079 dialogue
+My name is Salem. I'm a sorcerer from the Academy of Sages and a priest of Rada. / If you're heading out on an adventure, I'd be happy to join you. /
+M079_001 M079 dialogue
+I look forward to traveling with you. /
+M079_002 M079 dialogue
+I see... Well, good luck. /
+M079_003 M079 dialogue
+Your party is full. /
+M07A_000 M07A dialogue
+I'm Matiara. As you can see, I'm a half-elf thief. / I can use spirit magic, too. How about letting me join you? /
+M07A_001 M07A dialogue
+Well, let's do our best. /
+M07A_002 M07A dialogue
+Hmph. Turning down an offer from me... /
+M07A_003 M07A dialogue
+Isn't your party full already? /
+M07B_000 M07B dialogue
+Hey, [c19:00]! Fancy seeing you all again. I'm looking for new business opportunities. / Mind if I join you? /
+M07B_001 M07B dialogue
+Let's get along just as well as last time. /
+M07B_002 M07B dialogue
+I see. If you change your mind, let me know. /
+M07B_003 M07B dialogue
+Looks like you've got too many people already. /
+M07B_004 M07B dialogue
+Name's Lunand. I'm a traveling merchant and adventurer. / There's a plague going around Zain. They've closed the road to keep it from spreading. It's ruined my trade. / Still, they'll probably lift the blockade in a few months. /
+M07B_005 M07B dialogue
+I told you the road to Zain is closed. /

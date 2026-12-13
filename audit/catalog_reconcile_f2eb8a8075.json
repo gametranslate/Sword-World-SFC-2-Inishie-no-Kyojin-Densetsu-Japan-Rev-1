@@ -1,0 +1,55 @@
+{
+  "before_sha256": "f2eb8a8075a6706d88ba49585a06843d5574db0e3a71f214a9efde0e3032f597",
+  "changes": [
+    {
+      "id": "U019A13",
+      "action": "quarantine",
+      "reason": "SJIS false positive inside glyph record G019A11."
+    },
+    {
+      "id": "U01B764",
+      "action": "quarantine",
+      "reason": "SJIS false positive inside glyph record G01B75D."
+    },
+    {
+      "id": "U01B7DA",
+      "action": "quarantine",
+      "reason": "SJIS false positive inside glyph record G01B7D8."
+    },
+    {
+      "id": "U01BC67",
+      "action": "quarantine",
+      "reason": "SJIS false positive inside glyph record G01BC64."
+    },
+    {
+      "id": "U01DBFC",
+      "action": "quarantine",
+      "reason": "SJIS false positive inside glyph record G01DBF8."
+    },
+    {
+      "id": "U01DC08",
+      "action": "quarantine",
+      "reason": "SJIS false positive inside glyph record G01DC03."
+    },
+    {
+      "id": "U01DD48",
+      "action": "quarantine",
+      "reason": "SJIS false positive inside glyph record G01DD43."
+    },
+    {
+      "id": "U0206B4",
+      "action": "quarantine",
+      "reason": "SJIS false positive inside glyph record G0206B1."
+    },
+    {
+      "id": "U0207F1",
+      "action": "quarantine",
+      "reason": "SJIS false positive inside glyph record G0207EE."
+    },
+    {
+      "id": "U0208A5",
+      "action": "quarantine",
+      "reason": "SJIS false positive inside glyph record G0208A2."
+    }
+  ]
+}

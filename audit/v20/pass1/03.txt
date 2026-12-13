@@ -1,0 +1,792 @@
+G020A06 DATA_name name
+J 老リザードマン
+E Elder Lizardman
+G020A11 DATA_name name
+J ジャイアントトード
+E Giant Toad
+G020A1D DATA_name name
+J ワイバーン
+E Wyvern
+G020A24 DATA_name name
+J フンババ
+E Humbaba
+G020A2B DATA_name name
+J ライブリオン
+E Librion
+G020A33 DATA_name name
+J レッサーバンパイア
+E Lesser Vampire
+G020A3F DATA_name name
+J アンデットナイト
+E Undead Knight
+G020A49 DATA_name name
+J ヒルジャイアント
+E Hill Giant
+G020A53 DATA_name name
+J フォレストジャイアント
+E Forest Giant
+G020A60 DATA_name name
+J 炎の色のカミ
+E Flame-Haired
+G020A69 DATA_name name
+J 山をこえるさけび
+E Mountain Cry
+G020A74 DATA_name name
+J 優しき巨人
+E Gentle Giant
+G020A7C DATA_name name
+J ワーム
+E Worm
+G020A80 DATA_name name
+J バレン
+E Balen
+G020A85 DATA_name name
+J フラウ
+E Frau
+G020A89 DATA_name name
+J 墜とされし巨人
+E Fallen Giant
+G020A93 DATA_name name
+J レッサードラゴン
+E Lesser Dragon
+G020A9E DATA_name name
+J 信者
+E Worshipper
+G020AA2 DATA_name name
+J バグベアード
+E Bugbear
+G020AAD DATA_name name
+J 風の巨人
+E Wind Giant
+G020AB4 DATA_name name
+J 炎の巨人
+E Fire Giant
+G020ABB DATA_name name
+J 大地の巨人
+E Earth Giant
+G020AC3 DATA_name name
+J 水の巨人
+E Water Giant
+G020AC9 DATA_name name
+J 狂えるノーム
+E Frenzied Gnome
+G020AD1 DATA_name name
+J ケルベロス
+E Cerberus
+G020AE3 DATA_name name
+J ヒュドラ
+E Hydra
+G020AE9 DATA_name name
+J シーサーペント
+E Sea Serpent
+U0002FE UI_00 menu
+J パーティーは全滅しました![c05:00]
+E The party has been wiped out![c05:00]
+U0082EA UI_01 shop
+J かくし扉だ! /
+  variant2: かくし扉よ! /
+  variant3: かくし扉です! /
+  variant4: かくし扉じゃ! /
+E A hidden door! /
+  variant2: A secret door! /
+  variant3: A => There's a
+  variant4: door! => door, eh!
+U008D47 UI_01 menu
+J に入る
+E : Enter
+U008D4E UI_01 menu
+J を出る
+E : Leave
+U00A054 UI_01 location
+J オラン
+E Oran
+U00A05B UI_01 location
+J エレミア
+E Elemia
+U00A064 UI_01 location
+J ザイン
+E Zain
+U00A06D UI_01 location
+J ロマール
+E Romarl
+U00A076 UI_01 location
+J レイド
+E Reid
+U00A07F UI_01 location
+J ベルダイン
+E Beldyne
+U00A08E UI_01 location
+J ザーン
+E Zarn
+U00A097 UI_01 location
+J ドレックノール
+E Drecknoor
+U00A0B3 UI_01 location
+J ドゥーデント
+E Dudent
+U00A0C4 UI_01 location
+J シア村
+E Shia Village
+U00A0CB UI_01 location
+J 村
+E Village
+U00A0CE UI_01 location
+J デンデルガ村
+E Denderga Village
+U00A2B3 UI_01 location
+J 世界マップ
+E World Map
+U00A2C0 UI_01 location
+J 古代王国への扉亭
+E Ancient Kingdom's Gate Inn
+U00A2D1 UI_01 location
+J うるわしの我が家亭
+E Home Sweet Home Inn
+U00A2E6 UI_01 location
+J 魔術師ギルド
+E Mages' Guild
+U00A2F7 UI_01 location
+J 盗賊ギルド
+E Thieves' Guild
+U00A306 UI_01 location
+J ファリス神殿
+E Temple of Falis
+U00A313 UI_01 location
+J マイリー神殿
+E Temple of Myrii
+U00A320 UI_01 location
+J ラーダ神殿
+E Temple of Rada
+U00A32D UI_01 location
+J チャ・ザ神殿
+E Temple of Cha Za
+U00A33C UI_01 location
+J マーファ神殿
+E Temple of Marfa
+U00A349 UI_01 location
+J 武具の店
+E Arms Shop
+U00A352 UI_01 location
+J 奇跡の店
+E Miracle Shop
+U00A35B UI_01 location
+J 港
+E Harbor
+U00A35E UI_01 location
+J 丘のクジラ亭
+E Whale on the Hill Inn
+U00A36D UI_01 location
+J 銀ギツネ亭
+E Silver Fox Inn
+U00A37A UI_01 location
+J ひとときの夢亭
+E Fleeting Dream Inn
+U00A389 UI_01 location
+J 赤いヨロイ亭
+E Red Armor Inn
+U00A396 UI_01 location
+J 闘技場
+E Arena
+U00A39D UI_01 location
+J 北の白クマ亭
+E Northern Polar Bear Inn
+U00A3AA UI_01 location
+J 傭兵ギルド
+E Mercenaries' Guild
+U00A3B9 UI_01 location
+J 牢獄亭
+E Prison Inn
+U00A3C0 UI_01 location
+J 月の坂道亭
+E Moonlit Slope Inn
+U00A3CB UI_01 location
+J 真夜中の馬亭
+E Midnight Horse Inn
+U00A3DB UI_01 location
+J 村長の家
+E Elder's House
+U00A3E4 UI_01 location
+J 地下遺跡
+E Underground Ruins
+U00A3ED UI_01 location
+J ノルン卿の館
+E Lord Norn's Manor
+U00A3FA UI_01 location
+J スラム
+E Slums
+U00A401 UI_01 location
+J 山賊のアジト
+E Bandit Hideout
+U00A410 UI_01 location
+J シリール川
+E Siril River
+U00A41B UI_01 location
+J 船頭の家
+E Boatman's House
+U00A424 UI_01 location
+J 中州
+E River Island
+U00A429 UI_01 location
+J 渓谷
+E Gorge
+U00A42E UI_01 location
+J ミドリの屋根亭
+E Green Roof Inn
+U00A43F UI_01 location
+J 村はずれ
+E Village Outskirts
+U00A44A UI_01 location
+J 裏山
+E Hill Behind the Village
+U00A44F UI_01 location
+J 霧の村
+E Village of Mist
+U00A456 UI_01 location
+J 森
+E Forest
+U00A459 UI_01 location
+J 鉱山
+E Mine
+U00A45E UI_01 location
+J 馬車ギルド
+E Carters' Guild
+U00A46D UI_01 location
+J 鍛冶ギルド
+E Smiths' Guild
+U00A47C UI_01 location
+J 皮細工ギルド
+E Leatherworkers' Guild
+U00A48D UI_01 location
+J 倉庫街
+E Warehouse District
+U00A494 UI_01 location
+J ゴードンのやしき
+E Gordon's Mansion
+U00A4A9 UI_01 location
+J ザインへのぬけ道
+E Secret Path to Zain
+U00A4BC UI_01 location
+J 林
+E Woods
+U00A4BF UI_01 location
+J 騎士団詰所
+E Knights' Post
+U00A4CA UI_01 location
+J シグルドの家
+E Sigurd's House
+U00A4DB UI_01 location
+J 街はずれの家
+E House on the Outskirts
+U00A4EA UI_01 location
+J ラーノスのやしき
+E Larnos's Mansion
+U00A4FB UI_01 location
+J 牧草地
+E Pasture
+U00A502 UI_01 location
+J 牧場主の家
+E Rancher's House
+U00A50D UI_01 location
+J 宿屋
+E Inn
+U00A512 UI_01 location
+J ジョシュアの家
+E Joshua's House
+U00A523 UI_01 location
+J 古代遺跡
+E Ancient Ruins
+U00A52C UI_01 location
+J 連奇石
+E Linked Stones
+U00A533 UI_01 location
+J 洞窟
+E Cave
+U00A538 UI_01 location
+J ナテイラの店
+E Nateira's Shop
+U00A545 UI_01 location
+J 闇市
+E Black Market
+U00A55D UI_01 location
+J 山賊の洞窟
+E Bandit Cave
+U00A568 UI_01 location
+J ツンゼム村
+E Tsunzem Village
+U00A575 UI_01 location
+J ロイモン村
+E Roimon Village
+U00A580 UI_01 location
+J 日のしずむ峡谷
+E Sunset Canyon
+U00A591 UI_01 location
+J 近郊の丘
+E Nearby Hill
+U00A59A UI_01 location
+J 廃屋
+E Abandoned House
+U00A59F UI_01 location
+J 地下墓地
+E Catacombs
+U00A5A8 UI_01 location
+J 公衆浴場
+E Public Baths
+U00A5B1 UI_01 location
+J 街中
+E Town Streets
+U00A5B6 UI_01 location
+J よいどれエルフ亭
+E Drunken Elf Inn
+U00A5C9 UI_01 location
+J ザンクの家
+E Zank's House
+U00A5D6 UI_01 location
+J 沼地
+E Marsh
+U00A5DB UI_01 location
+J 西の森
+E Western Forest
+U00A5E2 UI_01 location
+J 南東の山
+E Southeastern Mountain
+U00A5EB UI_01 location
+J 山道
+E Mountain Path
+U00A5F0 UI_01 location
+J 墜とされし巨人の宮殿
+E Palace of the Fallen Giant
+U00CD73 UI_01 menu
+J を仲間にしますか?
+E : Recruit?
+U00CECB UI_01 menu
+J ステータスを見ますか?
+E View status?
+U00CF2A UI_01 menu
+J 誰かはずしますか?
+E Dismiss someone?
+U00CFA3 UI_01 menu
+J 誰をはずしますか?
+E Who will you dismiss?
+U00D002 UI_01 menu
+J は、はずせません![c05:00]
+E cannot be dismissed![c05:00]
+U00D149 UI_01 menu
+J の所持金 [c06:E91B000240]ガメルを 仲間の所持金に加えました
+E added [c06:E91B000240] Gamel to the party's funds.
+U00D238 UI_01 menu
+J 仲間の所持金から [c06:E91B000240]ガメルを
+E From the party's funds, [c06:E91B000240] Gamel
+U00D25B UI_01 menu
+J にあたえました
+E received this amount.
+U00E716 UI_01 shop
+J ようこそ魔術師ギルドへ。 /
+E Welcome to the Mages' Guild. /
+U00E73A UI_01 shop
+J またよってください。 /
+E Please visit us again. /
+U00E781 UI_01 shop
+J 盗賊の知恵を買いにきたのか? /
+E Here to buy Thief's Wisdom? /
+U00E7A5 UI_01 shop
+J さっさと帰んな。 /
+E Get going, then. /
+U00E83D UI_01 shop
+J いらっしゃい。 うちにはいい傭兵がたくさんいるぜ。 /
+E Welcome. We've plenty of fine mercenaries here. /
+U00E87A UI_01 shop
+J 気が向いたらまた来てくれ。 /
+E Drop by again when you feel like it. /
+U00E89E UI_01 shop
+J いらっしゃい。 どんな用かい。 /
+E Welcome. What can I do for you? /
+U00E8C5 UI_01 shop
+J また来てくれよ。 /
+E Come back again. /
+U00E8F4 UI_01 shop
+J 今は、何も情報はないぜ。 さっさと帰んな。 /
+E I've got no information right now. Get going, then. /
+U00E99F UI_01 shop
+J 何かご用かな? /
+E How may I help you? /
+U00E9B7 UI_01 shop
+J ファリスのご加護があるように。 /
+E May Falis watch over you. /
+U00EA0F UI_01 shop
+J いかがされました? /
+E What brings you here? /
+U00EA2B UI_01 shop
+J マイリーの正義を共に。 /
+E May Myrii's justice be with us. /
+U00EA77 UI_01 shop
+J どうなさいました? /
+E What troubles you? /
+U00EA93 UI_01 shop
+J ラーダの知恵をあなたに。 /
+E May Rada grant you wisdom. /
+U00EAFF UI_01 shop
+J チャ・ザのご加護がありますように。 /
+E May Cha Za bless you. /
+U00EB79 UI_01 shop
+J マーファのお恵みがありますように。 /
+E May Marfa bestow her grace upon you. /
+U00EBB7 UI_01 shop
+J 精神力を上げたかったら 魔導師の心を使うことです。 /
+E Use a Mage's Heart if you wish to increase your Spirit. /
+U00EBF1 UI_01 shop
+J 魔晶石は魔法で消費する精神力を おぎなってくれます。 ぜひとも持っていてください。 /
+E Mana Crystals supply the MP you spend on magic. Be sure to carry some. /
+U00EC4E UI_01 shop
+J 古代語魔法はメイジスタッフを 装備していないと使えません。 /
+E You must equip a Mage Staff to cast sorcery. /
+U00EC8E UI_01 shop
+J コモンルーンを装備していると ソーサラー以外でも、古代語魔法の 一部を使うことができます。 /
+E With common runes equipped, even someone without Sorcerer skills can cast certain sorcery spells. /
+U00ED27 UI_01 shop
+J 金はあるんだろうな? /
+E You do have money, right? /
+U00ED42 UI_01 shop
+J 敏捷度を上げておいて そんはないぜ。 /
+E You can't go wrong with a little more Agility. /
+U00ED83 UI_01 shop
+J 誰か回復しますか? /
+E Does anyone need healing? /
+U00ED9A UI_01 shop
+J 所持金のない方は 無料で回復してさしあげます。 /
+E Those without money may receive healing free of charge. /
+U00EDD0 UI_01 shop
+J 神聖魔法には、 特定の神の信者にしか 使えない呪文があります。 /
+E Some divine spells are available only to followers of a particular god. /
+U00EE13 UI_01 shop
+J 最近テープをまきもどしてくれるから とても助かるよ。 /
+E It's a great help that people rewind the tapes these days. /
+U00EE5B UI_01 shop
+J [c0E:0280]いらない武器があったら ここに売りに来てくれ。 /
+E [c0E:0280]If you've weapons you don't need, bring them here to sell. /
+U00EE98 UI_01 shop
+J 使う技能が制限されないよう 武器を装備しないと あまり意味がないぞ。 /
+E Be careful which weapons you equip. There's little point if they stop you using your skills. /
+U00EEE5 UI_01 shop
+J 必要筋力の大きいモノほど 能力は高いが、 重くなるので注意しないとな。 /
+E Gear with a higher Strength requirement is more powerful, but heavier too. Keep that in mind. /
+U00EF47 UI_01 shop
+J うちにある品は ほかでは手に入らないよ。 /
+E You won't find our goods anywhere else. /
+U00EF75 UI_01 shop
+J いらないものは うちが引き取ってやってもいいぞ。 /
+E If there's anything you don't need, I might take it off your hands. /
+U00EFAD UI_01 shop
+J 呪歌を使うには 楽器を装備していないとだめだよ。 /
+E You need an instrument equipped to perform magical songs. /
+U00EFE5 UI_01 shop
+J うちの魔晶石は 魔術師ギルドのより強力だよ。 買ってソンはないぜ。 /
+E Our Mana Crystals are more powerful than the Mages' Guild's. They're well worth buying. /
+U00F047 UI_01 shop
+J うちのは、強いよ。 /
+E Ours are strong, you know. /
+U00F05E UI_01 shop
+J こいつらがいないとつらいよ。 /
+E You'll have a hard time without them. /
+U00F081 UI_01 shop
+J まぁ一度、やとってみなよ。 /
+E Why not give them a try? /
+U00F0A0 UI_01 shop
+J うちのは、1組が10人だよ。 /
+E Each of our units has 10 men. /
+U0106FE UI_02 menu
+J ファイター技能が使えます
+E Fighter skills available
+U01071A UI_02 menu
+J シーフ技能が使えます
+E Thief skills available
+U010732 UI_02 menu
+J レンジャー技能が使えます
+E Ranger skills available
+U010750 UI_02 menu
+J セージ技能が使えます
+E Sage skills available
+U01076A UI_02 menu
+J バード技能が使えます
+E Bard skills available
+U010786 UI_02 menu
+J ソーサラー技能が使えます
+E Sorcerer skills available
+U0107A2 UI_02 menu
+J シャーマン技能が使えます
+E Shaman skills available
+U0107BE UI_02 menu
+J プリースト技能が使えます
+E Priest skills available
+U0107EC UI_02 menu
+J ファイター技能が制限されます
+E Fighter skills restricted
+U01080C UI_02 menu
+J シーフ技能が制限されます
+E Thief skills restricted
+U010828 UI_02 menu
+J レンジャー技能が制限されます
+E Ranger skills restricted
+U01084A UI_02 menu
+J セージ技能が制限されます
+E Sage skills restricted
+U010868 UI_02 menu
+J バード技能が制限されます
+E Bard skills restricted
+U010888 UI_02 menu
+J ソーサラー技能が制限されます
+E Sorcerer skills restricted
+U0108A8 UI_02 menu
+J シャーマン技能が制限されます
+E Shaman skills restricted
+U0108C8 UI_02 menu
+J プリースト技能が制限されます
+E Priest skills restricted
+U01159F UI_02 menu
+J ソード・ワールド SFC2[c05:00] / 冒険に旅立つ キャラクターを作る 冒険の記録を消す 冒険の記録をコピーする
+E / Sword World SFC 2[c05:00] / Begin Adventure Create Character Erase Adventure Record Copy Adventure Record
+U01167C UI_02 menu
+J 冒険に旅立つ
+E [c09:020213032001] / Begin Adventure
+U011725 UI_02 menu
+J キャラクターを作る
+E [c09:020213032001] / Create Character
+U0117E0 UI_02 menu
+J 冒険の記録を消す
+E [c09:020213032001] / Erase Adventure Record
+U011837 UI_02 menu
+J 冒険の記録をコピーする
+E [c09:020213032001] / Copy Adventure Record
+U01189E UI_02 menu
+J コピー先を選択してください
+E [c09:020213032001] / Choose the destination slot.
+U0118C0 UI_02 menu
+J 冒険が記録されています![c05:00]
+E [c09:020213032001] / This slot already has a record![c05:00]
+U0118E0 UI_02 menu
+J 冒険が記録されていません![c05:00]
+E [c09:020213032001] / This slot has no record![c05:00]
+U011ABA UI_02 menu
+J 未使用
+E Empty
+U011AFF UI_02 menu
+J 消えました
+E Erased.
+U012581 UI_02 menu
+J アイテムをすてる 装備をすてる
+E Discard Item Discard Equipment
+U0126D4 UI_02 menu
+J 個の装備があります 何をすてますか?[c00:000020010100004000][c01:00] / [c09:00200F602001]
+E equipment item(s). Discard which one?[c00:000020010100004000][c01:00] / [c09:00200F602001]
+U012727 UI_02 menu
+J すてますか?
+E Discard it?
+U012764 UI_02 menu
+J すてる装備がありません![c05:00]
+E / No equipment to discard![c05:00]
+U01281C UI_02 menu
+J 冒険の記録 隊列変更 メッセージを読み返す 持ち物をすてる [c05:02]説明[c05:00]
+E Save / Load Formation Message History Discard [c05:02]Help[c05:00]
+U0128D2 UI_02 menu
+J ブライト / [c0E:0280]ウィンドウカラー / [c0E:0280]ミュージック[c0E:0100][c0E:0200] / くらい [gED][gEE][gEE][gEE][gEF] あかるい / あか [gED][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEF] / みどり [gED][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEF] / あお [gED][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEF] / モノラル / ステレオ
+E Brightness / Window Color / Sound / Dark / Bright[c0E:0100][c0E:0200] / [gED][gEE][gEE][gEE][gEF][c0E:0180] / Red[c0E:0100][c0E:0200] / [gED][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEF][c0E:0180] / Green[c0E:0100][c0E:0200] / [gED][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEF][c0E:0180] / Blue[c0E:0100][c0E:0200] / [gED][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEE][gEF][c0E:0180] / Mono / Stereo
+U012B4A UI_02 menu
+J スピード / バトルモード / ハードオプション / [c05:01]サイコロバトル テキストバトル アクションバトル[c05:00]
+E Speed / Battle Mode / Display / Sound[c09:00200A062001] / [c05:01]Dice Battle Text Battle Action Battle[c05:00]
+U012D2C UI_02 menu
+J 移動スピード / 会話メッセージスピード / 戦闘メッセージスピード / [c05:01]ボタン待ち あり ウィンド表示 なし[c05:00][c0E:0100][c0E:0200] / おそい [gED][gEE][gEE][gEE][gEF] はやい / おそい [gED][gEE][gEE][gEE][gEF] はやい / おそい [gED][gEE][gEE][gEE][gEF] はやい
+E Movement Speed / Dialogue Speed / Battle Text Speed[c09:002011042001] / [c05:01]Wait for Button: On Show Window: Off[c05:00] / Slow / Fast[c0E:0100][c0E:0200] / [gED][gEE][gEE][gEE][gEF][c0E:0180] / Slow / Fast[c0E:0100][c0E:0200] / [gED][gEE][gEE][gEE][gEF][c0E:0180] / Slow / Fast[c0E:0100][c0E:0200] / [gED][gEE][gEE][gEE][gEF][c0E:0180]
+U012F1D UI_02 menu
+J サイコロバトル / テキストバトル / アクションバトル / [c05:02]バトルアイコン説明[c05:00][c00:000202150801000000][c01:00] / [c08:0101170A]
+E Dice Battle / Text Battle / Action Battle[c09:002011022001] / [c05:02]Battle Icon Guide[c05:00][c00:000302120601000000][c01:00] / [c08:01011508]
+U01301C UI_02 menu
+J 自動的成功 自動的失敗 クリティカルヒット 効果なし 毒 病気 呪い [c00:000202150601000000][c01:00] / [c08:01011708]
+E Automatic Success Automatic Failure Critical Hit No Effect Poison Disease Curse [c00:000302120601000000][c01:00] / [c08:01011508]
+U013298 UI_02 menu
+J 種族の説明 技能の説明 能力値の説明
+E Races / Skills / Attributes
+U01333B UI_02 menu
+J 攻撃力 打撃力 kri値 追加dm 回避力 防御力 dm減少 経験点 / 器用度 敏捷度 知力 筋力 生命力 精神力 生命抵抗力 精神抵抗力[c00:000202150601000000][c01:00] / [c08:01011708]
+E Accuracy Power Critical Bonus Dmg Evasion Armor Dmg Reduct XP / Dexterity Agility Intelligence Strength Vitality Spirit Phys. Res. Mental Res.[c00:000302120601000000][c01:00] / [c08:01011508]
+U0136C2 UI_02 menu
+J エルフ ドワーフ グラスランナー ハーフエルフ/人間育ち ハーフエルフ/エルフ育ち[c00:000202150601000000][c01:00] / [c08:01011708]
+E Elf Dwarf Grassrunner Half-Elf / Human-raised Half-Elf / Elf-raised[c00:000202150601000000][c01:00] / [c08:01011708]
+U0138D3 UI_02 menu
+J ファイター シーフ レンジャー セージ バード / ソーサラー シャーマン プリースト [c0E:0100][c05:01]ファリス チャ・ザ マイリー マーファ ラーダ[c05:00][c00:000202150601000000][c01:00] / [c08:01011708]
+E Fighter Thief Ranger Sage Bard / Sorcerer Shaman Priest / Falis / Cha Za / Myrii / Marfa / Rada[c00:000302120601000000][c01:00] / [c08:01011508]
+U01405E UI_02 menu
+J レベル 攻撃力 打撃力 kri値 追加dm 回避力 防御力 dm減少 [c0E:0100]G [c00:030C080B1200000000][c01:03] / [c00:020C280B120300C000][c01:02] / 器用度 敏捷度 知 力 筋 力 生命力[c0E:0100]HP[c0E:0180] 精神力[c0E:0100]MP[c0E:0180] 生命抵抗力 精神抵抗力 経験点 技能なし
+E Level Accuracy Power Critical Bonus Dmg Evasion Armor Dmg Reduc. G [c00:030C08091201002000][c01:03] / [c00:020C2809120300A400][c01:02] / Dex Agi Int Str Vit HP Spr MP [icon:physical] P. Resist [icon:mental] M. Resist XP No Skills
+U014928 UI_02 menu
+J 冒険を記録しますか?[c05:00]
+E / Save your adventure?[c05:00]
+U01496D UI_02 menu
+J 冒険を記録しますか?[c05:00] / ロード 1 2 3 セーブ 1 2 3
+E Save your adventure?[c05:00] / Load 1 2 3 Save 1 2 3
+U0149F8 UI_02 menu
+J 冒険を記録しました![c05:00]
+E Adventure saved![c05:00]
+U014A35 UI_02 menu
+J に記録できません![c05:00]
+E cannot be saved![c05:00]
+U014A8C UI_02 menu
+J 冒険を復帰しました![c05:00]
+E Adventure loaded![c05:00]
+U014AC9 UI_02 menu
+J は復帰できません![c05:00]
+E cannot be loaded![c05:00]
+U015C29 UI_02 menu
+J アイテム ステータス 魔法 システム 装備変更 オプション
+E / Items / Status / Magic / System / Equipment / Options
+U015E1E UI_02 menu
+J 誰を入れ換えますか?
+E / Who will you swap?
+U015E47 UI_02 menu
+J 一人では隊列変更できません![c05:00]
+E You can't change formation alone![c05:00]
+U017BBD UI_02 menu
+J メッセージを読み返します
+E Review past messages.
+U017BEC UI_02 menu
+J 読み返すメッセージが ありません![c05:00]
+E No messages to review![c05:00]
+U018295 UI_03 menu
+J 移動中に使えません!
+E Cannot use this in the field!
+U0182B0 UI_03 menu
+J 戦闘中に使えません!
+E Cannot use this in battle!
+U0182CB UI_03 menu
+J 使えないアイテムです!
+E This item cannot be used!
+U0182EA UI_03 menu
+J ここでは使えません!
+E Cannot use this here!
+U01944D UI_03 menu
+J アイテムを持っていません![c05:00]
+E You have no items![c05:00]
+U019A13 UI_03 unused?
+J 総亅資
+E 総亅資
+U019D0C UI_03 menu
+J 個のアイテムがあります 何をすてますか?
+E items. Discard which one?
+U019D94 UI_03 menu
+J すてるアイテムがありません![c05:00]
+E No items to discard![c05:00]
+U01A14B UI_03 menu
+J アイテムは これ以上持てません![c05:00]
+E You can't carry any more items![c05:00]
+U01A17F UI_03 menu
+J 何かすてますか?
+E Discard something?
+U01A1E2 UI_03 menu
+J これ以上持てません![c05:00]
+E You can't carry any more![c05:00]
+U01A28F UI_03 menu
+J 見つけました。
+E found.
+U01A2A1 UI_03 menu
+J 手に入れた。
+E obtained.
+U01A2B1 UI_03 menu
+J あきらめました。
+E left behind.
+U01A351 UI_03 menu
+J 装備は これ以上持てません![c05:00]
+E You can't carry any more equipment![c05:00]
+U01B764 UI_03 unused?
+J 斡埖椏
+E 斡埖椏
+U01B7DA UI_03 unused?
+J 埀紛実
+E 埀紛実
+U01C10E UI_03 menu
+J 精神力がたりません![c05:00]
+E Not enough MP![c05:00]
+U01C6AC UI_03 menu
+J は昏倒します![c05:00]
+E will fall unconscious![c05:00]
+U01C800 UI_03 menu
+J 目標の拡大
+E More Targets
+U01C80C UI_03 menu
+J 範囲の拡大
+E Larger Area
+U01C818 UI_03 menu
+J ダメージの確実性
+E Reliable Damage
+U01C82E UI_03 menu
+J 持続時間の延長
+E Longer Duration
+U01C83E UI_03 menu
+J 達成値の上昇
+E Higher Success Value
+U01C84C UI_03 menu
+J 分ける精神力
+E MP to Transfer
+U01C867 UI_03 menu
+J 消費点 /
+E MP Cost /
+U01CB86 UI_03 menu
+J 消費点 / 魔晶石の消費点 / [c0E:0200]
+E MP Cost / Mana Crystal Cost / [c0E:0200]
+U01CDD3 UI_03 menu
+J 楽器を装備していません!
+E No instrument equipped!
+U01CDED UI_03 menu
+J スタッフを装備していません!
+E No staff equipped!
+U01CE0B UI_03 menu
+J 両手がふさがっています!
+E Both hands are occupied!
+U01CE29 UI_03 menu
+J ヨロイで制限されています!
+E Your armor prevents this!
+U01CE47 UI_03 menu
+J 移動中に呪歌は使えません!
+E Can't perform songs in the field!
+U01D012 UI_03 menu
+J 矢を持っていません!
+E You have no arrows!
+U01DBFC UI_03 unused?
+J 埖閉埖
+E 埖閉埖
+U01E0A0 UI_03 menu
+J 攻撃力 / 打撃力 / kri値 / 追加dm / 回避力 / 防御力
+E / Accuracy / Power / Critical / Bonus Dmg / Evasion / Armor
+U01E2E9 UI_03 menu
+J 装備していません![c05:00]
+E Not equipped![c05:00]
+U01E69D UI_03 menu
+J 戦闘中に ヨロイの変更はできません![c05:00]
+E You can't change armor in battle![c05:00]
+U01EADE UI_03 menu
+J 持物がいっぱいで はずせません![c05:00]
+E Inventory full! Cannot unequip it![c05:00]
+U01F79D UI_03 menu
+J オートマッピング
+E Automap
+U0206B4 UI_04 unused?
+J 姶卍鳴
+E 姶卍鳴
+U020E64 UI_04 shop
+J こんにゃろー! けんか売ってんのかテヤンデー /
+E You little punk! You picking a fight with me?! /
+U020EB1 UI_04 shop
+J イテー! おぼえてやがれ! /
+E Ow! You'll pay for that! /
+U020F64 UI_04 shop
+J おいおい! キュアーウーンズかよ。 まいったなー。 /
+E Hey, hey! Cure Wounds, huh? What a pain... /
+U020FB6 UI_04 shop
+J 今度はトランスファーかよ。 しょうがねーなー。 /
+E Transfer this time, huh? Oh, all right... /
+U02107C UI_04 shop
+J オレの大事な 父のかたみのオヤジソードを 変えろというのか? こまったなー。 /
+E You want me to replace my Dad Sword? It's my precious keepsake from Dad! What am I supposed to do? /
+U021DC4 UI_04 menu
+J どうしますか?[c05:00][c0A:02201B080212][c0A:03121B080220]
+E What will you do?[c05:00][c0A:02201A080212][c0A:03121A080220][c09:021201082001]
+U021E56 UI_04 shop
+J 経験点[c06:E605000240]を得た。 / [c0E:0001]
+E Gained [c06:E605000240] XP. / [c0E:0001]

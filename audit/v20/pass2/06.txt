@@ -1,0 +1,416 @@
+M00D_006 M00D dialogue
+Yeah. What do you need? /
+  variant2: Yes. What would you like us to do? /
+  variant3: Yes, that's right. What is your request? /
+  variant4: do => would; need? => ask of us?
+M00D_007 M00D dialogue
+Reina... That's the girl we saw earlier. /
+  variant2: That's => She's; we saw => from
+  variant3: Reina... That would be the young woman from earlier. /
+  variant4: Reina... The young woman from before, eh. /
+M00D_008 M00D dialogue
+Only animals here. /
+  variant2: There's nothing here but the animals. /
+  variant3:  => the; here. => are present.
+M00D_009 M00D dialogue
+They look pretty hungry. Where's that girl Reina gone? /
+  variant2: They look terribly hungry. Where did Reina go? /
+  variant3: They appear very hungry. Where might Reina have gone? /
+  variant4: They seem quite hungry. Where has that Reina girl gone? /
+M00D_00A M00D dialogue
+Shall we take the animals back for now? /
+  variant2: Should we at least return the animals to the village? /
+M00D_00B M00D dialogue
+But I'm worried about Reina too. /
+  variant2: But I wonder where Reina is. /
+  variant3: But Reina's whereabouts concern me as well. /
+M00D_00C M00D dialogue
+Let's search the area. /
+  variant2: We should look around. /
+M00D_00D M00D dialogue
+No sign of Reina. Shall we go back to the village for now? /
+  variant2: We can't find Reina. Should we return to the village for the moment? /
+  variant3: Reina is nowhere to be found. Should we return to the village for the moment? /
+M00D_00E M00D dialogue
+All right, let's catch them. /
+  variant2: Very well, let's catch the animals. /
+  variant3: All right, let us catch the animals. /
+M00D_00F M00D dialogue
+Ow! It scratched me! /
+  variant2: Ow! => Eek!
+M00D_010 M00D dialogue
+Damn it! What are you doing? Put it to sleep, now! /
+  variant2: Oh, come on! What are you doing over there? Please put it to sleep quickly! /
+  variant3: Oh, come on! What are you doing exactly? Please put it to sleep quickly! /
+M00D_011 M00D dialogue
+Hey! I'm not your food, you know! /
+  variant2: No! I am not your food, I said! /
+  variant3: Hey! I'm => Ah! I am
+M00D_012 M00D dialogue
+Ah! One dog got away! /
+  variant2: Ah! A dog escaped! /
+  variant3: Ah! One of the dogs has escaped! /
+M00D_013 M00D dialogue
+They can forgive us one missing dog. /
+  variant2: We should ask them to forgive one escaped dog. /
+M00D_014 M00D dialogue
+Whew. Finally caught them. Let's get back to the village. /
+  variant2: Whew. At last, we've caught them. We should return to the village quickly. /
+  variant3: Whew. We finally have them. We should return to the village quickly. /
+M00D_015 M00D dialogue
+But Reina is still... /
+M00D_016 M00D dialogue
+I'm worried about Reina. Are we leaving anyway? /
+  variant2: I keep wondering where Reina is. Do we really leave now? /
+  variant3: I am concerned about Reina. Shall we set out despite that? /
+M00D_017 M00D dialogue
+All right. Let's try the hills again. /
+  variant2: Very well. We should return to the hills once more. /
+  variant3: All right. We should return to the hills once more. /
+M00D_018 M00D dialogue
+That dog... Isn't it the one that escaped in the cave earlier? /
+  variant2:  => little; cave earlier? => cave?
+  variant3: earlier? => before?
+M00D_019 M00D dialogue
+It looked like it wanted to tell us something. /
+  variant2: It seemed to have something to tell us. /
+  variant3: looked like it wanted => appeared to be trying
+M00D_01A M00D dialogue
+Maybe it knows where Reina is. /
+  variant2: It might know where to find Reina. /
+  variant3: Perhaps it knows Reina's whereabouts. /
+M00D_01B M00D dialogue
+Oh, there's a path this way too. /
+  variant2: Look, there's another path here. /
+  variant3: Oh, there appears to be a path here as well. /
+M00D_01C M00D dialogue
+It's completely overgrown, isn't it? No wonder we missed it. /
+  variant2: It's completely overgrown. No wonder we didn't notice it. /
+  variant3: isn't it? No wonder => wouldn't you say? That explains why; missed => overlooked
+  variant4: missed => failed to spot
+M00D_01D M00D dialogue
+Let's follow that dog! /
+  variant2: We should follow the dog! /
+M00D_01F M00D dialogue
+What's this hole? Looks like a passage on the other side. /
+  variant2: What is this hole? I can see something like a passage beyond it. /
+  variant3: What is this opening? There appears to be a passage on the far side. /
+  variant4: What's => What could; hole? => hole be?
+M00D_020 M00D dialogue
+But we could never fit through it. It's far too small. /
+  variant2: far => much
+  variant3: It's far => The opening is
+M00D_021 M00D dialogue
+What's wrong? /
+  variant2: What happened? /
+  variant3: Is something wrong? /
+  variant4: What is the matter? /
+M00D_022 M00D dialogue
+Cut it out. You're giving me the creeps. /
+  variant2: Cut it out. => Stop that.
+  variant3: Cut it out. => Please stop.
+M00D_023 M00D dialogue
+W-what is it? You're creepy. /
+  variant2: W-what's wrong? What a creepy person. /
+  variant3: W-what is the matter? You're rather unsettling. /
+  variant4: W-what's this? You're creepy. /
+M00D_024 M00D dialogue
+Ow! Who pinched me, huh? /
+  variant2: Ouch! Who pinched me? /
+  variant3: Ow! => Ouch!; huh? => may I ask?
+  variant4: huh? => I ask?
+M00D_025 M00D dialogue
+Why would I do that! /
+  variant2: I'd never do such a thing! /
+  variant3: I would do nothing of the sort! /
+M00D_026 M00D dialogue
+That's strange. I sense a spirit power that doesn't belong here. /
+  variant2: How odd. I feel some spirit power that seems out of place. /
+  variant3: This is unusual. I sense a spirit power unsuited to this place. /
+M00D_027 M00D dialogue
+Watch out! There are little nails scattered on the floor! /
+  variant2: Be careful! Someone's scattered little nails on the floor! /
+  variant3: Be careful! Small nails have been scattered over the floor! /
+M00D_028 M00D dialogue
+That's dangerous, you know! Who would do this, huh? /
+  variant2: you know! => honestly!; this, huh? => this?
+  variant3: huh? => I wonder?
+  variant4: huh? => I ask?
+M00D_029 M00D dialogue
+Ow, ow! Watch out, there are nails down here! /
+  variant2: Ouch! Be careful, there are nails on the floor! /
+  variant3: Ouch! Be careful, nails are scattered here! /
+M00D_02A M00D dialogue
+Ouch! I stepped on one too. /
+  variant2: too. => as well.
+  variant3: too. => myself.
+M00D_02B M00D dialogue
+There are nails everywhere, aren't there. Did someone scatter them here? /
+  variant2: aren't there. => really.
+  variant3: aren't there. => it seems.
+M00D_02C M00D dialogue
+That's a nasty prank. /
+  variant2: What a malicious prank. /
+  variant3: That is a particularly malicious prank. /
+  variant4: A cruel sort of prank. /
+M00D_02D M00D dialogue
+Ow! I caught my foot on something! /
+  variant2: Ow! I => Ouch! My foot; my foot => 
+  variant3: Ouch! I've tripped over something! /
+M00D_02E M00D dialogue
+Someone strung a rope across here. What a childish prank. /
+  variant2: There was a rope stretched across here. Such a childish trick. /
+  variant3: A rope had been strung across the path. It is a rather childish prank. /
+M00D_031 M00D dialogue
+Watch out! Those floorboards are rotten! /
+  variant2: Be careful! The boards there are falling apart! /
+  variant3: Be careful! Those floorboards are badly deteriorated! /
+M00D_032 M00D dialogue
+Oh, these floorboards aren't even fixed in place, are they. /
+  variant2: Oh, => Look,; place, are they. => place.
+  variant3: are they. => it seems.
+M00D_033 M00D dialogue
+They must be hiding a hole. A pitfall trap. /
+  variant2: They probably conceal a hole below. It's meant to be a pitfall. /
+  variant3: They probably conceal a hole below. It appears to be a pitfall trap. /
+  variant4: pitfall trap. => pitfall, eh.
+M00D_034 M00D dialogue
+Ow, ow! My foot went straight through the floor! /
+  variant2: Ow, ow! => Ouch!; straight => right
+  variant3: Ouch! My foot went through the floorboards! /
+M00D_035 M00D dialogue
+Oh, these boards are rotten. Looks like they were covering a hole. /
+  variant2: Look, these boards are crumbling. They must have been hiding a hole. /
+  variant3: Oh, these floorboards are rotten. They appear to have concealed a hole. /
+  variant4: Oh, these boards are rotten. They were concealing a hole, it seems. /
+M00D_036 M00D dialogue
+Damn it! Was that supposed to be a pitfall, then? /
+  variant2: Honestly! Was that supposed to be a pitfall? /
+  variant3: Honestly! Was that supposed to be a pitfall trap? /
+M00D_037 M00D dialogue
+Strange. I feel like someone's in this house. /
+  variant2: How strange. I have a feeling someone is here. /
+  variant3: This is odd. I have the impression someone is in this house. /
+M00D_038 M00D dialogue
+Someone is certainly playing tricks on us. But I can't see anyone... /
+  variant2:  => nasty; on us. But => here. Yet
+  variant3: playing tricks on us. But => harassing us here. Yet
+  variant4: on us. => at our expense.
+M00D_039 M00D dialogue
+Come to think of it, there are mischievous fairies called pixies. / They turn invisible at will to scare people. Could one of them be behind this...? /
+  variant2: there => pixies; mischievous fairies called pixies. => fond of playing tricks.;  => can; at will to => whenever they like and; one of them => a pixie
+  variant3: mischievous => prank-loving; called => known as; turn => become; scare people. => startle humans.; one of them => a pixie
+  variant4: turn invisible => vanish; to scare people. => and frighten folk.
+M00D_03A M00D dialogue
+Is that why the spirits were restless? /
+  variant2: Is => Could;  => be; restless? => stirring?
+  variant3: Could that explain the spirits' unrest? /
+M00D_03B M00D dialogue
+Hmm? I sense sprite energy in the wall ahead. /
+  variant2: Hmm? I feel sprite energy from that wall. /
+  variant3: sprite energy => the power of sprites
+M00D_03C M00D dialogue
+Sprite energy? Then it's a pixie's work. /
+  variant2: Sprite energy? So a pixie is behind this. /
+  variant3: Sprite energy? Then a pixie must be responsible. /
+  variant4: Sprite energy? A pixie's doing, then. /
+M00D_03D M00D dialogue
+I can see a room beyond there. /
+  variant2: There's a room on the other side. /
+  variant3: there. => the opening.
+M00D_03E M00D dialogue
+So that pixie used these holes to follow us around, did it. /
+  variant2: around, did it. => around all along.
+  variant3: did it. => it seems.
+M00D_03F M00D dialogue
+Where is Reina, then? /
+  variant2: Where is Reina? /
+  variant3: then? => please?
+  variant4: then? => I ask?
+M00D_040 M00D dialogue
+What's with that attitude? We came to rescue you... /
+  variant2: Why so high and mighty? We came to rescue you... /
+  variant3: Why are you speaking so imperiously? We came to rescue you... /
+M00D_041 M00D dialogue
+Ha ha! You nearly became the star girl of the Pixie Circus. /
+  variant2: Ha ha! You almost ended up the Pixie Circus's star attraction. /
+  variant3: Ha ha! You very nearly became the Pixie Circus's leading lady. /
+M00D_042 M00D dialogue
+Oh, the animals? We already took them back to the village. /
+  variant2: We already took => We've brought
+  variant3:  => have; took => returned; back => 
+M00D_043 M00D dialogue
+That should do it. Shall we head back to the village? /
+  variant2: do it. => be enough.; head back => return
+M00D_044 M00D dialogue
+Thanks for coming all this way. Put on a good show. /
+  variant2: Put on a good show. => Good luck with the performance.
+  variant3: Put on a good => I wish you success with the
+M00D_045 M00D dialogue
+Well, goodbye. /
+M00D_046 M00D dialogue
+Hmm? Something about that wall bothers me. /
+  variant2: Hmm? I can't stop wondering about that wall. /
+  variant3: Hmm? There is something suspicious about the wall ahead. /
+M00E_000 M00E dialogue
+Shall we go investigate? /
+  variant2: Want to take a look? /
+  variant3: Shall we go and examine it? /
+M00E_001 M00E dialogue
+What's wrong? /
+  variant2: What happened? /
+  variant3: Is something the matter? /
+M00E_002 M00E dialogue
+Whoa! Don't stop so suddenly! It's dangerous. /
+  variant2: Eek! Don't stop without warning! We could get hurt. /
+  variant3: Whoa! Please don't stop so abruptly! It is quite dangerous. /
+M00E_003 M00E dialogue
+Are we completely lost? /
+M00E_004 M00E dialogue
+Oh, no... /
+  variant2: Oh, no, really... /
+M00E_006 M00E dialogue
+It looks like a village, but... /
+  variant2: but... => though...
+M00E_007 M00E dialogue
+But, I've never heard of a village here... /
+  variant2: But, => Still,
+M00E_008 M00E dialogue
+Could that mist have carried us all the way to Palmar...? /
+M00E_009 M00E dialogue
+Could there be villages called Palmar all along the road, perhaps? /
+  variant2: road, perhaps? => road?
+  variant3: perhaps? => I wonder?
+M00E_00A M00E dialogue
+Why is there just one in this village? /
+M00E_00B M00E dialogue
+Why are you protecting the harpy? /
+  variant2: Why do you want to protect the harpy? /
+  variant3: protecting => defending
+  variant4: Why would you defend that harpy? /
+M00E_00C M00E dialogue
+Why turn them down? They're being kind. Let's accept their hospitality. /
+  variant2: Why say no? They're being kind. We should accept their kindness. /
+  variant3: Why decline their offer? They're being kind. We should accept their kindness. /
+  variant4: turn them down? => refuse?
+M00E_00E M00E dialogue
+I didn't think anything of it... Was something strange about it? /
+  variant2: I hadn't noticed anything... Was something strange? /
+  variant3: I did not notice anything unusual... Was something strange there? /
+M00E_00F M00E dialogue
+Now that you mention it... I haven't seen any children. /
+  variant2: I haven't seen => There aren't; children. => children around.
+  variant3: Now that you mention it... There seem to be no children here. /
+M00E_010 M00E dialogue
+You're right... Sense Aura might tell us something. /
+  variant2: You're right... We might learn something with Sense Aura. /
+  variant3:  => An examination with; might tell us => may reveal
+M00E_011 M00E dialogue
+Watch out! They're all undead! /
+  variant2: Watch out! => Be careful!
+  variant3: Be careful! Every one of them is undead! /
+  variant4: Watch out! Undead, every one of them! /
+M00E_012 M00E dialogue
+What?! /
+  variant2: What did you say?! /
+M00E_013 M00E dialogue
+Another harpy, eh? /
+  variant2: Another harpy? /
+M00E_014 M00E dialogue
+Could yesterday's events be repeating themselves...? /
+M00E_015 M00E dialogue
+It's an illusion! /
+  variant2: It's => This is
+  variant3: It's => It is
+  variant4: An illusion, this is! /
+M00E_016 M00E dialogue
+Never mind that! Monsters are swarming out! /
+  variant2: Never mind that! There are monsters everywhere! /
+  variant3: Never mind that! A swarm of monsters has appeared! /
+M00E_017 M00E dialogue
+Looks like there's writing carved on the mound... /
+  variant2: There seems to be an inscription on the mound... /
+  variant3: There appears to be writing engraved on the mound... /
+M00E_018 M00E dialogue
+It's worn away; I can hardly read it... / "To my comrades who fell before our dream was fulfilled. Rest in peace. ...Palmar Lawrie" /
+  variant2:  => too; away; I can hardly => to; it... => clearly...
+  variant3: It's => It is badly; away; I can hardly read it... => and difficult to read...
+M00E_019 M00E dialogue
+Are you saying those undead were freemen who died here, then?! /
+  variant2: here, then?! => here?!
+  variant3: here, then?! => here long ago?!
+M00E_01A M00E dialogue
+But, why did they become undead...? /
+  variant2: But, => Still,
+M00E_01B M00E dialogue
+What is this place...? /
+M00E_01C M00E dialogue
+Not all of them, it seems. Look. Ghosts all over the place. /
+  variant2: It doesn't seem to be all of them. Look here. There are ghosts everywhere. /
+  variant3: That does not appear true of everyone. Please look. Apparitions are everywhere. /
+  variant4: Not => It seems not; them, it seems. => them did.
+M00E_01D M00E dialogue
+Work on the Freeman's Road once nearly stopped at Oran's border. They had no outside support. / But others heard of the freemen and carried on their work. It took 50 years to complete. /
+  variant2: border. => border, you see.; It took => They finished it after; years to complete. => long years.
+  variant3: border. => border, it seems.; took => was completed over a span of; years to complete. => years.
+  variant4: It took 50 => Fifty; to complete. => passed before it was finished.
+M00E_01E M00E dialogue
+They must be ghosts of those who died near Oran's border. /
+  variant2: must be ghosts => are probably the spirits; died => lost their lives
+M00E_01F M00E dialogue
+Hey, we might never get back here if we leave the forest. Let's solve this before we go. /
+  variant2: Listen, once we leave the forest, we may never return. We should resolve this matter first. /
+  variant3: Listen, we may be unable to return once we leave the forest. We should resolve this matter first. /
+M00E_020 M00E dialogue
+Leaving now won't solve anything. Are we going anyway, then? /
+  variant2: Nothing will be solved if we leave now. Are we going anyway? /
+  variant3: Departing now will resolve nothing. Are we going anyway, despite that? /
+M00E_021 M00E dialogue
+All right. /
+  variant2: All right, then. /
+  variant3: Understood. /
+M00E_022 M00E dialogue
+That's the spirit! Shall we head farther in? /
+  variant2: head => continue
+M00E_023 M00E dialogue
+I can see a mound on the hill to the north. Let's go there. /
+  variant2: There's what looks like a mound on the northern hill. We should investigate it. /
+  variant3:  => what appears to be; Let's go there. => We should investigate it.
+M00E_024 M00E dialogue
+Who do you mean? /
+M00E_025 M00E dialogue
+That ghost is trouble. /
+  variant2: trouble. => a problem.
+  variant3: That apparition is troublesome. /
+M00E_026 M00E dialogue
+That obsession has driven it mad. /
+  variant2: Its lingering obsession is so strong it's lost its mind. /
+  variant3: Its overwhelming obsession has robbed it of reason. /
+M00E_027 M00E dialogue
+I don't know. We'll have to meet the other ghost. /
+  variant2: I'm not sure. Our only choice is to speak with the other apparition. /
+  variant3: I cannot say. Our only choice is to speak with the other apparition. /
+M00E_028 M00E dialogue
+A test? /
+  variant2: You're testing us? /
+M00E_029 M00E dialogue
+What is that harpy, exactly? /
+M00E_02A M00E dialogue
+Looks like we made it angry. What now? /
+  variant2: We seem to have upset it. What should we do? /
+  variant3: We appear to have angered it. What should we do? /
+M00E_02B M00E dialogue
+At least let us send you to your rest in peace. /
+M00E_02C M00E dialogue
+I can hear the harpy singing. /
+M00E_02D M00E dialogue
+Is it thinking of Oran? Or Palmar, the village it never saw? /
+  variant2: Could it be remembering Oran? Or perhaps Palmar, which it never got to see? /
+  variant3: Is it thinking => Might its thoughts be;  => of;  => could; saw? => reach?
+M00E_02E M00E dialogue
+Probably both. /
+  variant2: Perhaps both of them. /
+M00E_02F M00E dialogue
+That hill bothers me. Let's take a look. /
+  variant2: I keep thinking about that hill. We should investigate. /
+  variant3: The hill we saw concerns me. We should investigate. /

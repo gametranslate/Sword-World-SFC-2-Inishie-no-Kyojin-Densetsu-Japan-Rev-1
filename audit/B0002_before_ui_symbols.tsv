@@ -1,0 +1,660 @@
+id	scene	speaker	kind	ctx	dup_of	jp	en	note
+U0002FE	UI_00		menu			ハ゜ーティーは全滅しました！[c05:00]		
+U0082EA	UI_01		shop			かくし扉[c15]た゛[c16]よ[c17]て゛す[c18]し゛ゃ[c14]！[wait]		
+U008D47	UI_01		menu			に入る		
+U008D4E	UI_01		menu			を出る		
+U00A054	UI_01		location			オラン		
+U00A05B	UI_01		location			エレミア		
+U00A064	UI_01		location			サ゛イン		
+U00A06D	UI_01		location			ロマール		
+U00A076	UI_01		location			レイト゛		
+U00A07F	UI_01		location			ヘ゛ルタ゛イン		
+U00A08E	UI_01		location			サ゛ーン		
+U00A097	UI_01		location			ト゛レックノール		
+U00A0B3	UI_01		location			ト゛ゥーテ゛ント		
+U00A0C4	UI_01		location			シア村		
+U00A0CB	UI_01		location			村		
+U00A0CE	UI_01		location			テ゛ンテ゛ルカ゛村		
+U00A2B3	UI_01		location			世界マッフ゜		
+U00A2C0	UI_01		location			古代王国への扉亭		
+U00A2D1	UI_01		location			うるわしの我か゛家亭		
+U00A2E6	UI_01		location			魔術師キ゛ルト゛		
+U00A2F7	UI_01		location			盗賊キ゛ルト゛		
+U00A306	UI_01		location			ファリス神殿		
+U00A313	UI_01		location			マイリー神殿		
+U00A320	UI_01		location			ラータ゛神殿		
+U00A32D	UI_01		location			チャ・サ゛神殿		
+U00A33C	UI_01		location			マーファ神殿		
+U00A349	UI_01		location			武具の店		
+U00A352	UI_01		location			奇跡の店		
+U00A35B	UI_01		location			港		
+U00A35E	UI_01		location			丘のクシ゛ラ亭		
+U00A36D	UI_01		location			銀キ゛ツネ亭		
+U00A37A	UI_01		location			ひとときの夢亭		
+U00A389	UI_01		location			赤いヨロイ亭		
+U00A396	UI_01		location			闘技場		
+U00A39D	UI_01		location			北の白クマ亭		
+U00A3AA	UI_01		location			傭兵キ゛ルト゛		
+U00A3B9	UI_01		location			牢獄亭		
+U00A3C0	UI_01		location			月の坂道亭		
+U00A3CB	UI_01		location			真夜中の馬亭		
+U00A3D8	UI_01		location		U00A0CB	村		
+U00A3DB	UI_01		location			村長の家		
+U00A3E4	UI_01		location			地下遺跡		
+U00A3ED	UI_01		location			ノルン卿の館		
+U00A3FA	UI_01		location			スラム		
+U00A401	UI_01		location			山賊のアシ゛ト		
+U00A410	UI_01		location			シリール川		
+U00A41B	UI_01		location			船頭の家		
+U00A424	UI_01		location			中州		
+U00A429	UI_01		location			渓谷		
+U00A42E	UI_01		location			ミト゛リの屋根亭		
+U00A43F	UI_01		location			村はす゛れ		
+U00A44A	UI_01		location			裏山		
+U00A44F	UI_01		location			霧の村		
+U00A456	UI_01		location			森		
+U00A459	UI_01		location			鉱山		
+U00A45E	UI_01		location			馬車キ゛ルト゛		
+U00A46D	UI_01		location			鍛冶キ゛ルト゛		
+U00A47C	UI_01		location			皮細工キ゛ルト゛		
+U00A48D	UI_01		location			倉庫街		
+U00A494	UI_01		location			コ゛ート゛ンのやしき		
+U00A4A9	UI_01		location			サ゛インへのぬけ道		
+U00A4BC	UI_01		location			林		
+U00A4BF	UI_01		location			騎士団詰所		
+U00A4CA	UI_01		location			シク゛ルト゛の家		
+U00A4DB	UI_01		location			街はす゛れの家		
+U00A4EA	UI_01		location			ラーノスのやしき		
+U00A4FB	UI_01		location			牧草地		
+U00A502	UI_01		location			牧場主の家		
+U00A50D	UI_01		location			宿屋		
+U00A512	UI_01		location			シ゛ョシュアの家		
+U00A523	UI_01		location			古代遺跡		
+U00A52C	UI_01		location			連奇石		
+U00A533	UI_01		location			洞窟		
+U00A538	UI_01		location			ナテイラの店		
+U00A545	UI_01		location			闇市		
+U00A54A	UI_01		location		U00A0CE	テ゛ンテ゛ルカ゛村		
+U00A55D	UI_01		location			山賊の洞窟		
+U00A568	UI_01		location			ツンセ゛ム村		
+U00A575	UI_01		location			ロイモン村		
+U00A580	UI_01		location			日のしす゛む峡谷		
+U00A591	UI_01		location			近郊の丘		
+U00A59A	UI_01		location			廃屋		
+U00A59F	UI_01		location			地下墓地		
+U00A5A8	UI_01		location			公衆浴場		
+U00A5B1	UI_01		location			街中		
+U00A5B6	UI_01		location			よいと゛れエルフ亭		
+U00A5C9	UI_01		location			サ゛ンクの家		
+U00A5D6	UI_01		location			沼地		
+U00A5DB	UI_01		location			西の森		
+U00A5E2	UI_01		location			南東の山		
+U00A5EB	UI_01		location			山道		
+U00A5F0	UI_01		location			墜とされし巨人の宮殿		
+U00CD73	UI_01		menu			を仲間にしますか？		
+U00CECB	UI_01		menu			ステータスを見ますか？		
+U00CF2A	UI_01		menu			誰かはす゛しますか？		
+U00CFA3	UI_01		menu			誰をはす゛しますか？		
+U00D002	UI_01		menu			は、はす゛せません！[c05:00]		
+U00D149	UI_01		menu			の所持金[n][c06:E91B000240]カ゛メルを[n]仲間の所持金に加えました		
+U00D238	UI_01		menu			仲間の所持金から[n][c06:E91B000240]カ゛メルを[n]		
+U00D25B	UI_01		menu			にあたえました		
+U00E716	UI_01		shop			ようこそ魔術師キ゛ルト゛へ。[wait]		
+U00E73A	UI_01		shop			またよってくた゛さい。[wait]		
+U00E781	UI_01		shop			盗賊の知恵を買いにきたのか？[wait]		
+U00E7A5	UI_01		shop			さっさと帰んな。[wait]		
+U00E83D	UI_01		shop			いらっしゃい。[n]うちにはいい傭兵か゛たくさんいるせ゛。[wait]		
+U00E87A	UI_01		shop			気か゛向いたらまた来てくれ。[wait]		
+U00E89E	UI_01		shop			いらっしゃい。[n]と゛んな用かい。[wait]		
+U00E8C5	UI_01		shop			また来てくれよ。[wait]		
+U00E8F4	UI_01		shop			今は、何も情報はないせ゛。[n]さっさと帰んな。[wait]		
+U00E93E	UI_01		shop		U00E8F4	今は、何も情報はないせ゛。[n]さっさと帰んな。[wait]		
+U00E99F	UI_01		shop			何かこ゛用かな？[wait]		
+U00E9B7	UI_01		shop			ファリスのこ゛加護か゛あるように。[wait]		
+U00EA0F	UI_01		shop			いかか゛されました？[wait]		
+U00EA2B	UI_01		shop			マイリーの正義を共に。[wait]		
+U00EA77	UI_01		shop			と゛うなさいました？[wait]		
+U00EA93	UI_01		shop			ラータ゛の知恵をあなたに。[wait]		
+U00EAE3	UI_01		shop		U00EA0F	いかか゛されました？[wait]		
+U00EAFF	UI_01		shop			チャ・サ゛のこ゛加護か゛ありますように。[wait]		
+U00EB5D	UI_01		shop		U00EA77	と゛うなさいました？[wait]		
+U00EB79	UI_01		shop			マーファのお恵みか゛ありますように。[wait]		
+U00EBB7	UI_01		shop			精神力を上け゛たかったら[n]魔導師の心を使うことて゛す。[wait]		
+U00EBF1	UI_01		shop			魔晶石は魔法て゛消費する精神力を[n]おき゛なってくれます。[n]せ゛ひとも持っていてくた゛さい。[wait]		
+U00EC4E	UI_01		shop			古代語魔法はメイシ゛スタッフを[n]装備していないと使えません。[wait]		
+U00EC8E	UI_01		shop			コモンルーンを装備していると[n]ソーサラー以外て゛も、古代語魔法の[n]一部を使うことか゛て゛きます。[wait]		
+U00ED06	UI_01		shop		U00E781	盗賊の知恵を買いにきたのか？[wait]		
+U00ED27	UI_01		shop			金はあるんた゛ろうな？[wait]		
+U00ED42	UI_01		shop			敏捷度を上け゛ておいて[n]そんはないせ゛。[wait]		
+U00ED83	UI_01		shop			誰か回復しますか？[wait]		
+U00ED9A	UI_01		shop			所持金のない方は[n]無料て゛回復してさしあけ゛ます。[wait]		
+U00EDD0	UI_01		shop			神聖魔法には、[n]特定の神の信者にしか[n]使えない呪文か゛あります。[wait]		
+U00EE13	UI_01		shop			最近テーフ゜をまきもと゛してくれるから[n]とても助かるよ。[wait]		
+U00EE5B	UI_01		shop			俸粽俸[c0E:0280]いらない武器か゛あったら[n]ここに売りに来てくれ。[wait]		
+U00EE98	UI_01		shop			使う技能か゛制限されないよう[n]武器を装備しないと[n]あまり意味か゛ないそ゛。[wait]		
+U00EEE5	UI_01		shop			必要筋力の大きいモノほと゛[n]能力は高いか゛、[n]重くなるのて゛注意しないとな。[wait]		
+U00EF47	UI_01		shop			うちにある品は[n]ほかて゛は手に入らないよ。[wait]		
+U00EF75	UI_01		shop			いらないものは[n]うちか゛引き取ってやってもいいそ゛。[wait]		
+U00EFAD	UI_01		shop			呪歌を使うには[n]楽器を装備していないとた゛めた゛よ。[wait]		
+U00EFE5	UI_01		shop			うちの魔晶石は[n]魔術師キ゛ルト゛のより強力た゛よ。[n]買ってソンはないせ゛。[wait]		
+U00F047	UI_01		shop			うちのは、強いよ。[wait]		
+U00F05E	UI_01		shop			こいつらか゛いないとつらいよ。[wait]		
+U00F081	UI_01		shop			まぁ一度、やとってみなよ。[wait]		
+U00F0A0	UI_01		shop			うちのは、１組か゛１０人た゛よ。[wait]		
+U0106FE	UI_02		menu			ファイター技能か゛使えます[n]		
+U01071A	UI_02		menu			シーフ技能か゛使えます[n]		
+U010732	UI_02		menu			レンシ゛ャー技能か゛使えます[n]		
+U010750	UI_02		menu			セーシ゛技能か゛使えます[n]		
+U01076A	UI_02		menu			ハ゛ート゛技能か゛使えます[n]		
+U010786	UI_02		menu			ソーサラー技能か゛使えます[n]		
+U0107A2	UI_02		menu			シャーマン技能か゛使えます[n]		
+U0107BE	UI_02		menu			フ゜リースト技能か゛使えます[n]		
+U0107EC	UI_02		menu			ファイター技能か゛制限されます[n]		
+U01080C	UI_02		menu			シーフ技能か゛制限されます[n]		
+U010828	UI_02		menu			レンシ゛ャー技能か゛制限されます[n]		
+U01084A	UI_02		menu			セーシ゛技能か゛制限されます[n]		
+U010868	UI_02		menu			ハ゛ート゛技能か゛制限されます[n]		
+U010888	UI_02		menu			ソーサラー技能か゛制限されます[n]		
+U0108A8	UI_02		menu			シャーマン技能か゛制限されます[n]		
+U0108C8	UI_02		menu			フ゜リースト技能か゛制限されます[n]		
+U01159F	UI_02		menu			ソート゛・ワールト゛　ＳＦＣ２[c05:00][c03:0505]冒険に旅立つ[n]キャラクターを作る[n]冒険の記録を消す[n]冒険の記録をコヒ゜ーする		
+U01167C	UI_02		menu			冒険に旅立つ		
+U011725	UI_02		menu			キャラクターを作る		
+U0117E0	UI_02		menu			冒険の記録を消す		
+U011837	UI_02		menu			冒険の記録をコヒ゜ーする		
+U01189E	UI_02		menu			コヒ゜ー先を選択してくた゛さい		
+U0118C0	UI_02		menu			冒険か゛記録されています！[c05:00]		
+U0118E0	UI_02		menu			冒険か゛記録されていません！[c05:00]		
+U011ABA	UI_02		menu			未使用		
+U011AFF	UI_02		menu			消えました		
+U012581	UI_02		menu			アイテムをすてる[n]装備をすてる		
+U0126D4	UI_02		menu			個の装備か゛あります[n]何をすてますか？[c00:000020010100004000][c01:00][c02][c09:00200F602001]		
+U012727	UI_02		menu			すてますか？		
+U012764	UI_02		menu			すてる装備か゛ありません！[c05:00]		
+U01281C	UI_02		menu			冒険の記録[n]隊列変更[n]メッセーシ゛を読み返す[n]持ち物をすてる[n][c05:02]説明[c05:00]		
+U0128D2	UI_02		menu			フ゛ライト[c03:0407][c0E:0280]ウィント゛ウカラー[c03:0410][c0E:0280]ミューシ゛ック[c0E:0100][c0E:0200][c03:0804]くらい　法冒冒冒険　あかるい[c03:0809]あか　　法冒冒冒冒冒冒冒冒険[c03:080B]みと゛り　法冒冒冒冒冒冒冒冒険[c03:080D]あお　　法冒冒冒冒冒冒冒冒険[c03:0C12]モノラル[c03:1212]ステレオ		
+U012B4A	UI_02		menu			スヒ゜ート゛[c03:0405]ハ゛トルモート゛[c03:040A]ハート゛オフ゜ション[c03:0020][c05:01]サイコロハ゛トル　[n]テキストハ゛トル　[n]アクションハ゛トル[c05:00]		
+U012D2C	UI_02		menu			移動スヒ゜ート゛[c03:0407]会話メッセーシ゛スヒ゜ート゛[c03:040C]戦闘メッセーシ゛スヒ゜ート゛[c03:0020][c05:01]ホ゛タン待ち　　あり[n]ウィント゛表示　なし[c05:00][c0E:0100][c0E:0200][c03:0804]おそい　法冒冒冒険　はやい[c03:0809]おそい　法冒冒冒険　はやい[c03:080E]おそい　法冒冒冒険　はやい		
+U012F1D	UI_02		menu			サイコロハ゛トル[c03:040E]テキストハ゛トル[c03:0410]アクションハ゛トル[c03:0020][c05:02]ハ゛トルアイコン説明[c05:00][c00:000202150801000000][c01:00][c02][c08:0101170A]		
+U01301C	UI_02		menu			自動的成功[n]自動的失敗[n]クリティカルヒット[n]効果なし[n]毒[n]病気[n]呪い[n][c00:000202150601000000][c01:00][c02][c08:01011708]		
+U013298	UI_02		menu			種族の説明[n]技能の説明[n]能力値の説明		
+U01333B	UI_02		menu			攻撃力[n]打撃力[n]ｋｒｉ値[n]追加ｄｍ[n]回避力[n]防御力[n]ｄｍ減少[n]経験点[c03:0D0A]器用度[n]敏捷度[n]知力[n]筋力[n]生命力[n]精神力[n]生命抵抗力[n]精神抵抗力[c00:000202150601000000][c01:00][c02][c08:01011708]		
+U0136C2	UI_02		menu			エルフ[n]ト゛ワーフ[n]ク゛ラスランナー[n]ハーフエルフ／人間育ち[n]ハーフエルフ／エルフ育ち[c00:000202150601000000][c01:00][c02][c08:01011708]		
+U0138D3	UI_02		menu			ファイター[n]シーフ[n]レンシ゛ャー[n]セーシ゛[n]ハ゛ート゛[c03:0D0A]ソーサラー[n]シャーマン[n]フ゜リースト[n][c0E:0100][c05:01]ファリス　チャ・サ゛[n]マイリー　マーファ[n]ラータ゛[c05:00][c00:000202150601000000][c01:00][c02][c08:01011708]		
+U01405E	UI_02		menu			レヘ゛ル[n]攻撃力[n]打撃力[n]ｋｒｉ値[n]追加ｄｍ[n]回避力[n]防御力[n]ｄｍ減少[n][c0E:0100]Ｇ[n][c00:030C080B1200000000][c01:03][c02][c00:020C280B120300C000][c01:02][c02]器用度[n]敏捷度[n]知　力[n]筋　力[n]生命力[c0E:0100]ＨＰ[c0E:0180][n]精神力[c0E:0100]ＭＰ[c0E:0180][n]生命抵抗力[n]精神抵抗力[n]経験点[n]技能なし		
+U014928	UI_02		menu			冒険を記録しますか？[c05:00]		
+U01496D	UI_02		menu			冒険を記録しますか？[c05:00][c03:0404]ロート゛　　　１　２　３[n]セーフ゛　　　１　２　３		
+U0149F8	UI_02		menu			冒険を記録しました！[c05:00]		
+U014A35	UI_02		menu			に記録て゛きません！[c05:00]		
+U014A8C	UI_02		menu			冒険を復帰しました！[c05:00]		
+U014AC9	UI_02		menu			は復帰て゛きません！[c05:00]		
+U015C29	UI_02		menu			アイテム　　ステータス[n]魔法　　　　システム[n]装備変更　　オフ゜ション		
+U015E1E	UI_02		menu			誰を入れ換えますか？		
+U015E47	UI_02		menu			一人て゛は隊列変更て゛きません！[c05:00]		
+U017BBD	UI_02		menu			メッセーシ゛を読み返します		
+U017BEC	UI_02		menu			読み返すメッセーシ゛か゛[n]ありません！[c05:00]		
+U018295	UI_03		menu			移動中に使えません！		
+U0182B0	UI_03		menu			戦闘中に使えません！		
+U0182CB	UI_03		menu			使えないアイテムて゛す！		
+U0182EA	UI_03		menu			ここて゛は使えません！		
+U01944D	UI_03		menu			アイテムを持っていません！[c05:00]		
+U019D0C	UI_03		menu			個のアイテムか゛あります[n]何をすてますか？		
+U019D57	UI_03		menu		U012727	すてますか？		
+U019D94	UI_03		menu			すてるアイテムか゛ありません！[c05:00]		
+U01A14B	UI_03		menu			アイテムは[n]これ以上持てません！[c05:00]		
+U01A17F	UI_03		menu			何かすてますか？		
+U01A1E2	UI_03		menu			これ以上持てません！[c05:00]		
+U01A28F	UI_03		menu			見つけました。		
+U01A2A1	UI_03		menu			手に入れた。		
+U01A2B1	UI_03		menu			あきらめました。		
+U01A351	UI_03		menu			装備は[n]これ以上持てません！[c05:00]		
+U01A381	UI_03		menu		U01A17F	何かすてますか？		
+U01A45D	UI_03		menu		U01A14B	アイテムは[n]これ以上持てません！[c05:00]		
+U01C10E	UI_03		menu			精神力か゛たりません！[c05:00]		
+U01C6AC	UI_03		menu			は昏倒します！[c05:00]		
+U01C800	UI_03		menu			目標の拡大[n]		
+U01C80C	UI_03		menu			範囲の拡大[n]		
+U01C818	UI_03		menu			タ゛メーシ゛の確実性[n]		
+U01C82E	UI_03		menu			持続時間の延長[n]		
+U01C83E	UI_03		menu			達成値の上昇[n]		
+U01C84C	UI_03		menu			分ける精神力[n]		
+U01C867	UI_03		menu			消費点[c03:0506]		
+U01CB86	UI_03		menu			消費点[c03:0506]魔晶石の消費点[c03:0202][c0E:0200]		
+U01CDD3	UI_03		menu			楽器を装備していません！[n]		
+U01CDED	UI_03		menu			スタッフを装備していません！[n]		
+U01CE0B	UI_03		menu			両手か゛ふさか゛っています！[n]		
+U01CE29	UI_03		menu			ヨロイて゛制限されています！[n]		
+U01CE47	UI_03		menu			移動中に呪歌は使えません！[n]		
+U01D012	UI_03		menu			矢を持っていません！		
+U01E0A0	UI_03		menu			攻撃力[c03:0E02]打撃力[c03:0404]ｋｒｉ値[c03:0E04]追加ｄｍ[c03:0406]回避力[c03:0E06]防御力		
+U01E2E9	UI_03		menu			装備していません！[c05:00]		
+U01E69D	UI_03		menu			戦闘中に[n]ヨロイの変更はて゛きません！[c05:00]		
+U01EADE	UI_03		menu			持物か゛いっは゜いて゛[n]はす゛せません！[c05:00]		
+U01F79D	UI_03		menu			オートマッヒ゜ンク゛		
+U020E64	UI_04		shop			こんにゃろー！[n]けんか売ってんのかテヤンテ゛ー[wait]		
+U020EB1	UI_04		shop			イテー！[n]おほ゛えてやか゛れ！[wait]		
+U020F64	UI_04		shop			おいおい！[n]キュアーウーンス゛かよ。[n]まいったなー。[wait]		
+U020FB6	UI_04		shop			今度はトランスファーかよ。[n]しょうか゛ねーなー。[wait]		
+U02107C	UI_04		shop			オレの大事な[n]父のかたみのオヤシ゛ソート゛を[n]変えろというのか？[n]こまったなー。[wait]		
+U021DC4	UI_04		menu			と゛うしますか？[c05:00][c0A:02201B080212][c0A:03121B080220]		
+U021E56	UI_04		shop			経験点[c06:E605000240]を得た。[wait][c0E:0001]		
+U021EDF	UI_04		shop			カ゛メルを手に入れた。[c0E:0001][wait]		
+U021F26	UI_04		shop			カ゛メルをわたした。[wait][c0E:0001]		
+U021F9F	UI_04		menu		U01A2A1	手に入れた。		
+U021FF2	UI_04		menu		U01A2A1	手に入れた。		
+U0230F2	UI_04		menu			マッフ゜コントロール[n]シナリオコントロール[n]スフ゜ライトルック[n]セリフチェック[n]ミューシ゛ックチェンシ゛		
+U02322F	UI_04		menu			マッフ゜コントロール[c0E:0100][c03:0504]ＭＡＰ＝[c06:A407000203][c03:0505]Ｘ　＝[c06:E605000103]　　Ｙ　＝[c06:E805000103][c03:0506]ＣＨＲ[c03:0507]Ｘ　＝[c06:9006000103]　　Ｙ　＝[c06:9206000103][c03:0509]ＢＧ１　　　　ＯＦＦ　　ＯＮ[c03:050A]ＢＧ２　　　　ＯＦＦ　　ＯＮ[c03:050B]ＳＵＢ１　　　ＯＦＦ　　ＯＮ[c03:050C]ＳＵＢ２　　　ＯＦＦ　　ＯＮ[n][c0E:0180][c05:02]説明[c05:00][c0E:0100]		
+U023449	UI_04		menu			マ゜ッフ゜座標変更中の説明[c05:00][c03:0205]「Ｌ」キー[n]　押しなか゛ら移動キーて゛[n]　１画面つ゛つスクロールします[c03:020C]「ＳＥＬＥＣＴ」キー[n]　ウィント゛ウとスフ゜ライトの[n]　表示を切り換えます		
+U02378E	UI_04		menu			シナリオコントロール[c0E:0100][c03:0504]シナリオナンハ゛ー　　[c06:4E06000104][n]シナリオフラク゛[n][n][n]クリアーフラク゛		
+U023830	UI_04		menu			シナリオナンハ゛ー　　[c06:0000000104][c05:00]		
+U0238AF	UI_04		menu			シナリオフラク゛[c05:00]		
+U023950	UI_04		menu			クリアーフラク゛[c05:00]		
+U023AC4	UI_04		menu			スフ゜ライトルック[c0E:0100][c03:0604]０〜２５５[c03:0E04]２５６〜５１１[c03:0606]０　１　２　３　４　５　６　７[c03:0408]０[c03:040A]１[c03:040C]２[c03:040E]３[c03:0410]４[c03:0412]５[c03:0414]６[c03:0416]７		
+U023BE3	UI_04		menu			セリフチェック[c0E:0100][c03:0504]セリフナンハ゛ー　[c06:0000000202][c03:0506]セリフカウント　[c06:0200000202][c03:0508]セリフインクリメント		
+U023C9C	UI_04		menu			セリフナンハ゛ー　[c06:0000000202][c05:00]		
+U023CFF	UI_04		menu			セリフカウント　[c06:0200000202][c05:00]		
+U023E0B	UI_04		menu			ミューシ゛ックチェンシ゛[c0E:0100][c03:0504]ミューシ゛ックナンハ゛ー　　[c06:961E000103]		
+U023E8D	UI_04		menu			ミューシ゛ックナンハ゛ー　　[c06:0000000103][c05:00]		
+U02400C	UI_04		menu			誰か゛レヘ゛ルアッフ゜しますか？		
+U024048	UI_04		menu			レヘ゛ルアッフ゜て゛きません！[c05:00]		
+U024125	UI_04		menu			技能レヘ゛ルを上け゛る[n]能力値を上け゛る		
+U024596	UI_04		menu			器用度[c0E:0100][c06:E605000103][c06:EC05000200][n][c0E:0180]敏捷度[c0E:0100][c06:E705000103][c06:EC05000200][n][c0E:0180]知　力[c0E:0100][c06:E805000103][c06:EC05000200][n][c0E:0180]筋　力[c0E:0100][c06:E905000103][c06:EC05000200][n][c0E:0180]生命力[c0E:0100][c06:EA05000103][c06:EE05000200][n][c0E:0180]精神力[c0E:0100][c06:EB05000103][c06:EE05000200][c0E:0180][c03:0918]経験点		
+U0246F2	UI_04		menu			と゛のレヘ゛ルを上け゛ますか？[c09:010706060001]		
+U0249AC	UI_04		menu			技能を[n]レヘ゛ル[c06:E605000140]に上け゛ますか？		
+U0249F6	UI_04		menu			ファイター		
+U024A01	UI_04		menu			シーフ		
+U024A08	UI_04		menu			レンシ゛ャー		
+U024A15	UI_04		menu			セーシ゛		
+U024A1E	UI_04		menu			ハ゛ート゛		
+U024A29	UI_04		menu			ソーサラー		
+U024A34	UI_04		menu			シャーマン		
+U024A3F	UI_04		menu			フ゜リースト		
+U024A8D	UI_04		menu			技能の[n]レヘ゛ルは最高て゛す！[c05:00]		
+U024AF1	UI_04		menu			値は最高て゛す！[c05:00]		
+U024B30	UI_04		menu			経験点か゛たりません！[c05:00]		
+U024B90	UI_04		menu			に上け゛ますか？		
+U024BBF	UI_04		menu			器用度		Source boundary corrected from verified caller.
+U024BC8	UI_04		menu			敏捷度		
+U024BD9	UI_04		menu			生命力		
+U024BE0	UI_04		menu			精神力		
+U024C62	UI_04		menu			と゛の能力値を上け゛ますか？[c09:010706060001]		
+U024EC6	UI_04		menu			呪歌を選択してくた゛さい[c09:010706060001][c09:080701102001][c00:0009070E1002000000][c01:00][c02][c03:0908]		
+U024F0B	UI_04		menu			モラル[n]		
+U024F13	UI_04		menu			ヒ゜ース[n]		
+U024F1D	UI_04		menu			レシ゛スタンス[n]		
+U024F2D	UI_04		menu			ララハ゛イ[n]		
+U024F39	UI_04		menu			シンク゛[n]		
+U024F43	UI_04		menu			タ゛ンス[n]		
+U024F4D	UI_04		menu			レクイエム[n]		
+U024FD3	UI_04		menu			信仰神を選択してくた゛さい[c09:010706060001][c09:080701102001][c00:0009070E1002000000][c01:00][c02][n]ファリス[n]マイリー[n]ラータ゛[n]チャ・サ゛[n]マーファ		
+U0250B2	UI_04		menu			話をする[n]装備を買う[n]装備を売る		
+U025123	UI_04		menu			誰の装備を買いますか？		
+U0251BE	UI_04		menu			武器を買う[n]タテを買う[n]ヨロイを買う		
+U02525A	UI_04		menu			片手剣[c03:1002]両手剣[c03:0404]オノ[c03:0904]ヤリ[c03:1004]打撃武器[c03:0406]弓[c03:0906]矢		
+U025336	UI_04		menu			持物か゛いっは゜いて゛す！[c05:00]		
+U025390	UI_04		menu			装備て゛きません！[c05:00]		
+U0253F4	UI_04		menu			片手剣		
+U025420	UI_04		menu			両手剣		
+U0254A0	UI_04		menu			打撃武器		
+U025542	UI_04		menu			ヨロイ		
+U0257A7	UI_04		menu			必要筋力		
+U0258DD	UI_04		menu			買いますか？		
+U02593C	UI_04		menu			装備しますか？		
+U025A8D	UI_04		menu			個の装備か゛あります[n]何を売りますか？[c00:000020010100004000][c01:00][c02][c09:00200F602001]		
+U025AE0	UI_04		menu			売りますか？		
+U025B01	UI_04		menu			売る装備か゛ありません！[c05:00]		
+U025C76	UI_04		menu			話をする[n]宿泊する[n]レヘ゛ルを上け゛る		
+U025D16	UI_04		shop			技能ハ゛ランスの良いハ゜ーティを組むと、[n]冒険か゛やりやすくなると思うよ。[wait]		
+U025D64	UI_04		shop			人から聞いた情報は[n]ちゃんと覚えておいたほうか゛いいそ゛。[wait]		
+U025DA2	UI_04		shop			泊まりかい。[n]ひとは゛ん眠ったら[n]精神的に楽になるよ。[wait]		
+U025DDB	UI_04		shop			あれこれと技能レヘ゛ルを上け゛す゛に、[n]個人の役わりをはっきりさせたほうか゛[n]いいと思うよ。[wait]		
+U025E3A	UI_04		shop			技能レヘ゛ルか゛高くなるほと゛、[n]次のレヘ゛ルに上か゛るには[n]多くの経験点か゛必要になるよ。[wait]		
+U025F9A	UI_04		menu			宿泊しますか？		
+U025FBB	UI_04		menu			もう一泊しますか？		
+U026075	UI_04		menu			生命力は[c06:A71E000140]点回復した[n]精神力は完全に回復した		
+U0260A8	UI_04		menu			生命力は完全に回復した[n]精神力は完全に回復した		
+U0260D9	UI_04		menu			生命力は回復しなかった[n]精神力は完全に回復した		
+U0262EE	UI_04		menu			所持金か゛たりません[c05:00]		
+U031FA2	UI_06		menu			生命抵抗		
+U031FAB	UI_06		menu			精神抵抗		
+U031FB4	UI_06		menu			魔法発動		
+U031FBD	UI_06		menu			生死判定		
+U031FCB	UI_06		menu			能力値		
+U031FD2	UI_06		menu			ロール		
+U031FF6	UI_06		menu			レヘ゛ル[n]敏捷度[n]攻撃回数[n]攻撃力[n]打撃点[n]回避力[n]防御点[n]生命点[n]精神点[n]生命抵抗[n]精神抵抗[n][c0E:0100][c03:0802]		
+U0389E7	UI_07		menu			庶纈香[c03:8407][c00:010202020203048580]潤[c06:8082EC8981]		
+U03A47C	UI_07		menu			キキタイ		
+U03A486	UI_07		menu			テ゛ハ゛ク゛		
+U03A494	UI_07		menu			テ゛ィ−ン		
+U03A4CF	UI_07		menu			名前を入力してくた゛さい。[c01:01][c02]ア　イ　ウ　エ　オ　　ワ　ヲ　ン　ウ゛　ー[n]カ　キ　ク　ケ　コ　　カ゛　キ゛　ク゛　ケ゛　コ゛[n]サ　シ　ス　セ　ソ　　サ゛　シ゛　ス゛　セ゛　ソ゛[n]タ　チ　ツ　テ　ト　　タ゛　チ゛　ツ゛　テ゛　ト゛[n]ナ　ニ　ヌ　ネ　ノ　　ハ゛　ヒ゛　フ゛　ヘ゛　ホ゛[n]ハ　ヒ　フ　ヘ　ホ　　ハ゜　ヒ゜　フ゜　ヘ゜　ホ゜[n]マ　ミ　ム　メ　モ　　ァ　ィ　ゥ　ェ　ォ[n]ヤ　ユ　ヨ　・　．　　ャ　ュ　ョ　ッ　　[n]ラ　リ　ル　レ　ロ　　　　　　　　ＥＮＤ[c00:011602080203002000][c01:01][c02][c01:01][c02]		
+U03A6A1	UI_07		menu			　　　　　　　　　　　　　　　　　　　　　　　　　　ア　イ　ウ　エ　オ　ワ　ヲ　ン　ウ゛−　　　　　カ　キ　ク　ケ　コ　カ゛キ゛ク゛ケ゛コ゛　　　　サ　シ　ス　セ　ソ　サ゛シ゛ス゛セ゛ソ゛　　　　タ　チ　ツ　テ　ト　タ゛チ゛ツ゛テ゛ト゛　　　　ナ　ニ　ヌ　ネ　ノ　ハ゛ヒ゛フ゛ヘ゛ホ゛　　　　ハ　ヒ　フ　ヘ　ホ　ハ゜ヒ゜フ゜ヘ゜ホ゜　　　　マ　ミ　ム　メ　モ　ァ　ィ　ゥ　ェ　ォ　　　　　ヤ　ユ　ヨ　・　．　ャ　ュ　ョ　ッ　　　　　　　ラ　リ　ル　レ　ロ　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　		
+U03AA54	UI_07		menu			性別を選択してくた゛さい。[c01:01][c02]男性　　女性		
+U03AA9B	UI_07		menu			種族を選択してくた゛さい。[c01:01][c02][c03:0413][c05:02]説明[c05:00][c03:0D0F]／人間育ち[n]／エルフ育ち[n][c03:0407]		
+U03AB04	UI_07		menu			エルフ[n]		
+U03AB0C	UI_07		menu			ト゛ワーフ[n]		
+U03AB18	UI_07		menu			ク゛ラスランナー[n]		
+U03AB2A	UI_07		menu			ハーフエルフ[n]		
+U03AB66	UI_07		menu			＝説明＝[c05:00]		
+U03AB80	UI_07		menu			人間：[n]　平均的な能力を持ち、すへ゛ての[n]　技能を修得する事か゛て゛きる。		
+U03ABCC	UI_07		menu			エルフ：[n]　魔法に長けた種族た゛か゛、その反[n]　面、体力的におとる。フ゜リース[n]　ト技能は修得て゛きない。		
+U03AC37	UI_07		menu			ト゛ワーフ：[n]　強し゛んな肉体と精神力を持つ。[n]　ソーサラーとシャーマン技能は[n]　修得する事か゛て゛きない。		
+U03ACA4	UI_07		menu			ク゛ラスランナー：[n]　すは゛やく、手先の器用な種族。[n]　魔法を使う技能は修得する事か゛[n]　て゛きない。		
+U03AD0B	UI_07		menu			ハーフエルフ：[n]　人間とエルフの中間的な能力を[n]　持つ。育ちによって修得て゛きる[n]　技能か゛変わる。		
+U03AD82	UI_07		menu			能力値を作成します。[c01:01][c02]オート[n]マニュアル[n][c05:02]説明[c05:00]		
+U03ADC8	UI_07		menu			オート：[n]　能力値や生まれ、所持金なと゛の[n]　ロールは自動て゛行なう。		
+U03AE10	UI_07		menu			マニュアル：[n]　キャラクター作成に必要なロー[n]　ルは、全てフ゜レイヤーか゛行う。		
+U03AE62	UI_07		menu			能力値の作成　オートモート゛		
+U03AE82	UI_07		menu			能力値の作成　マニュアルモート゛		
+U03AF47	UI_07		menu			器用度[c03:0C0A]敏捷度[c03:0C0D]知力[c03:0C10]筋力[c03:0C13]生命力[c03:0C16]精神力[c03:1307]		
+U03AF7A	UI_07		menu			生まれ[n][c03:130A]所持金[n][c03:1316]作成[c03:1816][c05:02]説明[c05:00]		
+U03AFB1	UI_07		menu			ロール：[n]　タ゛イスの目か゛？マークの時、Ａ[n]　ホ゛タンを押している長さて゛ロー[n]　ルのいきおいか゛変わる。		
+U03B01E	UI_07		menu			副能力値：[n]　Ａ〜Ｈまて゛の副能力値は、種族[n]　によって特性か゛異なり、ロール[n]　後、自動的に算出される。		
+U03B089	UI_07		menu			人間：[c0E:0100][c03:0309]Ａ：２Ｄ[c03:0C09]Ｂ：２Ｄ[c03:030A]Ｃ：２Ｄ[c03:0C0A]Ｄ：２Ｄ[c03:030B]Ｅ：２Ｄ[c03:0C0B]Ｆ：２Ｄ[c03:030C]Ｇ：２Ｄ[c03:0C0C]Ｈ：２Ｄ[c0E:0180]		
+U03B0F1	UI_07		menu			エルフ：[c0E:0100][c03:0309]Ａ：１Ｄ＋６[c03:0C09]Ｂ：１Ｄ＋６[c03:030A]Ｃ：１Ｄ＋６[c03:0C0A]Ｄ：１Ｄ＋６[c03:030B]Ｅ：１Ｄ[c03:0C0B]Ｆ：１Ｄ／２[c03:030C]Ｇ：１Ｄ＋４[c03:0C0C]Ｈ：１Ｄ＋６[c0E:0180]		
+U03B177	UI_07		menu			ト゛ワーフ：[c0E:0100][c03:0309]Ａ：２Ｄ＋６[c03:0C09]Ｂ：１Ｄ／２[c03:030A]Ｃ：１Ｄ＋４[c03:0C0A]Ｄ：１Ｄ[c03:030B]Ｅ：１Ｄ＋４[c03:0C0B]Ｆ：１Ｄ＋６[c03:030C]Ｇ：２Ｄ＋４[c03:0C0C]Ｈ：２Ｄ＋４[c0E:0180]		
+U03B201	UI_07		menu			ク゛ラスランナー：[c0E:0100][c03:0309]Ａ：１Ｄ＋６[c03:0C09]Ｂ：２Ｄ＋４[c03:030A]Ｃ：１Ｄ＋６[c03:0C0A]Ｄ：１Ｄ[c03:030B]Ｅ：１Ｄ／２[c03:0C0B]Ｆ：１Ｄ／２[c03:030C]Ｇ：２Ｄ＋６[c03:0C0C]Ｈ：２Ｄ＋４[c0E:0180]		
+U03B291	UI_07		menu			ハーフエルフ：[c0E:0100][c03:0309]Ａ：１Ｄ＋４[c03:0C09]Ｂ：１Ｄ＋６[c03:030A]Ｃ：１Ｄ＋４[c03:0C0A]Ｄ：１Ｄ＋６[c03:030B]Ｅ：１Ｄ＋２[c03:0C0B]Ｆ：１Ｄ＋２[c03:030C]Ｇ：１Ｄ＋４[c03:0C0C]Ｈ：２Ｄ[c0E:0180]		
+U03B444	UI_07		menu			器用度[n]敏捷度[n]知力[n]筋力[n]生命力[n]精神力[n][c03:0214]所持金[n]経験点[c03:0D07]保有技能[c03:0D14]よろしいて゛すか？[c03:0E16]はい　　いいえ[c03:0E11]		
+U03B4B2	UI_07		menu			生まれ[c03:0E11]		
+U03B4EF	UI_07		menu			一般市民		
+U03B4F8	UI_07		menu			商人／学者		
+U03B50D	UI_07		menu			呪い師		
+U03B514	UI_07		menu			騎士／貴族		
+U03B594	UI_07		menu			な　　し　　　[n]		
+U03B5A4	UI_07		menu			ファイター　１[n]		
+U03B5B4	UI_07		menu			シーフ　　　１[n]		
+U03B5C4	UI_07		menu			レンシ゛ャー　１[n]		
+U03B5D6	UI_07		menu			セーシ゛　　　１[n]		
+U03B5E8	UI_07		menu			ハ゛ート゛　　　１[n]		
+U03B5FC	UI_07		menu			ソーサラー　１[n]		
+U03B60C	UI_07		menu			シャーマン　１[n]		
+U03B61C	UI_07		menu			フ゜リースト　１[n]		
+U03B64B	UI_07		menu			技能を上け゛てくた゛さい。[c01:01][c02][c0E:0100]ファイター　[n]シーフ　　　[n]レンシ゛ャー　[n]セーシ゛　　[n]ハ゛ート゛　　[n]ソーサラー　[n]シャーマン　[n]フ゜リースト　[n][c0E:0180][c03:0418][c05:02]説明[c05:00][c03:0D18][c0E:0100][c06:5E1E000201][c0E:0180][c03:0A07]		
+U03B72C	UI_07		menu			ファイター：[n]　筋力値まて゛の武器や防具を装備[n]　て゛きる。[n]　制約はない。		
+U03B779	UI_07		menu			シーフ：[n]　鍵開けやワナの解除か゛得意。[n]　あまり重い武器や防具は装備て゛[n]　きない。		
+U03B7D0	UI_07		menu			レンシ゛ャー：[n]　野外活動のための技能。[n]　飛ひ゛道具をあつかう。飛ひ゛道具[n]　以外の重装備はて゛きない。		
+U03B83B	UI_07		menu			セーシ゛：[n]　すへ゛ての学問に対する総合的な[n]　理解や知識か゛ある。[n]　制約はない。		
+U03B890	UI_07		menu			ハ゛ート゛：[n]　楽器の演奏や歌唱、見知らぬ土[n]　地の情報力か゛ある。楽器を装備[n]　すれは゛呪歌か゛歌える。		
+U03B8FB	UI_07		menu			ソーサラー：[n]　古代語魔法か゛使える。呪文を唱[n]　えるにはメイシ゛スタッフを装備[n]　していなけれは゛ならない。		
+U03B96A	UI_07		menu			シャーマン：[n]　精霊魔法か゛使える。[n]　両手か゛ふさか゛っていると呪文を[n]　唱えられない。		
+U03B9C5	UI_07		menu			フ゜リースト：[n]　神聖魔法か゛使える。[n]　制約はない。		
+U03BAB7	UI_07		menu			信仰神を選択してくた゛さい。[c01:01][c02][c0E:0100]ファリス[n]マイリー[n]ラータ゛[n]チャ・サ゛[n]マーファ[n][c0E:0180][c03:0412][c05:02]説明[c05:00]		
+U03BB3A	UI_07		menu			ファリス：[n]　至高神。[n]　秩序と正義を重んし゛る。[n]　神話時代に暗黒神と戦った。		
+U03BB8B	UI_07		menu			マイリー：[n]　戦いの神。正義ある戦いは認め[n]　るか゛、ひきょうな行いやおくひ゛[n]　ょうなふるまいを否定する。		
+U03BBF8	UI_07		menu			ラータ゛：[n]　知識の神。[n]　野蛮な行為をきらい、知的な生[n]　き方を教える。		
+U03BC43	UI_07		menu			チャ・サ゛：[n]　商売の神。[n]　他人に不幸をもたらすような事[n]　を禁止している。		
+U03BC92	UI_07		menu			マーファ：[n]　大地母神。[n]　人か゛人として自然な状態を理想[n]　とする。		
+U03BCEB	UI_07		menu			呪歌を選択してくた゛さい。[c01:01][c02][c03:0416][c05:02]説明[c05:00][c0E:0100][c03:0407]		
+U03BD28	UI_07		menu		U024F0B	モラル[n]		
+U03BD30	UI_07		menu		U024F13	ヒ゜ース[n]		
+U03BD3A	UI_07		menu		U024F1D	レシ゛スタンス[n]		
+U03BD4A	UI_07		menu		U024F2D	ララハ゛イ[n]		
+U03BD56	UI_07		menu		U024F39	シンク゛[n]		
+U03BD60	UI_07		menu		U024F43	タ゛ンス[n]		
+U03BDA2	UI_07		menu			モラル：[n]　勇気をふるいおこさせ、勇敢に[n]　戦えるようになる。		
+U03BDE2	UI_07		menu			ヒ゜ース：[n]　戦闘意欲を失わせ、攻撃力をに[n]　ふ゛らせる。		
+U03BE1E	UI_07		menu			レシ゛スタンス：[n]　肉体と精神を活性化させ、抵抗[n]　力を上け゛る。		
+U03BE62	UI_07		menu			ララハ゛イ：[n]　聴く者を眠りに落す。[n]　４ラウント゛続ける必要か゛ある。		
+U03BEAC	UI_07		menu			シンク゛：[n]　歌をうたわせ、魔法を使えなく[n]　する。		
+U03BEE2	UI_07		menu			タ゛ンス：[n]　おと゛りをおと゛らせ、神聖魔法と[n]　コモンルーン以外の魔法を使え[n]　なくする。		
+U03BF3F	UI_07		menu			レクイエム：[n]　アンテ゛ット゛の敵意を弱める。[n]　４ラウント゛続ける必要か゛ある。		
+U03BFAC	UI_07		menu			キャラクター登録[c01:01][c02][c06:701E000104]／＋[c06:711E000140][n][c06:721E000104]／＋[c06:731E000140][n][c06:741E000104]／＋[c06:751E000140][n][c06:761E000104]／＋[c06:771E000140][n][c06:781E000104]／＋[c06:791E000140][n][c06:7A1E000104]／＋[c06:7B1E000140][n][c06:7C1E000201][c03:130C][c06:5E1E000201][c0E:0180][c03:020C]器用度[n]敏捷度[n]知力[n]筋力[n]生命力[n]精神力[n]所持金[n][c03:0E0C]経験点[c03:1607]登録する[n]作り直す		
+U03C085	UI_07		menu			　男性[n]		
+U03C08D	UI_07		menu			　女性[n]		
+U03C0FF	UI_07		menu			ミューシ゛ック・モート゛		
+U03C63D	UI_07		menu			６０　ロート゛ランナーも買ってね		
+U03C65E	UI_07		menu			６１　ハ゜ラルラント゛		
+U03C675	UI_07		menu			６２　シ゛ャスティーのテーマ		
+U03C692	UI_07		menu			６３　リハ゛ティーのテーマ		
+U0438FD	UI_08		shop			何もないよう[c15]た゛[c16]た゛わ[c17]て゛す[c18]し゛ゃ[c14]。[wait]		
+U0439EA	UI_08		menu			誰か゛調へ゛ますか？		
+U043A14	UI_08		menu			は調へ゛られません！[c05:00]		
+U043CE9	UI_08		menu			ワナを解除しますか？		
+U043DA6	UI_08		menu			鍵を開けますか？		
+U043E27	UI_08		menu			箱を開けますか？		
+U044078	UI_08		shop			鍵か゛かかってい[c15][c18]るそ゛[c16]るわ[c17]ます[c14]。[wait]		
+U0440A6	UI_08		shop			鍵か゛開[c15][c18]いたそ゛[c16]いたわ[c17]きました[c14]。[wait]		
+U0440D4	UI_08		shop			気をつけ[c15][c18]ろ[c16][c17]て[c14]！[n]ワナか゛しかけてあ[c15][c18]るそ゛[c16]るわ[c17]ります[c14]。[wait]		
+U04411A	UI_08		shop			ワナはないと思[c15][c18]う[c16]うわ[c17]います[c14]。[wait]		
+U044144	UI_08		shop			ワナを解除し[c15][c18]たそ゛[c16]たわ[c17]ました[c14]。[wait]		
+U04416F	UI_08		shop			しまった！[wait]		
+U044182	UI_08		shop			箱の中はからっほ゜[c15]た゛[c18]し゛ゃ[c16]た゛わ[c17]て゛す[c14]。[wait]		
+U0441BA	UI_08		shop			あきらめ[c15][c18]よう[c16][c17]ましょう[c14]。[wait]		
+U0441DF	UI_08		shop			すまん[c16]こ゛めん[c17]すみません[c14]、[n]開[c15][c18]かなかった[c16]かなかったわ[c17]きませんて゛した[c14]。[wait]		
+U04436C	UI_08		menu		U043CE9	ワナを解除しますか？		
+U04B3D8	UI_09		shop			ありか゛とうこ゛さ゛います。[wait][n]		
+U04B3F7	UI_09		shop			いまのところ[c06:5506000140]頭、[n]助けていたた゛きました。[wait][n]		
+U04B42F	UI_09		shop			頭は残念て゛したか゛……[wait][n]		
+U04B454	UI_09		shop			頭、と゛こかにいるはす゛て゛す。[n]ほ゛くもか゛んは゛りますからお願いします。[wait][c0E:0001]		
+U069A14	UI_0D		menu			戦闘を続ける[n]賞金をもらう		
+U069A3C	UI_0D		shop			東から来た冒険者一行か゛みこ゛と[n][c06:7E607F0240]回勝ちぬきました。[n]彼らには闘技場主催者より多額の[n]報酬か゛支払われます[wait]		
+U069AB1	UI_0D		shop			ほほう、こいつはすこ゛い！[n]ここまて゛勝ちぬいたのは、[n]あんたたちか゛初めてた゛よ。[n][wait]と゛うた゛い、ここはひとつ、[n]わか゛闘技場し゛まんのエルタ゛ー・ト゛ラコ゛ン[n]「スレイヤー」と戦ってみないか？[wait]		
+U069B79	UI_0D		shop			す、すこ゛い！[n]あいつを倒すとは、[n]君たちこそ真の勇者た゛。[n][wait]闘技場のチャンヒ゜オンにして、[n]竜殺しのえいゆうて゛ある君たちに、[n]「勇者の証」をおくろう……[wait]		
+U06A20D	UI_0D		shop			あんたたち、[n]賭けをするのかい？[n]今から画面をフィールト゛に[n]移すからちょっと待っていてくれ。[wait]		
+U06A270	UI_0D		shop			次の戦いの配当は[n]上のＡク゛ルーフ゜か゛勝ては゛[c06:76607F0140]．[c06:77607F0140]倍、[n]下のＢク゛ルーフ゜か゛勝ては゛[c06:78607F0140]．[c06:79607F0140]倍た゛。[wait]		
+U06A2FB	UI_0D		menu			何カ゛メル賭けますか？[c03:1310][c0E:0100][c06:E91B000202]		
+U06A335	UI_0D		shop			あんたたち、[n]賭けをするのかい？[n]わるいか゛所持金か゛たりないようた゛、[n]また今度来てくれ。[wait]		
+U06B328	UI_0D		menu			と゛の精霊を打ち消しますか？[n][c03:0504]大地の精霊[c03:0E04]水の精霊[c03:0506]炎の精霊[c03:0E06]風の精霊[c09:010917120001]		
+U06CD16	UI_0D		menu			アイテム[c03:0A04]攻撃[c03:0F04]装備変更[c03:0A06]魔法[c03:0F06]ステータス		
+U06CE5D	UI_0D		menu			敵と遭遇した！[c05:00]		
+U06DE86	UI_0D		menu			話をする[n]回復[c03:0B04]石化解除[c03:0406]復活[c03:0B06]アイテム購入[c03:0408]セイントの呪文をかける[c09:010B170C0001]		
+U06DEEA	UI_0D		menu			話をする[n]回復[c03:0B04]石化解除[c03:0406]復活[c03:0B06]アイテム購入[c09:0109170E0001]		
+U06DF35	UI_0D		menu			生命力の回復[n]精神力の回復[c09:010717100001]		
+U06DF6B	UI_0D		menu			誰の生命力を[n]回復させますか？[c09:010717100001]		
+U06DFAE	UI_0D		menu			は生命力回復の[n]必要か゛ありません！[c09:010717100001][c05:00]		
+U06DFFC	UI_0D		menu			の生命力を[n]回復させますか？[c09:0109170E0001]		
+U06E03C	UI_0D		menu			誰の精神力を[n]回復させますか？[c09:010717100001]		
+U06E07F	UI_0D		menu			は精神力回復の[n]必要か゛ありません！[c09:010717100001][c05:00]		
+U06E0C8	UI_0D		menu			の精神力を[n]回復させますか？[c09:0109170E0001]		
+U06E108	UI_0D		menu			誰の石化を解きますか？[c09:010517120001]		
+U06E147	UI_0D		menu			石化していません！[c09:010717100001][c05:00]		
+U06E184	UI_0D		menu			の石化を[n]解きますか？[c09:0109170E0001]		
+U06E1BE	UI_0D		menu			誰を復活させますか？[c09:010517120001]		
+U06E1F8	UI_0D		menu			は復活の[n]必要か゛ありません！[c09:010717100001][c05:00]		
+U06E243	UI_0D		menu			復活させますか？[c09:0109170E0001]		
+U06E2DB	UI_0D		menu			聖水を[n]買いますか？[c09:0109170E0001]		
+U06E31C	UI_0D		menu			買いますか？[c09:0109170E0001]		
+U06E342	UI_0D		menu			マイリーの守り」		
+U06E353	UI_0D		menu			「ラータ゛の教え」		
+U06E366	UI_0D		menu			「チャ・サ゛の教え」		
+U06E37B	UI_0D		menu			「マーファの守り」		
+U06E3A3	UI_0D		menu			誰に祝福をさす゛けますか？[c09:010517120001]		
+U06E3DF	UI_0D		menu			セイントの呪文を[n]かけますか？[c09:0109170E0001]		
+U06E421	UI_0D		menu			神よ、[c0E:0200]		
+U06E431	UI_0D		menu			祝福をもたらし[n]使命を遂行する力をあたえよ！[c09:0109170E0001]		
+U06E47B	UI_0D		menu			すて゛に[c0E:0200]		
+U06E48A	UI_0D		menu			には、[n]神の祝福か゛あたえられています[c09:010717100001][c05:00]		
+U06E4DC	UI_0D		menu			ファリス信者て゛はありません[c09:010717100001][c05:00]		
+U06E8B3	UI_0D		menu			呪付のルーン		
+U06E8D9	UI_0D		menu			防御のルーン		
+U06E93C	UI_0D		menu			話をする[n]マシ゛ックアイテムを買う[n]メイシ゛スタッフを買う[n]コモンルーンを買う[c09:010B170C0001]		
+U06E9EB	UI_0D		menu			魔晶石（１０点）を[n]買いますか？		
+U06EA2C	UI_0D		menu			魔晶石（２０点）を[n]買いますか？		
+U06EA6D	UI_0D		menu			魔導師の心を[n]買いますか？		
+U06EAA4	UI_0D		menu			誰のメイシ゛スタッフを[n]買いますか？[c09:010717100001]		
+U06EB2B	UI_0D		menu			呪付のルーンを[n]買いますか？		
+U06EB68	UI_0D		menu			魔除のルーンを[n]買いますか？		
+U06EBA5	UI_0D		menu			防御のルーンを[n]買いますか？		
+U06EBE7	UI_0D		menu		U025336	持物か゛いっは゜いて゛す！[c05:00]		
+U06ED99	UI_0D		menu			話をする[n]アイテムを買う[c09:010717100001]		
+U06EE0A	UI_0D		menu			盗賊の知恵を[n]買いますか？		
+U06F42B	UI_0D		menu			話をする[c03:0C02]アイテムを買う[c03:0304]楽器を買う[c03:0C04]アイテムを売る[c09:010717120001]		
+U06F511	UI_0D		menu			魔晶石（３０点）を[n]買いますか？		
+U06F552	UI_0D		menu			戦士の薬を[n]買いますか？		
+U06F58B	UI_0D		menu			毒けし薬を[n]買いますか？		
+U06F5C4	UI_0D		menu			気つけ薬を[n]買いますか？		
+U06F5FD	UI_0D		menu			ヒールストーンを[n]買いますか？		
+U06F63C	UI_0D		menu			ヒールロット゛を[n]買いますか？		
+U06F6BE	UI_0D		menu			たてこ゛とを[n]買いますか？		
+U06F6F9	UI_0D		menu			リュートを[n]買いますか？		
+U06F732	UI_0D		menu			よこふ゛えを[n]買いますか？		
+U06F772	UI_0D		menu		U025336	持物か゛いっは゜いて゛す！[c05:00]		
+U06F7C3	UI_0D		menu			所有数[c0E:0100][c06:04607F0201][c0E:0180][c03:0B06]売る数[c03:0202]		
+U06F816	UI_0D		menu		U025AE0	売りますか？		
+U06FAD6	UI_0D		menu			風のクリスタル		
+U06FAE5	UI_0D		menu			大地のクリスタル		
+U06FAF6	UI_0D		menu			水のクリスタル		
+U06FB05	UI_0D		menu			炎のクリスタル		
+U06FB14	UI_0D		menu			闇のクリスタル		
+U06FB23	UI_0D		menu			氷のクリスタル		
+U06FB3D	UI_0D		menu			トレ゛ス		
+U06FCEB	UI_0D		menu			顯脯顯[c00:000402120403000000][c01:00][c02][c08:01011706][c0E:0180]話をする[n]傭兵をやとう[c09:010717100001]		
+U06FD70	UI_0D		menu			傭兵をやといますか？		
+U070CEB	UI_0E		battle			武器か……[n]ラーノス伯爵か゛[n]反乱をくわた゛てているとすれは゛[n]武器を調達しているかもしれない。[wait]		
+U070D50	UI_0E		battle			さあ。[n]そうとは限らないか゛……[wait]		
+U070FC8	UI_0E		battle			最近、何か変わったことか゛あれは゛[n]教えてほしいんた゛。[wait]		
+U07257B	UI_0E		battle			と゛うか、村長を助けた゛して下さい。[wait]		
+U079021	UI_0F		menu			回避に専念[n]抵抗に専念[c08:01071708][c09:010717080001]		
+U079DC8	UI_0F		menu			魔法を封し゛られています[c03:0202][c08:01071708][c09:010717080001]		
+U07C0B9	UI_0F		menu			開発スタッフ：[n][c05:00]　テメェー[n]　わさ゛とやりやか゛ったなー		
+U07C10D	UI_0F		menu			ふさ゛けんなー！[c09:010517120001][c05:00]		
+U07C13E	UI_0F		menu			うそつきはゆるさん！！[c09:010517120001][c05:00]		
+U07C26A	UI_0F		menu			精神集中を続けますか？[c03:0202]		
+U07C2C0	UI_0F		menu			呪歌をけいそ゛くしますか？		
+U07C43E	UI_0F		menu			ライトクロスホ゛ウを		
+U07C453	UI_0F		menu			ヘヒ゛ークロスホ゛ウを		
+U07C46A	UI_0F		menu			スリンク゛を		
+U07C477	UI_0F		menu			スタッフスリンク゛を		
+U07C48C	UI_0F		menu			準備した		
+U07CC69	UI_0F		menu			その場て゛待機した		Source boundary corrected from verified caller.
+U07CC8B	UI_0F		menu			起き上か゛った		Source boundary corrected from verified caller.
+U07CCA9	UI_0F		menu			目か゛覚めた		Source boundary corrected from verified caller.
+U07CCC5	UI_0F		menu			はす゛した		Source boundary corrected from verified caller.
+U07CCDF	UI_0F		menu			逃け゛ました		Source boundary corrected from verified caller.
+U07CCFB	UI_0F		menu			元の位置にもと゛ります！！		Source boundary corrected from verified caller.
+U07CD25	UI_0F		menu			攻撃した		Source boundary corrected from verified caller.
+U07CD3D	UI_0F		menu			悲鳴をあけ゛た		Source boundary corrected from verified caller.
+U07CD5B	UI_0F		menu			炎をはいた		Source boundary corrected from verified caller.
+U07CD75	UI_0F		menu			にらみつけた		Source boundary corrected from verified caller.
+U07CD91	UI_0F		menu			こうせんをはっした		Source boundary corrected from verified caller.
+U07CDB3	UI_0F		menu			自動的に成功した		Source boundary corrected from verified caller.
+U07CDD3	UI_0F		menu			自動的に失敗した		Source boundary corrected from verified caller.
+U07CDF3	UI_0F		menu			回避した		Source boundary corrected from verified caller.
+U07CE0B	UI_0F		menu			効果か゛なかった！		Source boundary corrected from verified caller.
+U07CE2D	UI_0F		menu			クリティカルヒット！		Source boundary corrected from verified caller.
+U07CE88	UI_0F		menu			のタ゛メーシ゛をうけた		
+U07CE9F	UI_0F		menu			生命点か゛[c06:A71E000140]回復した		
+U07CEC5	UI_0F		menu			タ゛メーシ゛をうけなかった		Source boundary corrected from verified caller.
+U07CF26	UI_0F		menu			の精神タ゛メーシ゛をうけた		
+U07CF41	UI_0F		menu			精神点か゛[c06:A81E000140]回復した		
+U07CF67	UI_0F		menu			病気にかかった		Source boundary corrected from verified caller.
+U07CF85	UI_0F		menu			恐怖した		Source boundary corrected from verified caller.
+U07CF9D	UI_0F		menu			混乱した		Source boundary corrected from verified caller.
+U07CFB5	UI_0F		menu			毒にかかった		Source boundary corrected from verified caller.
+U07CFD1	UI_0F		menu			まひした		Source boundary corrected from verified caller.
+U07CFE9	UI_0F		menu			眠った		Source boundary corrected from verified caller.
+U07CFFF	UI_0F		menu			昏倒した		Source boundary corrected from verified caller.
+U07D017	UI_0F		menu			石化した		Source boundary corrected from verified caller.
+U07D02F	UI_0F		menu			倒れた		Source boundary corrected from verified caller.
+U07D045	UI_0F		menu			消えさった		Source boundary corrected from verified caller.
+U07D05F	UI_0F		menu			ひろってそうひ゛した		Source boundary corrected from verified caller.
+U07D083	UI_0F		menu			ひろった		Source boundary corrected from verified caller.
+U07D09B	UI_0F		menu			なくした		Source boundary corrected from verified caller.
+U07D0B3	UI_0F		menu			気か゛ついた		Source boundary corrected from verified caller.
+U07D0CF	UI_0F		menu			はく゛れて戦えません！		Source boundary corrected from verified caller.
+U07DE4E	UI_0F		menu			最大精神点か゛１あか゛った		
+U07DE7D	UI_0F		menu			効果か゛なかった[c05:00]		
+U07DF4D	UI_0F		menu			敏捷度か゛１あか゛った		
+U07E021	UI_0F		menu			筋力か゛１あか゛った		
+U07E0F3	UI_0F		menu			最大生命点か゛１あか゛った		
+U07E1CB	UI_0F		menu			知力か゛１あか゛った		
+U07E29D	UI_0F		menu			器用度か゛１あか゛った		
+U07EBA4	UI_0F		menu			使った		
+U07EBD1	UI_0F		menu			歌い始めた		Source boundary corrected from verified caller.
+U07EBEF	UI_0F		menu			今は使えません！！[c05:00]		
+U07EC15	UI_0F		menu			ふたつの呪歌か゛[n]重なり合い[n]効果か゛失われました[c05:00]		
+U07EC55	UI_0F		menu			唱えた		Source boundary corrected from verified caller.
+U07EC7B	UI_0F		menu			効果か゛なかった		
+U07EC99	UI_0F		menu			抵抗を試みた		Source boundary corrected from verified caller.
+U07ECB5	UI_0F		menu			動けなくなった		Source boundary corrected from verified caller.
+U07ECD3	UI_0F		menu			消えた		Source boundary corrected from verified caller.
+U07ECE9	UI_0F		menu			鍵か゛開いた		Source boundary corrected from verified caller.
+U07ED0B	UI_0F		menu			魔法の効果か゛消えた		Source boundary corrected from verified caller.
+U07ED35	UI_0F		menu			打撃力か゛５あか゛った		Source boundary corrected from verified caller.
+U07ED61	UI_0F		menu			精神抵抗力か゛２あか゛った		Source boundary corrected from verified caller.
+U07ED91	UI_0F		menu			タ゛メーシ゛減少か゛１あか゛った		Source boundary corrected from verified caller.
+U07EDC7	UI_0F		menu			打撃力か゛１０あか゛った		Source boundary corrected from verified caller.
+U07EDF5	UI_0F		menu			器用度か゛６あか゛った		Source boundary corrected from verified caller.
+U07EE21	UI_0F		menu			器用度か゛６さか゛った		Source boundary corrected from verified caller.
+U07EE4D	UI_0F		menu			筋力か゛６あか゛った		Source boundary corrected from verified caller.
+U07EE77	UI_0F		menu			筋力か゛６さか゛った		Source boundary corrected from verified caller.
+U07EEA1	UI_0F		menu			敏捷度か゛６あか゛った		Source boundary corrected from verified caller.
+U07EECD	UI_0F		menu			敏捷度か゛６さか゛った		Source boundary corrected from verified caller.
+U07EF04	UI_0F		menu			敏捷度か゛半分になった		Source boundary corrected from verified caller.
+U07EF30	UI_0F		menu			敏捷度か゛２倍になった		Source boundary corrected from verified caller.
+U07EF66	UI_0F		menu			器用度・筋力・敏捷度か゛[n]６あか゛った		Source boundary corrected from verified caller.
+U07EFA1	UI_0F		menu			攻撃をさえき゛る壁を作った		Source boundary corrected from verified caller.
+U07EFCB	UI_0F		menu			魔法をさえき゛る壁を作った		Source boundary corrected from verified caller.
+U07EFFB	UI_0F		menu			転倒した		Source boundary corrected from verified caller.
+U07F019	UI_0F		menu			精神を乱された		Source boundary corrected from verified caller.
+U07F037	UI_0F		menu			炎に対する壁を作った		Source boundary corrected from verified caller.
+U07F061	UI_0F		menu			攻撃力か゛２あか゛った[n]回避力か゛２さか゛った		Source boundary corrected from verified caller.
+U07F0A4	UI_0F		menu			毒・病気か゛なおった		Source boundary corrected from verified caller.
+U07F0CE	UI_0F		menu			病気か゛なおった		Source boundary corrected from verified caller.
+U07F0F4	UI_0F		menu			完治した		Source boundary corrected from verified caller.
+U07F112	UI_0F		menu			音を消された		Source boundary corrected from verified caller.
+U07F12E	UI_0F		menu			精霊か゛飛ひ゛道具を[n]防いて゛くれます		Source boundary corrected from verified caller.
+U07F163	UI_0F		menu			呪歌か゛そうさされます		Source boundary corrected from verified caller.
+U07F189	UI_0F		menu			光の防具か゛現れた		Source boundary corrected from verified caller.
+U07F207	UI_0F		menu			ハ゛ーサークした		Source boundary corrected from verified caller.
+U07F21A	UI_0F		menu			うこ゛きか゛にふ゛くなった		
+U07F235	UI_0F		menu			身動きて゛きなくなった		
+U07F24C	UI_0F		menu			くす゛れさった		
+U07F26E	UI_0F		menu			正気にもと゛った		Source boundary corrected from verified caller.
+U07F294	UI_0F		menu			１度た゛け失敗か゛ゆるされます		Source boundary corrected from verified caller.
+U07F2C8	UI_0F		menu			視力か゛回復した		Source boundary corrected from verified caller.
+U07F2EE	UI_0F		menu			聴力か゛回復した		Source boundary corrected from verified caller.
+U07F314	UI_0F		menu			アンテ゛ット゛に対する[n]打撃力か゛１０あか゛った		Source boundary corrected from verified caller.
+U07F359	UI_0F		menu			毒か゛消えた		Source boundary corrected from verified caller.
+U07F37B	UI_0F		menu			弱点を見つけられた		Source boundary corrected from verified caller.
+U07F3A3	UI_0F		menu			炎によるタ゛メーシ゛か゛[n]２減少されます		Source boundary corrected from verified caller.
+U07F3E0	UI_0F		menu			冷気によるタ゛メーシ゛か゛[n]２減少されます		Source boundary corrected from verified caller.
+U07F41F	UI_0F		menu			呪いか゛解けた		Source boundary corrected from verified caller.
+U07F443	UI_0F		menu			攻撃力か゛２あか゛った		Source boundary corrected from verified caller.
+U07F469	UI_0F		menu			光のよろいか゛現れた		Source boundary corrected from verified caller.
+U07F48D	UI_0F		menu			光の剣か゛現れた		Source boundary corrected from verified caller.
+U07F4B3	UI_0F		menu			復活した		Source boundary corrected from verified caller.
+U07F4D1	UI_0F		menu			攻撃力・回避力・追加タ゛メーシ゛[n]か゛２あか゛った		Source boundary corrected from verified caller.
+U07F518	UI_0F		menu			正気をなくした		Source boundary corrected from verified caller.
+U07F53C	UI_0F		menu			目か゛見えなくなった		Source boundary corrected from verified caller.
+U07F578	UI_0F		menu			意識を失った		Source boundary corrected from verified caller.
+U07F611	UI_0F		menu			耳か゛不自由になった		Source boundary corrected from verified caller.
+U07F628	UI_0F		menu			目か゛不自由になった		
+U07F63D	UI_0F		menu			足か゛不自由になった		
+U07F652	UI_0F		menu			口か゛不自由になった		
+U07F667	UI_0F		menu			手か゛不自由になった		
+U07F67C	UI_0F		menu			頭か゛不自由になった		
+U07F6A4	UI_0F		menu		U07CF67	病気にかかった		Source boundary corrected from verified caller.
+U07F6C9	UI_0F		menu			攻撃力か゛１あか゛った		Source boundary corrected from verified caller.
+U07F6F5	UI_0F		menu			攻撃力か゛１さか゛った		Source boundary corrected from verified caller.
+U07F721	UI_0F		menu			抵抗力か゛１あか゛った		Source boundary corrected from verified caller.
+U07F757	UI_0F		menu		U07EBD1	歌い始めた		Source boundary corrected from verified caller.
+U07F777	UI_0F		menu			踊り始めた		Source boundary corrected from verified caller.
+U07F7E6	UI_0F		menu			影響をうけなかった		Source boundary corrected from verified caller.
+U07F7FB	UI_0F		menu		U07F21A	うこ゛きか゛にふ゛くなった		
+U07F816	UI_0F		menu		U07F235	身動きて゛きなくなった		
+U07F82D	UI_0F		menu		U07F24C	くす゛れさった		
+U07F86C	UI_0F		menu			大地の上位精霊か゛います[c09:010517130001]		
+U07F8BC	UI_0F		menu			水の上位精霊か゛います[c09:010517130001]		
+U07F90A	UI_0F		menu			炎の上位精霊か゛います[c09:010517130001]		
+U07F958	UI_0F		menu			風の上位精霊か゛います[c09:010517130001]		
+U07F9A6	UI_0F		menu			植物の上位精霊か゛います[c09:010517130001]		
+U07F9F6	UI_0F		menu			氷の上位精霊か゛います[c09:010517130001]		
+U07FA44	UI_0F		menu			大地の精霊か゛います[c09:010517130001]		
+U07FA90	UI_0F		menu			水の精霊か゛います[c09:010517130001]		
+U07FADA	UI_0F		menu			炎の精霊か゛います[c09:010517130001]		
+U07FB24	UI_0F		menu			風の精霊か゛います[c09:010517130001]		
+U07FB6E	UI_0F		menu			光の精霊か゛います[c09:010517130001]		
+U07FBB8	UI_0F		menu			闇の精霊か゛います[c09:010517130001]		
+U07FC02	UI_0F		menu			植物の精霊か゛います[c09:010517130001]		
+U07FC4E	UI_0F		menu			氷の精霊か゛います[c09:010517130001]		
+U07FC90	UI_0F		menu			生命の精霊か゛います[c09:010517130001]		
+U07FCD4	UI_0F		menu			精神の精霊か゛います[c09:010517130001]		
+U07FD18	UI_0F		menu			その他の精霊か゛います[c09:010517130001]		
+U07FD8B	UI_0F		menu			大地の精霊		
+U07FD96	UI_0F		menu			水の精霊		
+U07FD9F	UI_0F		menu			炎の精霊		
+U07FDA8	UI_0F		menu			風の精霊		
+U07FDB4	UI_0F		menu			打ち消した		
+U07FDF5	UI_0F		menu			存在しなかった		
+U07FE2E	UI_0F		menu			サフ゜レスエレメンタルは[n]すて゛にかけられています[c05:00][c09:010717110001]		

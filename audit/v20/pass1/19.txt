@@ -1,0 +1,457 @@
+M01C_036 M01C dialogue
+J 何者だ?! 姿を、現せ! /
+  variant2: 何者なの?! 姿を、現しなさい! /
+  variant3: 何者です?! 姿を、現しなさい! /
+  variant4: 何者じゃ?! 姿を、現せ! /
+E Who are you?! Show yourself! /
+  variant2: Who are you?! Come out where we can see you! /
+  variant3: Show => Reveal
+M01C_037 M01C dialogue
+J じゃあ、1階の連中に、 あの2人のことを 聞いてみよう。 /
+  variant2: 聞いてみよう。 => 聞いてみましょう。
+E Then let's ask the people downstairs about those two. /
+  variant2: Then we should ask downstairs about them. /
+  variant3: let's => let us; downstairs => on the ground floor
+M01D_000 M01D dialogue
+J いや、ちがうよ。 旅の途中さ。 /
+  variant2: いえ、ちがうわ。 旅の途中よ。 /
+  variant3: いえ、ちがいます。 旅の途中です。 /
+E No, we're just passing through. /
+  variant2: No, we're in the middle of a journey. /
+  variant3: No, we're just => No. We are merely travelers
+M01D_001 M01D dialogue
+J そんなに手ごわい アンデッドが出るのか? 一体、どういう墓地なんだ? /
+  variant2: そんなに手ごわい アンデッドが出るの? 一体、どういう墓地なの? /
+  variant3: そんなに手ごわい アンデッドが出るのですか? 一体、どういう墓地なんです? /
+  variant4: 一体、どういう墓地なんだ? => 一体、どういう墓地なんじゃ?
+E Undead that powerful? What sort of cemetery is this? /
+  variant2: sort => kind; cemetery is this? => graveyard could it be?
+  variant3: cemetery => burial ground; this? => it?
+M01D_002 M01D dialogue
+J 何だって? パルマーの墓があるのか? /
+  variant2: 何ですって? パルマーの墓があるの? /
+  variant3: 何ですって? パルマーの墓があるのですか? /
+E What? Palmar's grave is there? /
+  variant2: What? Is Palmar buried there? /
+  variant3: What? Does it contain Palmar's tomb? /
+M01D_003 M01D dialogue
+J そいつは、おどろいたな。 こんなところに、 自由人パルマーが ほうむられていたとは。 /
+  variant2: そいつは、おどろいたな。 => それは、おどろきね。
+  variant3: そいつは、おどろいたな。 => それは、おどろきましたね。
+E That's a surprise. Who would have thought Palmar the Freeman was buried here? /
+  variant2: That's a surprise. => How surprising.
+  variant3: That's a surprise. => That is unexpected.
+M01D_004 M01D dialogue
+J 行ってみないか? パルマーは、何か 言いたいのかもしれないし。 /
+  variant2: 行ってみないか? => 行ってみない?
+  variant3: 行ってみないか? => 行ってみませんか?
+E Why don't we go? Palmar may have something to tell us. /
+  variant2: Why don't => Shall; go? => have a look?
+  variant3: Why don't we go? => Would you like to investigate?
+M01D_005 M01D dialogue
+J さんせいだ。 なんたっておれたちは、 パルマーの秘宝を 借りに行くんだからな。 / 本人にあいさつしておくのも いいだろう。 /
+  variant2: さんせいよ。 なんたって私たちは、 パルマーの秘宝を 借りに行くんですものね。 / 本人にあいさつしておくのも いいでしょう。 /
+  variant3: さんせいです。 なんたって私たちは、 パルマーの秘宝を 借りに行くんですものね。 / 本人にあいさつしておくのも いいでしょう。 /
+  variant4: さんせいだ。 なんたっておれたちは、 => さんせいじゃ。 なんたってわしたちは、
+E I agree. We are going to borrow Palmar's secret treasure, after all. / It might be good to pay our respects in person. /
+  variant2: I agree. => Yes, let's.
+  variant3: agree. => concur.
+M01D_006 M01D dialogue
+J あれは...... /
+E That's... /
+M01D_007 M01D dialogue
+J 自由人パルマー! あなたがパルマーですね! /
+E Palmar the Freeman! You're Palmar, aren't you?! /
+M01D_008 M01D dialogue
+J な、なんだ、こいつらは? /
+  variant2: な、なに、これは? /
+E W-what are these things?! /
+  variant2: Wh-what are they?! /
+  variant3: What are these creatures?! /
+M01D_009 M01D dialogue
+J 気をしっかり持て! とりつかれるぞ! /
+  variant2: 気をしっかり持って! とりつかれるわよ! /
+  variant3: 気をしっかり持って! とりつかれますよ! /
+E Keep your wits about you! They'll possess you! /
+  variant2: Stay strong! They'll possess you! /
+  variant3: your wits about you! => control of yourself!
+M01D_00A M01D dialogue
+J うっ、だめだ〜。 /
+  variant2: うっ、だめだわ。 /
+E Ugh... I can't hold on... /
+  variant2: hold on... => resist...
+  variant3: Ugh... I cannot withstand it... /
+M01D_00B M01D dialogue
+J やめてくれ〜 /
+  variant2: やめて〜 /
+E Stop it...! /
+  variant2: Please stop...! /
+  variant3: Stop, I beg you...! /
+M01D_00C M01D dialogue
+J ああ〜 /
+E Aah... /
+M01D_00D M01D dialogue
+J [c19:00]...... 早く......逃げるんだ...... /
+  variant2: [c19:00]...... 早く......逃げるのよ...... /
+  variant3: [c19:00]...... 早く......逃げるんです...... /
+  variant4: [c19:00]...... 早く......逃げるんじゃ...... /
+E [c19:00]... Hurry... Run... /
+  variant2: [c19:00]... Quickly... Get away... /
+  variant3: Run... => You must flee...
+M01D_00E M01D dialogue
+J おれはだめだ...... 助けを......呼んで...... /
+  variant2: おれはだめだ...... => 私はだめ......
+  variant3: おれはだめだ...... => 私はだめです......
+  variant4: おれはだめだ...... => わしはだめじゃ......
+E I can't go on... Call... for help... /
+  variant2: go on... => make it...
+  variant3: can't go on... => cannot continue...
+M01D_00F M01D dialogue
+J とにかく、動かそう。 みんなで力を合わせれば、 どうにかなるはずだ。 /
+  variant2: とにかく、動かしましょう。 みんなで力を合わせれば、 どうにかなるはずだわ。 /
+  variant3: とにかく、動かしましょう。 みんなで力を合わせれば、 どうにかなるはずです。 /
+  variant4: どうにかなるはずだ。 => どうにかなるはずじゃ。
+E Let's move it anyway. If we all work together, we should manage. /
+  variant2: Let's move it anyway. => We should try moving it.
+  variant3: Let's => Let us attempt to; it anyway. => it.
+M01D_010 M01D dialogue
+J よいしょっと。 /
+E Heave-ho! /
+M01D_011 M01D dialogue
+J だめだって。 1人で動くと危ないぞ。 /
+  variant2: だめだって。 1人で動くと危ないわ。 /
+  variant3: だめだって。 1人で動くと危ないですよ。 /
+E I told you, no. It's dangerous to go alone. /
+  variant2: It's dangerous to go => You shouldn't move around
+  variant3: It's => It is; go alone. => act on your own.
+M01D_012 M01D dialogue
+J ここをおりれば、 スペクターたちがいるんだな。 /
+  variant2: ここをおりれば、 スペクターたちがいるのね。 /
+  variant3: ここをおりれば、 スペクターたちがいるんですね。 /
+E So the Specters are down here. /
+  variant2: The Specters are below us, then. /
+  variant3: Descending here will bring us to the Specters. /
+M01D_013 M01D dialogue
+J ちょっと待った。 話し声が聞こえる。 /
+  variant2: ちょっと待って。 話し声が聞こえるわ。 /
+  variant3: ちょっと待って。 話し声が聞こえます。 /
+E Hold on. I can hear voices. /
+  variant2: Hold on. => Wait a moment.
+  variant3: Hold on. => One moment, please.
+M01D_014 M01D dialogue
+J ......ふんいきが変だぞ。 /
+  variant2: ......ふんいきが変だわ。 /
+  variant3: ......ふんいきが変です。 /
+E ...Something feels off. /
+  variant2: ...The atmosphere feels strange. /
+  variant3: ...There is something unusual about the atmosphere. /
+M01D_015 M01D dialogue
+J 街道があったらいいかどうかの話は まあ、いいとして、 べんとうや、きゅうかが どうだっていうんだ? /
+  variant2: どうだっていうんだ? => どうだっていうの?
+  variant3: どうだっていうんだ? => どうだっていうんです?
+  variant4: どうだっていうんだ? => どうだっていうんじゃ?
+E Leaving aside whether having a road would be good, what's all this about packed lunches and holidays? /
+  variant2: what's all this about packed => what do; holidays? => time off have to do with it?
+  variant3: what's all this about packed lunches => what is the relevance of meals; holidays? => leave?
+M01D_016 M01D dialogue
+J 待ってくれ! どうして今ごろになって、 あんたたちは目ざめたんだ? /
+  variant2: 待って! どうして今ごろになって、 あなたたちは目ざめたの? /
+  variant3: 待ってください! どうして今ごろになって、 あなたたちは目ざめたんです? /
+  variant4: あんたたちは目ざめたんだ? => あんたたちは目ざめたんじゃ?
+E Wait! Why have you awakened now, after all this time? /
+  variant2: Wait! => Hold on!
+  variant3: Wait! => Please wait!
+M01D_017 M01D dialogue
+J 何だって? 一体、誰に? /
+  variant2: 何ですって? 一体、誰に? /
+E What? Who did it? /
+  variant2: What? By whom? /
+  variant3: Pardon? Who was responsible? /
+M01D_018 M01D dialogue
+J 誰だ? パルマーと自由人たちを 起こしたのは? /
+  variant2: 誰だ? => 誰なの?
+  variant3: 誰だ? => 誰です?
+  variant4: 誰だ? => 誰じゃ?
+E Who woke Palmar and the freemen? /
+  variant2: Who awakened Palmar and his companions? /
+  variant3: woke => was responsible for awakening
+M01D_019 M01D dialogue
+J ちょっと、頼りなさそうだが、 彼らに手伝ってもらうか。 /
+  variant2: ちょっと、頼りなさそうだけど、 彼らに手伝ってもらおうかしら。 /
+  variant3: ちょっと、頼りなさそうだけど、 彼らに手伝ってもらうか。 /
+E They don't seem very reliable, but let's ask them to help. /
+  variant2: let's ask them to help. => perhaps they could help us.
+  variant3: let's ask them to help. => perhaps we should enlist their aid.
+M01D_01A M01D dialogue
+J まだ、街道にこだわっているのか! /
+  variant2: まだ、街道にこだわっているの! /
+E Still going on about the road?! /
+  variant2: You're still fixated on the road?! /
+  variant3: Are you still preoccupied with the road?! /
+M01D_01B M01D dialogue
+J 次の仕事を引き受けたんだって? /
+E I hear you've accepted another job? /
+M01D_01C M01D dialogue
+J ああ、そうか。 あんたたちにも礼をしないと...... /
+  variant2: ああ、そうね。 あなたたちにも礼をしないと...... /
+  variant3: ああ、そうか。 あなたたちにも礼をしないと...... /
+E Oh, right. We must thank you too... /
+  variant2: right. => yes.
+  variant3: Oh, right. => Ah, of course.
+M01D_01D M01D dialogue
+J また、会えるといいな。 /
+  variant2: また、会えるといいわね。 /
+  variant3: また、会えるといいですね。 /
+E Hope we meet again. /
+  variant2: It would be nice to see you again. /
+  variant3: Hope => I hope;  => shall
+M01D_01E M01D dialogue
+J はやく仲間を助けないと...... /
+E We have to save our friends, quickly... /
+M01D_01F M01D dialogue
+J おい、 報酬をもらうのをわすれてるぞ。 /
+  variant2: ねぇ、 報酬をもらうのをわすれてるわ。 /
+  variant3: ねぇ、 報酬をもらうのをわすれてますよ。 /
+E Hey, we forgot our payment! /
+  variant2: Wait, we've forgotten to collect our reward. /
+  variant3: We have forgotten to collect our payment. /
+M01D_021 M01D dialogue
+J ゲセナをやっつけないと...... /
+E We have to defeat Gesena... /
+M01E_000 M01E dialogue
+J 巨人...... ドゥーデントから来たんだろうか? /
+  variant2: 巨人...... ドゥーデントから来たのかしら? /
+  variant3: 巨人...... ドゥーデントから来たんでしょうか? /
+E A giant... Did it come from Dudent? /
+  variant2: A giant... I wonder if it came from Dudent. /
+  variant3: Did => Might;  => have
+M01E_001 M01E dialogue
+J さて、ひとフロ浴びるとするか。 /
+  variant2: さて、ひとフロ浴びるとか。 /
+  variant3: さて、ひとフロ浴びるとしますか。 /
+E Well, time for a bath. /
+  variant2: Now, let's have a bath. /
+  variant3: Well, shall we take a bath? /
+M01E_002 M01E dialogue
+J ひさしぶりにカミがあらえるわ。 /
+E At last, I can wash my hair. /
+M01E_007 M01E dialogue
+J どうしてこんなところから、 デーモンが出てきたんだろう? /
+  variant2: どうしてこんなところから、 デーモンが出てきたんでしょう? /
+E Why did a demon come out of here? /
+  variant2: How did a demon turn up in a place like this? /
+  variant3: Why would a demon emerge from such a place? /
+M01E_008 M01E dialogue
+J どうしたんだ? 何かさわぎがあったようだが...... /
+  variant2: どうしたの? 何かさわぎがあったようだけど...... /
+  variant3: どうしたんだ? => どうしたんです?
+  variant4: どうしたんだ? => どうしたんじゃ?
+E What happened? There seemed to be some sort of commotion... /
+  variant2: What happened? => What's the matter?
+  variant3:  => has
+M01E_009 M01E dialogue
+J そんなこと頼まれても...... /
+E Even if you ask us to do that... /
+M01E_00A M01E dialogue
+J 放っておいていいのか? この穴をぎゃくにたどって、 デーモンが街を おそうかもしれないぞ。 /
+  variant2: 放っておいていいの? この穴をぎゃくにたどって、 デーモンが街を おそうかもしれないわよ。 /
+  variant3: 放っておいていいのですか? この穴をぎゃくにたどって、 デーモンが街を おそうかもしれないですよ。 /
+E Can we leave it alone? Demons could come back through this hole and attack the town. /
+  variant2: Demons could come => They might follow the passage; through this hole => 
+  variant3: come back => travel; hole and => opening to
+M01E_00B M01E dialogue
+J そうだな。 原因だけでも調べてみよう。 /
+  variant2: そうね。 原因だけでも調べてみましょう。 /
+  variant3: そうですね。 原因だけでも調べてみましょう。 /
+E Right. Let's at least find out why. /
+  variant2: Yes. We should at least investigate the cause. /
+  variant3: Agreed. We should at least determine the cause. /
+M01E_00C M01E dialogue
+J おいおい。 そっちじゃないぜ。 /
+  variant2: ねぇねぇ。 そっちじゃないわよ。 /
+  variant3: おいおい。 そっちじゃないですよ。 /
+E Hey, that's the wrong way. /
+  variant2: Listen, it's not that way. /
+  variant3: Excuse me, that is not the right direction. /
+M01E_00D M01E dialogue
+J お、おいっ! ドワーフとデーモンが いっしょにいるぞ......? /
+  variant2: ね、ねぇっ! ドワーフとデーモンが いっしょにいるわ......? /
+  variant3: ね、ねぇっ! ドワーフとデーモンが いっしょにいますよ......? /
+E H-hey! There are dwarves with the demons...! /
+  variant2: L-look! Dwarves and demons are together...! /
+  variant3: Look! Dwarves are in the company of demons...! /
+M01E_00E M01E dialogue
+J 一体、どうなってるんだ? /
+  variant2: 一体、どうなってるの? /
+  variant3: 一体、どうなってるんです? /
+  variant4: 一体、どうなってるんじゃ? /
+E What's going on here? /
+  variant2: What in the world is happening? /
+  variant3: What exactly is happening here? /
+M01E_00F M01E dialogue
+J 一体、どうしてだ? いつからこんなことに...... /
+  variant2: 一体、どうしてだ? => 一体、どうしてなの?
+  variant3: 一体、どうしてだ? => 一体、どうしてです?
+  variant4: 一体、どうしてだ? => 一体、どうしてじゃ?
+E Why on earth? When did things become like this...? /
+  variant2: Why on earth? => But why?
+  variant3: Why on earth? => How did this happen?
+M01E_010 M01E dialogue
+J 反対しなかったのか? /
+  variant2: 反対しなかったの? /
+  variant3: 反対しなかったのですか? /
+E Didn't you object? /
+  variant2: object? => try to stop it?
+  variant3: Did you not oppose this? /
+M01E_011 M01E dialogue
+J なぜだ? デーモンにさからったからか? /
+  variant2: なぜ? デーモンにさからったから? /
+  variant3: なぜです? デーモンにさからったから? /
+  variant4: なぜだ? => なぜじゃ?
+E Why? Because you stood up to the demons? /
+  variant2: Why? Was it because you opposed the demons? /
+  variant3: Why? Was it for defying the demons? /
+M01E_012 M01E dialogue
+J おや? 奥さんのテエムは本当に生きて...... /
+  variant2: おや? => あら?
+E Huh? Your wife Teem really is alive... /
+  variant2: Huh? => Oh?
+  variant3: Huh? => What is this?
+M01E_013 M01E dialogue
+J どうしてデーモンなどと、 手を結んでいるんですか? /
+E Why have you allied yourself with demons? /
+M01E_014 M01E dialogue
+J だからと言って、 ドワーフたちに指図させるなんて...... /
+E Even so, to let them order the dwarves around... /
+M01E_015 M01E dialogue
+J 借り? 借りって何です? /
+E A debt? What debt? /
+M01E_016 M01E dialogue
+J 中にいるダリムって奴と、 話をさせてくれ。 /
+  variant2: 中にいるダリムって人と、 話をさせて。 /
+  variant3: 中にいるダリムって人と、 話をさせてください。 /
+E Let us talk to Darim in there. /
+  variant2: We'd like to speak to Darim inside. /
+  variant3: Please allow us to speak with Darim. /
+M01E_017 M01E dialogue
+J いいじゃないか。 話をするだけだぞ。 /
+  variant2: いいじゃない。 話をするだけよ。 /
+  variant3: いいじゃないですか。 話をするだけですよ。 /
+E Come on, we're only going to talk. /
+  variant2: Surely it's all right just to talk. /
+  variant3: There should be no harm in a conversation. /
+M01E_018 M01E dialogue
+J あんたがダリムか? /
+  variant2: あなたがダリム? /
+  variant3: あなたがダリムですか? /
+E You're Darim? /
+  variant2: Are you Darim? /
+  variant3: Might you be Darim? /
+M01E_019 M01E dialogue
+J あんたは長のゴドのことを、 「デーモンに魂を売った」と 言ってるらしいな。 /
+  variant2: あなたは長のゴドのことを、 「デーモンに魂を売った」と 言ってるらしいわね。 /
+  variant3: あなたは長のゴドのことを、 「デーモンに魂を売った」と 言ってるらしいですね。 /
+E We hear you've said that Chief Godo sold his soul to the demons. /
+  variant2:  => has; the => 
+  variant3: sold => has entered the demons' service at the cost of; soul to the demons. => soul.
+M01E_01A M01E dialogue
+J 生き返らせてもらった? /
+E They brought her back to life? /
+M01E_01B M01E dialogue
+J ここが事故の現場かな? 土砂がくずれている。 /
+  variant2: ここが事故の現場かしら? 土砂がくずれているわ。 /
+  variant3: ここが事故の現場かな? 土砂がくずれています。 /
+E Was this where the accident happened? The earth has collapsed here. /
+  variant2: Was => I wonder if; where => was; happened? => site.
+  variant3: Was => Could; where => be; accident happened? => site of the accident?
+M01E_01C M01E dialogue
+J おや? 土砂のあいだから、 向こうが見えるぞ。 通路が続いているみたいだ。 /
+  variant2: あら? 土砂のあいだから、 向こうが見えるわ。 通路が続いているみたいよ。 /
+  variant3: おや? 土砂のあいだから、 向こうが見えます。 通路が続いているみたいです。 /
+  variant4: 通路が続いているみたいだ。 => 通路が続いているみたいじゃ。
+E Hey, I can see through the rubble. It looks as if the passage continues. /
+  variant2: Hey, I can see through => Oh, there's a gap in
+  variant3: Hey, => ; through => beyond; rubble. => fallen earth.
+M01E_01D M01E dialogue
+J 土砂をどけてみよう。 /
+  variant2: 土砂をどけてみましょう。 /
+E Let's clear the rubble. /
+  variant2: We should move the rubble aside. /
+  variant3: Let us remove the fallen earth. /
+M01E_01E M01E dialogue
+J ここは、地下遺跡か? /
+  variant2: ここは、地下遺跡かしら? /
+  variant3: ここは、地下遺跡ですか? /
+E Are these underground ruins? /
+  variant2: Could this be an underground ruin? /
+  variant3: Is this an ancient subterranean ruin? /
+M01E_01F M01E dialogue
+J 魔法陣がある。 何かを封印していたようだが、 封印が解けているな。 /
+  variant2: 魔法陣があるわ。 何かを封印していたようだけど、 封印が解けているわ。 /
+  variant3: 魔法陣があります。 何かを封印していたようだが、 封印が解けています。 /
+E There's a magic circle. Something was sealed here, but the seal's broken. /
+  variant2: seal's broken. => seal has come undone.
+  variant3: seal's broken. => seal has been released.
+M01E_020 M01E dialogue
+J もしや...... ここに封印されていたデーモンを 長のゴドが解放したんだろうか? /
+  variant2: 長のゴドが解放したんだろうか? => 長のゴドが解放したのかしら?
+  variant3: 長のゴドが解放したんだろうか? => 長のゴドが解放したんでしょうか?
+E Could it be... Did Chief Godo release the demons sealed here? /
+  variant2: Did Chief => Could; release => have freed; here? => in this place?
+  variant3: Did => Might; release => have released;  => that were
+M01E_021 M01E dialogue
+J 下位古代語で書いてある。 これは......契約書だ! ゴドのサインがある。 / 「テエムを生き返らせる代わりに、 デーモンの命令に したがうことを約束する」 / ダリムの話は本当だったんだ。 /
+  variant2: 下位古代語で書いてあるわ。 これは......契約書よ! ゴドのサインがあるわ。 / 「テエムを生き返らせる代わりに、 デーモンの命令に したがうことを約束する」 / ダリムの話は本当だったのよ。 /
+  variant3: 下位古代語で書いてあります。 これは......契約書ですよ! ゴドのサインがあります。 / 「テエムを生き返らせる代わりに、 デーモンの命令に したがうことを約束する」 / ダリムの話は本当だったんですね。 /
+  variant4: これは......契約書だ! => これは......契約書じゃ!; ダリムの話は本当だったんだ。 => ダリムの話は本当だったんじゃ。
+E It's written in Low Ancient. This is a contract! Godo's signature is on it. / "In exchange for restoring Teem to life, I promise to obey the demons' commands." / Darim was telling the truth. /
+  variant2: Darim => So Darim's story; telling the truth. => true.
+  variant3: Darim => Darim's account; telling the truth. => accurate.
+M01E_022 M01E dialogue
+J そんな契約書、もやしてしまおう。 契約書をはきすれば、 デーモンの言いなりになる 必要はないはずだ。 /
+  variant2: そんな契約書、もやしましょう。 契約書をはきすれば、 デーモンの言いなりになる 必要はないはずだわ。 /
+  variant3: そんな契約書、もやしましょう。 契約書をはきすれば、 デーモンの言いなりになる 必要はないはずです。 /
+  variant4: 必要はないはずだ。 => 必要はないはずじゃ。
+E Let's burn that contract. Without it, he shouldn't have to obey the demons. /
+  variant2: Let's => We should; that => the
+  variant3: Let's burn that contract. => Let us destroy this contract by fire.
+M01E_023 M01E dialogue
+J そう言えば......デーモンとの契約は、 契約した当事者の気持ちが 変わらない限り、 はきできないと聞いたことがある。 / ゴドがその気にならなければ、 契約はやぶられないということだ。 /
+  variant2: はきできないと聞いたことがある。 => はきできないと聞いたことがあるわ。; 契約はやぶられないということだ。 => 契約はやぶられないということよ。
+  variant3: はきできないと聞いたことがある。 => はきできないと聞いたことがあります。; 契約はやぶられないということだ。 => 契約はやぶられないということです。
+  variant4: 契約はやぶられないということだ。 => 契約はやぶられないということじゃ。
+E Come to think of it, I've heard a pact with demons can't be broken unless the person who made it has a change of heart. / Unless Godo wants out, the pact stays. /
+  variant2: Unless => It won't break unless; out, the pact stays. => it to.
+  variant3: Unless Godo wants out, the pact stays. => The contract cannot be broken without Godo's willing cooperation.
+M01E_024 M01E dialogue
+J こうなったら ゴドに契約書をつきつけて、 目をさましてもらおう! /
+  variant2: 目をさましてもらおう! => 目をさましてもらいましょう!
+E Then let's show Godo the contract and bring him to his senses! /
+  variant2: We'll confront Godo with this contract and make him see reason! /
+  variant3: We must confront Godo with the contract and persuade him to see reason! /
+M01E_025 M01E dialogue
+J これは、 あんたとデーモンの契約書だな。 奥さんをよみがえらせるために、 デーモンと契約を結んだんだろう? /
+  variant2: これは、 あなたとデーモンの契約書ね。 奥さんをよみがえらせるために、 デーモンと契約を結んだんでしょう? /
+  variant3: これは、 あなたとデーモンの契約書ですね。 奥さんをよみがえらせるために、 デーモンと契約を結んだんでしょう? /
+E This is your pact with the demons, isn't it? You made it to bring your wife back to life. /
+  variant2: made => agreed to; to bring => so they would revive; wife back to life. => wife.
+  variant3: made it => entered this pact; bring => restore; back => ; life. => life, correct?
+M01E_026 M01E dialogue
+J 村人を苦しめてまで、 デーモンの言いなりになるのか? さあ、こんな契約書は、 もやしてしまうんだ! /
+  variant2: 村人を苦しめてまで、 デーモンの言いなりになるの? さあ、こんな契約書は、 もやしてしまうのよ! /
+  variant3: 村人を苦しめてまで、 デーモンの言いなりになるのです? さあ、こんな契約書は、 もやしてしまうんです! /
+  variant4: もやしてしまうんだ! => もやしてしまうんじゃ!
+E You'll obey demons even if your people suffer? Burn this contract! /
+  variant2: Burn => You must burn
+  variant3: Burn => Destroy; contract! => contract at once!
+M01E_027 M01E dialogue
+J あんたの気持ちはわかるが、 奥さんは一度死んだんだ。 それを受け入れないと...... /
+  variant2: あなたの気持ちはわかるけど、 奥さんは一度死んだのよ。 それを受け入れないと...... /
+  variant3: あなたの気持ちはわかるが、 奥さんは一度死んだんです。 それを受け入れないと...... /
+  variant4: 奥さんは一度死んだんだ。 => 奥さんは一度死んだんじゃ。
+E We understand how you feel, but your wife died. You have to accept that... /
+  variant2:  => has already
+  variant3: died. => did lose her life.
+M01E_028 M01E dialogue
+J で、でも...... /
+E B-but... /

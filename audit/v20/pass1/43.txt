@@ -1,0 +1,426 @@
+M17A_000 M17A dialogue
+J えらく顔色が悪い病人だったなぁ 何か悪い物でも食べたんだろうか? /
+E That patient looked terribly pale. Did she eat something bad? /
+M17A_001 M17A dialogue
+J イヌサフランはちっそく、 ウマゴヤシはゆっくりと、 コウオウソウはしびれ、 ベラドンナは狂気を、 / みんな、一撃必殺の毒草さ。 /
+E Autumn Crocus suffocates, Medick kills slowly, Kouou Herb paralyzes, and Belladonna brings madness. / All are deadly poisonous herbs. /
+M17A_002 M17A dialogue
+J 毒草は、使い方しだいで薬効を 得ることもできる。 しかしなみの人間には、 そんな知識はないよ。 /
+E Poisonous herbs can have medicinal effects if used properly. But ordinary people don't have that knowledge. /
+M17A_003 M17A dialogue
+J なんだかねぇ。 カタギじゃあ、ねぇようだったが。 /
+E Well, they didn't look like honest folk. /
+M17B_000 M17B dialogue
+J ありゃあ、薬ののみすぎだな。 若いのに、なんぎなことだ。 /
+E That's an overdose of medicine. Such a burden for someone so young. /
+M17B_001 M17B dialogue
+J レイドの盗賊ギルドの様子が あわただしい。 どこか他の街の盗賊団が、 街中に入りこんでいるそうだ。 /
+E Reid's Thieves' Guild is in an uproar. Apparently a band from another city has infiltrated the town. /
+M17B_002 M17B dialogue
+J う〜ん。盗賊か、もしかすると 暗殺者くずれかもしれんな。 組織から足ぬけして、 追われているんじゃないか? /
+E Hmm. Thieves, or perhaps former assassins. Maybe they left their organization and are being hunted. /
+M17B_003 M17B dialogue
+J 気をつけな! 暗殺者がよく使う手だ。 /
+E Look out! That's a common assassin's trick. /
+M17B_004 M17B dialogue
+J おれも、仲間にいれてくんな。 /
+E Let me join you. /
+M17B_005 M17B dialogue
+J 暗殺者は、ゆだんがならねぇ。 殺してしまおう。 /
+E You can't trust an assassin. Let's kill him. /
+M17B_006 M17B dialogue
+J 心得た。 /
+E Understood. /
+M17B_007 M17B dialogue
+J まかせておけ。 /
+E Leave it to me. /
+M17C_000 M17C dialogue
+J お泊まりですね。 / 行き倒れが一人、 かつぎこまれましてね。 少々わずらわしいですが、 かんべんしてください。 /
+E Staying the night? / Someone who collapsed was brought in. It may be a little disruptive, so please bear with us. /
+M17C_001 M17C dialogue
+J ああ。例の病人なら、 階段を上がって 一番、奥の部屋にいるよ。 /
+E Ah, the patient? Go upstairs to the room at the very end. /
+M17C_002 M17C dialogue
+J ランプの光が、 風もないのに消えちまった。 /
+E The lamp went out, though there was no wind. /
+M17C_003 M17C dialogue
+J ごくろうだったね。 娘さんから、君たちにって 報酬をあずかっているよ。 /
+E Well done. The young woman left a reward for you. /
+M17D_000 M17D dialogue
+J すみません。 私の名は、ジャー...... あ、えっと、......ジャンともうします。 / ......あなた方を冒険者と見込んで お願いしたいことがあるのですが。 /
+E Excuse me. My name is Jar... Ah, um... Jean. / You seem to be adventurers, and I have a favor to ask. /
+M17D_001 M17D dialogue
+J ああ、よかった。 /
+E Oh, thank goodness. /
+M17D_002 M17D dialogue
+J 私の仕える家のおじょう様が、 ......名前は、 ふせさせていただきますが......、 / 急な病いで倒れ、 この宿にかつぎこまれました。 /
+E The young lady of the household I serve... I must keep her name private... / fell suddenly ill and was carried to this inn. /
+M17D_003 M17D dialogue
+J ああ、もうお聞きおよびでしたか。 じつは、そのおじょう様の病いが やっかいでして、 / 特別な薬草をのみ続けないと、 また発作をくり返すという...... /
+E Ah, you've already heard. Her illness is rather troublesome... / Unless she keeps taking a special herb, the attacks recur... /
+M17D_004 M17D dialogue
+J 生来の体質的なものなのです。 ですから、どうも神様の手にも あまるようで...... / いったん、おさまっても、 またすぐにぶり返してしまうのですよ。 /
+E It's something she was born with. It seems even the gods cannot fully remedy it... / Even if it subsides, it soon returns. /
+M17D_005 M17D dialogue
+J レイド近郊の丘に、 おじょう様の発作をおさえる薬草が 自生しているのですが、 / 私は、おじょう様のお世話で 手が放せなくて...... その薬草をとりに行って いただきたいのですが。 /
+E An herb that suppresses her attacks grows in the hills near Reid. / But I cannot leave her care... Would you gather it for us? /
+M17D_006 M17D dialogue
+J じゃあ、よろしくお願いします。 /
+E Then I'm counting on you. /
+M17D_007 M17D dialogue
+J ああ。薬草をとってきてくれましたか。 どうも、すみませんでした。 これはお礼です。 /
+E Ah, you've brought the herbs. Thank you for your trouble. Here is your reward. /
+M17D_008 M17D dialogue
+J ......それについては、 ここではもうし上げがたいことです。 / もし、よろしければ、 今夜、郊外の廃屋まで 来ていただけないでしょうか? /
+E ...That is difficult to discuss here. / If you are willing, would you come to the abandoned house outside town tonight? /
+M17D_009 M17D dialogue
+J この地図に、 廃屋の場所が書かれています。 詳しいことは、その時に...... /
+E This map shows where the house stands. I'll explain the details then... /
+M17D_00A M17D dialogue
+J 仕方ありませんね...... これ以上お話しすることは ございません。 /
+E I understand... I have nothing more to say. /
+M17D_00B M17D dialogue
+J 病人がいるので、 静かにしてください。 /
+E Please be quiet. There's a sick person here. /
+M17E_000 M17E dialogue
+J ワナをしかけておいたから、 まだ生きているんですよ。 /
+E It's because we set traps that we're still alive. /
+M17E_001 M17E dialogue
+J ばかな! あの男が追っ手とは! /
+E Impossible! That man was one of our pursuers!? /
+M17F_000 M17F dialogue
+J なんでもライオンが1頭、 近くの村をおそったらしくてな。 今、山狩りの最中だ。 /
+E Apparently a lion attacked a nearby village. We're searching the hills now. /
+M17F_001 M17F dialogue
+J はっきり目撃した者はいないがね。 やわらかい土にライオンの足跡 らしいものが残っていたらしい。 /
+E No one saw it clearly, but marks resembling lion tracks were found in the soft soil. /
+M17F_002 M17F dialogue
+J ああ。 とんでもねぇ話さ。 /
+E Yes. It's terrible. /
+M17F_003 M17F dialogue
+J さすが手だれの冒険者はちがうな。 /
+E Skilled adventurers really are something else. /
+M17F_004 M17F dialogue
+J よくやってくれた。 感謝するよ。 /
+E Well done. You have my thanks. /
+M180_000 M180 dialogue
+J こうふくするから 命だけは助けてくれ! /
+E I surrender! Just spare my life! /
+M180_001 M180 dialogue
+J おまえたちが、 レアンと合流する前にしとめろとの、 お頭の命令だ。 /
+E The boss ordered us to kill you before you could join up with Lean. /
+M180_002 M180 dialogue
+J あの小男といっしょにいた娘だ。 ドレックノールの暗殺者で、 シャドーニードルって呼ばれてる。 /
+E The girl with that little man. She's a Drecknoor assassin called Shadow Needle. /
+M180_003 M180 dialogue
+J 今ごろは、 お頭直属のしゅうげき隊が 血祭りに上げているころさ。 /
+E The boss's own assault team should be slaughtering her by now. /
+M181_000 M181 dialogue
+J いいところに! /
+E Just in time! /
+M181_001 M181 dialogue
+J シャドーブレイドは、 精霊をあやつって自在に闇にひそみ、 / 相手のオーラを読み取って おそいかかる、 最強の暗殺者ハンターなんですよ! /
+E Shadow Blade controls spirits to hide freely in darkness... / then reads his prey's aura and strikes. He's the most powerful assassin hunter! /
+M181_002 M181 dialogue
+J ありがとうございました。 これで数週間の時間がかせげます。 /
+E Thank you. This buys us a few weeks. /
+M181_003 M181 dialogue
+J オランにいる友人を、 たよろうと思っています。 /
+E We plan to turn to a friend in Oran. /
+M181_004 M181 dialogue
+J みなさん。これから西に向かうなら、 ドレックノールの動向に 気をつけてください。 / 彼らは、一度さからった人間は、 しゅうねん深く追ってきますから。 /
+E If you're heading west, watch out for Drecknoor's movements. / Once someone defies them, they pursue that person relentlessly. /
+M181_005 M181 dialogue
+J だまれ! ドレックノールの追っ手め! /
+E Silence! You're Drecknoor's pursuers! /
+M181_006 M181 dialogue
+J ......そんな。 でも、そうかもしれない...... /
+E ...No. But perhaps you're right... /
+M181_007 M181 dialogue
+J ......暗殺者ハンターの、 シャドーブレイド! /
+E ...The assassin hunter, Shadow Blade! /
+M181_008 M181 dialogue
+J 精霊を使って闇にひそみ、 暗殺者のオーラすら 見分けおそいかかる、恐るべき 対暗殺者専門の殺し屋です! /
+E He uses spirits to hide in darkness and can distinguish even an assassin's aura before striking. A terrifying killer who specializes in hunting assassins! /
+M181_009 M181 dialogue
+J ここまで逃げてきたのに...... /
+E We escaped all this way... /
+M181_00A M181 dialogue
+J うぅ〜ん、んんん...... /
+E Mmm... Ngh... /
+M182_000 M182 dialogue
+J ふん。 へらず口もそこまでだ! /
+E Hmph. Enough of your insolence! /
+M183_000 M183 dialogue
+J 何か仕事を探してるのかい? /
+E Looking for work? /
+M183_001 M183 dialogue
+J まあ、ゆっくりしていきな。 そこでたむろしてる冒険者たちは、 墓地にアンデッド退治に行くって はりきってるぜ。 / レベルが低いうちは、やめとけって ちゅうこくしたんだけどな。 /
+E Well, make yourselves comfortable. Those adventurers over there are eager to hunt undead in the catacombs. / I warned them not to try it at such low levels. /
+M183_002 M183 dialogue
+J この街のそばに、 自由人たちの街道を造った パルマーの地下墓地があるのさ。 / 奴のためにはたらいた人夫たちも、 いっしょにうめられているそうだ。 /
+E Near town lies the underground tomb of Palmar, who built the Freeman's Road. / They say the laborers who worked for him are buried there too. /
+M183_003 M183 dialogue
+J ああ、そうさ。 最近そこで、死体が 目をさましたというウワサだよ。 / アンデッドが うじゃうじゃしてるらしいぜ。 それなりの報酬を払うから、 真相を確かめてきてくれないか? /
+E Yes. Rumor says the dead there have recently awakened. / Apparently the place is crawling with undead. I'll pay a fair reward if you investigate. /
+M183_004 M183 dialogue
+J ああ、あんたたち。 ごくろうだったな。 これが報酬だ。受け取ってくれ。 /
+E Ah, there you are. Well done. Here is your reward. Please accept it. /
+M184_000 M184 dialogue
+J やっと......身体を手にいれた...... /
+E At last... I have a body... /
+M184_001 M184 dialogue
+J 言いたいことがたくさんあるぞ...... /
+E I have so much to say... /
+M184_002 M184 dialogue
+J じゃまだ、どけ。 /
+E You're in the way. Move. /
+M184_003 M184 dialogue
+J お前もとりつかれたいのか。 /
+E Do you want to be possessed too? /
+M184_004 M184 dialogue
+J 何だ、生きてる人間か? /
+E What, a living human? /
+M184_005 M184 dialogue
+J じゃまするんじゃない。 こっちは大事な話をしてるんだ。 /
+E Don't interrupt. We're having an important discussion. /
+M184_006 M184 dialogue
+J ええい、やっちまえ! /
+E Enough! Get them! /
+M184_007 M184 dialogue
+J そうか。街道はできたのか。 /
+E I see. The road is finished. /
+M184_008 M184 dialogue
+J もう、おれたちがどうこう 言う問題じゃないな。 /
+E It's no longer a matter for us to debate. /
+M184_009 M184 dialogue
+J 仕方ねえな。 おれのべんとうの件も、 ゆるしてやるよ。 /
+E Can't be helped. I'll forgive you for that missing lunch too. /
+M185_000 M185 dialogue
+J 待て! /
+E Wait! /
+M185_001 M185 dialogue
+J すまなかった...... 我々は以前から、 この終わることのないぎろんを くり返してきたのだよ。 / それというのも、 我々が造っていたもの...... 街道が、死後どうなったのか、 知らないからだ。 / お前たちならば教えてくれるだろう? 街道は...... 私が造り始めた街道は、 どこまでできたのか? / それとも私が死んで、 街道もくち果ててしまったのか? /
+E Forgive us... We have repeated this endless argument for a long time. / It is because we do not know what became of the road we were building after our deaths. / You can tell us, can you not? The road... How far did the road I began reach? / Or did it crumble away after I died? /
+M185_002 M185 dialogue
+J おお...... /
+E Oh... /
+M185_003 M185 dialogue
+J そうか。 街道は、完成したのか。 /
+E I see. The road is complete. /
+M185_004 M185 dialogue
+J ありがとう...... これで思い残すことはない...... /
+E Thank you... Now I have no regrets... /
+M185_005 M185 dialogue
+J パルマーの......村? /
+E Palmar's... village? /
+M185_006 M185 dialogue
+J ありがとう...... /
+E Thank you... /
+M185_007 M185 dialogue
+J 目ざめたのではない...... 目ざめさせられたのだ。 /
+E We did not awaken... We were awakened. /
+M185_008 M185 dialogue
+J 街道に......反対する者...... /
+E Someone... who opposes the road... /
+M186_000 M186 dialogue
+J しばらくは、 この街から出てはいかんぞ。 /
+E You may not leave town for the time being. /
+M186_001 M186 dialogue
+J きのう、東のほうから 何人もの巨人どもがやってきたのだ。 /
+E Yesterday, a number of giants arrived from the east. /
+M186_002 M186 dialogue
+J そいつらは、いったん 街道の近くから姿を消した。 今はどのあたりにいるかわからん。 / それをつきとめないと、 街道を行く人々の安全は 保証できんのだ。 / 捜査しているところだから、 しばらくは街から出ないでくれ。 /
+E They disappeared from the vicinity of the road. We don't know where they are now. / Until we locate them, we cannot guarantee travelers' safety. / We're investigating, so please remain in town for now. /
+M186_003 M186 dialogue
+J そうしてくれ。 この街の公衆浴場は、 よそではお目にかかれないものだ。 あそこでゆっくりしたらどうだ? /
+E Please do. Our public baths are unlike anything you'll find elsewhere. Why not relax there? /
+M186_004 M186 dialogue
+J 今、巨人どもの行方を 捜査しているところだ。 しばらくは街から出ないでくれ。 /
+E We're searching for the giants. Please remain in town for now. /
+M186_005 M186 dialogue
+J 巨人どもの足取りはつかめたようだ。 どうやら、ザーンからは 遠くにはなれたらしい。 / もう自由に出て行っていいぞ。 気をつけて旅をするがいい。 /
+E We've tracked the giants. They seem to have moved far from Zarn. / You're free to leave now. Travel safely. /
+M187_000 M187 dialogue
+J ちょっと待っとくれ。 フロに入るんなら、 料金を払ってからにしてくれないか。 /
+E Wait a moment. If you're going to bathe, pay first. /
+M187_001 M187 dialogue
+J いらっしゃい。 料金は1人5ガメルだよ。 /
+E Welcome. It's 5 Gamel per person. /
+M187_002 M187 dialogue
+J フロは男女別だからね。 わかれて入っとくれよ。 /
+E The men's and women's baths are separate. Go to the proper side. /
+M187_003 M187 dialogue
+J あんたたちが デーモンを倒してくれたんだね。 ありがとう。 /
+E You defeated the demons? Thank you. /
+M187_004 M187 dialogue
+J でも、また同じようなことが あるといけないよ。 そうだ! あんたたちに頼めないかね。 / 穴をたどって行って、 ほかにデーモンがいたら、 全部退治してほしいんだ。 /
+E But we can't have this happening again. I know! Could I ask you a favor? / Follow the tunnel. If there are any more demons, please defeat them all. /
+M187_005 M187 dialogue
+J このままじゃあ 客が怖がって来てくれないよ。 頼むから、フロ場の穴をたどって、 安全を確かめておくれ。 /
+E Customers will be too frightened to come. Please follow the hole in the baths and make sure it's safe. /
+M187_006 M187 dialogue
+J ありがとう! じゃあ、頼んだよ。 /
+E Thank you! I'm counting on you. /
+M187_007 M187 dialogue
+J どうして地下から デーモンが出てきたんだろう? / 地下に住んでるといえば、 ドワーフのウワサくらいしか 聞いたことないのにねえ。 /
+E Why did demons come from underground? / The only underground dwellers I've heard about are dwarves. /
+M187_008 M187 dialogue
+J あっ、あんたたち。 /
+E Oh, it's you. /
+M187_009 M187 dialogue
+J それどころじゃないよ。 お客さんが1人、行方不明なんだ。 / デーモンが開けた穴を 面白半分に見に行ったまま、 帰ってこないんだ。 見なかったかい? /
+E We've a bigger problem. A customer has gone missing. / They went to look at the hole the demons made, just out of curiosity, and never came back. Did you see anyone? /
+M187_00A M187 dialogue
+J ああ、どうしよう? ぜったいデーモンのしわざだよ。 デーモンにさらわれたんだ。 そうに決まってる。 /
+E What shall we do? It must be the demons. They've kidnapped the customer. I'm sure of it. /
+M187_00B M187 dialogue
+J デーモンどもを 退治してくれたんだね? /
+E You defeated the demons, then? /
+M187_00C M187 dialogue
+J あんたたちがいてくれて、 ほんとに助かったよ。 あの穴はすぐにふさいでおくよ。 /
+E I'm so glad you were here. I'll have that hole sealed at once. /
+M187_00D M187 dialogue
+J そっちじゃないよ。 /
+E Not that way. /
+M187_00E M187 dialogue
+J フロ場にデーモンが出たって、 えらいさわぎだ。 どうしたらいいんだ。 /
+E Everyone's in a panic about demons in the baths. What should I do? /
+M188_000 M188 dialogue
+J ザーンの浴場は、 鉱みゃくを探してたら ぐうぜん 見つかったものばかりらしいな。 / 見ろよ。 壁だって しぜんの岩ハダそのものだろう? /
+E Apparently, Zarn's hot springs were all discovered by accident while people were looking for mineral veins. / Look. Even the walls are bare, natural rock. /
+M188_001 M188 dialogue
+J うわーっ! デ、デ、デ、 デーモンだあ! フロ場にデーモンが出たぁ! /
+E Aaaah! D-d-demons! There are demons in the baths! /
+M188_002 M188 dialogue
+J は、はやく、 はやくどうにかしてくれ。 /
+E H-hurry! Do something! /
+M189_000 M189 dialogue
+J ふうぅ。いいゆだったわ。 あんたたちも、 ゆっくりして行くといいわ。 あったまるわよ。 /
+E Ahh. That was a lovely bath. You should take your time too. It'll warm you right up. /
+M189_001 M189 dialogue
+J キャーッ! デ、デ、デ、 デーモンよ! フロ場にデーモンが出たのよ! /
+E Eeeek! D-d-demons! Demons have appeared in the baths! /
+M189_002 M189 dialogue
+J は、はやく、 はやくどうにかして。 /
+E Q-quickly! Please do something! /
+M18A_000 M18A dialogue
+J おれたち、 デーモンといっしょに生活してるんだ。 /
+E We live together with demons. /
+M18B_000 M18B dialogue
+J デーモンの言うことをきかんと、 捕まってしまうんじゃ。 ゴド様は、 何を考えておられるのか...... /
+E Disobey the demons, and you'll be imprisoned. What is Lord Godo thinking...? /
+M18C_000 M18C dialogue
+J 毎日がじごくのようです。 どうしてデーモンなんかに、 命令されないといけないの。 /
+E Every day is hell. Why must we take orders from demons? /
+M18D_000 M18D dialogue
+J おれたち、毎日 デーモンにこき使われてるんだ。 /
+E The demons work us to the bone every day. /
+M18D_001 M18D dialogue
+J 1週間くらい前じゃないかな。 長のゴド様が、 いきなりデーモンたちを 連れてきたんだ。 / 今日からこの村でくらすから、 おとなしく命令を聞くようにってね。 /
+E About a week ago, I think. Our chief, Godo, suddenly brought the demons here. / He said they'd be living in the village from then on, and we must obey them quietly. /
+M18D_002 M18D dialogue
+J したかったさ、もちろん。 でもデーモンは怖いからな。 / いちおう、 悪さはしてないみたいだけど、 さからったら 何をしでかされるか...... /
+E Of course we wanted to. But demons are frightening. / They haven't really done anything wicked yet, but who knows what they'd do if we resisted... /
+M18D_003 M18D dialogue
+J ぜったい、ゴド様はどうかしてる。 奥さんのテエムも、 ずっと元気がないようだよ。 / あまり外にいるのを 見かけなくなったし。 /
+E Something is definitely wrong with Godo. His wife Teem has seemed downhearted too. / We hardly see her outside anymore. /
+M18D_004 M18D dialogue
+J このままじゃあ、 村はどうなっちまうのかな。 /
+E What will become of our village if this continues? /
+M18D_005 M18D dialogue
+J ゴド様は、 仲のよかったダリムを かんきんさせちまったんだ。 /
+E Godo had his close friend Darim imprisoned. /
+M18D_006 M18D dialogue
+J というより、ゴド様にね。 「ゴドは デーモンに魂を売っちまった」って、 そりゃひどい言いようだよ。 /
+E To Godo, rather. He said, "Godo sold his soul to the demons." Harsh words indeed. /
+M18D_008 M18D dialogue
+J ダリムの奴なら、 デーモンに捕まってるよ。 /
+E Darim? The demons have him locked up. /
+M18D_009 M18D dialogue
+J テエムが一度死んでるって? うそだろう。 今はピンピンしてるじゃないか。 /
+E Teem died once? That's impossible. She's perfectly healthy now. /
+M18E_000 M18E dialogue
+J じゃまだ。 部外者は出ていけ。 /
+E You're in the way. Outsiders, get out. /
+M18F_000 M18F dialogue
+J どけどけ。 お前らも捕まりたいのか。 /
+E Move. Do you want to be locked up too? /
+M190_000 M190 dialogue
+J お前たちも はたらかせてやろうか? ははははは。 /
+E Shall we put you to work as well? Hahahaha. /
+M191_000 M191 dialogue
+J 人間か? こりゃめずらしい。 /
+E Humans? How unusual. /
+M192_001 M192 dialogue
+J ......確かに私、 工事現場で事故にあいました。 / でもほら、 今はこうして元気ですよ。 みんな、夫のおかげです。 /
+E ...Yes, I had an accident at the construction site. / But look, I'm perfectly well now. It's all thanks to my husband. /
+M192_002 M192 dialogue
+J 夫をせめないでください。 私を助けたかったばかりに、 こんなことをしてるんですから。 / お願いです、 私たちのことは、 放っておいてください。 /
+E Please don't blame him. He did this only because he wanted to save me. / Please, just leave us alone. /
+M192_004 M192 dialogue
+J ......ううっ? /
+E ...Ugh? /
+M192_005 M192 dialogue
+J ぎゃああああ! /
+E Gyaaaah! /
+M193_000 M193 dialogue
+J あんたたち、 怪しいマネはよしてくれないか。 /
+E You there. Stop acting suspiciously. /
+M193_001 M193 dialogue
+J めずらしい客人じゃな。 わしはここの長で、 ゴドともうす者じゃ。 / こちらは妻のテエム。 それとデーモンのマイゼルオンじゃ。 /
+E Unusual guests indeed. I am Godo, chief of this village. / This is my wife Teem, and this is the demon Meizeron. /
+M193_002 M193 dialogue
+J ......そんなにいけないことかのう? 彼らはべつに、 悪いことをしているわけではないぞ。 /
+E ...Is it really so wrong? They aren't doing anything evil. /
+M193_003 M193 dialogue
+J 仕方ないんじゃ。 デーモンたちには、 借りがあるでのう...... /
+E I have no choice. I'm indebted to the demons... /
+M193_004 M193 dialogue
+J ...... 部外者には関係ないことじゃ。 さあ、帰っとくれ。 /
+E ...This does not concern outsiders. Please leave. /
+M193_005 M193 dialogue
+J まだいたのか。 デーモンなら おとなしくしてもらっとる。 だから、もう帰ってくれんか。 /
+E You're still here? I've had the demons behave themselves. Please go home now. /
+M193_006 M193 dialogue
+J ......できん。わしにはできん。 そんなことをすると、テエムが...... せっかく生き返ったテエムが また消えてしまう...... /
+E ...I can't. I cannot do it. If I do, Teem... Teem, who has finally returned to life, will vanish again... /
+M193_007 M193 dialogue
+J やめてくれ! テエムは今、 このとおり生きてるんだ。 それをもう一度、死ねと言うのか? /
+E Stop! Teem is alive, right here before you. Are you asking her to die again? /
+M193_008 M193 dialogue
+J もう、わしたちには かまわんでくれ! /
+E Leave us alone! /
+M193_009 M193 dialogue
+J ああ、約束する。 デーモンたちに、 そんなことはさせない。 /
+E Yes, I promise. I won't let the demons do that. /
+M193_00A M193 dialogue
+J あんたたち、また来たのか。 いいかげんに してくれんかのう。 /
+E You've come again? Haven't you had enough? /
+M193_00B M193 dialogue
+J そんなはずはない。 ここのデーモンたちはみな、 マイゼルオンの命令を 聞いているはずだ。 / わざわざ地上に出向いて、 人間をおそうことはやめたはず。 /
+E Impossible. All the demons here obey Meizeron. / They were supposed to have stopped going to the surface to attack humans. /
+M193_00C M193 dialogue
+J しょうこでもあるのか? ないんだったら、 言いがかりはよしてくれ! /
+E Do you have any proof? If not, stop making accusations! /
+M193_00D M193 dialogue
+J あんたたちの話を気にして、 テエムは奥に引っこんでしまったよ。 かわいそうに...... /
+E Your words upset Teem. She's withdrawn to the back. Poor thing... /
+M193_00E M193 dialogue
+J やめてくれ! 頼む、テエムを殺さないでくれ! /
+E Stop! Please, don't kill Teem! /
+M193_00F M193 dialogue
+J テエム、テエム? わしがわかるだろう? なあ、テエム? /
+E Teem? Teem! You recognize me, don't you? Teem? /
+M193_010 M193 dialogue
+J ああ...... これは......テエムじゃない。 テエムなんかじゃない! /
+E Ah... This... isn't Teem. It's not Teem at all! /
+M193_011 M193 dialogue
+J 契約書をくれ! あんたたちが持っていた、 あの契約書だ! /
+E Give me the contract! The contract you were carrying! /
+M193_012 M193 dialogue
+J わしがおろかだった。 デーモンなどにたよるとは...... 奴らが、死んだ者をまともな姿で よみがえらせるわけがない。 / よくも...... テエムをはずかしめてくれたな! /
+E I was a fool to rely on demons... They could never truly restore the dead to life. / How dare you... desecrate Teem like this! /
+M193_013 M193 dialogue
+J ......これでいい。 あとは、村からデーモンたちを 追い出さないと...... あんたたち、手を貸してくれるか? /
+E ...That's how it must be. Now we must drive the demons from the village... Will you help us? /

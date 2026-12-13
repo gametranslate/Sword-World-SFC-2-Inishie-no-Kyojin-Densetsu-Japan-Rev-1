@@ -1,0 +1,420 @@
+M017_04A M017 dialogue
+All right, leave it to me. /
+  variant2: Fine, I'll handle it. /
+  variant3: All right, => Very well. Please
+M017_04B M017 dialogue
+We promised that man, didn't we? Let's go to the next village! /
+  variant2: Let's go => We should head; next => neighboring
+  variant3: Let's => Let us; next => neighboring
+M017_04C M017 dialogue
+We could cross this river if we find a shallow spot. /
+  variant2: We should be able to cross where the river is shallow. /
+  variant3: We should be able to ford the river if we find shallow water. /
+M018_000 M018 dialogue
+We haven't got time to take it easy. /
+  variant2: We don't have time to linger. /
+  variant3: We cannot afford to spend much time here. /
+M018_001 M018 dialogue
+We haven't said we'll take the job yet... /
+M018_002 M018 dialogue
+A person of noble birth? /
+M018_003 M018 dialogue
+Ramurias? You've come a long way. /
+  variant2: Ramurias? That's quite a long journey. /
+  variant3: Ramurias? You have traveled a considerable distance. /
+M018_004 M018 dialogue
+Sounds easy enough. In that case... /
+  variant2: It sounds like a simple job. In that case... /
+  variant3: The task seems straightforward. In that case... /
+M018_005 M018 dialogue
+We took the job, didn't we? We have to go to the black market... /
+  variant2: took => did accept; didn't we? => remember?
+  variant3: We took => Have we not already accepted; job, didn't we? => task?
+M018_006 M018 dialogue
+What sort of things do you want? /
+  variant2: What kind of things would be suitable? /
+  variant3: What sort of items would you prefer? /
+M018_007 M018 dialogue
+Just tell us one thing. What sort of person is this nobleman? /
+  variant2: Just tell us => There's; thing. => thing I'd like to know.
+  variant3: Just => Please
+M018_008 M018 dialogue
+Who are you? /
+  variant2: And who might you be? /
+  variant3: May I ask who you are? /
+M018_009 M018 dialogue
+So it's a contest between us and those adventurers to see whose gifts he likes best. /
+  variant2: whose => which collection of; likes best. => prefers.
+  variant3:  => chosen; he likes best. => are best received.
+M018_00A M018 dialogue
+So your career was at stake. Whatever the reason, we expect to be paid in full. /
+  variant2: we expect to be paid in full. => we'll still want our full payment.
+  variant3:  => shall; to be paid in full. => our agreed payment.
+M018_00B M018 dialogue
+Hey, how is this worth 4,000 Gamel? There are far too many impurities. /
+  variant2: Hey, how is => How can;  => possibly be
+  variant3: Hey, how is this worth => How do you justify a price of
+M018_00C M018 dialogue
+Looks worth the asking price. /
+  variant2: It seems to be worth its price. /
+  variant3: Its quality appears to justify the price. /
+M018_00D M018 dialogue
+Oh, there's a unicorn carved into the handle. /
+  variant2: Oh, there's => Look,;  => is; into => on
+  variant3: Oh, there's => There is
+M018_00E M018 dialogue
+Ramurias has a forest of unicorns. I hear the whole country protects them. /
+  variant2: Ramurias has a forest of unicorns. Apparently they're protected throughout the country. /
+  variant3: hear => understand they enjoy; whole country protects them. => nation's protection.
+M018_00F M018 dialogue
+Then wouldn't a unicorn carving go down well? /
+  variant2: Then he might appreciate a unicorn carving. /
+  variant3: Then would a unicorn carving not make a suitable gift? /
+M018_010 M018 dialogue
+Even so... We've already paid. /
+  variant2: We've => The money's; paid. => spent.
+  variant3: We've => We have; paid. => paid for it.
+M018_011 M018 dialogue
+Oh, well. We've got less money now. We'll make do. /
+  variant2: Oh, well. Now we have less to spend. We'll have to manage. /
+  variant3: Oh, well. Our funds have diminished. We must manage with the remainder. /
+M018_012 M018 dialogue
+This herb lowers fever. Its drawback is that it doesn't keep well. /
+  variant2: This herb lowers fever. => It's a fever-reducing herb.
+  variant3:  => is an; lowers => used to reduce
+M018_013 M018 dialogue
+A love potion, in other words. I doubt someone who's already getting married needs that. /
+  variant2: A => So it's a; potion, in other words. => potion.
+  variant3: A => In other words, it is a; potion, in other words. => potion.
+M018_014 M018 dialogue
+Hey, how is this worth 750 Gamel? These gems are poor quality. /
+  variant2: Hey, how is => How can;  => be
+  variant3: Hey, how is this worth => How do you justify a price of
+M018_015 M018 dialogue
+This is good stuff. It could easily cost over 1,000 Gamel. /
+  variant2: good stuff. => a fine piece.
+  variant3: good stuff. => an item of excellent quality.
+M018_016 M018 dialogue
+Besides, pearls grow in warm seas, don't they? They must be rare in cold Ramurias. /
+  variant2: must => should; rare => precious;  => a;  => place like
+  variant3: must => would; rare => valuable;  => Ramurias's; Ramurias. => climate.
+M018_017 M018 dialogue
+Hey, what are you going to do with a pig? /
+  variant2: Why would you buy a pig? /
+  variant3: What do you intend to do with a pig? /
+M018_018 M018 dialogue
+Chickens are everywhere! /
+  variant2: You can find chickens anywhere. /
+  variant3: Surely chickens are common everywhere. /
+M018_019 M018 dialogue
+That's a fine horse. At 4,000, it's cheap for a riding horse. /
+  variant2: That's => It's; fine => very good
+  variant3: That's => This is quite; horse. => animal.
+M018_01A M018 dialogue
+But isn't Ramurias famous for breeding horses? They must have plenty of good ones. /
+  variant2: They must have plenty => There should be lots; good ones. => fine horses there.
+  variant3: must => should; plenty => no shortage; good ones. => fine horses.
+M018_01B M018 dialogue
+Nothing special about this horse. /
+  variant2: It's a fairly ordinary horse. /
+  variant3: Nothing special => There is nothing remarkable
+M018_01C M018 dialogue
+That's a pretty fine painting. /
+  variant2: It's a rather impressive painting. /
+  variant3: This is quite an accomplished painting. /
+M018_01D M018 dialogue
+But isn't Ramurias ruled by descendants of the ancient kingdom? / "The Fall of the Kingdom" might not be the best subject... /
+  variant2:  => A painting called; not => ; the best subject... => a poor choice...
+  variant3: might not => may; the best => an unfortunate choice of
+M018_01E M018 dialogue
+An ordinary painting. /
+  variant2: An => It's quite an
+  variant3: An => This is a perfectly
+M018_01F M018 dialogue
+The statue looks well made at first, but it doesn't seem worth much as art. /
+  variant2: doesn't seem worth much as art. => seems to have little artistic value.
+  variant3: it doesn't seem worth much as art. => its artistic merit appears limited.
+M018_020 M018 dialogue
+An ordinary statue. /
+  variant2: An => It's quite an
+  variant3: This is a perfectly ordinary sculpture. /
+M018_021 M018 dialogue
+Dwarven work. The colors are wonderful! /
+  variant2: Dwarven work. => It was made by dwarves.
+  variant3: Dwarven work. => This is the work of dwarves.
+M018_022 M018 dialogue
+Nothing special about this jewel box. /
+  variant2: It's an ordinary jewel box. /
+  variant3: Nothing special => There is nothing remarkable
+M018_023 M018 dialogue
+Let's use a spell to see if it's really magical. /
+  variant2: We should check its magic with a spell. /
+  variant3: Let us cast a spell to verify its magical properties. /
+M018_024 M018 dialogue
+It does seem magical. /
+  variant2: It certainly seems to have magic. /
+  variant3: It does appear to possess magical power. /
+M018_025 M018 dialogue
+Even if it's genuine, isn't that above the going rate? /
+  variant2: that above => ; going rate? => price rather high?
+  variant3: Even if it's genuine, is the price not somewhat above its market value? /
+M018_026 M018 dialogue
+Sorry, I can't tell. /
+  variant2: I'm sorry, I don't know. /
+  variant3: My apologies. I cannot determine that. /
+M018_027 M018 dialogue
+What is this? There's no magic in it! /
+  variant2: What's this? It isn't magical at all! /
+  variant3: What is this supposed to be? It has no magical power. /
+M018_028 M018 dialogue
+That's a rare fish. It's a bluewhisker, found only in the western waters of Coria. /
+  variant2: That's a rare => It's an unusual
+  variant3: That's => This is;  => species of
+M018_029 M018 dialogue
+Let's hope that noble hasn't eaten it before. /
+  variant2: I hope the nobleman has never tasted it. /
+  variant3: It would be best if the nobleman has never eaten it before. /
+M018_02A M018 dialogue
+Panna fruit grows only in cold places. It's sweet and tasty. /
+  variant2: sweet and tasty. => deliciously sweet.
+  variant3: It's => It has a pleasant,; and tasty. => taste.
+M018_02B M018 dialogue
+But Ramurias is a cold country. It can't be very unusual there. /
+  variant2: It can't be very unusual => I doubt it's rare
+  variant3: can't => is unlikely to; very unusual => a rarity
+M018_02C M018 dialogue
+Hey, I can't watch this. Shall we step in? /
+  variant2: Hey, => Listen,; watch => stand watching
+  variant3: Hey, => ; can't => cannot stand by and
+M018_02D M018 dialogue
+Stop it! They're elderly! /
+  variant2: Leave them alone! They're old! /
+  variant3: Stop that. Your victim is an elderly person. /
+M018_02F M018 dialogue
+I don't want to cause a scene here. Let's just hand over the money. /
+  variant2: just hand over the money. => pay them quietly.
+  variant3: Let's just => We should; money. => money without a fuss.
+M018_030 M018 dialogue
+There's an inscription in the ancient language. "Two who would pledge themselves, hold me, and their future shall shine like the sun." / It's a marriage charm from the ancient kingdom! /
+  variant2: a marriage charm from the => an; kingdom! => kingdom wedding charm!
+  variant3: It's => This is; charm => talisman
+M018_031 M018 dialogue
+This would make a fine gift. Let's add it. /
+  variant2: What a lovely gift! I'd like to include it. /
+  variant3: This would be an excellent gift. We should add it to our selection. /
+M018_032 M018 dialogue
+Hey, watch where you're going. /
+  variant2: Oh, do be careful. /
+  variant3: Please be more careful. /
+M018_033 M018 dialogue
+Hold on. Let's see what's in your pockets. /
+  variant2: Hold on. Let's see => Wait a moment. Show us
+  variant3: One moment. Please show us the contents of your pockets. /
+M018_034 M018 dialogue
+Hey, my purse! When did you...? /
+  variant2: Hey, => Oh, that's
+  variant3: Hey, => Why, that is
+M018_035 M018 dialogue
+Hey, some money's missing! /
+  variant2: Oh, there's money missing! /
+  variant3: Some of our money is gone! /
+M018_036 M018 dialogue
+Good. Then what about our payment? /
+M018_037 M018 dialogue
+That's a shame. /
+  variant2: How disappointing. /
+  variant3: That is unfortunate. /
+M018_038 M018 dialogue
+Sorry we let you down. /
+  variant2: I'm sorry we caused you such disappointment. /
+  variant3: I regret that we caused you such frustration. /
+M018_039 M018 dialogue
+Aren't we going to Nateira's shop? We earned that reward. It'd be a waste not to use it. /
+  variant2: Aren't we going to Nateira's shop? It's our hard-earned reward. We shouldn't let it go to waste. /
+  variant3: earned => received; reward. It'd => reward for our efforts. It would; a waste => wasteful
+M018_03A M018 dialogue
+Yeah. We received vouchers for this shop, so we came to buy something. Any good bargains? /
+  variant2: Yeah. => Yes.
+  variant3: Yeah. => Indeed.
+M018_03B M018 dialogue
+It's a magic item that cures any disease. /
+  variant2: It can magically cure any illness. /
+  variant3: This magical item can cure any disease. /
+M018_03C M018 dialogue
+We can't afford that price. /
+  variant2: That's far too expensive for us. /
+  variant3: can't => could never;  => it at
+M018_03D M018 dialogue
+What's this? /
+  variant2: What is this thing? /
+  variant3: What might this be? /
+M018_03E M018 dialogue
+Can't be helped. I'm sure it'll come in handy. /
+  variant2: Oh, well. It'll surely be useful. /
+  variant3: It cannot be helped. I am sure it will prove useful. /
+M018_03F M018 dialogue
+Yeah, that's right. /
+  variant2: Yeah, => Yes,
+  variant3: Yes, that is correct. /
+M018_040 M018 dialogue
+Yes? What is it? /
+M018_041 M018 dialogue
+We can't just lend it to a total stranger. /
+  variant2: We couldn't possibly lend it to someone we don't know. /
+  variant3: Surely you cannot expect us to lend it to a complete stranger. /
+M018_042 M018 dialogue
+Someone wanted the Satyr's Horn. Does it have some other special power? /
+  variant2: some => any; power? => effects?
+  variant3: have some other => possess any additional; power? => properties?
+M018_043 M018 dialogue
+Hey, what happened to the unicorn horn that was here? /
+  variant2: Oh, where is the unicorn horn you had here? /
+  variant3: What became of the unicorn horn that was on display? /
+M018_044 M018 dialogue
+Amazing. Some people really are rich. /
+  variant2: Amazing. There are some very wealthy people around. /
+  variant3: really are rich. => certainly possess considerable wealth.
+M018_045 M018 dialogue
+No choice. Let's do as they say. /
+  variant2: We can't help it. Let's follow their instructions. /
+  variant3: We have no alternative. We should comply. /
+M018_046 M018 dialogue
+That's the one I mean! /
+  variant2: Yes, that one! /
+  variant3: Yes, that is precisely the one! /
+M018_047 M018 dialogue
+What were those people after? /
+  variant2: What did they want? /
+  variant3: What was their objective? /
+M018_048 M018 dialogue
+Hold on. Those people are bothering me. Let's go back and ask Nateira about them. /
+  variant2: Hold on. => Wait a moment.
+  variant3: Hold on. => Please wait.
+M018_049 M018 dialogue
+That's the strange part. It seems someone wants the horn... /
+  variant2: the strange part. => what's so odd.
+  variant3: That's the strange part. => That is what puzzles me.
+M018_04A M018 dialogue
+Could they have mistaken us for whoever bought the unicorn horn? /
+  variant2: Perhaps they think we bought the unicorn horn? /
+  variant3: Could they have confused us with the unicorn horn's buyer? /
+M018_04B M018 dialogue
+I see. That would make sense as a target. / After all, it's worth 200,000 Gamel. /
+  variant2: That would make sense as a target. => I can see why they'd want that.
+  variant3: make sense as a => be an understandable
+M018_04C M018 dialogue
+Then the real buyer could be in danger... /
+M018_04D M018 dialogue
+Let's ask Nateira who bought it! /
+  variant2: We should ask Nateira about the buyer! /
+  variant3: Let us ask Nateira to describe the buyer! /
+M018_04E M018 dialogue
+Nateira isn't here. Did they go out the back? /
+  variant2: Did => I wonder if; go out => used; back? => back door.
+  variant3: Did => Might; go out => have left through; back? => rear entrance?
+M018_04F M018 dialogue
+That's careless. If the unicorn horn sold, there should be 200,000 Gamel here. / Whoever wants the horn could have an easier time stealing the money instead. /
+  variant2: That's => How
+  variant3: That's careless. => That is rather imprudent.
+M018_050 M018 dialogue
+Anyway, let's find Nateira. /
+  variant2: let's find => we should look for
+  variant3: let's find => let us go in search of
+M018_051 M018 dialogue
+A scream! /
+  variant2: Someone screamed! /
+  variant3: A => That was a
+M018_052 M018 dialogue
+Let's check it out! /
+  variant2: Let's go and see! /
+  variant3: We should investigate! /
+M018_053 M018 dialogue
+Stop! /
+  variant2: Wait right there! /
+  variant3: Halt! /
+M018_054 M018 dialogue
+Why would people like that want a unicorn horn? Did someone put them up to it? /
+  variant2: Did => Could; put => have asked; up => ;  => get
+  variant3: Did someone put them up to it? => Perhaps they were acting on someone's instructions?
+M018_055 M018 dialogue
+You did? /
+  variant2: It was you? /
+  variant3: You were responsible? /
+M018_056 M018 dialogue
+I see. You had them steal back expensive goods, then sold them again once things cooled down. /
+  variant2: sold => resold; again once things cooled => after the fuss died
+  variant3: things cooled down. => suspicion had subsided.
+M018_057 M018 dialogue
+No wonder you make a fortune. /
+  variant2: That explains all your profits. /
+  variant3: No wonder your business is so profitable. /
+M018_058 M018 dialogue
+Ah! Nateira's holding a sealing jar! /
+  variant2: sealing jar! => jar of sealing!
+  variant3: sealing jar! => jar used for sealing!
+M018_059 M018 dialogue
+So you're giving up. /
+  variant2: You're finally surrendering. /
+  variant3: So you are prepared to surrender. /
+M018_05A M018 dialogue
+That's what you get for lining your pockets with other people's hard-earned savings. /
+  variant2: That's what you get for trying to enrich yourself with money others worked hard to save. /
+  variant3: lining your pockets with => seeking profit from
+M018_05B M018 dialogue
+Let's turn them over to the Thieves' Guild. I'm sure a terrible punishment awaits. /
+  variant2: Let's turn => We should hand
+  variant3: Let's turn => Let us deliver; over => 
+M018_05C M018 dialogue
+What about those adventurers? /
+M018_05D M018 dialogue
+Don't worry about it. This is what adventurers do. /
+  variant2: Don't worry about it. => You needn't worry.
+  variant3: Don't worry about it. => Please do not concern yourself.
+M018_05E M018 dialogue
+Yeah. Get back to your village safely. /
+  variant2: Yes. Take care on the way back to your village. /
+  variant3: Yes. Please return safely to your village. /
+M018_05F M018 dialogue
+We already bought that. /
+  variant2: We've bought that already. /
+  variant3: Have we not already purchased that item? /
+M018_060 M018 dialogue
+We've got enough gifts. Let's hurry back to Muzzle. /
+  variant2: hurry back => report; Muzzle. => Muzzle quickly.
+  variant3: We've got enough gifts. We should report to Muzzle at once. /
+M018_061 M018 dialogue
+We haven't finished shopping yet. /
+  variant2: There's still shopping to do. /
+  variant3: We have not completed our purchases. /
+M018_062 M018 dialogue
+We shouldn't leave the black market yet. /
+  variant2: It's too soon to leave the black market. /
+  variant3: We should remain in the black market for now. /
+M019_000 M019 dialogue
+So that's the giant from Dudent... /
+M019_001 M019 dialogue
+...No. Let's go to the arena. /
+  variant2: ...No, let's visit the arena. /
+  variant3: Let's => We should
+M019_002 M019 dialogue
+Can't you make an exception? Come on. /
+  variant2: Come on. => Please.
+  variant3: Come on. => We would be grateful.
+M019_004 M019 dialogue
+They want a bribe. /
+  variant2: They're asking for a bribe. /
+  variant3: want => mean we should offer
+M019_005 M019 dialogue
+Shouldn't we talk to that giant after all? /
+  variant2: Wouldn't it be better to hear what the giant has to say? /
+  variant3: Should we not speak to the giant? /
+M019_006 M019 dialogue
+I see... /
+M019_008 M019 dialogue
+Then let's get some rest. /
+  variant2: Then shall we have a good rest? /
+  variant3: Then let us take some time to rest. /
+M019_009 M019 dialogue
+No, we're not staff. You're the giant from Dudent, aren't you? /
+  variant2: we're not staff. => we don't work here.
+  variant3: we're => we are; staff. => attendants here.

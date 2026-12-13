@@ -1,0 +1,1029 @@
+{
+  "before_sha256": "50be15b27fcfd31c0d4f5581bcfc72ac92138f1f6fe5cdf59f32e9ca7e37b3af",
+  "changes": [
+    {
+      "id": "U00CEC8",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U012724",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U0136BD",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U014A2B",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U014ABF",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U018292",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U0182AD",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U0182C8",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U0182E7",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U019D54",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U01A1DF",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U01A28C",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U01A29E",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U01A2AE",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U01C10B",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U01D00F",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U01E319",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U01E32B",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U01E33D",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U01E34F",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U021F9C",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U021FEF",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U024045",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U024AEE",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U024B87",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U024BCF",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U024BD4",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U025253",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U0253CA",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U02544C",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U025476",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U0254CE",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U0254F6",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U02551B",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U0257A0",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U0258DA",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U025939",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U025ADD",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U026072",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U0260A5",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U0260D6",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U031F93",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U031F98",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U031F9D",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U031FC6",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U03AAFE",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U03B4D2",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U03B4E0",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U03B4E5",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U03B4EA",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U03B503",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U03B508",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U04B44A",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U06CD0F",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U06E144",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U06E240",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U06E319",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U06E42E",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U06E4D7",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U06F813",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U06F87C",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U06F88B",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U06F89A",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U06F8A9",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U06FA83",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U06FB32",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U06FB38",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U07CBF8",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U07CC11",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U07CC2A",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U07CC43",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U07CC59",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U07CC69",
+      "action": "correct_source_boundary",
+      "old_offset": 511081,
+      "new_offset": 511083,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CC8B",
+      "action": "correct_source_boundary",
+      "old_offset": 511115,
+      "new_offset": 511117,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CCA9",
+      "action": "correct_source_boundary",
+      "old_offset": 511145,
+      "new_offset": 511147,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CCC5",
+      "action": "correct_source_boundary",
+      "old_offset": 511173,
+      "new_offset": 511175,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CCDF",
+      "action": "correct_source_boundary",
+      "old_offset": 511199,
+      "new_offset": 511201,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CCFB",
+      "action": "correct_source_boundary",
+      "old_offset": 511227,
+      "new_offset": 511229,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CD25",
+      "action": "correct_source_boundary",
+      "old_offset": 511269,
+      "new_offset": 511271,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CD3D",
+      "action": "correct_source_boundary",
+      "old_offset": 511293,
+      "new_offset": 511295,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CD5B",
+      "action": "correct_source_boundary",
+      "old_offset": 511323,
+      "new_offset": 511325,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CD75",
+      "action": "correct_source_boundary",
+      "old_offset": 511349,
+      "new_offset": 511351,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CD91",
+      "action": "correct_source_boundary",
+      "old_offset": 511377,
+      "new_offset": 511379,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CDB3",
+      "action": "correct_source_boundary",
+      "old_offset": 511411,
+      "new_offset": 511413,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CDD3",
+      "action": "correct_source_boundary",
+      "old_offset": 511443,
+      "new_offset": 511445,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CDF3",
+      "action": "correct_source_boundary",
+      "old_offset": 511475,
+      "new_offset": 511477,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CE0B",
+      "action": "correct_source_boundary",
+      "old_offset": 511499,
+      "new_offset": 511501,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CE2D",
+      "action": "correct_source_boundary",
+      "old_offset": 511533,
+      "new_offset": 511535,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CEC5",
+      "action": "correct_source_boundary",
+      "old_offset": 511685,
+      "new_offset": 511687,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CF67",
+      "action": "correct_source_boundary",
+      "old_offset": 511847,
+      "new_offset": 511849,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CF85",
+      "action": "correct_source_boundary",
+      "old_offset": 511877,
+      "new_offset": 511879,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CF9D",
+      "action": "correct_source_boundary",
+      "old_offset": 511901,
+      "new_offset": 511903,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CFB5",
+      "action": "correct_source_boundary",
+      "old_offset": 511925,
+      "new_offset": 511927,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CFD1",
+      "action": "correct_source_boundary",
+      "old_offset": 511953,
+      "new_offset": 511955,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CFE9",
+      "action": "correct_source_boundary",
+      "old_offset": 511977,
+      "new_offset": 511979,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07CFFF",
+      "action": "correct_source_boundary",
+      "old_offset": 511999,
+      "new_offset": 512001,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07D017",
+      "action": "correct_source_boundary",
+      "old_offset": 512023,
+      "new_offset": 512025,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07D02F",
+      "action": "correct_source_boundary",
+      "old_offset": 512047,
+      "new_offset": 512049,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07D045",
+      "action": "correct_source_boundary",
+      "old_offset": 512069,
+      "new_offset": 512071,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07D05F",
+      "action": "correct_source_boundary",
+      "old_offset": 512095,
+      "new_offset": 512097,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07D083",
+      "action": "correct_source_boundary",
+      "old_offset": 512131,
+      "new_offset": 512133,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07D09B",
+      "action": "correct_source_boundary",
+      "old_offset": 512155,
+      "new_offset": 512157,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07D0B3",
+      "action": "correct_source_boundary",
+      "old_offset": 512179,
+      "new_offset": 512181,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07D0CF",
+      "action": "correct_source_boundary",
+      "old_offset": 512207,
+      "new_offset": 512209,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EBA1",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U07EBC1",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U07EBD1",
+      "action": "correct_source_boundary",
+      "old_offset": 519121,
+      "new_offset": 519123,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EC55",
+      "action": "correct_source_boundary",
+      "old_offset": 519253,
+      "new_offset": 519255,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EC99",
+      "action": "correct_source_boundary",
+      "old_offset": 519321,
+      "new_offset": 519323,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07ECB5",
+      "action": "correct_source_boundary",
+      "old_offset": 519349,
+      "new_offset": 519351,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07ECD3",
+      "action": "correct_source_boundary",
+      "old_offset": 519379,
+      "new_offset": 519381,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07ECE9",
+      "action": "correct_source_boundary",
+      "old_offset": 519401,
+      "new_offset": 519403,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07ED0B",
+      "action": "correct_source_boundary",
+      "old_offset": 519435,
+      "new_offset": 519437,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07ED35",
+      "action": "correct_source_boundary",
+      "old_offset": 519477,
+      "new_offset": 519479,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07ED61",
+      "action": "correct_source_boundary",
+      "old_offset": 519521,
+      "new_offset": 519523,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07ED91",
+      "action": "correct_source_boundary",
+      "old_offset": 519569,
+      "new_offset": 519571,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EDC7",
+      "action": "correct_source_boundary",
+      "old_offset": 519623,
+      "new_offset": 519625,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EDF5",
+      "action": "correct_source_boundary",
+      "old_offset": 519669,
+      "new_offset": 519671,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EE21",
+      "action": "correct_source_boundary",
+      "old_offset": 519713,
+      "new_offset": 519715,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EE4D",
+      "action": "correct_source_boundary",
+      "old_offset": 519757,
+      "new_offset": 519759,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EE77",
+      "action": "correct_source_boundary",
+      "old_offset": 519799,
+      "new_offset": 519801,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EEA1",
+      "action": "correct_source_boundary",
+      "old_offset": 519841,
+      "new_offset": 519843,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EECD",
+      "action": "correct_source_boundary",
+      "old_offset": 519885,
+      "new_offset": 519887,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EF04",
+      "action": "correct_source_boundary",
+      "old_offset": 519940,
+      "new_offset": 519942,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EF30",
+      "action": "correct_source_boundary",
+      "old_offset": 519984,
+      "new_offset": 519986,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EF66",
+      "action": "correct_source_boundary",
+      "old_offset": 520038,
+      "new_offset": 520040,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EFA1",
+      "action": "correct_source_boundary",
+      "old_offset": 520097,
+      "new_offset": 520099,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EFCB",
+      "action": "correct_source_boundary",
+      "old_offset": 520139,
+      "new_offset": 520141,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07EFFB",
+      "action": "correct_source_boundary",
+      "old_offset": 520187,
+      "new_offset": 520189,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F019",
+      "action": "correct_source_boundary",
+      "old_offset": 520217,
+      "new_offset": 520219,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F037",
+      "action": "correct_source_boundary",
+      "old_offset": 520247,
+      "new_offset": 520249,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F061",
+      "action": "correct_source_boundary",
+      "old_offset": 520289,
+      "new_offset": 520291,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F0A4",
+      "action": "correct_source_boundary",
+      "old_offset": 520356,
+      "new_offset": 520358,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F0CE",
+      "action": "correct_source_boundary",
+      "old_offset": 520398,
+      "new_offset": 520400,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F0F4",
+      "action": "correct_source_boundary",
+      "old_offset": 520436,
+      "new_offset": 520438,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F112",
+      "action": "correct_source_boundary",
+      "old_offset": 520466,
+      "new_offset": 520468,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F12E",
+      "action": "correct_source_boundary",
+      "old_offset": 520494,
+      "new_offset": 520496,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F163",
+      "action": "correct_source_boundary",
+      "old_offset": 520547,
+      "new_offset": 520549,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F189",
+      "action": "correct_source_boundary",
+      "old_offset": 520585,
+      "new_offset": 520587,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F207",
+      "action": "correct_source_boundary",
+      "old_offset": 520711,
+      "new_offset": 520713,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F26E",
+      "action": "correct_source_boundary",
+      "old_offset": 520814,
+      "new_offset": 520816,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F294",
+      "action": "correct_source_boundary",
+      "old_offset": 520852,
+      "new_offset": 520854,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F2C8",
+      "action": "correct_source_boundary",
+      "old_offset": 520904,
+      "new_offset": 520906,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F2EE",
+      "action": "correct_source_boundary",
+      "old_offset": 520942,
+      "new_offset": 520944,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F314",
+      "action": "correct_source_boundary",
+      "old_offset": 520980,
+      "new_offset": 520982,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F359",
+      "action": "correct_source_boundary",
+      "old_offset": 521049,
+      "new_offset": 521051,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F37B",
+      "action": "correct_source_boundary",
+      "old_offset": 521083,
+      "new_offset": 521085,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F3A3",
+      "action": "correct_source_boundary",
+      "old_offset": 521123,
+      "new_offset": 521125,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F3E0",
+      "action": "correct_source_boundary",
+      "old_offset": 521184,
+      "new_offset": 521186,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F41F",
+      "action": "correct_source_boundary",
+      "old_offset": 521247,
+      "new_offset": 521249,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F443",
+      "action": "correct_source_boundary",
+      "old_offset": 521283,
+      "new_offset": 521285,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F469",
+      "action": "correct_source_boundary",
+      "old_offset": 521321,
+      "new_offset": 521323,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F48D",
+      "action": "correct_source_boundary",
+      "old_offset": 521357,
+      "new_offset": 521359,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F4B3",
+      "action": "correct_source_boundary",
+      "old_offset": 521395,
+      "new_offset": 521397,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F4D1",
+      "action": "correct_source_boundary",
+      "old_offset": 521425,
+      "new_offset": 521427,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F518",
+      "action": "correct_source_boundary",
+      "old_offset": 521496,
+      "new_offset": 521498,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F53C",
+      "action": "correct_source_boundary",
+      "old_offset": 521532,
+      "new_offset": 521534,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F578",
+      "action": "correct_source_boundary",
+      "old_offset": 521592,
+      "new_offset": 521594,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F611",
+      "action": "correct_source_boundary",
+      "old_offset": 521745,
+      "new_offset": 521747,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F6A4",
+      "action": "correct_source_boundary",
+      "old_offset": 521892,
+      "new_offset": 521894,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F6C9",
+      "action": "correct_source_boundary",
+      "old_offset": 521929,
+      "new_offset": 521931,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F6F5",
+      "action": "correct_source_boundary",
+      "old_offset": 521973,
+      "new_offset": 521975,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F721",
+      "action": "correct_source_boundary",
+      "old_offset": 522017,
+      "new_offset": 522019,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F757",
+      "action": "correct_source_boundary",
+      "old_offset": 522071,
+      "new_offset": 522073,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F777",
+      "action": "correct_source_boundary",
+      "old_offset": 522103,
+      "new_offset": 522105,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07F7E6",
+      "action": "correct_source_boundary",
+      "old_offset": 522214,
+      "new_offset": 522216,
+      "reason": "JSL bank byte + RTS were incorrectly decoded as fullwidth A; verified immediate caller starts two bytes later."
+    },
+    {
+      "id": "U07FDB1",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    },
+    {
+      "id": "U07FDF2",
+      "action": "append",
+      "reason": "Bounded pointer table including sparse/empty entries."
+    }
+  ]
+}

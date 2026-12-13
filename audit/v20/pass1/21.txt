@@ -1,0 +1,454 @@
+M020_003 M020 dialogue
+J 男たちは狩りにでも 行ったんじゃないか? /
+  variant2: 男たちは狩りにでも 行ったんじゃない? /
+  variant3: 男たちは狩りにでも 行ったんじゃないですか? /
+E Maybe the men went hunting. /
+  variant2: Could the men have gone out to hunt? /
+  variant3: Perhaps the men have departed on a hunt. /
+M020_004 M020 dialogue
+J とにかく、言葉の通じる リザードマンを捜さないと。 /
+E Anyway, we need to find a lizardman we can communicate with. /
+M020_005 M020 dialogue
+J そういえば、 村の様子が変だったな。 男のリザードマンたちは、 どこに行ったんだ? /
+  variant2: そういえば、 村の様子が変だったわね。 男のリザードマンたちは、 どこに行ったの? /
+  variant3: そういえば、 村の様子が変でしたね。 男のリザードマンたちは、 どこに行ったんです? /
+  variant4: どこに行ったんだ? => どこに行ったんじゃ?
+E Now that you mention it, the village did seem strange. Where did the men go? /
+  variant2: did => have; men go? => male lizardmen gone?
+  variant3: did => are; men go? => adult male lizardmen?
+M020_006 M020 dialogue
+J 魔物? /
+E A monster? /
+M020_007 M020 dialogue
+J 男の連中は西の森に、 魔物を倒しに行ったんだな。 /
+  variant2: 男の連中は西の森に、 魔物を倒しに行ったのね。 /
+  variant3: 男の連中は西の森に、 魔物を倒しに行ったんですね。 /
+E So the men went to the western forest to kill it. /
+  variant2: The men have gone west to slay the monster, then. /
+  variant3: went to => entered; kill it. => defeat the creature.
+M020_008 M020 dialogue
+J まさか、返りうちにあったんじゃ...... /
+E Don't tell me they were killed instead... /
+M020_009 M020 dialogue
+J 魔物を倒したら、 西に帰ってくれるんだな? こうなれば、 様子を見に行くしかなさそうだな。 /
+  variant2: 魔物を倒したら、 西に帰ってくれるのね? こうなれば、 様子を見に行くしかなさそうね。 /
+  variant3: 魔物を倒したら、 西に帰ってくれるんですね? こうなれば、 様子を見に行くしかなさそうですね。 /
+E If we defeat the monster, you'll return west, right? Then we have no choice but to investigate. /
+  variant2: right? => won't you?
+  variant3: right? => is that correct?
+M020_00A M020 dialogue
+J 魔物って、 一体、どういう奴なんだ? /
+  variant2: 魔物って、 一体、どういう奴なの? /
+  variant3: 魔物って、 一体、どういう奴なんです? /
+  variant4: 魔物って、 一体、どういう奴なんじゃ? /
+E What sort of monster is it? /
+  variant2: What kind of creature are we dealing with? /
+  variant3: Could you describe the monster? /
+M020_00B M020 dialogue
+J 目と足がひとつで、身体がでかい? たてがみまである魔物か...... /
+  variant2: 目と足がひとつで、身体が大きい? たてがみまである魔物ねぇ...... /
+  variant3: 目と足がひとつで、身体が大きい? たてがみまである魔物か...... /
+E One eye, one leg, and a huge body? A monster with a mane too... /
+  variant2: a huge => an enormous
+  variant3: huge => large
+M020_00C M020 dialogue
+J それはフンババというモンスターだ。 目がひとつしかなくて、 石化光を発射すると言われてるな。 /
+  variant2: それはフンババというモンスターよ。 目がひとつしかなくて、 石化光を発射すると言われてるわ。 /
+  variant3: それはフンババというモンスターです。 目がひとつしかなくて、 石化光を発射すると言われてます。 /
+  variant4: それはフンババというモンスターだ。 => それはフンババというモンスターじゃ。
+E That's a creature called Humbaba. It's got one eye and fires a petrifying beam. /
+  variant2: It's got one => It has a single; and fires a => that emits; beam. => light.
+  variant3: It's got one eye and fires a => It is said to emit; beam. => light from its single eye.
+M020_00D M020 dialogue
+J じゃあ、光をはね返すために、 カガミがいるぞ。 この村にないかい? /
+  variant2: じゃあ、光をはね返すために、 カガミがいるわ。 この村にない? /
+  variant3: じゃあ、光をはね返すために、 カガミがいりますよ。 この村にないですか? /
+E Then we'll need a mirror to reflect the light. Got one in the village? /
+  variant2: Got => Is there; the => this
+  variant3: Got one in the village? => Does your village have one?
+M020_00E M020 dialogue
+J 姿をうつしてくれる 固いガラスのようなものさ。 /
+  variant2: 姿をうつしてくれる 固いガラスのようなものよ。 /
+  variant3: 姿をうつしてくれる 固いガラスのようなものです。 /
+E It's like hard glass that shows your reflection. /
+  variant2: It's a hard, glasslike thing that reflects your face. /
+  variant3: It is a hard, glasslike surface that reflects your image. /
+M020_00F M020 dialogue
+J 敵の正体さえわかっていれば、 怖いことはない。 さっそく魔物を倒しに行こうぜ! /
+  variant2: 敵の正体さえわかっていれば、 怖いことはないわ。 さっそく魔物を倒しに行きましょう! /
+  variant3: 敵の正体さえわかっていれば、 怖いことはありません。 さっそく魔物を倒しに行きましょう! /
+E If we know what we're facing, there's nothing to fear. Let's go kill it! /
+  variant2: kill => and defeat
+  variant3: Let's go kill it! => Let us set out to defeat the creature!
+M020_010 M020 dialogue
+J うーん。思い当たらないな。 こうなったら、 直接お目にかかるしかなさそうだ。 /
+  variant2: うーん。思い当たらないわ。 こうなったら、 直接お目にかかるしかなさそうね。 /
+  variant3: うーん。思い当たりませんね。 こうなったら、 直接お目にかかるしかなさそうです。 /
+  variant4: 直接お目にかかるしかなさそうだ。 => 直接お目にかかるしかなさそうじゃ。
+E Hmm. Nothing comes to mind. It seems we'll have to see it for ourselves. /
+  variant2: Nothing comes to mind. => I can't think what it could be.
+  variant3: Nothing comes to mind. => I cannot identify it from that description.
+M020_011 M020 dialogue
+J さっそく、 魔物を倒しにいこう! /
+  variant2: さっそく、 魔物を倒しにいきましょう! /
+E Let's go kill that monster! /
+  variant2: kill that => and defeat the
+  variant3: Let us set out to defeat the monster! /
+M020_012 M020 dialogue
+J これがカガミか? /
+  variant2: これがカガミ? /
+  variant3: これがカガミですか? /
+E This is the mirror? /
+  variant2: Is this a mirror? /
+  variant3: Is this what you call a mirror? /
+M020_013 M020 dialogue
+J ずいぶん、くもってるなあ...... まあ、使えないことはなさそうだ。 /
+  variant2: ずいぶん、くもってるわね...... まあ、使えないことはなさそうだわ。 /
+  variant3: ずいぶん、くもってますね...... まあ、使えないことはなさそうです。 /
+  variant4: まあ、使えないことはなさそうだ。 => まあ、使えないことはなさそうじゃ。
+E It's awfully cloudy... Well, it still seems usable. /
+  variant2: awfully cloudy... => rather clouded...
+  variant3: It's awfully => Its surface is very
+M020_014 M020 dialogue
+J ようし。 もらっていこう。 /
+  variant2: いいわ。 もらっていきましょう。 /
+  variant3: ようし。 もらっていきましょう。 /
+E All right. We'll take it. /
+  variant2: Fine. Let's take it along. /
+  variant3: Very well. We shall take it. /
+M020_015 M020 dialogue
+J これはカガミか? /
+  variant2: これはカガミ? /
+  variant3: これはカガミですか? /
+E Is this a mirror? /
+  variant2: Is => Could;  => be
+  variant3:  => indeed
+M020_016 M020 dialogue
+J ずいぶんくもってるけど、 そうみたいだ。 人間の住み家から、 盗んできたんだろう。 /
+  variant2: ずいぶんくもってるけど、 そうみたいね。 人間の住み家から、 盗んできたんでしょう。 /
+  variant3: ずいぶんくもってるけど、 そうみたいです。 人間の住み家から、 盗んできたんでしょう。 /
+  variant4: そうみたいだ。 => そうみたいじゃ。
+E It's very cloudy, but it seems so. They probably stole it from a human home. /
+  variant2: They => It was; stole it => taken; home. => house.
+  variant3: They probably stole it => It was most likely stolen; home. => dwelling.
+M020_017 M020 dialogue
+J とくに価値はなさそうだなあ。 /
+  variant2: とくに価値はなさそうね。 /
+  variant3: とくに価値はなさそうですね。 /
+E Doesn't seem worth much. /
+  variant2: It doesn't look particularly valuable. /
+  variant3: It appears to have little monetary value. /
+M020_018 M020 dialogue
+J あの魔物の石化光をはね返すには、 カガミが必要だ。 これがなんとか使えないかな。 /
+  variant2: あの魔物の石化光をはね返すには、 カガミが必要よ。 これがなんとか使えないかしら。 /
+  variant3: あの魔物の石化光をはね返すには、 カガミが必要です。 これがなんとか使えないでしょうか。 /
+  variant4: カガミが必要だ。 => カガミが必要じゃ。
+E We need a mirror to reflect the monster's petrifying light. Could we make this work? /
+  variant2: Could => I wonder if; make this work? => could use this.
+  variant3: we make => ; work? => serve our purpose?
+M020_019 M020 dialogue
+J 魔物は倒したぞ。 リザードマンの集落に、 安心していいと教えてやろう。 /
+  variant2: 魔物は倒したわ。 リザードマンの集落に、 安心していいと教えてあげましょう。 /
+  variant3: 魔物は倒しました。 リザードマンの集落に、 安心していいと教えてあげましょう。 /
+E The monster's dead. Let's tell the lizardmen it's safe. /
+  variant2: The monster's dead. Let's reassure the lizardman village. /
+  variant3: Let's tell => We should inform; it's safe. => that the danger has passed.
+M020_01A M020 dialogue
+J わかった。 頼んだよ。 /
+  variant2: わかったわ。 頼んだわよ。 /
+  variant3: わかりました。 頼みましたよ。 /
+E All right. We're counting on you. /
+  variant2: Understood. I'll leave it to you. /
+  variant3: Very well. We shall rely on you. /
+M020_01B M020 dialogue
+J 一体、どうしたことだ? /
+  variant2: 一体、どうしたこと? /
+  variant3: 一体、どうしたことです? /
+  variant4: 一体、どうしたことじゃ? /
+E What happened here? /
+  variant2: What on earth happened? /
+  variant3:  => has
+M020_01C M020 dialogue
+J 村がすっかり 燃えているじゃないか! /
+  variant2: 村がすっかり 燃えているじゃない! /
+  variant3: 村がすっかり 燃えているじゃないですか! /
+E The whole village is burning! /
+  variant2: The entire village is in flames! /
+  variant3: The village is engulfed in fire! /
+M020_01D M020 dialogue
+J ひどいな。 一体、何があったんだ? /
+  variant2: ひどい。 一体、何があったの? /
+  variant3: ひどい。 一体、何があったんです? /
+  variant4: ひどいな。 一体、何があったんじゃ? /
+E This is awful. What happened? /
+  variant2:  => in the world
+  variant3: happened? => has happened here?
+M020_01E M020 dialogue
+J 一体、どうしたんだ! /
+  variant2: 一体、どうしたの! /
+  variant3: 一体、どうしたんです! /
+  variant4: 一体、どうしたんじゃ! /
+E What happened here?! /
+  variant2: What on earth happened?! /
+  variant3: What has happened?! /
+M020_01F M020 dialogue
+J おい、しっかりしろ! /
+  variant2: ねぇ、しっかりして! /
+  variant3: おい、しっかり! /
+E Hey, hold on! /
+  variant2: Please, stay with us! /
+  variant3: Stay with us! /
+M020_020 M020 dialogue
+J 一体、どこへ? /
+E Where did they go? /
+M020_021 M020 dialogue
+J しっかり! /
+E Hold on! /
+M020_022 M020 dialogue
+J まさかパーミアも? /
+E Don't tell me Parmia too? /
+M020_023 M020 dialogue
+J 生きている者がいるかもしれない。 もう少し話を聞いてみよう。 /
+  variant2: 生きている者がいるかもしれないわ。 もう少し話を聞いてみましょう。 /
+  variant3: もう少し話を聞いてみよう。 => もう少し話を聞いてみましょう。
+E There may be survivors. Let's ask a little more. /
+  variant2: Let's ask a little => We should hear
+  variant3: Let's ask a little => Let us try to learn
+M020_024 M020 dialogue
+J 村の人たちは、 ほとんどが連れ去られたようだな。 /
+  variant2: 村の人たちは、 ほとんどが連れ去られたようね。 /
+  variant3: 村の人たちは、 ほとんどが連れ去られたようですね。 /
+E Looks like most of the villagers were taken away. /
+  variant2: Most of the villagers seem to have been abducted. /
+  variant3: It appears that most of the villagers were carried off. /
+M020_025 M020 dialogue
+J 巨人ということは...... ドゥーデントの国へ 行ったんだろう。 /
+  variant2: 行ったんだろう。 => 行ったんでしょう。
+E If they were giants... They probably went to Dudent. /
+  variant2: probably went to => must have headed for
+  variant3: probably went => most likely returned;  => the land of
+M020_026 M020 dialogue
+J 巨人たちが パルマーの村をおそうとは...... /
+E For giants to attack Palmar Village... /
+M020_027 M020 dialogue
+J パーミアまで連れ去られたなんて! おれたちに 何かできないのか? /
+  variant2: パーミアまで連れ去られたなんて! 私たちに 何かできないの? /
+  variant3: パーミアまで連れ去られたなんて! 私たちに 何かできないのでしょうか? /
+  variant4: おれたちに => わしたちに
+E Even Parmia was taken! Isn't there something we can do? /
+  variant2: Even Parmia was taken! Can't we do anything to help? /
+  variant3: Isn't => Is; something => nothing
+M020_028 M020 dialogue
+J できるだけ、 村の人たちも助け出さないと...... ドゥーデントへ行こう! /
+  variant2: ドゥーデントへ行こう! => ドゥーデントへ行きましょう!
+E We have to rescue as many villagers as we can... Let's go to Dudent! /
+  variant2: Let's go to => We must head for
+  variant3: Let's go to => Let us make for
+M020_029 M020 dialogue
+J あんたは、 エレミアの銀ギツネ亭に 泊まっていた...... / あの時は、 おたがいに大変だったが...... 元気そうだな。 /
+  variant2: あなたは、 エレミアの銀ギツネ亭に 泊まっていた...... / あの時は、 おたがいに大変だったけど...... 元気そうね。 /
+  variant3: あなたは、 エレミアの銀ギツネ亭に 泊まっていた...... / あの時は、 おたがいに大変でしたが...... 元気そうですね。 /
+E You were staying at the Silver Fox Inn in Elemia... / We both had a rough time then, but you look well. /
+  variant2: look well. => seem well now.
+  variant3: look => appear to have recovered
+M020_02A M020 dialogue
+J じゃあ、光をはね返すのに、 さっきのカガミが役に立つな。 /
+  variant2: じゃあ、光をはね返すのに、 さっきのカガミが役に立つわね。 /
+  variant3: じゃあ、光をはね返すのに、 さっきのカガミが役に立ちますね。 /
+E Then that mirror will help us reflect the light. /
+  variant2: The mirror we found should reflect the light. /
+  variant3: In that case, the earlier mirror should serve to reflect its light. /
+M020_02B M020 dialogue
+J リザードマンだ。 石化している。 /
+  variant2: リザードマンよ。 石化しているわ。 /
+  variant3: リザードマンです。 石化しています。 /
+  variant4: リザードマンじゃ。 石化している。 /
+E A lizardman. Turned to stone. /
+  variant2: It's a lizardman. Petrified. /
+  variant3: This lizardman has been petrified. /
+M021_000 M021 dialogue
+J 巨人? ひょっとして、そいつらは 西の方から来なかったか? /
+  variant2: 西の方から来なかったか? => 西の方から来なかった?
+  variant3: 西の方から来なかったか? => 西の方から来なかったですか?
+E Giants? Did they come from the west, by any chance? /
+  variant2: Giants? They didn't happen to come from the west, did they? /
+  variant3: Giants? Might they have arrived from the west? /
+M021_001 M021 dialogue
+J ちょっと待て。 ファンズの話を 聞いた方がいいんじゃないか? /
+  variant2: ちょっと待って。 ファンズの話を 聞いた方がいいんじゃない? /
+  variant3: ちょっと待って。 ファンズの話を 聞いた方がいいんじゃないですか? /
+E Wait. Shouldn't we hear what Fanz has to say? /
+  variant2: Wait. Shouldn't we listen to Fanz first? /
+  variant3: Wait. Would it not be wise to hear Fanz's account? /
+M021_002 M021 dialogue
+J ん? おかしいな。 鍵がかかってるぞ。 /
+  variant2: ん? おかしいわね。 鍵がかかってるわ。 /
+  variant3: ん? おかしいな。 鍵がかかってます。 /
+E Hmm? That's odd. It's locked. /
+  variant2: Hmm? How strange. The door is locked. /
+  variant3: Hmm? That is unusual. It has been locked. /
+M021_003 M021 dialogue
+J もうすぐ、もどってくるだろう。 勝手に出歩くのは まずいんじゃないか? /
+  variant2: もうすぐ、もどってくるでしょう。 勝手に出歩くのは まずいんじゃない? /
+  variant3: もうすぐ、もどってくるでしょう。 勝手に出歩くのは まずいんじゃないですか? /
+E He'll probably be back soon. We shouldn't wander off, should we? /
+  variant2: We shouldn't => Wouldn't it be rude to; off, should we? => about?
+  variant3: He'll probably be back soon. Would it not be improper to walk about uninvited? /
+M021_004 M021 dialogue
+J 何だ? どうなってるんだ? /
+  variant2: 何? どうなってるの? /
+  variant3: 何です? どうなってるんです? /
+  variant4: 何じゃ? どうなってるんじゃ? /
+E What? What's going on? /
+  variant2: What is it? What's happening? /
+  variant3: What is this? What is happening? /
+M021_005 M021 dialogue
+J いや、ちがうぞ。 今、気付いたんだけど、 この部屋そのものが、ゆっくりと 地下におりていってるんだ! /
+  variant2: いえ、ちがうわ。 今、気付いたんだけど、 この部屋そのものが、ゆっくりと 地下におりていってるのよ! /
+  variant3: いや、ちがいます。 今、気付いたんだけど、 この部屋そのものが、ゆっくりと 地下におりていってるんです! /
+  variant4: 地下におりていってるんだ! => 地下におりていってるんじゃ!
+E No, that's not it. I just noticed: the whole room is slowly sinking underground! /
+  variant2: the whole => this entire; slowly sinking => descending
+  variant3: whole => ;  => itself; sinking underground! => descending below ground!
+M021_006 M021 dialogue
+J どんな仕組みかもわからないんだ。 無理だろう。 /
+  variant2: どんな仕組みかもわからないのよ。 無理でしょう。 /
+  variant3: どんな仕組みかもわからないんです。 無理でしょう。 /
+  variant4: どんな仕組みかもわからないんじゃ。 無理だろう。 /
+E We don't even know how it works. No chance. /
+  variant2: We can't do that without knowing the mechanism. /
+  variant3: We do not understand the mechanism. It would be impossible. /
+M021_007 M021 dialogue
+J おれたちは、 どこに連れていかれるんだ? /
+  variant2: 私たちは、 どこに連れていかれるの? /
+  variant3: 私たちは、 どこに連れていかれるんです? /
+  variant4: わしたちは、 どこに連れていかれるんじゃ? /
+E Where are we being taken? /
+  variant2: Where is this taking us? /
+  variant3: taken? => transported?
+M021_008 M021 dialogue
+J とまったぞ。 /
+  variant2: とまったわ。 /
+  variant3: とまりました。 /
+E It stopped. /
+  variant2: It's stopped now. /
+  variant3: It has come to a halt. /
+M021_009 M021 dialogue
+J ここは...... 地下トンネルのようだ。 /
+  variant2: ここは...... 地下トンネルのようね。 /
+  variant3: ここは...... 地下トンネルのようです。 /
+  variant4: ここは...... 地下トンネルのようじゃ。 /
+E This place... Looks like an underground tunnel. /
+  variant2: This place... It seems to be a tunnel underground. /
+  variant3: This place... This appears to be a subterranean tunnel. /
+M021_00A M021 dialogue
+J だめだ。 石の壁でふさがれていて、 登ることはできない。 /
+  variant2: だめだわ。 石の壁でふさがれていて、 登ることはできないわ。 /
+  variant3: だめです。 石の壁でふさがれていて、 登ることはできません。 /
+  variant4: だめだ。 => だめじゃ。
+E No good. A stone wall blocks the way. We can't climb up. /
+  variant2: No good. => It's no use.
+  variant3: No good. => That is impossible.
+M021_00B M021 dialogue
+J マンティコアだ! /
+  variant2: マンティコアよ! /
+  variant3: マンティコアです! /
+  variant4: マンティコアじゃ! /
+E A manticore! /
+  variant2: A => It's a
+  variant3: A => That is a
+M021_00C M021 dialogue
+J このマンティコア、 バンパイアと化しているぞ! /
+  variant2: このマンティコア、 バンパイアと化しているわ! /
+  variant3: このマンティコア、 バンパイアと化しています! /
+E This manticore's become a vampire! /
+  variant2: The manticore has turned into a vampire! /
+  variant3: This manticore has undergone vampiric transformation! /
+M021_00D M021 dialogue
+J やっつけたのか? /
+  variant2: やっつけたの? /
+  variant3: やっつけたのですか? /
+E Did we get it? /
+  variant2: Have we defeated it? /
+  variant3: Have we destroyed it? /
+M021_00E M021 dialogue
+J いや、ちがう。 霧に変身して逃げたんだ。 / ......これはやっかいだぞ。 バンパイアは、「よこしまな土」と 呼ばれる土の上で休めば、 生命力を回復できるんだ。 / 何度倒しても、 すぐに復活するぞ。 /
+  variant2: いえ、ちがうわ。 霧に変身して逃げたのよ。 / ......これはやっかいだわ。 バンパイアは、「よこしまな土」と 呼ばれる土の上で休めば、 生命力を回復できるのよ。 / 何度倒しても、 すぐに復活するわ。 /
+  variant3: いや、ちがう。 霧に変身して逃げたんです。 / ......これはやっかいですよ。 バンパイアは、「よこしまな土」と 呼ばれる土の上で休めば、 生命力を回復できるんです。 / 何度倒しても、 すぐに復活しますよ。 /
+  variant4: 霧に変身して逃げたんだ。 => 霧に変身して逃げたんじゃ。; 生命力を回復できるんだ。 => 生命力を回復できるんじゃ。
+E No. It turned to mist and escaped. / This is trouble. Vampires can recover their strength by resting on soil called "tainted earth." / However often we defeat it, it will soon return. /
+  variant2: is trouble. => could be difficult.
+  variant3: trouble. => a serious problem.
+M021_010 M021 dialogue
+J じゃあ、どうすればいいんだ? /
+  variant2: じゃあ、どうすればいいの? /
+  variant3: じゃあ、どうすればいいんです? /
+  variant4: じゃあ、どうすればいいんじゃ? /
+E Then what do we do? /
+  variant2: do => should
+  variant3: Then how should we proceed? /
+M021_011 M021 dialogue
+J このダンジョンの どこかにある「よこしまな土」を、 すべて浄化するんだ。 / そうすれば、バンパイアは 復活することができない...... /
+  variant2: すべて浄化するんだ。 => すべて浄化するのよ。; 復活することができない...... => 復活することができないわ......
+  variant3: すべて浄化するんだ。 => すべて浄化するんです。
+  variant4: すべて浄化するんだ。 => すべて浄化するんじゃ。
+E We have to purify all the tainted earth in this dungeon. / Then the vampire won't be able to revive... /
+  variant2: have to purify all the => must cleanse every patch of; in this dungeon. => here.
+  variant3: have to => must; the => ; in => within
+M021_012 M021 dialogue
+J まちがいない。 これが「よこしまな土」だろう。 /
+  variant2: まちがいないわ。 これが「よこしまな土」でしょう。 /
+  variant3: まちがいない。 これが「よこしまな土」でしょう。 /
+E No doubt. This must be tainted earth. /
+  variant2: There's no mistake. This is tainted earth. /
+  variant3: No => There can be no
+M021_013 M021 dialogue
+J 確かに、 ゆがんだ負の精霊力が感じられるぞ。 /
+  variant2: 確かに、 ゆがんだ負の精霊力が感じられるわ。 /
+  variant3: 確かに、 ゆがんだ負の精霊力が感じられます。 /
+E I can definitely feel twisted, negative spirit energy. /
+  variant2: There's certainly a distorted, negative spiritual force. /
+  variant3: I can indeed sense distorted, negative spiritual energy. /
+M021_014 M021 dialogue
+J よし、浄化しよう。 / この土に宿る、 呪われた力をきよめたまえ。 /
+  variant2: よし、浄化しよう。 => いいわ、浄化しましょう。
+  variant3: よし、浄化しよう。 => よし、浄化しましょう。
+E All right, let's purify it. / Cleanse the accursed power dwelling within this earth. /
+  variant2: All right, let's purify => Right. Let's cleanse
+  variant3: All right, let's => Very well. Let us
+M021_019 M021 dialogue
+J よし。 これで浄化できたぞ。 /
+  variant2: やったわ。 これで浄化できたわよ。 /
+  variant3: よし。 これで浄化できました。 /
+E All right! It's purified. /
+  variant2: We did it! It's clean now. /
+  variant3: Success. The purification is complete. /
+M021_01A M021 dialogue
+J うん。 今では正常な大地の精霊力が 感じられる。 /
+  variant2: 感じられる。 => 感じられるわ。
+  variant3: 感じられる。 => 感じられます。
+E Yes. I can feel normal earth energy now. /
+  variant2: Yes. The earth's spiritual energy feels normal now. /
+  variant3: Yes. I now sense the natural spiritual power of the earth. /
+M021_01B M021 dialogue
+J 太陽の光をあびせればいい。 とりあえず 集めて持っていこう。 /
+  variant2: 太陽の光をあびせればいいわ。 とりあえず 集めて持っていきましょう。 /
+  variant3: 集めて持っていこう。 => 集めて持っていきましょう。
+E Sunlight will do it. Let's gather it and take it with us for now. /
+  variant2: Sunlight will do it. We should collect it and carry it out. /
+  variant3: Let's => For now, let us; us for now. => us.
+M021_01C M021 dialogue
+J まちがいない。 これも「よこしまな土」だぞ。 /
+  variant2: まちがいないわ。 これも「よこしまな土」よ。 /
+  variant3: まちがいない。 これも「よこしまな土」です。 /
+E No doubt. This is tainted earth too. /
+  variant2: This is definitely more tainted earth. /
+  variant3: This too is unquestionably tainted earth. /
+M021_01D M021 dialogue
+J 幻覚の呪文による、 まぼろしの階段だったんだ! /
+  variant2: 幻覚の呪文による、 まぼろしの階段だったのよ! /
+  variant3: 幻覚の呪文による、 まぼろしの階段だったんです! /
+  variant4: 幻覚の呪文による、 まぼろしの階段だったんじゃ! /
+E Those stairs were an illusion spell! /
+  variant2: The staircase was only a magical illusion! /
+  variant3: The staircase was an illusion created by a spell! /
